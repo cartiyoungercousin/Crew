@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "street/busStop",
+  "set": "street",
+  "module": "busStop",
+  "kind": "furniture",
+  "class": "module",
+  "description": "Bus stop: a 3 m timber shelter (mint shed roof, slatted back and left end, a bench, a schedule board) and a round route sign '7' on a post at its right; opens toward +z",
+  "model": "architecture/street/busStop",
+  "size": {
+    "d": 1.78,
+    "h": 3.18,
+    "w": 4.08
+  },
+  "bbox": {
+    "max": [
+      2.43,
+      3.18,
+      0.9
+    ],
+    "min": [
+      -1.65,
+      0,
+      -0.88
+    ]
+  },
+  "footprint": {
+    "w": 4.08,
+    "d": 1.78,
+    "dx": 0.39,
+    "dz": 0.01
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk",
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "sit": {
+      "x": -0.1,
+      "y": 0.47,
+      "yaw": 0,
+      "z": -0.4
+    },
+    "wait": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0.35
+    }
+  },
+  "materials": {
+    "roof": "#7CC9A2",
+    "sign": "#74B9E8",
+    "slate": "#4A4A6A",
+    "timber": "#D9A877",
+    "timberDark": "#A9794F",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "busStop": {
+      "route": "7",
+      "shelterWidth": 3
+    }
+  },
+  "tris": 948,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "street",
+    "bus",
+    "shelter"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "lampWall",
+  "name": "Wall Lamp",
+  "category": "light",
+  "price": {
+    "currency": "beans",
+    "amount": 60
+  },
+  "comfort": 2,
+  "def": "lampWall",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.25,
+    "dz": 0.133
+  },
+  "height": 0.16,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "lamps"
+  ],
+  "thumbnail": "ui/catalog/lampWall",
+  "license": "CC0-1.0"
+}

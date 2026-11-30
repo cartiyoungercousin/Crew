@@ -1,0 +1,41 @@
+{
+  "model": "environment/frameTall/frameTall",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.25,
+    "dz": 0.028
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "bg": "#F6C9B8",
+    "frame": "#D9A877",
+    "leafA": "#5FA873",
+    "leafB": "#8CC98A",
+    "mount": "#FFF9EE",
+    "pot": "#E0906A",
+    "bg_butter": "#F2DC9B",
+    "bg_mint": "#CDEBD9",
+    "pot_mint": "#F28B82",
+    "bg_sky": "#CFE6F5",
+    "frame_sky": "#FFF9EE"
+  },
+  "height": 0.75,
+  "mountY": 1.4,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_frame_tall.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_frame_tall.py): a light timber frame round a plant poster: a terracotta pot with stems and big two-tone leaves. Three paper colours."
+}

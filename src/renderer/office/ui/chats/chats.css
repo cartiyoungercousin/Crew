@@ -1,0 +1,313 @@
+/* The Chats view (ui/chats) */
+
+.chats-view {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(var(--hud-top) + var(--hud-stack, var(--hud-height)) + var(--sp-2));
+  background: var(--c-app-bg);
+  animation: cz-fade-in var(--dur-base) var(--ease-enter) backwards;
+}
+.chats-page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-height: 0;
+  padding: 0 var(--sp-3);
+}
+/* "3 need you" in the header's summary line: a quiet button that jumps to the next tile that waits for you */
+.chats-page .chats-needs {
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-pill);
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+  font: var(--type-small);
+  font-weight: 600;
+}
+.chats-page .chats-needs:hover:not(:disabled) {
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+}
+.chats-page .segmented span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.chats-scroll {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  padding: 0 0 var(--sp-3);
+  scrollbar-gutter: stable;
+}
+.chats-scroll[data-layout='row'] {
+  display: flex;
+  gap: var(--sp-3);
+  overflow: auto hidden;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: 0;
+}
+.chats-scroll[data-layout='row'] > .chat-tile {
+  flex: 0 0 clamp(340px, 30vw, 460px);
+}
+.chats-scroll[data-layout='grid'] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-auto-rows: minmax(380px, 54vh);
+  align-content: start;
+  gap: var(--sp-3);
+  overflow: hidden auto;
+}
+/* the same shape as the Board's and the Dashboard's empty state */
+.chats-empty-state {
+  display: grid;
+  flex: 1;
+  align-content: start;
+  justify-items: start;
+  gap: var(--sp-3);
+  padding: var(--sp-6) var(--sp-5);
+}
+.chats-scroll[data-layout='grid'] > .chats-empty-state {
+  grid-column: 1 / -1;
+}
+.chats-empty {
+  max-width: var(--measure);
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-body);
+}
+.chats-hint {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: var(--sp-1) var(--sp-4);
+  margin: 0;
+  padding: 0 0 var(--sp-2);
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+}
+.chats-hint kbd {
+  padding: 0 var(--sp-1);
+  font-size: var(--mono-scale);
+}
+
+.chat-tile {
+  --accent: var(--accent-fallback);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-sm);
+  outline: none;
+  scroll-snap-align: start;
+  transition:
+    border-color var(--dur-base) var(--ease-standard),
+    box-shadow var(--dur-base) var(--ease-standard);
+}
+.chat-tile[data-focused='true'] {
+  border-color: var(--c-line-strong-hover);
+  box-shadow:
+    var(--shadow-md),
+    0 0 0 var(--border-w) color-mix(in srgb, var(--c-focus) 32%, transparent);
+}
+/* an agent waiting for you: its tile carries the signal colour, nothing else on the screen does */
+.chat-tile[data-needs='approval'] {
+  border-color: var(--st-waiting);
+  box-shadow: 0 0 0 var(--border-w) color-mix(in srgb, var(--st-waiting) 30%, transparent);
+}
+.chat-tile[data-needs='error'] {
+  border-color: var(--st-error);
+  box-shadow: 0 0 0 var(--border-w) color-mix(in srgb, var(--st-error) 26%, transparent);
+}
+.chat-tile[data-collapsed='true'] {
+  align-self: flex-start;
+  flex: 0 0 auto;
+}
+.chats-scroll[data-layout='row'] > .chat-tile[data-collapsed='true'] {
+  flex: 0 0 clamp(260px, 22vw, 340px);
+}
+/* a tile being dragged over another: a line on the side it will land */
+.chat-tile[data-over='before'] {
+  box-shadow: inset var(--sp-1) 0 0 var(--c-focus);
+}
+.chat-tile[data-over='after'] {
+  box-shadow: inset calc(var(--sp-1) * -1) 0 0 var(--c-focus);
+}
+.chat-tile[data-dragging='true'] .chat-drop {
+  opacity: 1;
+}
+
+.tile-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-3);
+  border-bottom: var(--border-hair) solid var(--c-hairline);
+  cursor: grab;
+}
+.chat-tile[data-collapsed='true'] .tile-head {
+  border-bottom: 0;
+}
+.tile-head:active {
+  cursor: grabbing;
+}
+.tile-avatar.avatar {
+  width: 32px;
+  height: 32px;
+  font: var(--type-ui);
+}
+.tile-title {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  /* the name keeps at least a short name's width: the chips beside it give way first */
+  min-width: 8ch;
+}
+.tile-head {
+  container: tilehead / inline-size;
+}
+@container tilehead (max-width: 400px) {
+  .tile-head .engine-chip-model,
+  .tile-head .tile-needs {
+    display: none;
+  }
+}
+.tile-name {
+  overflow: hidden;
+  font: var(--type-ui);
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tile-sub {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.tile-state {
+  flex: none;
+  color: var(--c-text);
+  font-weight: 600;
+}
+.tile-doing {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tile-helpers {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-pill);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-micro);
+  font-variant-numeric: tabular-nums;
+}
+.tile-needs {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  min-height: 18px;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-pill);
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+}
+.chat-tile[data-needs='error'] .tile-needs {
+  background: var(--st-error);
+  color: var(--st-error-ink);
+}
+.tile-tools {
+  display: inline-flex;
+  flex: none;
+  opacity: 0.55;
+  transition: opacity var(--dur-fast) var(--ease-standard);
+}
+.chat-tile:hover .tile-tools,
+.chat-tile:focus-within .tile-tools,
+.chat-tile[data-pinned='true'] .tile-tools {
+  opacity: 1;
+}
+
+.tile-list {
+  flex: 1;
+  min-height: 0;
+  padding: var(--sp-3) var(--sp-3) 0;
+  overflow: hidden auto;
+}
+.tile-list .vrow {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--gap-message);
+}
+/* rows come and go as a long history scrolls: they do not play their entrance each time */
+.chat-tile .msg {
+  animation: none;
+}
+.chat-tile .msg-user {
+  align-self: flex-end;
+}
+.tile-empty {
+  margin: var(--sp-2) 0;
+  padding: var(--sp-5) var(--sp-4);
+  border: var(--border-hair) dashed var(--c-border);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--c-sunken) 55%, transparent);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-align: center;
+}
+.tile-readonly {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border-top: var(--border-hair) solid var(--c-hairline);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.tile-composer {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3) var(--sp-3);
+  border-top: var(--border-hair) solid var(--c-hairline);
+  background: var(--c-panel);
+}
+.tile-composer .composer-box > textarea {
+  min-height: 36px;
+  padding-top: var(--sp-2);
+}
+.tile-composer .attach-chips {
+  max-height: 84px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chats-view,
+  .presence[data-closing] > .chats-view {
+    animation: none;
+  }
+}

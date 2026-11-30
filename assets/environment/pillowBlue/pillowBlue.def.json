@@ -1,0 +1,31 @@
+{
+  "model": "environment/pillowBlue/pillowBlue",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpetBlue": "#74B9E8",
+    "carpetBlue_coral": "#F28B82",
+    "carpetBlue_mint": "#7CC9A2",
+    "carpetBlue_butter": "#E8C547",
+    "carpetBlue_lilac": "#C19BE0"
+  },
+  "height": 0.22,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "pillowBlue"
+  },
+  "note": "Blue Pillow: Kenney Furniture Kit model, scaled to 0.4 x 0.11 x 0.223 m (w x d x h), front is +z."
+}

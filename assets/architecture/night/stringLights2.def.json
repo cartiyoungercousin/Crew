@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "night/stringLights2",
+  "set": "night",
+  "module": "stringLights2",
+  "kind": "light",
+  "class": "module",
+  "description": "Two-metre drooping string of 7 warm bulbs on a dark cord, with two end anchors",
+  "model": "architecture/night/stringLights2",
+  "size": {
+    "d": 0.0758,
+    "h": 0.2907,
+    "w": 2.0023
+  },
+  "bbox": {
+    "max": [
+      1.0011,
+      0.0033,
+      0.0379
+    ],
+    "min": [
+      -1.0011,
+      -0.2874,
+      -0.0379
+    ]
+  },
+  "footprint": {
+    "w": 2.002,
+    "d": 0.076,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "post",
+        "wall",
+        "eave",
+        "rail"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end_a",
+      "kind": "attach",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "post",
+        "wall",
+        "eave",
+        "rail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end_b",
+      "kind": "attach",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "a": {
+      "x": -1,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "b": {
+      "x": 1,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "bulb"
+  ],
+  "materials": {
+    "bulb": "#FFE3AE",
+    "cord": "#5A4636"
+  },
+  "meta": {
+    "attach": {
+      "between": [
+        "a",
+        "b"
+      ],
+      "frame": "origin mid-span at the attach height; scale x to the real span (it droops 0.20 m)"
+    },
+    "light": {
+      "bulbs": 7,
+      "color": "#FFE3AE",
+      "intensity": "night"
+    }
+  },
+  "tris": 188,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "night",
+    "light",
+    "string",
+    "emissive"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/night.py"
+  }
+}

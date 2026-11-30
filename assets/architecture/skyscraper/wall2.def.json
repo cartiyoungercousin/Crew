@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "id": "skyscraper/wall2",
+  "set": "skyscraper",
+  "module": "wall2",
+  "kind": "wall",
+  "class": "facade",
+  "description": "Skyscraper blind bay 2.00 m: cream piers, terracotta infill, roundel with a glass-block lens",
+  "model": "architecture/skyscraper/wall2",
+  "lods": [
+    "architecture/skyscraper/wall2.lod1",
+    "architecture/skyscraper/wall2.lod2"
+  ],
+  "size": {
+    "d": 0.383,
+    "h": 3,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      3,
+      0.123
+    ],
+    "min": [
+      -1,
+      0,
+      -0.26
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.383,
+    "dx": 0,
+    "dz": -0.068
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "light"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "lens",
+      "kind": "light",
+      "x": 0,
+      "y": 1.62,
+      "z": -0.22
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.66
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.3
+  },
+  "materials": {
+    "cream": "#F8EBD3",
+    "glass": "#CFE9F7",
+    "terra": "#E0906A",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "style": "warm mid-century: cream piers, terracotta spandrels"
+  },
+  "tris": 442,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "wall",
+    "straight",
+    "blind-bay"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

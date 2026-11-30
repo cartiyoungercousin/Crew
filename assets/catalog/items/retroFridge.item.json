@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "retroFridge",
+  "name": "Snack Fridge",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 300
+  },
+  "comfort": 4,
+  "def": "retroFridge",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 1.6,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#9ED6B8"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#F2CF6B"
+    },
+    {
+      "id": "red",
+      "name": "Cherry",
+      "swatch": "#D9534A"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/retroFridge",
+  "license": "Crew-Original"
+}

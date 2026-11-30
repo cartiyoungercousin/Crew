@@ -1,0 +1,4821 @@
+{
+  "schema": 1,
+  "generatedBy": "scripts/arch-pipeline.mjs",
+  "note": "The architecture kit: procedural Crew-Original modules on the 0.25 m grid (docs/HOME_ARCHITECTURE.md A3). Each module has <set>/<id>.glb (+ .lod1/.lod2), <id>.def.json (footprint, sockets, anchors, paint slots, nodes), and a manifest row. Origin conventions are in tools/blender/architecture/arch.py.",
+  "grid": 0.25,
+  "floorToFloor": 3.2,
+  "clearHeight": 3,
+  "slab": 0.2,
+  "wallThickness": 0.15,
+  "terrainY": -0.3,
+  "budgets": {
+    "module": {
+      "tris": 1500,
+      "materials": 6
+    },
+    "vertical": {
+      "tris": 4000,
+      "materials": 6
+    },
+    "pool": {
+      "tris": 1500,
+      "materials": 6
+    },
+    "facade": {
+      "tris": 1500,
+      "materials": 6
+    },
+    "large": {
+      "tris": 4000,
+      "materials": 6
+    }
+  },
+  "setTotalBudgets": {
+    "pool": 6000,
+    "cottage": 40000,
+    "house": 40000,
+    "villa": 40000,
+    "tower": 40000,
+    "skyscraper": 40000
+  },
+  "sets": {
+    "castle": {
+      "count": 50,
+      "uniqueTris": 12072,
+      "modules": [
+        "a100",
+        "a200",
+        "bulkhead",
+        "cornerInner",
+        "cornerOuter",
+        "d100",
+        "d200",
+        "doorFront",
+        "fStone025",
+        "fStone05",
+        "fStone1",
+        "fStone2",
+        "g300",
+        "glassRail100",
+        "glassRail200",
+        "ia100",
+        "ia200",
+        "id100",
+        "id200",
+        "iwall025",
+        "iwall05",
+        "iwall1",
+        "iwall2",
+        "parapet025",
+        "parapet050",
+        "parapet100",
+        "parapet200",
+        "parapetCorner",
+        "plinth025",
+        "plinth050",
+        "plinth100",
+        "plinth200",
+        "plinthCorner",
+        "roofDeck025",
+        "roofDeck050",
+        "roofDeck100",
+        "roofDeck200",
+        "roofTile025",
+        "roofTile050",
+        "roofTile100",
+        "roofTile200",
+        "stairU",
+        "w100",
+        "w150",
+        "w200",
+        "w300",
+        "wall025",
+        "wall05",
+        "wall1",
+        "wall2"
+      ]
+    },
+    "cottage": {
+      "count": 48,
+      "uniqueTris": 28326,
+      "modules": [
+        "chimney",
+        "cornerInner",
+        "cornerOuter",
+        "d100",
+        "d200",
+        "doorFront",
+        "doormat",
+        "downspout",
+        "flowerBox100",
+        "flowerBox150",
+        "flowerBox200",
+        "gableEnd10",
+        "gableEnd12",
+        "gableEnd14",
+        "gableEnd6",
+        "gableEnd8",
+        "houseNumber",
+        "plantPotA",
+        "plantPotB",
+        "plinth025",
+        "plinth050",
+        "plinth100",
+        "plinth200",
+        "porchFloor200",
+        "porchLantern",
+        "porchPost",
+        "porchRail100",
+        "porchRail200",
+        "porchRoof200",
+        "porchRoofEnd200",
+        "porchRoofEndL200",
+        "porchSteps200",
+        "roofBay10",
+        "roofBay12",
+        "roofBay14",
+        "roofBay6",
+        "roofBay8",
+        "shutters100",
+        "shutters150",
+        "shutters200",
+        "w100",
+        "w150",
+        "w200",
+        "w300",
+        "wall025",
+        "wall05",
+        "wall1",
+        "wall2"
+      ]
+    },
+    "house": {
+      "count": 52,
+      "uniqueTris": 23403,
+      "modules": [
+        "bay300",
+        "bayBase300",
+        "bayRoof300",
+        "chimney",
+        "cornerInner",
+        "cornerOuter",
+        "d100",
+        "d200",
+        "doorFront",
+        "doorSurround",
+        "doorSurround200",
+        "dormer120",
+        "flowerBox100",
+        "flowerBox150",
+        "flowerBox200",
+        "flowerBox300",
+        "hipEnd10",
+        "hipEnd12",
+        "hipEnd14",
+        "hipEnd6",
+        "hipEnd8",
+        "hipRidge10",
+        "hipRidge12",
+        "hipRidge14",
+        "hipRidge6",
+        "hipRidge8",
+        "plinth025",
+        "plinth050",
+        "plinth100",
+        "plinth200",
+        "plinthCorner",
+        "porchFloor200",
+        "porchPost",
+        "porchRail100",
+        "porchRail200",
+        "porchRoof200",
+        "porchRoofEnd200",
+        "porchRoofEndL200",
+        "porchSteps200",
+        "porchSwing",
+        "shutters100",
+        "shutters150",
+        "shutters200",
+        "shutters300",
+        "w100",
+        "w150",
+        "w200",
+        "w300",
+        "wall025",
+        "wall05",
+        "wall1",
+        "wall2"
+      ]
+    },
+    "interior": {
+      "count": 48,
+      "uniqueTris": 10968,
+      "modules": [
+        "a100",
+        "a200",
+        "ceil",
+        "cornerL",
+        "curtain100",
+        "curtain150",
+        "curtain200",
+        "curtain300",
+        "curtainF200",
+        "curtainF300",
+        "d100",
+        "d200",
+        "dl100",
+        "dl200",
+        "end",
+        "fCarpet025",
+        "fCarpet05",
+        "fCarpet1",
+        "fCarpet2",
+        "fTile025",
+        "fTile05",
+        "fTile1",
+        "fTile2",
+        "fWood025",
+        "fWood05",
+        "fWood1",
+        "fWood2",
+        "half100",
+        "half200",
+        "lampPool",
+        "nameplate",
+        "pendant",
+        "pendantGlobe",
+        "rail100",
+        "rail200",
+        "railPost",
+        "roofSlab",
+        "slab025",
+        "slab050",
+        "slab100",
+        "slab200",
+        "tee",
+        "w100",
+        "w200",
+        "wall025",
+        "wall05",
+        "wall1",
+        "wall2"
+      ]
+    },
+    "night": {
+      "count": 9,
+      "uniqueTris": 1358,
+      "modules": [
+        "lanternPorch",
+        "lightPool",
+        "maskBlind",
+        "maskCurtain",
+        "maskLit",
+        "maskPlant",
+        "sconce",
+        "stringLights2",
+        "stringLights4"
+      ]
+    },
+    "pool": {
+      "count": 10,
+      "uniqueTris": 1490,
+      "modules": [
+        "basinCorner",
+        "basinEdge",
+        "basinFloor",
+        "basinSteps",
+        "deck025",
+        "deck050",
+        "deck100",
+        "deck200",
+        "ladder",
+        "water"
+      ]
+    },
+    "skyscraper": {
+      "count": 54,
+      "uniqueTris": 16878,
+      "modules": [
+        "aframe",
+        "antenna",
+        "awning300",
+        "balcony200",
+        "bikeRack200",
+        "canopyLobby200",
+        "cornerInner",
+        "cornerOuter",
+        "cornerSign",
+        "crownGarden",
+        "d100",
+        "d200",
+        "f200",
+        "f300",
+        "glassRail100",
+        "glassRail200",
+        "ledge100",
+        "ledge200",
+        "ledgeCorner",
+        "lobbyPortal",
+        "marquee",
+        "parapet025",
+        "parapet050",
+        "parapet100",
+        "parapet200",
+        "parapetCorner",
+        "planterBox100",
+        "plinth025",
+        "plinth050",
+        "plinth100",
+        "plinth200",
+        "plinthCorner",
+        "roofDeck025",
+        "roofDeck050",
+        "roofDeck100",
+        "roofDeck200",
+        "roofTile025",
+        "roofTile050",
+        "roofTile100",
+        "roofTile200",
+        "roofTree",
+        "sconce",
+        "stoop300",
+        "terrace200",
+        "terraceCorner",
+        "w100",
+        "w150",
+        "w200",
+        "w300",
+        "wall025",
+        "wall05",
+        "wall1",
+        "wall2",
+        "windowBox200"
+      ]
+    },
+    "street": {
+      "count": 50,
+      "uniqueTris": 17979,
+      "modules": [
+        "bikeRack",
+        "blobAO",
+        "busStop",
+        "cloverPatch",
+        "curb1",
+        "curb2",
+        "curbArc15",
+        "curbRamp3",
+        "curbRampX",
+        "driveway3",
+        "edgeCorner",
+        "edgeStrip100",
+        "edgeStrip200",
+        "fence050",
+        "fence100",
+        "fence200",
+        "fenceGate100",
+        "fencePost",
+        "gardenPlot",
+        "hedge100",
+        "hedge200",
+        "hydrant",
+        "inviteSign",
+        "islandDisc",
+        "islandFountain",
+        "lampPost",
+        "lawn8a",
+        "lawn8b",
+        "lawn8c",
+        "lightPool",
+        "lotSign",
+        "manhole",
+        "mownLine4",
+        "pathSlab100",
+        "picnicTable",
+        "postBox",
+        "ringBench",
+        "roadArc15",
+        "roadCrosswalk8",
+        "roadStraight2",
+        "roadStraight4",
+        "sidewalk100",
+        "sidewalk200",
+        "sidewalkArc15",
+        "stormDrain",
+        "surveyStake",
+        "surveyString4",
+        "treeGrate",
+        "tuftRow200",
+        "wildflowerPatch"
+      ]
+    },
+    "tower": {
+      "count": 77,
+      "uniqueTris": 24358,
+      "modules": [
+        "awning200",
+        "bulkhead",
+        "cafeTerrace400",
+        "cornerInner",
+        "cornerOuter",
+        "cornice025",
+        "cornice050",
+        "cornice100",
+        "cornice200",
+        "corniceCorner",
+        "d100",
+        "d200",
+        "doorFront",
+        "fireEscapeA",
+        "fireEscapeB",
+        "fireLadder",
+        "flowerBox100",
+        "flowerBox150",
+        "flowerBox200",
+        "ghostSign",
+        "glassRail100",
+        "glassRail200",
+        "greenhouse",
+        "hotTub",
+        "juliet100",
+        "juliet150",
+        "juliet200",
+        "ledge025",
+        "ledge050",
+        "ledge100",
+        "ledge200",
+        "ledgeCorner",
+        "ledgePlanter100",
+        "ledgePlanter200",
+        "lights600",
+        "parapet025",
+        "parapet050",
+        "parapet100",
+        "parapet200",
+        "parapetCorner",
+        "pilaster",
+        "planter100",
+        "planter200",
+        "plinth025",
+        "plinth050",
+        "plinth100",
+        "plinth200",
+        "podium025",
+        "podium050",
+        "podium100",
+        "podium200",
+        "podiumCorner",
+        "podiumD200",
+        "podiumW100",
+        "podiumW150",
+        "podiumW200",
+        "podiumW300",
+        "portal200",
+        "roofDeck025",
+        "roofDeck050",
+        "roofDeck100",
+        "roofDeck200",
+        "roofTile025",
+        "roofTile050",
+        "roofTile100",
+        "roofTile200",
+        "shopfront400",
+        "stoop200",
+        "w100",
+        "w150",
+        "w200",
+        "w300",
+        "wall025",
+        "wall05",
+        "wall1",
+        "wall2",
+        "waterTower"
+      ]
+    },
+    "vertical": {
+      "count": 4,
+      "uniqueTris": 9534,
+      "modules": [
+        "elevator",
+        "stairL",
+        "stairStraight",
+        "stairU"
+      ]
+    },
+    "villa": {
+      "count": 69,
+      "uniqueTris": 16122,
+      "modules": [
+        "acUnit",
+        "briseF200",
+        "briseF300",
+        "canopy200",
+        "cladD100",
+        "cladD200",
+        "cladF200",
+        "cladF300",
+        "cladW100",
+        "cladW150",
+        "cladW200",
+        "cladW300",
+        "cladWall025",
+        "cladWall05",
+        "cladWall1",
+        "cladWall2",
+        "cornerInner",
+        "cornerOuter",
+        "d100",
+        "d200",
+        "doorFront",
+        "doorModern",
+        "entryStoop200",
+        "entrySurround",
+        "entrySurround200",
+        "f200",
+        "f300",
+        "g300",
+        "glassRail100",
+        "glassRail200",
+        "parapet025",
+        "parapet050",
+        "parapet100",
+        "parapet200",
+        "parapetCorner",
+        "pergola",
+        "planterWall100",
+        "planterWall200",
+        "plinth025",
+        "plinth050",
+        "plinth100",
+        "plinth200",
+        "roofDeck025",
+        "roofDeck050",
+        "roofDeck100",
+        "roofDeck200",
+        "roofGravel050",
+        "roofGravel100",
+        "roofGravel200",
+        "roofHatch",
+        "roofTile025",
+        "roofTile050",
+        "roofTile100",
+        "roofTile200",
+        "screen100",
+        "screen200",
+        "skylight",
+        "solarArray",
+        "stepPaver",
+        "terracePlanter100",
+        "terracePlanter200",
+        "w100",
+        "w150",
+        "w200",
+        "w300",
+        "wall025",
+        "wall05",
+        "wall1",
+        "wall2"
+      ]
+    }
+  },
+  "modules": {
+    "castle/a100": {
+      "kind": "door",
+      "class": "facade",
+      "w": 1.6796,
+      "h": 3.21,
+      "d": 0.29,
+      "tris": 154,
+      "lods": 0
+    },
+    "castle/a200": {
+      "kind": "door",
+      "class": "facade",
+      "w": 2.6794,
+      "h": 3.21,
+      "d": 0.29,
+      "tris": 168,
+      "lods": 0
+    },
+    "castle/bulkhead": {
+      "kind": "roofGear",
+      "class": "large",
+      "w": 4.76,
+      "h": 6.4,
+      "d": 4.76,
+      "tris": 1462,
+      "lods": 2
+    },
+    "castle/cornerInner": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.21,
+      "h": 3.2,
+      "d": 0.21,
+      "tris": 12,
+      "lods": 0
+    },
+    "castle/cornerOuter": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.635,
+      "h": 3.2,
+      "d": 0.635,
+      "tris": 180,
+      "lods": 0
+    },
+    "castle/d100": {
+      "kind": "door",
+      "class": "facade",
+      "w": 1.5797,
+      "h": 3.21,
+      "d": 0.305,
+      "tris": 354,
+      "lods": 0
+    },
+    "castle/d200": {
+      "kind": "door",
+      "class": "facade",
+      "w": 2.5794,
+      "h": 3.21,
+      "d": 0.305,
+      "tris": 392,
+      "lods": 0
+    },
+    "castle/doorFront": {
+      "kind": "leaf",
+      "class": "facade",
+      "w": 0.86,
+      "h": 2.06,
+      "d": 0.14,
+      "tris": 660,
+      "lods": 2
+    },
+    "castle/fStone025": {
+      "kind": "floor",
+      "class": "module",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 22,
+      "lods": 0
+    },
+    "castle/fStone05": {
+      "kind": "floor",
+      "class": "module",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 22,
+      "lods": 0
+    },
+    "castle/fStone1": {
+      "kind": "floor",
+      "class": "module",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 58,
+      "lods": 0
+    },
+    "castle/fStone2": {
+      "kind": "floor",
+      "class": "module",
+      "w": 2,
+      "h": 0.2,
+      "d": 2,
+      "tris": 172,
+      "lods": 0
+    },
+    "castle/g300": {
+      "kind": "door",
+      "class": "facade",
+      "w": 3.4792,
+      "h": 3.2,
+      "d": 0.255,
+      "tris": 920,
+      "lods": 2
+    },
+    "castle/glassRail100": {
+      "kind": "rail",
+      "class": "facade",
+      "w": 1,
+      "h": 1.81,
+      "d": 0.5,
+      "tris": 96,
+      "lods": 0
+    },
+    "castle/glassRail200": {
+      "kind": "rail",
+      "class": "facade",
+      "w": 2,
+      "h": 1.81,
+      "d": 0.5,
+      "tris": 160,
+      "lods": 0
+    },
+    "castle/ia100": {
+      "kind": "arch",
+      "class": "module",
+      "w": 1.4,
+      "h": 3,
+      "d": 0.174,
+      "tris": 38,
+      "lods": 0
+    },
+    "castle/ia200": {
+      "kind": "arch",
+      "class": "module",
+      "w": 2.4,
+      "h": 3,
+      "d": 0.174,
+      "tris": 46,
+      "lods": 0
+    },
+    "castle/id100": {
+      "kind": "door",
+      "class": "module",
+      "w": 1.18,
+      "h": 3,
+      "d": 0.21,
+      "tris": 118,
+      "lods": 0
+    },
+    "castle/id200": {
+      "kind": "door",
+      "class": "module",
+      "w": 2.18,
+      "h": 3,
+      "d": 0.21,
+      "tris": 134,
+      "lods": 0
+    },
+    "castle/iwall025": {
+      "kind": "wall",
+      "class": "module",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.18,
+      "tris": 32,
+      "lods": 0
+    },
+    "castle/iwall05": {
+      "kind": "wall",
+      "class": "module",
+      "w": 0.5,
+      "h": 3,
+      "d": 0.18,
+      "tris": 32,
+      "lods": 0
+    },
+    "castle/iwall1": {
+      "kind": "wall",
+      "class": "module",
+      "w": 1,
+      "h": 3,
+      "d": 0.18,
+      "tris": 64,
+      "lods": 0
+    },
+    "castle/iwall2": {
+      "kind": "wall",
+      "class": "module",
+      "w": 2,
+      "h": 3,
+      "d": 0.18,
+      "tris": 108,
+      "lods": 0
+    },
+    "castle/parapet025": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.85,
+      "d": 0.25,
+      "tris": 34,
+      "lods": 0
+    },
+    "castle/parapet050": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.85,
+      "d": 0.25,
+      "tris": 44,
+      "lods": 0
+    },
+    "castle/parapet100": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 1,
+      "h": 1.51,
+      "d": 0.25,
+      "tris": 76,
+      "lods": 0
+    },
+    "castle/parapet200": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 2,
+      "h": 1.51,
+      "d": 0.25,
+      "tris": 130,
+      "lods": 0
+    },
+    "castle/parapetCorner": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.25,
+      "h": 1.51,
+      "d": 0.25,
+      "tris": 20,
+      "lods": 0
+    },
+    "castle/plinth025": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.88,
+      "d": 0.204,
+      "tris": 6,
+      "lods": 0
+    },
+    "castle/plinth050": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.88,
+      "d": 0.204,
+      "tris": 6,
+      "lods": 0
+    },
+    "castle/plinth100": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 1,
+      "h": 0.88,
+      "d": 0.204,
+      "tris": 6,
+      "lods": 0
+    },
+    "castle/plinth200": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 2,
+      "h": 0.88,
+      "d": 0.204,
+      "tris": 18,
+      "lods": 0
+    },
+    "castle/plinthCorner": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.184,
+      "h": 0.85,
+      "d": 0.184,
+      "tris": 6,
+      "lods": 0
+    },
+    "castle/roofDeck025": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 14,
+      "lods": 0
+    },
+    "castle/roofDeck050": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 14,
+      "lods": 0
+    },
+    "castle/roofDeck100": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 20,
+      "lods": 0
+    },
+    "castle/roofDeck200": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 2,
+      "h": 0.2,
+      "d": 2,
+      "tris": 44,
+      "lods": 0
+    },
+    "castle/roofTile025": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 4,
+      "lods": 0
+    },
+    "castle/roofTile050": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 4,
+      "lods": 0
+    },
+    "castle/roofTile100": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 1,
+      "h": 0.225,
+      "d": 1,
+      "tris": 10,
+      "lods": 0
+    },
+    "castle/roofTile200": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 2,
+      "h": 0.225,
+      "d": 2,
+      "tris": 28,
+      "lods": 0
+    },
+    "castle/stairU": {
+      "kind": "stairs",
+      "class": "vertical",
+      "w": 2.75,
+      "h": 4.29,
+      "d": 3.091,
+      "tris": 2728,
+      "lods": 2
+    },
+    "castle/w100": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1,
+      "h": 3.2,
+      "d": 0.315,
+      "tris": 494,
+      "lods": 2
+    },
+    "castle/w150": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1.5,
+      "h": 3.2,
+      "d": 0.315,
+      "tris": 554,
+      "lods": 2
+    },
+    "castle/w200": {
+      "kind": "window",
+      "class": "facade",
+      "w": 2,
+      "h": 3.2,
+      "d": 0.315,
+      "tris": 702,
+      "lods": 2
+    },
+    "castle/w300": {
+      "kind": "window",
+      "class": "facade",
+      "w": 3,
+      "h": 3.2,
+      "d": 0.315,
+      "tris": 940,
+      "lods": 2
+    },
+    "castle/wall025": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3.2,
+      "d": 0.225,
+      "tris": 98,
+      "lods": 0
+    },
+    "castle/wall05": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.5,
+      "h": 3.2,
+      "d": 0.225,
+      "tris": 138,
+      "lods": 0
+    },
+    "castle/wall1": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 1,
+      "h": 3.2,
+      "d": 0.225,
+      "tris": 194,
+      "lods": 0
+    },
+    "castle/wall2": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 2,
+      "h": 3.2,
+      "d": 0.225,
+      "tris": 336,
+      "lods": 0
+    },
+    "cottage/chimney": {
+      "kind": "chimney",
+      "class": "facade",
+      "w": 1.02,
+      "h": 3.496,
+      "d": 1.02,
+      "tris": 1482,
+      "lods": 2
+    },
+    "cottage/cornerInner": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.255,
+      "h": 3,
+      "d": 0.255,
+      "tris": 88,
+      "lods": 0
+    },
+    "cottage/cornerOuter": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.25,
+      "tris": 132,
+      "lods": 0
+    },
+    "cottage/d100": {
+      "kind": "door",
+      "class": "facade",
+      "w": 1,
+      "h": 3.02,
+      "d": 0.33,
+      "tris": 572,
+      "lods": 2
+    },
+    "cottage/d200": {
+      "kind": "door",
+      "class": "facade",
+      "w": 2,
+      "h": 3.02,
+      "d": 0.33,
+      "tris": 614,
+      "lods": 2
+    },
+    "cottage/doorFront": {
+      "kind": "leaf",
+      "class": "facade",
+      "w": 0.86,
+      "h": 2.06,
+      "d": 0.157,
+      "tris": 548,
+      "lods": 2
+    },
+    "cottage/doormat": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 0.9,
+      "h": 0.024,
+      "d": 0.55,
+      "tris": 184,
+      "lods": 0
+    },
+    "cottage/downspout": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 0.1,
+      "h": 2.6967,
+      "d": 0.415,
+      "tris": 188,
+      "lods": 0
+    },
+    "cottage/flowerBox100": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 0.736,
+      "h": 0.46,
+      "d": 0.2657,
+      "tris": 372,
+      "lods": 0
+    },
+    "cottage/flowerBox150": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 1.236,
+      "h": 0.46,
+      "d": 0.2657,
+      "tris": 636,
+      "lods": 2
+    },
+    "cottage/flowerBox200": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 1.736,
+      "h": 0.46,
+      "d": 0.2657,
+      "tris": 834,
+      "lods": 2
+    },
+    "cottage/gableEnd10": {
+      "kind": "gable",
+      "class": "large",
+      "w": 11.088,
+      "h": 3.6339,
+      "d": 0.44,
+      "tris": 1084,
+      "lods": 2
+    },
+    "cottage/gableEnd12": {
+      "kind": "gable",
+      "class": "large",
+      "w": 13.088,
+      "h": 4.2588,
+      "d": 0.44,
+      "tris": 1196,
+      "lods": 2
+    },
+    "cottage/gableEnd14": {
+      "kind": "gable",
+      "class": "large",
+      "w": 15.088,
+      "h": 4.8837,
+      "d": 0.44,
+      "tris": 1308,
+      "lods": 2
+    },
+    "cottage/gableEnd6": {
+      "kind": "gable",
+      "class": "large",
+      "w": 7.088,
+      "h": 2.3842,
+      "d": 0.44,
+      "tris": 844,
+      "lods": 2
+    },
+    "cottage/gableEnd8": {
+      "kind": "gable",
+      "class": "large",
+      "w": 9.088,
+      "h": 3.0091,
+      "d": 0.44,
+      "tris": 956,
+      "lods": 2
+    },
+    "cottage/houseNumber": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 0.34,
+      "h": 0.22,
+      "d": 0.049,
+      "tris": 204,
+      "lods": 0
+    },
+    "cottage/plantPotA": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 0.5691,
+      "h": 0.95,
+      "d": 0.48,
+      "tris": 424,
+      "lods": 2
+    },
+    "cottage/plantPotB": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 0.43,
+      "h": 1.57,
+      "d": 0.409,
+      "tris": 334,
+      "lods": 0
+    },
+    "cottage/plinth025": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.436,
+      "d": 0.075,
+      "tris": 24,
+      "lods": 0
+    },
+    "cottage/plinth050": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.436,
+      "d": 0.075,
+      "tris": 32,
+      "lods": 0
+    },
+    "cottage/plinth100": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 1,
+      "h": 0.436,
+      "d": 0.075,
+      "tris": 48,
+      "lods": 0
+    },
+    "cottage/plinth200": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 2,
+      "h": 0.436,
+      "d": 0.075,
+      "tris": 80,
+      "lods": 0
+    },
+    "cottage/porchFloor200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2,
+      "h": 0.3,
+      "d": 2.06,
+      "tris": 212,
+      "lods": 0
+    },
+    "cottage/porchLantern": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 0.2,
+      "h": 0.605,
+      "d": 0.2,
+      "tris": 164,
+      "lods": 0
+    },
+    "cottage/porchPost": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 0.68,
+      "h": 2.58,
+      "d": 0.68,
+      "tris": 352,
+      "lods": 0
+    },
+    "cottage/porchRail100": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 1,
+      "h": 0.8,
+      "d": 0.09,
+      "tris": 368,
+      "lods": 0
+    },
+    "cottage/porchRail200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2,
+      "h": 0.8,
+      "d": 0.09,
+      "tris": 764,
+      "lods": 2
+    },
+    "cottage/porchRoof200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2,
+      "h": 0.74,
+      "d": 2.3088,
+      "tris": 320,
+      "lods": 0
+    },
+    "cottage/porchRoofEnd200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2.085,
+      "h": 0.74,
+      "d": 2.3088,
+      "tris": 332,
+      "lods": 0
+    },
+    "cottage/porchRoofEndL200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2.085,
+      "h": 0.74,
+      "d": 2.3088,
+      "tris": 332,
+      "lods": 0
+    },
+    "cottage/porchSteps200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2,
+      "h": 0.15,
+      "d": 0.43,
+      "tris": 140,
+      "lods": 0
+    },
+    "cottage/roofBay10": {
+      "kind": "roof",
+      "class": "large",
+      "w": 2,
+      "h": 3.7355,
+      "d": 11.088,
+      "tris": 1228,
+      "lods": 2
+    },
+    "cottage/roofBay12": {
+      "kind": "roof",
+      "class": "large",
+      "w": 2,
+      "h": 4.3604,
+      "d": 13.088,
+      "tris": 1404,
+      "lods": 2
+    },
+    "cottage/roofBay14": {
+      "kind": "roof",
+      "class": "large",
+      "w": 2,
+      "h": 4.9853,
+      "d": 15.088,
+      "tris": 1588,
+      "lods": 2
+    },
+    "cottage/roofBay6": {
+      "kind": "roof",
+      "class": "large",
+      "w": 2,
+      "h": 2.4858,
+      "d": 7.088,
+      "tris": 828,
+      "lods": 2
+    },
+    "cottage/roofBay8": {
+      "kind": "roof",
+      "class": "large",
+      "w": 2,
+      "h": 3.1107,
+      "d": 9.088,
+      "tris": 1012,
+      "lods": 2
+    },
+    "cottage/shutters100": {
+      "kind": "shutters",
+      "class": "facade",
+      "w": 1.908,
+      "h": 1.3,
+      "d": 0.044,
+      "tris": 680,
+      "lods": 2
+    },
+    "cottage/shutters150": {
+      "kind": "shutters",
+      "class": "facade",
+      "w": 2.408,
+      "h": 1.3,
+      "d": 0.044,
+      "tris": 680,
+      "lods": 2
+    },
+    "cottage/shutters200": {
+      "kind": "shutters",
+      "class": "facade",
+      "w": 2.908,
+      "h": 1.3,
+      "d": 0.044,
+      "tris": 680,
+      "lods": 2
+    },
+    "cottage/w100": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.31,
+      "tris": 960,
+      "lods": 2
+    },
+    "cottage/w150": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1.5,
+      "h": 3,
+      "d": 0.31,
+      "tris": 1040,
+      "lods": 2
+    },
+    "cottage/w200": {
+      "kind": "window",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.31,
+      "tris": 1126,
+      "lods": 2
+    },
+    "cottage/w300": {
+      "kind": "window",
+      "class": "facade",
+      "w": 3,
+      "h": 3,
+      "d": 0.31,
+      "tris": 1292,
+      "lods": 2
+    },
+    "cottage/wall025": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.298,
+      "tris": 116,
+      "lods": 0
+    },
+    "cottage/wall05": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.5,
+      "h": 3,
+      "d": 0.298,
+      "tris": 124,
+      "lods": 0
+    },
+    "cottage/wall1": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.298,
+      "tris": 158,
+      "lods": 0
+    },
+    "cottage/wall2": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.298,
+      "tris": 242,
+      "lods": 0
+    },
+    "house/bay300": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 3.11,
+      "h": 2.34,
+      "d": 0.8031,
+      "tris": 1160,
+      "lods": 2
+    },
+    "house/bayBase300": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 3.1089,
+      "h": 0.455,
+      "d": 0.8128,
+      "tris": 460,
+      "lods": 2
+    },
+    "house/bayRoof300": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 3.5844,
+      "h": 0.482,
+      "d": 0.8937,
+      "tris": 156,
+      "lods": 0
+    },
+    "house/chimney": {
+      "kind": "chimney",
+      "class": "facade",
+      "w": 1.1,
+      "h": 2.906,
+      "d": 0.9,
+      "tris": 710,
+      "lods": 2
+    },
+    "house/cornerInner": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.27,
+      "h": 3,
+      "d": 0.27,
+      "tris": 32,
+      "lods": 0
+    },
+    "house/cornerOuter": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.275,
+      "h": 3,
+      "d": 0.275,
+      "tris": 240,
+      "lods": 0
+    },
+    "house/d100": {
+      "kind": "door",
+      "class": "facade",
+      "w": 1.04,
+      "h": 3,
+      "d": 0.345,
+      "tris": 660,
+      "lods": 2
+    },
+    "house/d200": {
+      "kind": "door",
+      "class": "facade",
+      "w": 2.04,
+      "h": 3,
+      "d": 0.345,
+      "tris": 700,
+      "lods": 2
+    },
+    "house/doorFront": {
+      "kind": "leaf",
+      "class": "facade",
+      "w": 0.86,
+      "h": 2.06,
+      "d": 0.14,
+      "tris": 242,
+      "lods": 0
+    },
+    "house/doorSurround": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2.6,
+      "h": 2.88,
+      "d": 0.181,
+      "tris": 292,
+      "lods": 0
+    },
+    "house/doorSurround200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2.74,
+      "h": 2.88,
+      "d": 0.181,
+      "tris": 144,
+      "lods": 0
+    },
+    "house/dormer120": {
+      "kind": "attach",
+      "class": "large",
+      "w": 1.4584,
+      "h": 1.9041,
+      "d": 3.625,
+      "tris": 562,
+      "lods": 2
+    },
+    "house/flowerBox100": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 0.93,
+      "h": 0.595,
+      "d": 0.26,
+      "tris": 288,
+      "lods": 0
+    },
+    "house/flowerBox150": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 1.43,
+      "h": 0.595,
+      "d": 0.26,
+      "tris": 420,
+      "lods": 2
+    },
+    "house/flowerBox200": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 1.93,
+      "h": 0.595,
+      "d": 0.26,
+      "tris": 552,
+      "lods": 2
+    },
+    "house/flowerBox300": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 2.93,
+      "h": 0.595,
+      "d": 0.26,
+      "tris": 816,
+      "lods": 2
+    },
+    "house/hipEnd10": {
+      "kind": "roof",
+      "class": "large",
+      "w": 5.7149,
+      "h": 3.4768,
+      "d": 11.246,
+      "tris": 1213,
+      "lods": 2
+    },
+    "house/hipEnd12": {
+      "kind": "roof",
+      "class": "large",
+      "w": 6.7149,
+      "h": 4.0541,
+      "d": 13.246,
+      "tris": 1595,
+      "lods": 2
+    },
+    "house/hipEnd14": {
+      "kind": "roof",
+      "class": "large",
+      "w": 7.7149,
+      "h": 4.6315,
+      "d": 15.246,
+      "tris": 1989,
+      "lods": 2
+    },
+    "house/hipEnd6": {
+      "kind": "roof",
+      "class": "large",
+      "w": 3.7149,
+      "h": 2.3221,
+      "d": 7.246,
+      "tris": 633,
+      "lods": 2
+    },
+    "house/hipEnd8": {
+      "kind": "roof",
+      "class": "large",
+      "w": 4.7149,
+      "h": 2.8994,
+      "d": 9.246,
+      "tris": 889,
+      "lods": 2
+    },
+    "house/hipRidge10": {
+      "kind": "roof",
+      "class": "large",
+      "w": 1,
+      "h": 3.4768,
+      "d": 11.246,
+      "tris": 398,
+      "lods": 0
+    },
+    "house/hipRidge12": {
+      "kind": "roof",
+      "class": "large",
+      "w": 1,
+      "h": 4.0541,
+      "d": 13.246,
+      "tris": 474,
+      "lods": 2
+    },
+    "house/hipRidge14": {
+      "kind": "roof",
+      "class": "large",
+      "w": 1,
+      "h": 4.6315,
+      "d": 15.246,
+      "tris": 536,
+      "lods": 2
+    },
+    "house/hipRidge6": {
+      "kind": "roof",
+      "class": "large",
+      "w": 1,
+      "h": 2.3221,
+      "d": 7.246,
+      "tris": 274,
+      "lods": 0
+    },
+    "house/hipRidge8": {
+      "kind": "roof",
+      "class": "large",
+      "w": 1,
+      "h": 2.8994,
+      "d": 9.246,
+      "tris": 336,
+      "lods": 0
+    },
+    "house/plinth025": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.455,
+      "d": 0.11,
+      "tris": 60,
+      "lods": 0
+    },
+    "house/plinth050": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.455,
+      "d": 0.11,
+      "tris": 86,
+      "lods": 0
+    },
+    "house/plinth100": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 1,
+      "h": 0.455,
+      "d": 0.11,
+      "tris": 138,
+      "lods": 0
+    },
+    "house/plinth200": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 2,
+      "h": 0.455,
+      "d": 0.11,
+      "tris": 250,
+      "lods": 0
+    },
+    "house/plinthCorner": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.2,
+      "h": 0.455,
+      "d": 0.2,
+      "tris": 106,
+      "lods": 0
+    },
+    "house/porchFloor200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2.07,
+      "h": 0.3,
+      "d": 2.035,
+      "tris": 480,
+      "lods": 2
+    },
+    "house/porchPost": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 0.47,
+      "h": 2.4,
+      "d": 0.47,
+      "tris": 148,
+      "lods": 0
+    },
+    "house/porchRail100": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 1,
+      "h": 0.78,
+      "d": 0.1,
+      "tris": 96,
+      "lods": 0
+    },
+    "house/porchRail200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2,
+      "h": 0.78,
+      "d": 0.1,
+      "tris": 168,
+      "lods": 0
+    },
+    "house/porchRoof200": {
+      "kind": "porch",
+      "class": "large",
+      "w": 2,
+      "h": 0.6143,
+      "d": 2.285,
+      "tris": 172,
+      "lods": 0
+    },
+    "house/porchRoofEnd200": {
+      "kind": "porch",
+      "class": "large",
+      "w": 2,
+      "h": 0.6267,
+      "d": 2.285,
+      "tris": 184,
+      "lods": 0
+    },
+    "house/porchRoofEndL200": {
+      "kind": "porch",
+      "class": "large",
+      "w": 2,
+      "h": 0.6267,
+      "d": 2.285,
+      "tris": 184,
+      "lods": 0
+    },
+    "house/porchSteps200": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 2.02,
+      "h": 0.3,
+      "d": 0.645,
+      "tris": 130,
+      "lods": 0
+    },
+    "house/porchSwing": {
+      "kind": "porch",
+      "class": "facade",
+      "w": 1.2,
+      "h": 1.94,
+      "d": 0.512,
+      "tris": 128,
+      "lods": 0
+    },
+    "house/shutters100": {
+      "kind": "shutters",
+      "class": "facade",
+      "w": 1.96,
+      "h": 1.4,
+      "d": 0.041,
+      "tris": 360,
+      "lods": 0
+    },
+    "house/shutters150": {
+      "kind": "shutters",
+      "class": "facade",
+      "w": 2.46,
+      "h": 1.4,
+      "d": 0.041,
+      "tris": 360,
+      "lods": 0
+    },
+    "house/shutters200": {
+      "kind": "shutters",
+      "class": "facade",
+      "w": 2.96,
+      "h": 1.4,
+      "d": 0.041,
+      "tris": 360,
+      "lods": 0
+    },
+    "house/shutters300": {
+      "kind": "shutters",
+      "class": "facade",
+      "w": 3.96,
+      "h": 1.4,
+      "d": 0.041,
+      "tris": 360,
+      "lods": 0
+    },
+    "house/w100": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1.04,
+      "h": 3,
+      "d": 0.35,
+      "tris": 690,
+      "lods": 2
+    },
+    "house/w150": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1.54,
+      "h": 3,
+      "d": 0.35,
+      "tris": 726,
+      "lods": 2
+    },
+    "house/w200": {
+      "kind": "window",
+      "class": "facade",
+      "w": 2.04,
+      "h": 3,
+      "d": 0.35,
+      "tris": 810,
+      "lods": 2
+    },
+    "house/w300": {
+      "kind": "window",
+      "class": "facade",
+      "w": 3.04,
+      "h": 3,
+      "d": 0.35,
+      "tris": 930,
+      "lods": 2
+    },
+    "house/wall025": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.323,
+      "tris": 154,
+      "lods": 0
+    },
+    "house/wall05": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.5,
+      "h": 3,
+      "d": 0.323,
+      "tris": 162,
+      "lods": 0
+    },
+    "house/wall1": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.323,
+      "tris": 174,
+      "lods": 0
+    },
+    "house/wall2": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.323,
+      "tris": 216,
+      "lods": 0
+    },
+    "interior/a100": {
+      "kind": "arch",
+      "class": "module",
+      "w": 1,
+      "h": 3,
+      "d": 0.222,
+      "tris": 216,
+      "lods": 0
+    },
+    "interior/a200": {
+      "kind": "arch",
+      "class": "module",
+      "w": 2,
+      "h": 3,
+      "d": 0.222,
+      "tris": 216,
+      "lods": 0
+    },
+    "interior/ceil": {
+      "kind": "ceiling",
+      "class": "module",
+      "w": 1,
+      "h": 0,
+      "d": 1,
+      "tris": 2,
+      "lods": 0
+    },
+    "interior/cornerL": {
+      "kind": "post",
+      "class": "module",
+      "w": 0.165,
+      "h": 3,
+      "d": 0.165,
+      "tris": 188,
+      "lods": 0
+    },
+    "interior/curtain100": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 1.1305,
+      "h": 1.722,
+      "d": 0.1445,
+      "tris": 204,
+      "lods": 0
+    },
+    "interior/curtain150": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 1.6705,
+      "h": 1.722,
+      "d": 0.1445,
+      "tris": 204,
+      "lods": 0
+    },
+    "interior/curtain200": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 2.2105,
+      "h": 1.722,
+      "d": 0.1445,
+      "tris": 204,
+      "lods": 0
+    },
+    "interior/curtain300": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 3.2905,
+      "h": 1.722,
+      "d": 0.1445,
+      "tris": 204,
+      "lods": 0
+    },
+    "interior/curtainF200": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 2.2105,
+      "h": 2.722,
+      "d": 0.1445,
+      "tris": 204,
+      "lods": 0
+    },
+    "interior/curtainF300": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 3.2905,
+      "h": 2.722,
+      "d": 0.1445,
+      "tris": 204,
+      "lods": 0
+    },
+    "interior/d100": {
+      "kind": "door",
+      "class": "module",
+      "w": 1,
+      "h": 3,
+      "d": 0.25,
+      "tris": 250,
+      "lods": 0
+    },
+    "interior/d200": {
+      "kind": "door",
+      "class": "module",
+      "w": 2,
+      "h": 3,
+      "d": 0.25,
+      "tris": 278,
+      "lods": 0
+    },
+    "interior/dl100": {
+      "kind": "leaf",
+      "class": "module",
+      "w": 0.86,
+      "h": 2.04,
+      "d": 0.16,
+      "tris": 416,
+      "lods": 0
+    },
+    "interior/dl200": {
+      "kind": "leaf",
+      "class": "module",
+      "w": 1.9,
+      "h": 2.04,
+      "d": 0.16,
+      "tris": 832,
+      "lods": 0
+    },
+    "interior/end": {
+      "kind": "post",
+      "class": "module",
+      "w": 0.156,
+      "h": 3,
+      "d": 0.204,
+      "tris": 270,
+      "lods": 0
+    },
+    "interior/fCarpet025": {
+      "kind": "floor",
+      "class": "module",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 20,
+      "lods": 0
+    },
+    "interior/fCarpet05": {
+      "kind": "floor",
+      "class": "module",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 20,
+      "lods": 0
+    },
+    "interior/fCarpet1": {
+      "kind": "floor",
+      "class": "module",
+      "w": 1,
+      "h": 0.2005,
+      "d": 1,
+      "tris": 34,
+      "lods": 0
+    },
+    "interior/fCarpet2": {
+      "kind": "floor",
+      "class": "module",
+      "w": 2,
+      "h": 0.2005,
+      "d": 2,
+      "tris": 58,
+      "lods": 0
+    },
+    "interior/fTile025": {
+      "kind": "floor",
+      "class": "module",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 54,
+      "lods": 0
+    },
+    "interior/fTile05": {
+      "kind": "floor",
+      "class": "module",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 54,
+      "lods": 0
+    },
+    "interior/fTile1": {
+      "kind": "floor",
+      "class": "module",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 186,
+      "lods": 0
+    },
+    "interior/fTile2": {
+      "kind": "floor",
+      "class": "module",
+      "w": 2,
+      "h": 0.2,
+      "d": 2,
+      "tris": 714,
+      "lods": 0
+    },
+    "interior/fWood025": {
+      "kind": "floor",
+      "class": "module",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 22,
+      "lods": 0
+    },
+    "interior/fWood05": {
+      "kind": "floor",
+      "class": "module",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 32,
+      "lods": 0
+    },
+    "interior/fWood1": {
+      "kind": "floor",
+      "class": "module",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 78,
+      "lods": 0
+    },
+    "interior/fWood2": {
+      "kind": "floor",
+      "class": "module",
+      "w": 2,
+      "h": 0.2,
+      "d": 2,
+      "tris": 242,
+      "lods": 0
+    },
+    "interior/half100": {
+      "kind": "half",
+      "class": "module",
+      "w": 1,
+      "h": 1,
+      "d": 0.256,
+      "tris": 108,
+      "lods": 0
+    },
+    "interior/half200": {
+      "kind": "half",
+      "class": "module",
+      "w": 2,
+      "h": 1,
+      "d": 0.256,
+      "tris": 132,
+      "lods": 0
+    },
+    "interior/lampPool": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 1.8,
+      "h": 0,
+      "d": 1.8,
+      "tris": 98,
+      "lods": 0
+    },
+    "interior/nameplate": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 0.18,
+      "h": 0.07,
+      "d": 0.05,
+      "tris": 116,
+      "lods": 0
+    },
+    "interior/pendant": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 0.444,
+      "h": 0.712,
+      "d": 0.444,
+      "tris": 366,
+      "lods": 0
+    },
+    "interior/pendantGlobe": {
+      "kind": "dressing",
+      "class": "module",
+      "w": 0.4955,
+      "h": 0.88,
+      "d": 0.3155,
+      "tris": 370,
+      "lods": 0
+    },
+    "interior/rail100": {
+      "kind": "rail",
+      "class": "module",
+      "w": 1,
+      "h": 0.96,
+      "d": 0.07,
+      "tris": 468,
+      "lods": 0
+    },
+    "interior/rail200": {
+      "kind": "rail",
+      "class": "module",
+      "w": 2,
+      "h": 0.96,
+      "d": 0.07,
+      "tris": 908,
+      "lods": 0
+    },
+    "interior/railPost": {
+      "kind": "post",
+      "class": "module",
+      "w": 0.11,
+      "h": 1.082,
+      "d": 0.11,
+      "tris": 196,
+      "lods": 0
+    },
+    "interior/roofSlab": {
+      "kind": "roof",
+      "class": "module",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 12,
+      "lods": 0
+    },
+    "interior/slab025": {
+      "kind": "slab",
+      "class": "module",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 12,
+      "lods": 0
+    },
+    "interior/slab050": {
+      "kind": "slab",
+      "class": "module",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 12,
+      "lods": 0
+    },
+    "interior/slab100": {
+      "kind": "slab",
+      "class": "module",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 18,
+      "lods": 0
+    },
+    "interior/slab200": {
+      "kind": "slab",
+      "class": "module",
+      "w": 2,
+      "h": 0.2,
+      "d": 2,
+      "tris": 48,
+      "lods": 0
+    },
+    "interior/tee": {
+      "kind": "post",
+      "class": "module",
+      "w": 0.3,
+      "h": 3,
+      "d": 0.07,
+      "tris": 294,
+      "lods": 0
+    },
+    "interior/w100": {
+      "kind": "window",
+      "class": "module",
+      "w": 1,
+      "h": 3,
+      "d": 0.25,
+      "tris": 764,
+      "lods": 0
+    },
+    "interior/w200": {
+      "kind": "window",
+      "class": "module",
+      "w": 2,
+      "h": 3,
+      "d": 0.25,
+      "tris": 904,
+      "lods": 0
+    },
+    "interior/wall025": {
+      "kind": "wall",
+      "class": "module",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.246,
+      "tris": 152,
+      "lods": 0
+    },
+    "interior/wall05": {
+      "kind": "wall",
+      "class": "module",
+      "w": 0.5,
+      "h": 3,
+      "d": 0.246,
+      "tris": 152,
+      "lods": 0
+    },
+    "interior/wall1": {
+      "kind": "wall",
+      "class": "module",
+      "w": 1,
+      "h": 3,
+      "d": 0.246,
+      "tris": 176,
+      "lods": 0
+    },
+    "interior/wall2": {
+      "kind": "wall",
+      "class": "module",
+      "w": 2,
+      "h": 3,
+      "d": 0.246,
+      "tris": 256,
+      "lods": 0
+    },
+    "night/lanternPorch": {
+      "kind": "light",
+      "class": "module",
+      "w": 0.2835,
+      "h": 0.8505,
+      "d": 0.5468,
+      "tris": 250,
+      "lods": 0
+    },
+    "night/lightPool": {
+      "kind": "decal",
+      "class": "module",
+      "w": 5,
+      "h": 0,
+      "d": 5,
+      "tris": 138,
+      "lods": 0
+    },
+    "night/maskBlind": {
+      "kind": "mask",
+      "class": "module",
+      "w": 1,
+      "h": 1,
+      "d": 0.02,
+      "tris": 60,
+      "lods": 0
+    },
+    "night/maskCurtain": {
+      "kind": "mask",
+      "class": "module",
+      "w": 1,
+      "h": 1,
+      "d": 0.02,
+      "tris": 56,
+      "lods": 0
+    },
+    "night/maskLit": {
+      "kind": "mask",
+      "class": "module",
+      "w": 1,
+      "h": 1,
+      "d": 0.014,
+      "tris": 12,
+      "lods": 0
+    },
+    "night/maskPlant": {
+      "kind": "mask",
+      "class": "module",
+      "w": 1,
+      "h": 1,
+      "d": 0.02,
+      "tris": 64,
+      "lods": 0
+    },
+    "night/sconce": {
+      "kind": "light",
+      "class": "module",
+      "w": 0.17,
+      "h": 0.387,
+      "d": 0.235,
+      "tris": 220,
+      "lods": 0
+    },
+    "night/stringLights2": {
+      "kind": "light",
+      "class": "module",
+      "w": 2.0023,
+      "h": 0.2907,
+      "d": 0.0758,
+      "tris": 188,
+      "lods": 0
+    },
+    "night/stringLights4": {
+      "kind": "light",
+      "class": "module",
+      "w": 4.0017,
+      "h": 0.4297,
+      "d": 0.0758,
+      "tris": 370,
+      "lods": 0
+    },
+    "pool/basinCorner": {
+      "kind": "basin",
+      "class": "pool",
+      "w": 1.25,
+      "h": 1.4,
+      "d": 1.25,
+      "tris": 260,
+      "lods": 0
+    },
+    "pool/basinEdge": {
+      "kind": "basin",
+      "class": "pool",
+      "w": 1,
+      "h": 1.4,
+      "d": 1.25,
+      "tris": 102,
+      "lods": 0
+    },
+    "pool/basinFloor": {
+      "kind": "basin",
+      "class": "pool",
+      "w": 1,
+      "h": 0,
+      "d": 1,
+      "tris": 32,
+      "lods": 0
+    },
+    "pool/basinSteps": {
+      "kind": "basin",
+      "class": "pool",
+      "w": 2,
+      "h": 1.45,
+      "d": 1.25,
+      "tris": 206,
+      "lods": 0
+    },
+    "pool/deck025": {
+      "kind": "deck",
+      "class": "pool",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.242,
+      "tris": 22,
+      "lods": 0
+    },
+    "pool/deck050": {
+      "kind": "deck",
+      "class": "pool",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.492,
+      "tris": 34,
+      "lods": 0
+    },
+    "pool/deck100": {
+      "kind": "deck",
+      "class": "pool",
+      "w": 1,
+      "h": 0.2,
+      "d": 0.992,
+      "tris": 52,
+      "lods": 0
+    },
+    "pool/deck200": {
+      "kind": "deck",
+      "class": "pool",
+      "w": 2,
+      "h": 0.2,
+      "d": 1.992,
+      "tris": 114,
+      "lods": 0
+    },
+    "pool/ladder": {
+      "kind": "ladder",
+      "class": "pool",
+      "w": 0.58,
+      "h": 2.017,
+      "d": 0.7,
+      "tris": 636,
+      "lods": 0
+    },
+    "pool/water": {
+      "kind": "water",
+      "class": "pool",
+      "w": 1,
+      "h": 0,
+      "d": 1,
+      "tris": 32,
+      "lods": 0
+    },
+    "skyscraper/aframe": {
+      "kind": "sign",
+      "class": "facade",
+      "w": 0.6,
+      "h": 0.8994,
+      "d": 0.4985,
+      "tris": 180,
+      "lods": 0
+    },
+    "skyscraper/antenna": {
+      "kind": "roofprop",
+      "class": "module",
+      "w": 1.8,
+      "h": 5.23,
+      "d": 1.26,
+      "tris": 308,
+      "lods": 0
+    },
+    "skyscraper/awning300": {
+      "kind": "awning",
+      "class": "facade",
+      "w": 3,
+      "h": 0.76,
+      "d": 1.1469,
+      "tris": 102,
+      "lods": 0
+    },
+    "skyscraper/balcony200": {
+      "kind": "balcony",
+      "class": "facade",
+      "w": 2,
+      "h": 1.67,
+      "d": 1.2,
+      "tris": 876,
+      "lods": 2
+    },
+    "skyscraper/bikeRack200": {
+      "kind": "rack",
+      "class": "facade",
+      "w": 1.54,
+      "h": 0.915,
+      "d": 1.49,
+      "tris": 956,
+      "lods": 2
+    },
+    "skyscraper/canopyLobby200": {
+      "kind": "canopy",
+      "class": "facade",
+      "w": 2,
+      "h": 0.4385,
+      "d": 2.01,
+      "tris": 422,
+      "lods": 2
+    },
+    "skyscraper/cornerInner": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.33,
+      "h": 3,
+      "d": 0.33,
+      "tris": 42,
+      "lods": 0
+    },
+    "skyscraper/cornerOuter": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.412,
+      "h": 3,
+      "d": 0.412,
+      "tris": 92,
+      "lods": 0
+    },
+    "skyscraper/cornerSign": {
+      "kind": "sign",
+      "class": "facade",
+      "w": 0.8019,
+      "h": 0.66,
+      "d": 0.8019,
+      "tris": 600,
+      "lods": 2
+    },
+    "skyscraper/crownGarden": {
+      "kind": "roofprop",
+      "class": "large",
+      "w": 5.4,
+      "h": 2.83,
+      "d": 4.4,
+      "tris": 1344,
+      "lods": 2
+    },
+    "skyscraper/d100": {
+      "kind": "door",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.383,
+      "tris": 558,
+      "lods": 2
+    },
+    "skyscraper/d200": {
+      "kind": "door",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.383,
+      "tris": 572,
+      "lods": 2
+    },
+    "skyscraper/f200": {
+      "kind": "window",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.395,
+      "tris": 500,
+      "lods": 2
+    },
+    "skyscraper/f300": {
+      "kind": "window",
+      "class": "facade",
+      "w": 3,
+      "h": 3,
+      "d": 0.395,
+      "tris": 532,
+      "lods": 2
+    },
+    "skyscraper/glassRail100": {
+      "kind": "rail",
+      "class": "facade",
+      "w": 1,
+      "h": 1.1,
+      "d": 0.1,
+      "tris": 272,
+      "lods": 0
+    },
+    "skyscraper/glassRail200": {
+      "kind": "rail",
+      "class": "facade",
+      "w": 2,
+      "h": 1.1,
+      "d": 0.1,
+      "tris": 328,
+      "lods": 0
+    },
+    "skyscraper/ledge100": {
+      "kind": "ledge",
+      "class": "facade",
+      "w": 1,
+      "h": 0.41,
+      "d": 0.485,
+      "tris": 80,
+      "lods": 0
+    },
+    "skyscraper/ledge200": {
+      "kind": "ledge",
+      "class": "facade",
+      "w": 2,
+      "h": 0.41,
+      "d": 0.485,
+      "tris": 80,
+      "lods": 0
+    },
+    "skyscraper/ledgeCorner": {
+      "kind": "ledge",
+      "class": "facade",
+      "w": 0.56,
+      "h": 0.41,
+      "d": 0.56,
+      "tris": 88,
+      "lods": 0
+    },
+    "skyscraper/lobbyPortal": {
+      "kind": "portal",
+      "class": "facade",
+      "w": 3.66,
+      "h": 6.8,
+      "d": 0.495,
+      "tris": 602,
+      "lods": 2
+    },
+    "skyscraper/marquee": {
+      "kind": "roofprop",
+      "class": "large",
+      "w": 5.36,
+      "h": 3.3,
+      "d": 0.2812,
+      "tris": 1338,
+      "lods": 2
+    },
+    "skyscraper/parapet025": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.25,
+      "h": 1.16,
+      "d": 0.51,
+      "tris": 100,
+      "lods": 0
+    },
+    "skyscraper/parapet050": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.5,
+      "h": 1.16,
+      "d": 0.51,
+      "tris": 100,
+      "lods": 0
+    },
+    "skyscraper/parapet100": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 1,
+      "h": 1.16,
+      "d": 0.51,
+      "tris": 108,
+      "lods": 0
+    },
+    "skyscraper/parapet200": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 2,
+      "h": 1.16,
+      "d": 0.51,
+      "tris": 124,
+      "lods": 0
+    },
+    "skyscraper/parapetCorner": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.51,
+      "h": 1.16,
+      "d": 0.51,
+      "tris": 100,
+      "lods": 0
+    },
+    "skyscraper/planterBox100": {
+      "kind": "planter",
+      "class": "facade",
+      "w": 1,
+      "h": 0.57,
+      "d": 0.48,
+      "tris": 214,
+      "lods": 0
+    },
+    "skyscraper/plinth025": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.25,
+      "h": 1,
+      "d": 0.27,
+      "tris": 42,
+      "lods": 0
+    },
+    "skyscraper/plinth050": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.5,
+      "h": 1,
+      "d": 0.27,
+      "tris": 42,
+      "lods": 0
+    },
+    "skyscraper/plinth100": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 1,
+      "h": 1,
+      "d": 0.27,
+      "tris": 48,
+      "lods": 0
+    },
+    "skyscraper/plinth200": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 2,
+      "h": 1,
+      "d": 0.27,
+      "tris": 60,
+      "lods": 0
+    },
+    "skyscraper/plinthCorner": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.445,
+      "h": 1,
+      "d": 0.445,
+      "tris": 50,
+      "lods": 0
+    },
+    "skyscraper/roofDeck025": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.245,
+      "d": 0.25,
+      "tris": 24,
+      "lods": 0
+    },
+    "skyscraper/roofDeck050": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.245,
+      "d": 0.5,
+      "tris": 36,
+      "lods": 0
+    },
+    "skyscraper/roofDeck100": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 1,
+      "h": 0.245,
+      "d": 1,
+      "tris": 54,
+      "lods": 0
+    },
+    "skyscraper/roofDeck200": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 2,
+      "h": 0.245,
+      "d": 2,
+      "tris": 96,
+      "lods": 0
+    },
+    "skyscraper/roofTile025": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 4,
+      "lods": 0
+    },
+    "skyscraper/roofTile050": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 4,
+      "lods": 0
+    },
+    "skyscraper/roofTile100": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 4,
+      "lods": 0
+    },
+    "skyscraper/roofTile200": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 2,
+      "h": 0.2005,
+      "d": 2,
+      "tris": 16,
+      "lods": 0
+    },
+    "skyscraper/roofTree": {
+      "kind": "roofprop",
+      "class": "module",
+      "w": 1.7973,
+      "h": 3.0238,
+      "d": 1.5111,
+      "tris": 258,
+      "lods": 0
+    },
+    "skyscraper/sconce": {
+      "kind": "light",
+      "class": "facade",
+      "w": 0.1807,
+      "h": 0.32,
+      "d": 0.2504,
+      "tris": 202,
+      "lods": 0
+    },
+    "skyscraper/stoop300": {
+      "kind": "stoop",
+      "class": "facade",
+      "w": 3,
+      "h": 1.2216,
+      "d": 1.45,
+      "tris": 168,
+      "lods": 0
+    },
+    "skyscraper/terrace200": {
+      "kind": "ledge",
+      "class": "large",
+      "w": 2,
+      "h": 2.12,
+      "d": 2.2827,
+      "tris": 608,
+      "lods": 2
+    },
+    "skyscraper/terraceCorner": {
+      "kind": "ledge",
+      "class": "large",
+      "w": 2.7947,
+      "h": 3.8375,
+      "d": 2.6912,
+      "tris": 948,
+      "lods": 2
+    },
+    "skyscraper/w100": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.395,
+      "tris": 448,
+      "lods": 2
+    },
+    "skyscraper/w150": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1.5,
+      "h": 3,
+      "d": 0.395,
+      "tris": 464,
+      "lods": 2
+    },
+    "skyscraper/w200": {
+      "kind": "window",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.395,
+      "tris": 528,
+      "lods": 2
+    },
+    "skyscraper/w300": {
+      "kind": "window",
+      "class": "facade",
+      "w": 3,
+      "h": 3,
+      "d": 0.395,
+      "tris": 566,
+      "lods": 2
+    },
+    "skyscraper/wall025": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.383,
+      "tris": 108,
+      "lods": 0
+    },
+    "skyscraper/wall05": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.5,
+      "h": 3,
+      "d": 0.383,
+      "tris": 296,
+      "lods": 0
+    },
+    "skyscraper/wall1": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.383,
+      "tris": 374,
+      "lods": 0
+    },
+    "skyscraper/wall2": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.383,
+      "tris": 442,
+      "lods": 2
+    },
+    "skyscraper/windowBox200": {
+      "kind": "planter",
+      "class": "facade",
+      "w": 2,
+      "h": 0.67,
+      "d": 0.26,
+      "tris": 370,
+      "lods": 0
+    },
+    "street/bikeRack": {
+      "kind": "furniture",
+      "class": "module",
+      "w": 1.664,
+      "h": 0.96,
+      "d": 1.9,
+      "tris": 792,
+      "lods": 0
+    },
+    "street/blobAO": {
+      "kind": "ground",
+      "class": "module",
+      "w": 8.9,
+      "h": 0.0012,
+      "d": 8.9,
+      "tris": 120,
+      "lods": 0
+    },
+    "street/busStop": {
+      "kind": "furniture",
+      "class": "module",
+      "w": 4.08,
+      "h": 3.18,
+      "d": 1.78,
+      "tris": 948,
+      "lods": 0
+    },
+    "street/cloverPatch": {
+      "kind": "ground",
+      "class": "module",
+      "w": 1.2081,
+      "h": 0.005,
+      "d": 1.6079,
+      "tris": 327,
+      "lods": 0
+    },
+    "street/curb1": {
+      "kind": "curb",
+      "class": "module",
+      "w": 0.15,
+      "h": 0.33,
+      "d": 1,
+      "tris": 12,
+      "lods": 0
+    },
+    "street/curb2": {
+      "kind": "curb",
+      "class": "module",
+      "w": 0.15,
+      "h": 0.33,
+      "d": 2,
+      "tris": 12,
+      "lods": 0
+    },
+    "street/curbArc15": {
+      "kind": "curb",
+      "class": "module",
+      "w": 0.3382,
+      "h": 0.33,
+      "d": 5.7823,
+      "tris": 12,
+      "lods": 0
+    },
+    "street/curbRamp3": {
+      "kind": "curb",
+      "class": "module",
+      "w": 0.15,
+      "h": 0.33,
+      "d": 3,
+      "tris": 18,
+      "lods": 0
+    },
+    "street/curbRampX": {
+      "kind": "curb",
+      "class": "module",
+      "w": 1.34,
+      "h": 0.15,
+      "d": 2,
+      "tris": 308,
+      "lods": 0
+    },
+    "street/driveway3": {
+      "kind": "driveway",
+      "class": "module",
+      "w": 3,
+      "h": 0.2,
+      "d": 3,
+      "tris": 94,
+      "lods": 0
+    },
+    "street/edgeCorner": {
+      "kind": "ground",
+      "class": "module",
+      "w": 0.6846,
+      "h": 0.0652,
+      "d": 0.6675,
+      "tris": 13,
+      "lods": 0
+    },
+    "street/edgeStrip100": {
+      "kind": "ground",
+      "class": "module",
+      "w": 1,
+      "h": 0.0787,
+      "d": 0.1548,
+      "tris": 14,
+      "lods": 0
+    },
+    "street/edgeStrip200": {
+      "kind": "ground",
+      "class": "module",
+      "w": 2,
+      "h": 0.0862,
+      "d": 0.1618,
+      "tris": 28,
+      "lods": 0
+    },
+    "street/fence050": {
+      "kind": "fence",
+      "class": "module",
+      "w": 0.5,
+      "h": 0.875,
+      "d": 0.066,
+      "tris": 272,
+      "lods": 0
+    },
+    "street/fence100": {
+      "kind": "fence",
+      "class": "module",
+      "w": 1,
+      "h": 0.875,
+      "d": 0.066,
+      "tris": 464,
+      "lods": 0
+    },
+    "street/fence200": {
+      "kind": "fence",
+      "class": "module",
+      "w": 2,
+      "h": 0.875,
+      "d": 0.066,
+      "tris": 848,
+      "lods": 0
+    },
+    "street/fenceGate100": {
+      "kind": "gate",
+      "class": "module",
+      "w": 0.92,
+      "h": 0.87,
+      "d": 0.079,
+      "tris": 450,
+      "lods": 0
+    },
+    "street/fencePost": {
+      "kind": "fence",
+      "class": "module",
+      "w": 0.14,
+      "h": 1.11,
+      "d": 0.14,
+      "tris": 96,
+      "lods": 0
+    },
+    "street/gardenPlot": {
+      "kind": "lot",
+      "class": "module",
+      "w": 6.6885,
+      "h": 1.665,
+      "d": 3.2,
+      "tris": 1300,
+      "lods": 0
+    },
+    "street/hedge100": {
+      "kind": "hedge",
+      "class": "module",
+      "w": 1.02,
+      "h": 1.04,
+      "d": 0.62,
+      "tris": 210,
+      "lods": 0
+    },
+    "street/hedge200": {
+      "kind": "hedge",
+      "class": "module",
+      "w": 2.02,
+      "h": 1.04,
+      "d": 0.62,
+      "tris": 314,
+      "lods": 0
+    },
+    "street/hydrant": {
+      "kind": "furniture",
+      "class": "module",
+      "w": 0.445,
+      "h": 0.695,
+      "d": 0.3577,
+      "tris": 476,
+      "lods": 0
+    },
+    "street/inviteSign": {
+      "kind": "sign",
+      "class": "module",
+      "w": 1.6246,
+      "h": 2.1,
+      "d": 0.2,
+      "tris": 1046,
+      "lods": 0
+    },
+    "street/islandDisc": {
+      "kind": "island",
+      "class": "large",
+      "w": 28,
+      "h": 0.546,
+      "d": 28,
+      "tris": 2076,
+      "lods": 2
+    },
+    "street/islandFountain": {
+      "kind": "island",
+      "class": "large",
+      "w": 4.68,
+      "h": 2.5,
+      "d": 4.68,
+      "tris": 1328,
+      "lods": 2
+    },
+    "street/lampPost": {
+      "kind": "lamp",
+      "class": "module",
+      "w": 0.74,
+      "h": 3.275,
+      "d": 0.4,
+      "tris": 668,
+      "lods": 0
+    },
+    "street/lawn8a": {
+      "kind": "ground",
+      "class": "module",
+      "w": 9.5936,
+      "h": 0.1588,
+      "d": 10.8982,
+      "tris": 787,
+      "lods": 0
+    },
+    "street/lawn8b": {
+      "kind": "ground",
+      "class": "module",
+      "w": 11.3117,
+      "h": 0.16,
+      "d": 10.8129,
+      "tris": 787,
+      "lods": 0
+    },
+    "street/lawn8c": {
+      "kind": "ground",
+      "class": "module",
+      "w": 10.8797,
+      "h": 0.1615,
+      "d": 11.4239,
+      "tris": 787,
+      "lods": 0
+    },
+    "street/lightPool": {
+      "kind": "ground",
+      "class": "module",
+      "w": 5.4,
+      "h": 0.0008,
+      "d": 5.4,
+      "tris": 120,
+      "lods": 0
+    },
+    "street/lotSign": {
+      "kind": "sign",
+      "class": "module",
+      "w": 1.24,
+      "h": 1.5,
+      "d": 0.09,
+      "tris": 244,
+      "lods": 0
+    },
+    "street/manhole": {
+      "kind": "road",
+      "class": "module",
+      "w": 0.82,
+      "h": 0.004,
+      "d": 0.8075,
+      "tris": 74,
+      "lods": 0
+    },
+    "street/mownLine4": {
+      "kind": "ground",
+      "class": "module",
+      "w": 4,
+      "h": 0,
+      "d": 0.9246,
+      "tris": 20,
+      "lods": 0
+    },
+    "street/pathSlab100": {
+      "kind": "path",
+      "class": "module",
+      "w": 0.96,
+      "h": 0.022,
+      "d": 0.96,
+      "tris": 126,
+      "lods": 0
+    },
+    "street/picnicTable": {
+      "kind": "lot",
+      "class": "module",
+      "w": 1.9,
+      "h": 0.9049,
+      "d": 1.97,
+      "tris": 752,
+      "lods": 0
+    },
+    "street/postBox": {
+      "kind": "furniture",
+      "class": "module",
+      "w": 0.46,
+      "h": 1.1755,
+      "d": 0.4095,
+      "tris": 380,
+      "lods": 0
+    },
+    "street/ringBench": {
+      "kind": "island",
+      "class": "module",
+      "w": 0.723,
+      "h": 0.9,
+      "d": 2.2126,
+      "tris": 140,
+      "lods": 0
+    },
+    "street/roadArc15": {
+      "kind": "road",
+      "class": "large",
+      "w": 8.1198,
+      "h": 0.003,
+      "d": 5.7432,
+      "tris": 28,
+      "lods": 0
+    },
+    "street/roadCrosswalk8": {
+      "kind": "road",
+      "class": "large",
+      "w": 7.2,
+      "h": 0,
+      "d": 5.4,
+      "tris": 18,
+      "lods": 0
+    },
+    "street/roadStraight2": {
+      "kind": "road",
+      "class": "large",
+      "w": 8,
+      "h": 0.183,
+      "d": 2,
+      "tris": 34,
+      "lods": 0
+    },
+    "street/roadStraight4": {
+      "kind": "road",
+      "class": "large",
+      "w": 8,
+      "h": 0.183,
+      "d": 4,
+      "tris": 50,
+      "lods": 0
+    },
+    "street/sidewalk100": {
+      "kind": "sidewalk",
+      "class": "module",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 52,
+      "lods": 0
+    },
+    "street/sidewalk200": {
+      "kind": "sidewalk",
+      "class": "module",
+      "w": 2,
+      "h": 0.2,
+      "d": 2,
+      "tris": 178,
+      "lods": 0
+    },
+    "street/sidewalkArc15": {
+      "kind": "sidewalk",
+      "class": "module",
+      "w": 2.1895,
+      "h": 0.201,
+      "d": 6.3044,
+      "tris": 16,
+      "lods": 0
+    },
+    "street/stormDrain": {
+      "kind": "road",
+      "class": "module",
+      "w": 0.44,
+      "h": 0.007,
+      "d": 1.04,
+      "tris": 56,
+      "lods": 0
+    },
+    "street/surveyStake": {
+      "kind": "lot",
+      "class": "module",
+      "w": 0.211,
+      "h": 0.56,
+      "d": 0.052,
+      "tris": 104,
+      "lods": 0
+    },
+    "street/surveyString4": {
+      "kind": "lot",
+      "class": "module",
+      "w": 4.0008,
+      "h": 0.192,
+      "d": 0.024,
+      "tris": 83,
+      "lods": 0
+    },
+    "street/treeGrate": {
+      "kind": "plant",
+      "class": "module",
+      "w": 1.2,
+      "h": 2.31,
+      "d": 1.2,
+      "tris": 562,
+      "lods": 0
+    },
+    "street/tuftRow200": {
+      "kind": "ground",
+      "class": "module",
+      "w": 2,
+      "h": 0.1632,
+      "d": 0.2196,
+      "tris": 48,
+      "lods": 0
+    },
+    "street/wildflowerPatch": {
+      "kind": "ground",
+      "class": "module",
+      "w": 1.5305,
+      "h": 0.1522,
+      "d": 2.5005,
+      "tris": 287,
+      "lods": 0
+    },
+    "tower/awning200": {
+      "kind": "awning",
+      "class": "facade",
+      "w": 1.9,
+      "h": 0.61,
+      "d": 0.9548,
+      "tris": 54,
+      "lods": 0
+    },
+    "tower/bulkhead": {
+      "kind": "roofGear",
+      "class": "facade",
+      "w": 3.65,
+      "h": 3.0349,
+      "d": 3.9034,
+      "tris": 582,
+      "lods": 2
+    },
+    "tower/cafeTerrace400": {
+      "kind": "terrace",
+      "class": "facade",
+      "w": 4.1,
+      "h": 2.88,
+      "d": 2,
+      "tris": 936,
+      "lods": 2
+    },
+    "tower/cornerInner": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.25,
+      "tris": 44,
+      "lods": 0
+    },
+    "tower/cornerOuter": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.39,
+      "h": 3,
+      "d": 0.39,
+      "tris": 732,
+      "lods": 2
+    },
+    "tower/cornice025": {
+      "kind": "cornice",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.785,
+      "d": 0.47,
+      "tris": 36,
+      "lods": 0
+    },
+    "tower/cornice050": {
+      "kind": "cornice",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.785,
+      "d": 0.47,
+      "tris": 88,
+      "lods": 0
+    },
+    "tower/cornice100": {
+      "kind": "cornice",
+      "class": "facade",
+      "w": 1,
+      "h": 0.785,
+      "d": 0.47,
+      "tris": 140,
+      "lods": 0
+    },
+    "tower/cornice200": {
+      "kind": "cornice",
+      "class": "facade",
+      "w": 2,
+      "h": 0.785,
+      "d": 0.47,
+      "tris": 244,
+      "lods": 0
+    },
+    "tower/corniceCorner": {
+      "kind": "cornice",
+      "class": "facade",
+      "w": 0.47,
+      "h": 1.39,
+      "d": 0.47,
+      "tris": 176,
+      "lods": 0
+    },
+    "tower/d100": {
+      "kind": "door",
+      "class": "facade",
+      "w": 1,
+      "h": 3.01,
+      "d": 0.34,
+      "tris": 856,
+      "lods": 2
+    },
+    "tower/d200": {
+      "kind": "door",
+      "class": "facade",
+      "w": 2,
+      "h": 3.01,
+      "d": 0.34,
+      "tris": 882,
+      "lods": 2
+    },
+    "tower/doorFront": {
+      "kind": "leaf",
+      "class": "facade",
+      "w": 0.86,
+      "h": 2.06,
+      "d": 0.166,
+      "tris": 484,
+      "lods": 2
+    },
+    "tower/fireEscapeA": {
+      "kind": "fireEscape",
+      "class": "facade",
+      "w": 3.2387,
+      "h": 4.34,
+      "d": 0.95,
+      "tris": 382,
+      "lods": 0
+    },
+    "tower/fireEscapeB": {
+      "kind": "fireEscape",
+      "class": "facade",
+      "w": 3.2387,
+      "h": 4.34,
+      "d": 0.95,
+      "tris": 382,
+      "lods": 0
+    },
+    "tower/fireLadder": {
+      "kind": "fireEscape",
+      "class": "facade",
+      "w": 0.54,
+      "h": 1.25,
+      "d": 0.37,
+      "tris": 114,
+      "lods": 0
+    },
+    "tower/flowerBox100": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 0.83,
+      "h": 0.415,
+      "d": 0.23,
+      "tris": 236,
+      "lods": 0
+    },
+    "tower/flowerBox150": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 1.33,
+      "h": 0.415,
+      "d": 0.23,
+      "tris": 368,
+      "lods": 0
+    },
+    "tower/flowerBox200": {
+      "kind": "flowerBox",
+      "class": "facade",
+      "w": 1.83,
+      "h": 0.415,
+      "d": 0.23,
+      "tris": 500,
+      "lods": 2
+    },
+    "tower/ghostSign": {
+      "kind": "decor",
+      "class": "facade",
+      "w": 4.2143,
+      "h": 1.35,
+      "d": 0,
+      "tris": 448,
+      "lods": 2
+    },
+    "tower/glassRail100": {
+      "kind": "rail",
+      "class": "facade",
+      "w": 1,
+      "h": 1.1,
+      "d": 0.25,
+      "tris": 86,
+      "lods": 0
+    },
+    "tower/glassRail200": {
+      "kind": "rail",
+      "class": "facade",
+      "w": 2,
+      "h": 1.1,
+      "d": 0.25,
+      "tris": 110,
+      "lods": 0
+    },
+    "tower/greenhouse": {
+      "kind": "roofGear",
+      "class": "facade",
+      "w": 2.48,
+      "h": 2.13,
+      "d": 1.88,
+      "tris": 688,
+      "lods": 2
+    },
+    "tower/hotTub": {
+      "kind": "roofGear",
+      "class": "facade",
+      "w": 2.1,
+      "h": 0.89,
+      "d": 3.01,
+      "tris": 458,
+      "lods": 2
+    },
+    "tower/juliet100": {
+      "kind": "juliet",
+      "class": "facade",
+      "w": 1.04,
+      "h": 1.32,
+      "d": 0.505,
+      "tris": 402,
+      "lods": 2
+    },
+    "tower/juliet150": {
+      "kind": "juliet",
+      "class": "facade",
+      "w": 1.54,
+      "h": 1.32,
+      "d": 0.505,
+      "tris": 522,
+      "lods": 2
+    },
+    "tower/juliet200": {
+      "kind": "juliet",
+      "class": "facade",
+      "w": 2.04,
+      "h": 1.32,
+      "d": 0.505,
+      "tris": 694,
+      "lods": 2
+    },
+    "tower/ledge025": {
+      "kind": "ledge",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.4,
+      "d": 0.3,
+      "tris": 26,
+      "lods": 0
+    },
+    "tower/ledge050": {
+      "kind": "ledge",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.4,
+      "d": 0.3,
+      "tris": 26,
+      "lods": 0
+    },
+    "tower/ledge100": {
+      "kind": "ledge",
+      "class": "facade",
+      "w": 1,
+      "h": 0.4,
+      "d": 0.3,
+      "tris": 26,
+      "lods": 0
+    },
+    "tower/ledge200": {
+      "kind": "ledge",
+      "class": "facade",
+      "w": 2,
+      "h": 0.4,
+      "d": 0.3,
+      "tris": 26,
+      "lods": 0
+    },
+    "tower/ledgeCorner": {
+      "kind": "ledge",
+      "class": "facade",
+      "w": 0.415,
+      "h": 0.4,
+      "d": 0.415,
+      "tris": 52,
+      "lods": 0
+    },
+    "tower/ledgePlanter100": {
+      "kind": "planter",
+      "class": "facade",
+      "w": 0.91,
+      "h": 1.0315,
+      "d": 0.3862,
+      "tris": 352,
+      "lods": 0
+    },
+    "tower/ledgePlanter200": {
+      "kind": "planter",
+      "class": "facade",
+      "w": 1.91,
+      "h": 1.0315,
+      "d": 0.3862,
+      "tris": 584,
+      "lods": 2
+    },
+    "tower/lights600": {
+      "kind": "roofGear",
+      "class": "facade",
+      "w": 6.24,
+      "h": 2.79,
+      "d": 0.24,
+      "tris": 802,
+      "lods": 2
+    },
+    "tower/parapet025": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.84,
+      "d": 0.22,
+      "tris": 56,
+      "lods": 0
+    },
+    "tower/parapet050": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.84,
+      "d": 0.22,
+      "tris": 56,
+      "lods": 0
+    },
+    "tower/parapet100": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 1,
+      "h": 0.84,
+      "d": 0.22,
+      "tris": 68,
+      "lods": 0
+    },
+    "tower/parapet200": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 2,
+      "h": 0.84,
+      "d": 0.22,
+      "tris": 92,
+      "lods": 0
+    },
+    "tower/parapetCorner": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.22,
+      "h": 0.84,
+      "d": 0.22,
+      "tris": 52,
+      "lods": 0
+    },
+    "tower/pilaster": {
+      "kind": "pier",
+      "class": "facade",
+      "w": 0.56,
+      "h": 2.84,
+      "d": 0.14,
+      "tris": 164,
+      "lods": 0
+    },
+    "tower/planter100": {
+      "kind": "planter",
+      "class": "facade",
+      "w": 0.94,
+      "h": 0.918,
+      "d": 0.45,
+      "tris": 108,
+      "lods": 0
+    },
+    "tower/planter200": {
+      "kind": "planter",
+      "class": "facade",
+      "w": 1.94,
+      "h": 0.918,
+      "d": 0.45,
+      "tris": 240,
+      "lods": 0
+    },
+    "tower/plinth025": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.53,
+      "d": 0.057,
+      "tris": 16,
+      "lods": 0
+    },
+    "tower/plinth050": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.53,
+      "d": 0.057,
+      "tris": 16,
+      "lods": 0
+    },
+    "tower/plinth100": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 1,
+      "h": 0.53,
+      "d": 0.057,
+      "tris": 24,
+      "lods": 0
+    },
+    "tower/plinth200": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 2,
+      "h": 0.53,
+      "d": 0.057,
+      "tris": 40,
+      "lods": 0
+    },
+    "tower/podium025": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 80,
+      "lods": 0
+    },
+    "tower/podium050": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 0.5,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 80,
+      "lods": 0
+    },
+    "tower/podium100": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 1,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 80,
+      "lods": 0
+    },
+    "tower/podium200": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 2,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 144,
+      "lods": 0
+    },
+    "tower/podiumCorner": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 0.335,
+      "h": 3.6,
+      "d": 0.335,
+      "tris": 110,
+      "lods": 0
+    },
+    "tower/podiumD200": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 2,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 156,
+      "lods": 0
+    },
+    "tower/podiumW100": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 1.06,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 278,
+      "lods": 0
+    },
+    "tower/podiumW150": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 1.56,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 326,
+      "lods": 0
+    },
+    "tower/podiumW200": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 2.06,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 326,
+      "lods": 0
+    },
+    "tower/podiumW300": {
+      "kind": "podium",
+      "class": "facade",
+      "w": 3.06,
+      "h": 3.6,
+      "d": 0.22,
+      "tris": 326,
+      "lods": 0
+    },
+    "tower/portal200": {
+      "kind": "portal",
+      "class": "facade",
+      "w": 2,
+      "h": 3.6,
+      "d": 0.325,
+      "tris": 372,
+      "lods": 0
+    },
+    "tower/roofDeck025": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.245,
+      "d": 0.25,
+      "tris": 24,
+      "lods": 0
+    },
+    "tower/roofDeck050": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.245,
+      "d": 0.5,
+      "tris": 36,
+      "lods": 0
+    },
+    "tower/roofDeck100": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 1,
+      "h": 0.245,
+      "d": 1,
+      "tris": 54,
+      "lods": 0
+    },
+    "tower/roofDeck200": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 2,
+      "h": 0.245,
+      "d": 2,
+      "tris": 96,
+      "lods": 0
+    },
+    "tower/roofTile025": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 4,
+      "lods": 0
+    },
+    "tower/roofTile050": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 4,
+      "lods": 0
+    },
+    "tower/roofTile100": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 4,
+      "lods": 0
+    },
+    "tower/roofTile200": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 2,
+      "h": 0.2005,
+      "d": 2,
+      "tris": 16,
+      "lods": 0
+    },
+    "tower/shopfront400": {
+      "kind": "shopfront",
+      "class": "facade",
+      "w": 4.08,
+      "h": 3.6,
+      "d": 1,
+      "tris": 718,
+      "lods": 2
+    },
+    "tower/stoop200": {
+      "kind": "stoop",
+      "class": "facade",
+      "w": 2.04,
+      "h": 1.465,
+      "d": 1.33,
+      "tris": 520,
+      "lods": 2
+    },
+    "tower/w100": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.33,
+      "tris": 1096,
+      "lods": 2
+    },
+    "tower/w150": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1.5,
+      "h": 3,
+      "d": 0.33,
+      "tris": 1130,
+      "lods": 2
+    },
+    "tower/w200": {
+      "kind": "window",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.33,
+      "tris": 1170,
+      "lods": 2
+    },
+    "tower/w300": {
+      "kind": "window",
+      "class": "facade",
+      "w": 3,
+      "h": 3,
+      "d": 0.33,
+      "tris": 1256,
+      "lods": 2
+    },
+    "tower/wall025": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.328,
+      "tris": 238,
+      "lods": 0
+    },
+    "tower/wall05": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.5,
+      "h": 3,
+      "d": 0.328,
+      "tris": 246,
+      "lods": 0
+    },
+    "tower/wall1": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.328,
+      "tris": 272,
+      "lods": 0
+    },
+    "tower/wall2": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.328,
+      "tris": 340,
+      "lods": 0
+    },
+    "tower/waterTower": {
+      "kind": "roofGear",
+      "class": "facade",
+      "w": 3,
+      "h": 4.25,
+      "d": 3,
+      "tris": 1386,
+      "lods": 2
+    },
+    "vertical/elevator": {
+      "kind": "elevator",
+      "class": "vertical",
+      "w": 2.04,
+      "h": 3.2,
+      "d": 2.06,
+      "tris": 1440,
+      "lods": 0
+    },
+    "vertical/stairL": {
+      "kind": "stairs",
+      "class": "vertical",
+      "w": 3.341,
+      "h": 4.29,
+      "d": 3.33,
+      "tris": 2728,
+      "lods": 2
+    },
+    "vertical/stairStraight": {
+      "kind": "stairs",
+      "class": "vertical",
+      "w": 1.25,
+      "h": 4.29,
+      "d": 4.435,
+      "tris": 2638,
+      "lods": 2
+    },
+    "vertical/stairU": {
+      "kind": "stairs",
+      "class": "vertical",
+      "w": 2.75,
+      "h": 4.29,
+      "d": 3.091,
+      "tris": 2728,
+      "lods": 2
+    },
+    "villa/acUnit": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1.35,
+      "h": 0.73,
+      "d": 1.0174,
+      "tris": 270,
+      "lods": 0
+    },
+    "villa/briseF200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1.96,
+      "h": 2.78,
+      "d": 0.32,
+      "tris": 124,
+      "lods": 0
+    },
+    "villa/briseF300": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2.96,
+      "h": 2.78,
+      "d": 0.32,
+      "tris": 140,
+      "lods": 0
+    },
+    "villa/canopy200": {
+      "kind": "canopy",
+      "class": "facade",
+      "w": 2.033,
+      "h": 0.294,
+      "d": 1.533,
+      "tris": 314,
+      "lods": 0
+    },
+    "villa/cladD100": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 120,
+      "lods": 0
+    },
+    "villa/cladD200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 184,
+      "lods": 0
+    },
+    "villa/cladF200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 176,
+      "lods": 0
+    },
+    "villa/cladF300": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 3,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 240,
+      "lods": 0
+    },
+    "villa/cladW100": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 176,
+      "lods": 0
+    },
+    "villa/cladW150": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1.5,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 240,
+      "lods": 0
+    },
+    "villa/cladW200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 304,
+      "lods": 0
+    },
+    "villa/cladW300": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 3,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 432,
+      "lods": 2
+    },
+    "villa/cladWall025": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 0.25,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 32,
+      "lods": 0
+    },
+    "villa/cladWall05": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 0.5,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 48,
+      "lods": 0
+    },
+    "villa/cladWall1": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 80,
+      "lods": 0
+    },
+    "villa/cladWall2": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2,
+      "h": 2.81,
+      "d": 0.052,
+      "tris": 152,
+      "lods": 0
+    },
+    "villa/cornerInner": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.17,
+      "h": 3,
+      "d": 0.17,
+      "tris": 12,
+      "lods": 0
+    },
+    "villa/cornerOuter": {
+      "kind": "corner",
+      "class": "facade",
+      "w": 0.22,
+      "h": 3,
+      "d": 0.22,
+      "tris": 76,
+      "lods": 0
+    },
+    "villa/d100": {
+      "kind": "door",
+      "class": "facade",
+      "w": 1,
+      "h": 3.01,
+      "d": 0.32,
+      "tris": 546,
+      "lods": 2
+    },
+    "villa/d200": {
+      "kind": "door",
+      "class": "facade",
+      "w": 2,
+      "h": 3.01,
+      "d": 0.32,
+      "tris": 572,
+      "lods": 2
+    },
+    "villa/doorFront": {
+      "kind": "leaf",
+      "class": "facade",
+      "w": 0.86,
+      "h": 2.06,
+      "d": 0.155,
+      "tris": 268,
+      "lods": 0
+    },
+    "villa/doorModern": {
+      "kind": "leaf",
+      "class": "facade",
+      "w": 0.86,
+      "h": 2.06,
+      "d": 0.155,
+      "tris": 268,
+      "lods": 0
+    },
+    "villa/entryStoop200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2,
+      "h": 0.29,
+      "d": 1.265,
+      "tris": 100,
+      "lods": 0
+    },
+    "villa/entrySurround": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1.66,
+      "h": 2.33,
+      "d": 0.1,
+      "tris": 222,
+      "lods": 0
+    },
+    "villa/entrySurround200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2.24,
+      "h": 2.33,
+      "d": 0.1,
+      "tris": 168,
+      "lods": 0
+    },
+    "villa/f200": {
+      "kind": "window",
+      "class": "facade",
+      "w": 2,
+      "h": 3.01,
+      "d": 0.32,
+      "tris": 744,
+      "lods": 2
+    },
+    "villa/f300": {
+      "kind": "window",
+      "class": "facade",
+      "w": 3,
+      "h": 3.01,
+      "d": 0.32,
+      "tris": 806,
+      "lods": 2
+    },
+    "villa/g300": {
+      "kind": "garage",
+      "class": "facade",
+      "w": 3,
+      "h": 3.01,
+      "d": 0.32,
+      "tris": 494,
+      "lods": 2
+    },
+    "villa/glassRail100": {
+      "kind": "rail",
+      "class": "facade",
+      "w": 1,
+      "h": 1.1,
+      "d": 0.06,
+      "tris": 108,
+      "lods": 0
+    },
+    "villa/glassRail200": {
+      "kind": "rail",
+      "class": "facade",
+      "w": 2,
+      "h": 1.1,
+      "d": 0.06,
+      "tris": 108,
+      "lods": 0
+    },
+    "villa/parapet025": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.86,
+      "d": 0.4,
+      "tris": 24,
+      "lods": 0
+    },
+    "villa/parapet050": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.86,
+      "d": 0.4,
+      "tris": 24,
+      "lods": 0
+    },
+    "villa/parapet100": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 1,
+      "h": 0.86,
+      "d": 0.4,
+      "tris": 36,
+      "lods": 0
+    },
+    "villa/parapet200": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 2,
+      "h": 0.86,
+      "d": 0.4,
+      "tris": 60,
+      "lods": 0
+    },
+    "villa/parapetCorner": {
+      "kind": "parapet",
+      "class": "facade",
+      "w": 0.4,
+      "h": 0.86,
+      "d": 0.4,
+      "tris": 52,
+      "lods": 0
+    },
+    "villa/pergola": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 5.2,
+      "h": 2.74,
+      "d": 3.2,
+      "tris": 1232,
+      "lods": 2
+    },
+    "villa/planterWall100": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1.0533,
+      "h": 0.95,
+      "d": 0.48,
+      "tris": 236,
+      "lods": 0
+    },
+    "villa/planterWall200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2.0945,
+      "h": 0.955,
+      "d": 0.48,
+      "tris": 428,
+      "lods": 2
+    },
+    "villa/plinth025": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.525,
+      "d": 0.042,
+      "tris": 16,
+      "lods": 0
+    },
+    "villa/plinth050": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.525,
+      "d": 0.042,
+      "tris": 16,
+      "lods": 0
+    },
+    "villa/plinth100": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 1,
+      "h": 0.525,
+      "d": 0.042,
+      "tris": 24,
+      "lods": 0
+    },
+    "villa/plinth200": {
+      "kind": "plinth",
+      "class": "facade",
+      "w": 2,
+      "h": 0.525,
+      "d": 0.042,
+      "tris": 40,
+      "lods": 0
+    },
+    "villa/roofDeck025": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.245,
+      "d": 0.25,
+      "tris": 24,
+      "lods": 0
+    },
+    "villa/roofDeck050": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.245,
+      "d": 0.5,
+      "tris": 36,
+      "lods": 0
+    },
+    "villa/roofDeck100": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 1,
+      "h": 0.245,
+      "d": 1,
+      "tris": 54,
+      "lods": 0
+    },
+    "villa/roofDeck200": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 2,
+      "h": 0.245,
+      "d": 2,
+      "tris": 96,
+      "lods": 0
+    },
+    "villa/roofGravel050": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.0015,
+      "d": 0.5,
+      "tris": 18,
+      "lods": 0
+    },
+    "villa/roofGravel100": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1,
+      "h": 0.0015,
+      "d": 1,
+      "tris": 68,
+      "lods": 0
+    },
+    "villa/roofGravel200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2,
+      "h": 0.0015,
+      "d": 2,
+      "tris": 250,
+      "lods": 0
+    },
+    "villa/roofHatch": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1.18,
+      "h": 0.47,
+      "d": 1.18,
+      "tris": 304,
+      "lods": 0
+    },
+    "villa/roofTile025": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.25,
+      "h": 0.2,
+      "d": 0.25,
+      "tris": 4,
+      "lods": 0
+    },
+    "villa/roofTile050": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 0.5,
+      "h": 0.2,
+      "d": 0.5,
+      "tris": 4,
+      "lods": 0
+    },
+    "villa/roofTile100": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 1,
+      "h": 0.2,
+      "d": 1,
+      "tris": 4,
+      "lods": 0
+    },
+    "villa/roofTile200": {
+      "kind": "roof",
+      "class": "facade",
+      "w": 2,
+      "h": 0.2005,
+      "d": 2,
+      "tris": 16,
+      "lods": 0
+    },
+    "villa/screen100": {
+      "kind": "screen",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.08,
+      "tris": 286,
+      "lods": 0
+    },
+    "villa/screen200": {
+      "kind": "screen",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.08,
+      "tris": 396,
+      "lods": 0
+    },
+    "villa/skylight": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1.06,
+      "h": 0.635,
+      "d": 2.46,
+      "tris": 138,
+      "lods": 0
+    },
+    "villa/solarArray": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 3.29,
+      "h": 0.8027,
+      "d": 3.5558,
+      "tris": 260,
+      "lods": 0
+    },
+    "villa/stepPaver": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 0.8,
+      "h": 0.058,
+      "d": 0.5,
+      "tris": 46,
+      "lods": 0
+    },
+    "villa/terracePlanter100": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 1.04,
+      "h": 1.53,
+      "d": 0.48,
+      "tris": 228,
+      "lods": 0
+    },
+    "villa/terracePlanter200": {
+      "kind": "attach",
+      "class": "facade",
+      "w": 2.04,
+      "h": 1.78,
+      "d": 0.48,
+      "tris": 370,
+      "lods": 0
+    },
+    "villa/w100": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.29,
+      "tris": 742,
+      "lods": 2
+    },
+    "villa/w150": {
+      "kind": "window",
+      "class": "facade",
+      "w": 1.5,
+      "h": 3,
+      "d": 0.29,
+      "tris": 764,
+      "lods": 2
+    },
+    "villa/w200": {
+      "kind": "window",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.29,
+      "tris": 836,
+      "lods": 2
+    },
+    "villa/w300": {
+      "kind": "window",
+      "class": "facade",
+      "w": 3,
+      "h": 3,
+      "d": 0.29,
+      "tris": 930,
+      "lods": 2
+    },
+    "villa/wall025": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.25,
+      "h": 3,
+      "d": 0.268,
+      "tris": 98,
+      "lods": 0
+    },
+    "villa/wall05": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 0.5,
+      "h": 3,
+      "d": 0.268,
+      "tris": 106,
+      "lods": 0
+    },
+    "villa/wall1": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 1,
+      "h": 3,
+      "d": 0.268,
+      "tris": 132,
+      "lods": 0
+    },
+    "villa/wall2": {
+      "kind": "wall",
+      "class": "facade",
+      "w": 2,
+      "h": 3,
+      "d": 0.268,
+      "tris": 200,
+      "lods": 0
+    }
+  }
+}

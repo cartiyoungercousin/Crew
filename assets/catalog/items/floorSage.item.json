@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorSage",
+  "name": "Sage Tile",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 100
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorSage",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#A9C9B0",
+      "#9DBFA4"
+    ]
+  }
+}

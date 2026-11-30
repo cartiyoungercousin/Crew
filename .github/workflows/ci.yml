@@ -1,0 +1,40 @@
+# Typecheck on Linux, tests on Windows. I only run the tests on Windows myself, so that is where they are known to pass.
+# Try moving them to ubuntu-latest once they have been run there.
+
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# CI only reads the code. Without this the job token gets the repository's default permissions.
+permissions:
+  contents: read
+
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # The runner's default TEMP is a short 8.3 path (RUNNER~1), which breaks tests that compare real paths.
+      - run: npx vitest run
+        env:
+          TEMP: ${{ runner.temp }}
+          TMP: ${{ runner.temp }}

@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "rugRectangle",
+  "name": "Rectangle Rug",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 160
+  },
+  "comfort": 5,
+  "def": "rugRectangle",
+  "footprint": {
+    "w": 2.5,
+    "d": 1.5
+  },
+  "height": 0.03,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "#F28B82"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "#EE8FB8"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "rugs"
+  ],
+  "thumbnail": "ui/catalog/rugRectangle",
+  "license": "CC0-1.0"
+}

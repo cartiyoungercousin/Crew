@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "id": "tower/w150",
+  "set": "tower",
+  "module": "w150",
+  "kind": "window",
+  "class": "facade",
+  "description": "Tower steel-window wall 1.5 m, 1.3 m clear, sill 0.9, head 2.2",
+  "model": "architecture/tower/w150",
+  "lods": [
+    "architecture/tower/w150.lod1",
+    "architecture/tower/w150.lod2"
+  ],
+  "size": {
+    "d": 0.33,
+    "h": 3,
+    "w": 1.5
+  },
+  "bbox": {
+    "max": [
+      0.75,
+      3,
+      0.125
+    ],
+    "min": [
+      -0.75,
+      0,
+      -0.205
+    ]
+  },
+  "footprint": {
+    "w": 1.5,
+    "d": 0.33,
+    "dx": 0,
+    "dz": -0.04
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.75,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.75,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "podium",
+        "portal"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "cladding",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "flowerBox",
+        "juliet"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "flowerBox",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.9,
+      "z": -0.115
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.665
+    },
+    "sill": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.9,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "brick": "#D9805F",
+    "glass": "#CFE9F7",
+    "steel": "#2B2A3A",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 1.3000000000000003,
+      "sill": 0.9,
+      "w": 1.3
+    }
+  },
+  "tris": 1130,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "window",
+    "opening"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

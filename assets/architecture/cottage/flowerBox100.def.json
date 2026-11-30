@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "cottage/flowerBox100",
+  "set": "cottage",
+  "module": "flowerBox100",
+  "kind": "flowerBox",
+  "class": "facade",
+  "description": "Flower box for a 1.0 m window wall (wall frame: hangs below the 0.9 m sill, outside; same origin and yaw as the window module)",
+  "model": "architecture/cottage/flowerBox100",
+  "size": {
+    "d": 0.2657,
+    "h": 0.46,
+    "w": 0.736
+  },
+  "bbox": {
+    "max": [
+      0.368,
+      1,
+      -0.0971
+    ],
+    "min": [
+      -0.368,
+      0.54,
+      -0.3629
+    ]
+  },
+  "footprint": {
+    "w": 0.736,
+    "d": 0.266,
+    "dx": 0,
+    "dz": -0.23
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.9,
+      "z": -0.125
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "leaf": "#8CC98A",
+    "leafDark": "#5FA873",
+    "timber": "#D9A877",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "place": "one per window wall that asks for it (op extras), same x, y (the level floor), z and yaw as the window module"
+  },
+  "tris": 372,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "flowers",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "deskCorner",
+  "name": "Corner Desk",
+  "category": "desk",
+  "price": {
+    "currency": "beans",
+    "amount": 260
+  },
+  "comfort": 2,
+  "def": "deskCorner",
+  "footprint": {
+    "w": 1.75,
+    "d": 1.75
+  },
+  "height": 0.67,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "desk",
+    "office"
+  ],
+  "thumbnail": "ui/catalog/deskCorner",
+  "license": "CC0-1.0",
+  "workSpot": {
+    "seats": 1
+  }
+}

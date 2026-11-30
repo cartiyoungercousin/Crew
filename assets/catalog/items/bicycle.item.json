@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "bicycle",
+  "name": "City Bicycle",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 320
+  },
+  "comfort": 1,
+  "def": "bicycle",
+  "footprint": {
+    "w": 0.5,
+    "d": 1.75
+  },
+  "height": 1.05,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#9ED6B8"
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "#F08A6E"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "bike",
+    "vehicle",
+    "yard"
+  ],
+  "thumbnail": "ui/catalog/bicycle",
+  "license": "Crew-Original",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

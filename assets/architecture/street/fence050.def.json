@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "street/fence050",
+  "set": "street",
+  "module": "fence050",
+  "kind": "fence",
+  "class": "module",
+  "description": "Picket fence 0.5 m (1.0 m high)",
+  "model": "architecture/street/fence050",
+  "size": {
+    "d": 0.066,
+    "h": 0.875,
+    "w": 0.5
+  },
+  "bbox": {
+    "max": [
+      0.25,
+      0.985,
+      0.052
+    ],
+    "min": [
+      -0.25,
+      0.11,
+      -0.014
+    ]
+  },
+  "footprint": {
+    "w": 0.5,
+    "d": 0.066,
+    "dx": 0,
+    "dz": 0.019
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "fence",
+        "fencePost",
+        "gate"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "fence",
+        "fencePost",
+        "gate"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.25,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "picket": "#FFF9EE",
+    "rail": "#E8D9C4"
+  },
+  "tris": 272,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "fence",
+    "lot"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

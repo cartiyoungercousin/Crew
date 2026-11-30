@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 1.9,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "clawMachine"
+  },
+  "note": "Claw Machine: built in code (house/world/catalog), 1 x 1 x 1.9 m (w x d x h), front is +z. A cabinet of plush toys. Press E to try your luck."
+}

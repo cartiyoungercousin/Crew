@@ -1,0 +1,59 @@
+{
+  "model": "environment/tableCloth/tableCloth",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.75,
+    "d": 1
+  },
+  "anchors": {
+    "seats": [
+      {
+        "x": -0.306,
+        "y": 0,
+        "z": 0.852,
+        "yaw": 3.142
+      },
+      {
+        "x": 0.306,
+        "y": 0,
+        "z": 0.852,
+        "yaw": 3.142
+      },
+      {
+        "x": -0.306,
+        "y": 0,
+        "z": -0.852,
+        "yaw": 0
+      },
+      {
+        "x": 0.306,
+        "y": 0,
+        "z": -0.852,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpet": "#F6EBD8",
+    "wood": "#D9A877",
+    "carpet_rose": "#EE8FB8",
+    "carpet_sky": "#74B9E8",
+    "carpet_mint": "#7CC9A2",
+    "carpet_butter": "#E8C547"
+  },
+  "height": 0.66,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "tableCloth"
+  },
+  "note": "Table with Cloth: Kenney Furniture Kit model, scaled to 1.7 x 0.904 x 0.66 m (w x d x h), front is +z."
+}

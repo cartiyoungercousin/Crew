@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "id": "castle/w150",
+  "set": "castle",
+  "module": "w150",
+  "kind": "window",
+  "class": "facade",
+  "description": "Castle lancet window wall 1.5 m (1.3 m clear): pointed lights, leaded panes, drip mould",
+  "model": "architecture/castle/w150",
+  "lods": [
+    "architecture/castle/w150.lod1",
+    "architecture/castle/w150.lod2"
+  ],
+  "size": {
+    "d": 0.315,
+    "h": 3.2,
+    "w": 1.5
+  },
+  "bbox": {
+    "max": [
+      0.75,
+      3.2,
+      0.09
+    ],
+    "min": [
+      -0.75,
+      0,
+      -0.225
+    ]
+  },
+  "footprint": {
+    "w": 1.5,
+    "d": 0.315,
+    "dx": 0,
+    "dz": -0.067
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.75,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.75,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.685
+    },
+    "sill": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.9,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.3
+  },
+  "materials": {
+    "glass": "#CFE9F7",
+    "joint": "#A69B88",
+    "stoneA": "#CFC5B3",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 1.3000000000000003,
+      "sill": 0.9,
+      "w": 1.3
+    }
+  },
+  "tris": 554,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "window",
+    "opening",
+    "lancet"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "model": "environment/tableCoffeeGlass/tableCoffeeGlass",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.25,
+    "d": 0.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "glass": "#CFE9F7",
+    "metal": "#DCD6CC"
+  },
+  "height": 0.38,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "tableCoffeeGlass"
+  },
+  "note": "Glass Coffee Table: Kenney Furniture Kit model, scaled to 1.1 x 0.666 x 0.383 m (w x d x h), front is +z."
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "poolUmbrella",
+  "name": "Pool Umbrella",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 150
+  },
+  "comfort": 4,
+  "def": "poolUmbrella",
+  "footprint": {
+    "w": 2,
+    "d": 2
+  },
+  "height": 2.37,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "pool",
+    "yard",
+    "shade"
+  ],
+  "thumbnail": "ui/catalog/poolUmbrella",
+  "license": "Crew-Original",
+  "rooms": [
+    "pool",
+    "yard"
+  ]
+}

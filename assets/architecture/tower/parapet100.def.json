@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "id": "tower/parapet100",
+  "set": "tower",
+  "module": "parapet100",
+  "kind": "parapet",
+  "class": "facade",
+  "description": "Brick parapet 1.00 m with green-copper coping",
+  "model": "architecture/tower/parapet100",
+  "size": {
+    "d": 0.22,
+    "h": 0.84,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      0.84,
+      0.065
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.155
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.22,
+    "dx": 0,
+    "dz": -0.045
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "parapet",
+        "parapetCorner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "parapet",
+        "parapetCorner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "id": "wall",
+      "kind": "wall-top",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.84,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brick": "#D9805F",
+    "copperL": "#9DCBB0",
+    "roofIn": "#EFE6D6",
+    "trim": "#FFF9EE"
+  },
+  "tris": 68,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "parapet"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

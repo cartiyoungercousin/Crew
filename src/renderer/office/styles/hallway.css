@@ -1,0 +1,354 @@
+/* Crowded rooms: the room tabs, the hallway chip and its list, and the "Not in a room yet" rows. */
+
+.rt-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1) var(--sp-2);
+  align-items: center;
+}
+.rt-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  max-width: calc(var(--sp-7) * 4);
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-3);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-panel) 96%, transparent);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.rt-tab:hover {
+  background: var(--c-raised);
+  color: var(--c-text);
+}
+.rt-tab[data-current='true'] {
+  background: var(--c-panel);
+  color: var(--c-text);
+  box-shadow: inset 0 calc(var(--border-hair) * -2) 0 var(--c-primary);
+}
+.rt-name {
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rt-meta {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sp-2);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+}
+.rt-working {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  color: var(--st-working-deep);
+}
+.rt-working-dot,
+.rm-working-dot {
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--st-working);
+}
+.rt-count {
+  color: var(--c-text-2);
+}
+.rt-needs {
+  min-width: var(--sp-4);
+  padding: 0 var(--sp-1);
+  border-radius: var(--radius-pill);
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+  text-align: center;
+}
+/* somebody in ANOTHER room needs you: the tab breathes a soft ring (it stays still with reduced motion) */
+.rt-tab[data-needs='true'] {
+  border-color: var(--st-waiting);
+  animation: rt-pulse var(--dur-pulse) var(--ease-standard) infinite;
+}
+@keyframes rt-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  50% {
+    box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--st-waiting) 35%, transparent);
+  }
+}
+.rt-more {
+  padding: 0 var(--sp-3);
+}
+
+/* new chats no room holds yet: quieter than a room tab (dashed hairline, no fill), at the end of the strip. */
+.rt-chat {
+  border-style: dashed;
+  background: transparent;
+  color: var(--c-text-2);
+}
+.rt-chat:hover:not(:disabled) {
+  border-style: solid;
+  background: var(--c-raised);
+  color: var(--c-text);
+}
+.rt-chat .icon {
+  width: var(--sp-3);
+  height: var(--sp-3);
+}
+/* A chat that just arrived glows once with the primary tint, then settles (still, with reduced motion). */
+.rt-chat[data-arrived='true'] {
+  border-color: var(--c-primary);
+  color: var(--c-text);
+  animation: rt-chat-arrive var(--dur-pulse) var(--ease-standard) 2;
+}
+@keyframes rt-chat-arrive {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  50% {
+    box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--c-primary) 30%, transparent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rt-chat[data-arrived='true'] {
+    animation: none;
+  }
+}
+.rt-chat-error {
+  color: var(--st-error-deep);
+  font: var(--type-small);
+}
+
+/* Look for new chats: an icon in the strip; the state ("Looking…", "Up to date") reads beside it for a moment. */
+.rt-refresh {
+  padding: 0 var(--sp-2);
+  color: var(--c-text-2);
+}
+.rt-refresh[data-state='looking'] .icon {
+  animation: rt-spin var(--dur-pulse) linear infinite;
+}
+.rt-refresh-note {
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+  white-space: nowrap;
+}
+.rt-refresh-text {
+  gap: var(--sp-2);
+}
+.rt-refresh-text[data-state='looking'] .icon {
+  animation: rt-spin var(--dur-pulse) linear infinite;
+}
+@keyframes rt-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rt-refresh[data-state='looking'] .icon,
+  .rt-refresh-text[data-state='looking'] .icon {
+    animation: none;
+  }
+}
+
+/* The cloud hint in the Rooms panel */
+.rm-cloud-hint {
+  margin: var(--sp-2) var(--sp-4) 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+
+.rm-working {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  color: var(--st-working-deep);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+}
+.rm-needs[data-here='true'] {
+  background: transparent;
+  box-shadow: inset 0 0 0 var(--border-hair) var(--st-waiting);
+}
+
+.hw {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  align-items: flex-start;
+  max-width: min(calc(var(--sp-7) * 8), 100%);
+}
+.hw-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-3) 0 var(--sp-2);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-panel) 96%, transparent);
+  box-shadow: var(--shadow-sm);
+  color: var(--c-text);
+  font: var(--type-ui);
+  animation: cz-pop-in var(--dur-base) var(--ease-overshoot) backwards;
+}
+.hw-chip:hover,
+.hw[data-open='true'] .hw-chip {
+  background: var(--c-raised);
+}
+.hw-chip[data-needs='true'] {
+  border-color: var(--st-waiting);
+}
+.hw-faces {
+  display: inline-flex;
+  align-items: center;
+}
+.hw-faces .wfb-sticker {
+  transform: none;
+}
+.hw-faces .wfb-sticker + .wfb-sticker {
+  margin-left: calc(var(--sp-2) * -1);
+}
+.hw .wfb-sticker-face {
+  box-shadow: 0 0 0 var(--border-hair) var(--c-panel);
+}
+.hw-label {
+  white-space: nowrap;
+}
+.hw-dot {
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--st-waiting);
+}
+.hw-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: min(calc(var(--sp-7) * 8), 100%);
+  max-height: 60vh;
+  padding: var(--sp-2) var(--sp-3) var(--sp-3);
+  overflow: hidden auto;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.hw-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hw-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.hw-section + .hw-section {
+  padding-top: var(--sp-2);
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.hw-note,
+.hw-warn {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.hw-warn {
+  color: var(--st-waiting-deep);
+}
+.hw-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hw-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: calc(var(--h-control) + var(--sp-2));
+}
+.hw-row + .hw-row {
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.hw-row .wfb-sticker {
+  transform: none;
+}
+.hw-who {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.hw-name {
+  overflow: hidden;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hw-status {
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hw-bang {
+  color: var(--st-waiting-deep);
+  font-weight: 650;
+}
+.hw-folder + .hw-folder {
+  margin-top: var(--sp-2);
+}
+
+.unc-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-2) 0;
+}
+.unc-row[data-dismissed='true'] {
+  opacity: 0.7;
+}
+.unc-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.unc-title {
+  font-weight: 650;
+}
+.unc-sub {
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.unc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.unc-error {
+  margin: 0;
+  color: var(--st-error-deep);
+  font: var(--type-small);
+}
+.rm-unclaimed {
+  flex: none;
+  padding: var(--sp-2) var(--sp-4) 0;
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.rm-unclaimed .unc-row + .unc-row {
+  border-top: var(--border-hair) solid var(--c-hairline);
+}

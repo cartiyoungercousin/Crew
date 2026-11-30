@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "night/sconce",
+  "set": "night",
+  "module": "sconce",
+  "kind": "light",
+  "class": "module",
+  "description": "Wall sconce: a round back plate on the wall plane, a curved iron arm and a glowing upright shade",
+  "model": "architecture/night/sconce",
+  "size": {
+    "d": 0.235,
+    "h": 0.387,
+    "w": 0.17
+  },
+  "bbox": {
+    "max": [
+      0.085,
+      0.325,
+      0.235
+    ],
+    "min": [
+      -0.085,
+      -0.062,
+      0
+    ]
+  },
+  "footprint": {
+    "w": 0.17,
+    "d": 0.235,
+    "dx": 0,
+    "dz": 0.118
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "mount",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": 0.21,
+      "yaw": 0,
+      "z": 0.15
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "glow": "#FFE3AE",
+    "iron": "#5A4636"
+  },
+  "meta": {
+    "attach": {
+      "frame": "origin on the wall plane; +z points away from the wall (yaw to fit); mount at about 1.6 m",
+      "to": "wall"
+    },
+    "light": {
+      "anchor": "light",
+      "color": "#FFE3AE",
+      "intensity": "night",
+      "pool": "night/lightPool"
+    }
+  },
+  "tris": 220,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "night",
+    "light",
+    "wall",
+    "emissive"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/night.py"
+  }
+}

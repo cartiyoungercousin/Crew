@@ -1,0 +1,50 @@
+{
+  "model": "environment/benchCushion/benchCushion",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "anchors": {
+    "seat": {
+      "node": "seat",
+      "nominalSeatY": 0.45,
+      "x": 0,
+      "y": 0.45,
+      "z": 0,
+      "yaw": 0
+    },
+    "seats": [
+      {
+        "x": 0,
+        "y": 0.45,
+        "z": 0.02,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpet": "#7CC9A2",
+    "wood": "#D9A877",
+    "carpet_sky": "#74B9E8",
+    "carpet_mint": "#7CC9A2",
+    "carpet_butter": "#E8C547",
+    "carpet_rose": "#EE8FB8",
+    "carpet_lilac": "#C19BE0"
+  },
+  "height": 0.9,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "benchCushion"
+  },
+  "note": "Cushion Bench: Kenney Furniture Kit model, scaled to 0.783 x 0.391 x 0.9 m (w x d x h), front is +z."
+}

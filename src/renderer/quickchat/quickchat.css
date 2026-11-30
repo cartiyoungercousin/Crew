@@ -1,0 +1,268 @@
+/* The quick-chat bar: a small frameless window anywhere on the desktop */
+@import '../shared/theme/controls.css';
+
+html,
+body,
+#root {
+  background: var(--c-panel);
+  overflow: hidden;
+}
+
+.qc {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--c-panel);
+  border: var(--border-hair) solid var(--c-line-strong);
+  animation: qc-in var(--dur-fast) var(--ease-enter) backwards;
+}
+.qc[data-active='false'] {
+  animation: none;
+}
+@keyframes qc-in {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--sp-1) * -1));
+  }
+}
+
+.qc-input {
+  flex: none;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: 0 var(--sp-4);
+  border-bottom: var(--border-hair) solid var(--c-hairline);
+}
+.qc-chip {
+  flex: none;
+  max-width: 190px;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  height: var(--h-compact);
+  padding: 0 var(--sp-3) 0 var(--sp-1);
+  border-radius: var(--radius-pill);
+  background: var(--c-sunken);
+  border: var(--border-hair) solid var(--c-border);
+  font: var(--type-ui);
+  color: var(--c-text);
+}
+.qc-chip-empty {
+  padding-left: var(--sp-3);
+  color: var(--c-text-2);
+}
+.qc-chip-name {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+/* the global textarea style (a sunken field with a border) is also a rule on :focus, so this is two classes deep */
+.qc .qc-text {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  height: 24px;
+  min-height: 0;
+  resize: none;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--c-text);
+  font: var(--type-body);
+  line-height: 24px;
+}
+.qc .qc-text::placeholder {
+  color: var(--c-text-3);
+}
+.qc .qc-text:focus,
+.qc .qc-text:focus-visible {
+  outline: 0;
+  background: transparent;
+}
+
+.qc-face {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-pill);
+  background: var(--accent, var(--accent-fallback));
+  color: var(--c-ink);
+  font: var(--type-micro);
+}
+.qc-face-scratch {
+  background: var(--c-sunken);
+  border: var(--border-hair) solid var(--c-line-strong);
+  color: var(--c-text-2);
+}
+/* Professional mode: the same monogram as everywhere (a square, the agent's colour as a bar on its left edge) */
+:root[data-mode='pro'] .qc-face:not(.qc-face-scratch) {
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: 0;
+  background: var(--c-sunken);
+  box-shadow: inset 3px 0 0 var(--accent, var(--accent-fallback));
+  color: var(--c-text);
+}
+
+.qc-list {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: var(--sp-1) var(--sp-2);
+  list-style: none;
+  overflow-y: auto;
+}
+.qc-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  height: 44px;
+  padding: 0 var(--sp-3);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  position: relative;
+  transition: background var(--dur-fast) var(--ease-standard);
+}
+.qc-row:hover {
+  background: var(--c-sunken);
+}
+.qc-row[data-selected='true'] {
+  background: var(--c-sunken);
+}
+.qc-row[data-selected='true']::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: var(--sp-2);
+  bottom: var(--sp-2);
+  width: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--accent, var(--c-line-strong));
+}
+.qc-row-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.qc-row-name {
+  font: var(--type-ui);
+  color: var(--c-text);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.qc-row-sub {
+  font: var(--type-small);
+  color: var(--c-text-2);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.qc-row-room {
+  flex: none;
+  max-width: 140px;
+  font: var(--type-small);
+  color: var(--c-text-3);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.qc-row-state {
+  flex: none;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-pill);
+  font: var(--type-micro);
+}
+.qc-row-state[data-state='work'] {
+  background: var(--st-working-tint);
+  color: var(--st-working-deep);
+}
+.qc-row-state[data-state='wait'] {
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+}
+
+.qc-foot {
+  flex: none;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: 0 var(--sp-4);
+  border-top: var(--border-hair) solid var(--c-hairline);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.qc-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.qc-hint kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 var(--sp-1);
+  font: var(--type-micro);
+}
+.qc-spacer {
+  flex: 1;
+}
+.qc-error {
+  color: var(--st-error-deep);
+  font: var(--type-small);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.qc-reply {
+  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+  gap: var(--sp-2);
+  border-left: 3px solid var(--st-done);
+}
+.qc-reply[data-kind='needs_you'] {
+  border-left-color: var(--st-waiting);
+}
+.qc-reply[data-kind='error'] {
+  border-left-color: var(--st-error);
+}
+.qc-reply-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  font: var(--type-ui);
+}
+.qc-reply-title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--c-text-2);
+}
+.qc-reply-title strong {
+  color: var(--c-text);
+}
+.qc-reply-text {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  font: var(--type-body);
+  user-select: text;
+}
+.qc-reply-actions {
+  display: flex;
+  justify-content: flex-end;
+}

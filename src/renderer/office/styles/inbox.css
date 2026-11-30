@@ -1,0 +1,193 @@
+/* The Task inbox: a flat panel under the toolbar (left), cards separated by hairlines. Tokens only. */
+
+.ib-panel {
+  position: absolute;
+  top: calc(var(--hud-top) + var(--hud-height) + var(--sp-2));
+  left: var(--sp-3);
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  width: min(var(--panel-width), calc(100% - var(--sp-5)));
+  max-height: calc(100% - var(--hud-top) - var(--hud-height) - var(--sp-5));
+  overflow: hidden;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  transform-origin: top left;
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.presence[data-closing] > .ib-panel {
+  animation: cz-pop-out var(--dur-base) var(--ease-exit) forwards;
+}
+
+.ib-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-4);
+  border-bottom: var(--border-hair) solid var(--c-hairline);
+}
+.ib-title {
+  flex: 1;
+  min-width: 0;
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+}
+.ib-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-height: 0;
+  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+  overflow: hidden auto;
+}
+
+.ib-empty,
+.ib-hint {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+
+.ib-add {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.ib-add-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.ib-add-row input {
+  flex: 1;
+}
+
+.ib-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+.ib-group-head,
+.ib-group-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-field);
+}
+.ib-group-toggle {
+  justify-content: flex-start;
+  width: 100%;
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-1);
+  border-radius: var(--radius-sm);
+  background: transparent;
+}
+.ib-group-toggle:hover:not(:disabled) {
+  background: var(--c-sunken);
+  color: var(--c-text);
+}
+.ib-count {
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+.ib-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ib-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-2) 0;
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.ib-card[draggable='true'] {
+  cursor: grab;
+}
+.ib-card-main {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-1);
+}
+.ib-grip {
+  flex: none;
+  margin-left: calc(var(--sp-1) * -1);
+  color: var(--c-text-3);
+  cursor: grab;
+}
+.ib-card-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding-top: var(--sp-1);
+}
+.ib-card[data-status='done'] .ib-card-title {
+  color: var(--c-text-2);
+}
+.ib-card-title {
+  font: var(--type-ui);
+  overflow-wrap: anywhere;
+}
+.ib-card-body {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.ib-on-it {
+  --accent: var(--accent-fallback);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.ib-dot {
+  flex: none;
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--accent);
+}
+.ib-actions {
+  display: flex;
+  flex: none;
+  gap: 0;
+}
+.ib-edit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.ib-row-actions,
+.ib-confirm {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+}
+.ib-confirm-text {
+  flex: 1;
+  font: var(--type-ui);
+}
+
+.ib-assign-question {
+  margin: 0;
+  font: var(--type-body);
+  overflow-wrap: anywhere;
+}

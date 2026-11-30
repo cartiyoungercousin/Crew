@@ -1,0 +1,146 @@
+{
+  "sprites": {
+    "spark": {
+      "w": 18,
+      "h": 18,
+      "mask": true,
+      "shapes": [
+        ["c", 9, 9, 9, "#FFFFFF22"],
+        ["c", 9, 9, 6.4, "#FFFFFF55"],
+        ["c", 9, 9, 3.4, "#FFFFFF"]
+      ]
+    },
+    "dot": { "w": 8, "h": 8, "mask": true, "shapes": [["c", 4, 4, 3.6, "#FFFFFF"]] },
+    "puff": {
+      "w": 28,
+      "h": 24,
+      "mask": true,
+      "shapes": [
+        ["c", 9, 14, 8, "#FFFFFF"],
+        ["c", 18, 12, 9, "#FFFFFF"],
+        ["c", 14, 8, 7, "#FFFFFF"]
+      ]
+    },
+    "drop": {
+      "w": 8,
+      "h": 12,
+      "mask": true,
+      "shapes": [["p", [4, 0, 8, 7, 4, 12, 0, 7], "#FFFFFF"]]
+    },
+    "petal": { "w": 14, "h": 10, "mask": true, "shapes": [["e", 7, 5, 6, 3, "#FFFFFF", 25]] },
+    "leaf-a": {
+      "w": 16,
+      "h": 12,
+      "mask": true,
+      "shapes": [
+        ["e", 8, 6, 7, 3.6, "#FFFFFF", 30],
+        ["l", 2, 10, 14, 3, 0.8, "#FFFFFF"]
+      ]
+    },
+    "star4": {
+      "w": 16,
+      "h": 16,
+      "mask": true,
+      "shapes": [["p", [8, 0, 10, 6, 16, 8, 10, 10, 8, 16, 6, 10, 0, 8, 6, 6], "#FFFFFF"]]
+    },
+    "ripple": {
+      "w": 40,
+      "h": 12,
+      "mask": true,
+      "flat": true,
+      "shapes": [["o", 20, 6, 18, 4.5, 1.6, "#FFFFFF"]]
+    },
+    "lantern": {
+      "w": 18,
+      "h": 26,
+      "flat": true,
+      "shapes": [
+        ["r", 3, 5, 12, 16, 5, "#FFC98A"],
+        ["r", 5, 2.5, 8, 3.5, 1.5, "#A9794F"],
+        ["r", 5.5, 20, 7, 3, 1.4, "#A9794F"],
+        ["l", 9, 23, 9, 26, 1, "#A9794F"],
+        ["e", 9, 13, 3.4, 5, "#FFE9B8"]
+      ]
+    },
+    "rocket": { "w": 6, "h": 14, "mask": true, "shapes": [["r", 1.5, 0, 3, 14, 1.5, "#FFFFFF"]] },
+    "rain": {
+      "w": 4,
+      "h": 22,
+      "mask": true,
+      "shapes": [["p", [2, 0, 3.6, 19, 2, 22, 0.4, 19], "#FFFFFF"]]
+    },
+    "flake": {
+      "w": 12,
+      "h": 12,
+      "mask": true,
+      "shapes": [
+        ["c", 6, 6, 6, "#FFFFFF30"],
+        ["c", 6, 6, 4, "#FFFFFF9A"],
+        ["c", 6, 6, 2.4, "#FFFFFF"]
+      ]
+    },
+    "confetti": {
+      "w": 9,
+      "h": 6,
+      "mask": true,
+      "shapes": [["r", 0, 0, 9, 6, 1.2, "#FFFFFF"]]
+    },
+    "streak": {
+      "w": 64,
+      "h": 8,
+      "mask": true,
+      "shapes": [
+        ["p", [0, 4, 58, 1.2, 62, 4, 58, 6.8], "#FFFFFF"],
+        ["c", 58, 4, 3, "#FFFFFF"]
+      ]
+    },
+    "note": {
+      "w": 12,
+      "h": 18,
+      "mask": true,
+      "shapes": [
+        ["e", 4, 14, 3.6, 2.6, "#FFFFFF", -20],
+        ["l", 7.2, 13, 7.2, 3, 1.5, "#FFFFFF"],
+        ["p", [7.2, 3, 11.5, 5.5, 11, 9, 7.2, 6.4], "#FFFFFF"]
+      ]
+    },
+    "heart": {
+      "w": 14,
+      "h": 13,
+      "mask": true,
+      "shapes": [
+        ["c", 4.2, 4.4, 3.8, "#FFFFFF"],
+        ["c", 9.8, 4.4, 3.8, "#FFFFFF"],
+        ["p", [0.6, 6, 13.4, 6, 7, 12.6], "#FFFFFF"]
+      ]
+    },
+    "bubble": {
+      "w": 10,
+      "h": 10,
+      "mask": true,
+      "flat": true,
+      "shapes": [["o", 5, 5, 4, 4, 1.2, "#FFFFFF"]]
+    },
+    "dust": {
+      "w": 30,
+      "h": 14,
+      "mask": true,
+      "shapes": [
+        ["e", 15, 7, 14, 6, "#FFFFFF33"],
+        ["e", 15, 7, 9, 4, "#FFFFFF55"],
+        ["e", 15, 7, 4.5, 2.2, "#FFFFFF88"]
+      ]
+    },
+    "foam": {
+      "w": 26,
+      "h": 12,
+      "mask": true,
+      "shapes": [
+        ["c", 6, 7, 4.5, "#FFFFFF"],
+        ["c", 13, 5, 5, "#FFFFFF"],
+        ["c", 20, 7, 4.2, "#FFFFFF"],
+        ["c", 10, 9, 3, "#FFFFFF"]
+      ]
+    }
+  }
+}

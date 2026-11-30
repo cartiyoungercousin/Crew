@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "kitchenCabinet",
+  "name": "Kitchen Cabinet",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 160
+  },
+  "comfort": 1,
+  "def": "kitchenCabinet",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 0.9,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "kitchen"
+  ],
+  "thumbnail": "ui/catalog/kitchenCabinet",
+  "license": "CC0-1.0",
+  "rooms": [
+    "kitchen",
+    "lounge",
+    "work"
+  ]
+}

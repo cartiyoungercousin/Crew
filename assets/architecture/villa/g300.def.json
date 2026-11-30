@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "villa/g300",
+  "set": "villa",
+  "module": "g300",
+  "kind": "garage",
+  "class": "facade",
+  "description": "Garage door wall 3 m: the full 3 m clear x 2.4 m, roll-up door as node `door` (origin at the head)",
+  "model": "architecture/villa/g300",
+  "lods": [
+    "architecture/villa/g300.lod1",
+    "architecture/villa/g300.lod2"
+  ],
+  "size": {
+    "d": 0.32,
+    "h": 3.01,
+    "w": 3
+  },
+  "bbox": {
+    "max": [
+      1.5,
+      3,
+      0.125
+    ],
+    "min": [
+      -1.5,
+      -0.01,
+      -0.195
+    ]
+  },
+  "footprint": {
+    "w": 3,
+    "d": 0.32,
+    "dx": 0,
+    "dz": -0.035
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "drive_in": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -1.095
+    },
+    "park": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 1.2
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "door"
+  ],
+  "materials": {
+    "frame": "#5A4636",
+    "garageDoor": "#EFE6D6",
+    "stucco": "#FAF4EA",
+    "trim": "#FFF9EE",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 2.4,
+      "w": 3
+    },
+    "rollup": {
+      "axis": "y",
+      "node": "door",
+      "travel": 2.3
+    }
+  },
+  "tris": 494,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "garage",
+    "opening"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

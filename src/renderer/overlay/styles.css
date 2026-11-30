@@ -1,0 +1,640 @@
+
+@import '../shared/theme/controls.css';
+@import '../shared/theme/badge.css';
+@import '../office/styles/approval.css';
+@import '../office/styles/voice.css';
+@import '../office/styles/inline-edit.css';
+@import '../office/styles/terminal.css';
+@import '../office/styles/calls.css';
+@import './monitor/monitor.css';
+@import './quickReply.css';
+
+/* The shared base sets the page colour on body; the overlay must never paint it. */
+html,
+body,
+#root,
+.overlay-root,
+.stage,
+.strip-host,
+.strip-canvas {
+  background: transparent !important;
+}
+html,
+body,
+#root {
+  overflow: hidden;
+}
+
+.overlay-root {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.stage {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.strip-host {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.strip-canvas {
+  display: block;
+  pointer-events: none;
+}
+.dm-labels {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* ---- text over a buddy */
+.buddy-label {
+  --accent: var(--accent-fallback);
+  --state: var(--st-idle);
+  --halo: color-mix(in srgb, var(--c-ink) 60%, black);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font: var(--type-small);
+  color: var(--c-panel);
+  background: none;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  text-shadow:
+    0 0 2px var(--halo),
+    0 0 2px var(--halo),
+    0 1px 3px color-mix(in srgb, var(--halo) 85%, transparent);
+  -webkit-text-stroke: 0.4px color-mix(in srgb, var(--halo) 60%, transparent);
+  paint-order: stroke fill;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform, opacity;
+  transition: opacity var(--dur-camera) ease;
+}
+.buddy-label .name {
+  display: inline-block;
+  max-width: 200px;
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  vertical-align: bottom;
+}
+/* "7 helpers" after a lead's name */
+.buddy-label .chip {
+  margin-left: 5px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+.buddy-label .chip::before {
+  content: '·';
+  margin-right: 5px;
+}
+.buddy-label .status {
+  font-weight: 500;
+  opacity: 0.92;
+  margin-left: 6px;
+}
+/* a name and a status that are both cut off say it twice over: the status goes (labels.ts measure) */
+.buddy-label[data-textdrop='true'] .status {
+  display: none !important;
+}
+/* a helper that is fine is only its dot */
+.buddy-label[data-dotonly='true'] .dot {
+  margin-right: 0;
+}
+.buddy-label .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-right: 5px;
+  display: inline-block;
+  vertical-align: 1px;
+  background: var(--state);
+}
+/* an agent that looks off track */
+.buddy-label[data-offtrack='true'] .dot {
+  background: var(--st-waiting);
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--st-waiting) 35%, transparent);
+}
+.buddy-label[data-offtrack='true'] .status {
+  color: color-mix(in srgb, var(--st-waiting) 55%, var(--c-panel));
+  font-weight: 600;
+}
+.buddy-label .timer {
+  margin-left: 6px;
+  font: var(--type-timer);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: color-mix(in srgb, var(--st-waiting) 70%, var(--c-panel));
+}
+.buddy-label[data-state='working'] {
+  --state: var(--st-working);
+}
+.buddy-label[data-state='thinking'] {
+  --state: var(--st-thinking);
+}
+.buddy-label[data-state='waiting'] {
+  --state: var(--st-waiting);
+}
+.buddy-label[data-state='error'] {
+  --state: var(--st-error);
+}
+.buddy-label[data-state='done'] {
+  --state: var(--st-done);
+}
+.buddy-label[data-state='idle'] {
+  --state: var(--st-idle);
+}
+.buddy-label[data-state='waiting'] .status {
+  color: color-mix(in srgb, var(--st-waiting) 55%, var(--c-panel));
+  font-weight: 600;
+}
+.buddy-label[data-state='error'] .status {
+  color: color-mix(in srgb, var(--st-error) 45%, var(--c-panel));
+  font-weight: 600;
+}
+/* a helper's label is a dot; the cursor on it brings its task and what it does */
+.buddy-label.buddy-small {
+  font-weight: 500;
+}
+.buddy-label.buddy-small .name {
+  font-weight: 500;
+}
+
+.buddy-caption {
+  --accent: var(--accent-fallback);
+  position: absolute;
+  left: 0;
+  top: 0;
+  max-width: 240px;
+  padding: var(--sp-1) var(--sp-3);
+  border: var(--border-w) solid var(--accent);
+  border-radius: var(--radius-lg);
+  background: var(--c-raised);
+  box-shadow: var(--shadow-bubble), var(--shadow-md);
+  color: var(--c-text);
+  font: var(--type-ui);
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.buddy-tray {
+  --accent: var(--accent-fallback);
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: 0 var(--sp-2) 0 var(--sp-1);
+  border: var(--border-w) solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  font: var(--type-timer);
+  pointer-events: none;
+}
+.buddy-tray i {
+  width: var(--sp-3);
+  height: var(--sp-2);
+  border-radius: calc(var(--radius-sm) / 3);
+  background: var(--accent);
+}
+
+.buddy-menu {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--sp-1);
+  border: var(--border-w) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-bubble), var(--shadow-lg);
+  color: var(--c-text);
+  font: var(--type-ui);
+  pointer-events: auto;
+  animation: cz-pop-in var(--dur-fast) var(--ease-overshoot) backwards;
+}
+.buddy-menu button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--sp-2);
+  width: 100%;
+  min-height: 0;
+  padding: var(--sp-2) var(--sp-3);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  box-shadow: none;
+  color: var(--c-text);
+  font: var(--type-ui);
+  text-align: left;
+  text-shadow: none;
+}
+.buddy-menu button:hover:not(:disabled) {
+  background: var(--c-sunken);
+  box-shadow: none;
+  transform: none;
+}
+
+@keyframes dm-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.chat-bubble {
+  --accent: var(--accent-fallback);
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-3);
+  border: var(--border-w) solid var(--accent);
+  border-radius: var(--radius-xl);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-bubble), var(--shadow-lg);
+  color: var(--c-text);
+  font: var(--type-ui);
+  pointer-events: auto;
+  user-select: text;
+  animation: cz-pop-in var(--dur-slow) var(--ease-overshoot) backwards;
+}
+.chat-bubble[data-side='below']::after {
+  bottom: auto;
+  top: calc(var(--tail-size) / -2 - var(--border-w) / 2);
+  border-right: 0;
+  border-bottom: 0;
+  border-left: var(--border-w) solid var(--accent);
+  border-top: var(--border-w) solid var(--accent);
+  border-radius: var(--radius-sm) 0 0 0;
+}
+.chat-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: calc(var(--tail-size) / -2 - var(--border-w) / 2);
+  left: calc(var(--tail-x, 40px) - var(--tail-size) / 2);
+  width: var(--tail-size);
+  height: var(--tail-size);
+  border-right: var(--border-w) solid var(--accent);
+  border-bottom: var(--border-w) solid var(--accent);
+  border-radius: 0 0 var(--radius-sm) 0;
+  background: var(--c-panel);
+  transform: rotate(45deg);
+}
+.cb-header {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.cb-avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--sp-5);
+  height: var(--sp-5);
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--c-ink);
+  font: var(--type-title);
+  font-weight: 650;
+  overflow: hidden;
+}
+.cb-avatar .agent-face {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.cb-title {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: baseline;
+  gap: var(--sp-2);
+}
+.cb-title .cb-name {
+  flex: 0 1 auto;
+  min-width: 4ch;
+  max-width: 70%;
+  font: var(--type-title);
+  font-weight: 650;
+}
+.cb-role {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cb-state {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: 0 var(--sp-2) 0 var(--sp-1);
+  border-radius: var(--radius-pill);
+  background: var(--st-idle-tint);
+  color: var(--st-idle-deep);
+  font: var(--type-small);
+  font-weight: 650;
+}
+.cb-state[data-semantic='thinking'] {
+  background: var(--st-thinking-tint);
+  color: var(--st-thinking-deep);
+}
+.cb-state[data-semantic='working'] {
+  background: var(--st-working-tint);
+  color: var(--st-working-deep);
+}
+.cb-state[data-semantic='waiting'] {
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+}
+.cb-state[data-semantic='error'] {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+.cb-state[data-semantic='done'] {
+  background: var(--st-done-tint);
+  color: var(--st-done-deep);
+}
+.cb-subheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.cb-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cb-link {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sp-1);
+  min-height: 0;
+  padding: 0 var(--sp-1);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  box-shadow: none;
+  color: var(--c-focus);
+  font: var(--type-small);
+  font-weight: 650;
+  text-shadow: none;
+}
+.cb-link:hover:not(:disabled) {
+  background: var(--c-sunken);
+  box-shadow: none;
+  transform: none;
+}
+.cb-link:active:not(:disabled) {
+  box-shadow: none;
+  transform: scale(var(--press-scale));
+}
+.cb-list {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--sp-2);
+  overflow-y: auto;
+  padding: var(--sp-2);
+  border-radius: var(--radius-lg);
+  background: var(--c-sunken);
+}
+.cb-hint {
+  margin: 0;
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+.cb-msg {
+  max-width: 92%;
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) var(--radius-sm);
+  background: var(--c-raised);
+  box-shadow: var(--shadow-sm);
+  font: var(--type-ui);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.cb-msg.cb-user {
+  align-self: flex-end;
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-sm) var(--radius-lg);
+  background: color-mix(in srgb, var(--accent) 26%, var(--c-raised));
+}
+.cb-msg.cb-system {
+  align-self: center;
+  background: transparent;
+  box-shadow: none;
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+.cb-caret {
+  display: inline-block;
+  width: var(--sp-1);
+  height: var(--sp-3);
+  margin-left: 2px;
+  border-radius: calc(var(--radius-sm) / 3);
+  background: var(--c-text-2);
+  vertical-align: -1px;
+  animation: dm-blink var(--dur-loop) steps(2) infinite;
+}
+.cb-input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin-top: var(--sp-1);
+}
+.cb-input textarea {
+  display: block;
+  width: 100%;
+  resize: none;
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-w) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+  color: var(--c-text);
+  font: var(--type-ui);
+}
+.cb-input textarea::placeholder {
+  color: var(--c-text-3);
+}
+.cb-input textarea:focus {
+  border-color: var(--c-focus);
+  outline: none;
+  box-shadow: 0 0 0 var(--border-w) color-mix(in srgb, var(--c-focus) 35%, transparent);
+}
+.cb-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.cb-actions > :last-child {
+  margin-left: auto;
+}
+.cb-error {
+  color: var(--st-error-deep);
+  font: var(--type-small);
+  font-weight: 700;
+}
+.chat-bubble .approval-card {
+  font: var(--type-ui);
+}
+.chat-bubble .ac-ask {
+  font: var(--type-ui);
+  font-weight: 650;
+}
+.chat-bubble .small {
+  font: var(--type-small);
+}
+
+.strip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  pointer-events: none;
+}
+.pill {
+  --accent: var(--accent-fallback);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 0;
+  max-width: 340px;
+  margin: 0;
+  padding: var(--sp-1) var(--sp-4) var(--sp-1) var(--sp-2);
+  border: var(--border-w) solid var(--accent);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-panel) 96%, transparent);
+  box-shadow: var(--shadow-bubble), var(--shadow-md);
+  color: var(--c-text);
+  font: var(--type-ui);
+  font-weight: 700;
+  text-shadow: none;
+  cursor: pointer;
+  user-select: none;
+  pointer-events: auto;
+  animation: cz-pop-in var(--dur-slow) var(--ease-overshoot) backwards;
+  transition:
+    transform var(--dur-fast) var(--ease-enter),
+    box-shadow var(--dur-fast) var(--ease-enter),
+    background-color var(--dur-base) var(--ease-standard);
+}
+.pill:hover:not(:disabled) {
+  background: var(--c-raised);
+  box-shadow: var(--shadow-bubble), var(--shadow-md);
+  transform: translateY(var(--lift));
+}
+.pill:active:not(:disabled) {
+  box-shadow: var(--shadow-bubble), var(--shadow-md);
+  transform: translateY(1px) scale(var(--press-scale));
+  transition-duration: var(--dur-press);
+}
+.pill .name {
+  flex: none;
+  max-width: 120px;
+  overflow: hidden;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pill .chip {
+  flex: none;
+  color: var(--c-text-2);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.pill .status {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pill[data-state='needs_approval'] {
+  background: var(--st-waiting-tint);
+}
+.pill[data-state='needs_approval'] .status,
+.pill[data-state='error'] .status,
+.pill[data-state='blocked'] .status {
+  color: var(--c-text);
+}
+.pill[data-state='error'],
+.pill[data-state='blocked'] {
+  background: var(--st-error-tint);
+}
+/* an agent that looks off track: a small amber dot (the reason is in the tooltip) */
+.pill-off {
+  width: 6px;
+  height: 6px;
+  margin-left: 4px;
+  border-radius: 50%;
+  background: var(--st-waiting);
+}
+.pill-timer {
+  flex: none;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-pill);
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+  font: var(--type-timer);
+  font-variant-numeric: tabular-nums;
+}
+.pill-timer[data-late] {
+  background: var(--st-error);
+  color: var(--st-error-ink);
+}
+.pill-empty {
+  --accent: var(--c-border);
+  padding-left: var(--sp-3);
+}
+
+.cb-input textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.buddy-gain {
+  --halo: color-mix(in srgb, var(--c-ink) 60%, black);
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--c-panel);
+  font: var(--type-ui);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-shadow:
+    0 0 2px var(--halo),
+    0 0 2px var(--halo),
+    0 1px 3px color-mix(in srgb, var(--halo) 85%, transparent);
+  -webkit-text-stroke: 0.4px color-mix(in srgb, var(--halo) 60%, transparent);
+  paint-order: stroke fill;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform, opacity;
+}

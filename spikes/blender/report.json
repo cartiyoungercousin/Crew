@@ -1,0 +1,97 @@
+{
+  "blender": "4.5.10 LTS",
+  "items": [
+    {
+      "id": "desk",
+      "src_bytes": 15048,
+      "timings": {
+        "import": 1.6506,
+        "apply_transforms": 0.001,
+        "join_merge": 0.0004,
+        "pivot": 0.0008,
+        "lod": 0.0036,
+        "ao": 0.0276,
+        "export": 0.5326
+      },
+      "notes": [],
+      "mesh_objects_in": 2,
+      "materials_before": 2,
+      "material_slots_before": 3,
+      "material_slots_after": 2,
+      "materials_after": 2,
+      "size_xyz_m": [0.734, 0.392, 0.384],
+      "tris_lod0": 198,
+      "tris_lod1": 99,
+      "ao_path": ["cycles_bake", "cycles_bake"],
+      "bytes_lod0": 18656,
+      "bytes_lod1": 8804,
+      "bytes_opt_lod0": 6772,
+      "bytes_opt_lod1": 3480
+    },
+    {
+      "id": "loungeSofa",
+      "src_bytes": 9644,
+      "timings": {
+        "import": 0.0026,
+        "apply_transforms": 0.0002,
+        "join_merge": 0,
+        "pivot": 0.0004,
+        "lod": 0.001,
+        "ao": 0.006,
+        "export": 0.0103,
+        "thumb": 14.402
+      },
+      "notes": [],
+      "mesh_objects_in": 1,
+      "materials_before": 2,
+      "material_slots_before": 2,
+      "material_slots_after": 2,
+      "materials_after": 2,
+      "size_xyz_m": [0.98, 0.41, 0.46],
+      "tris_lod0": 128,
+      "tris_lod1": 64,
+      "ao_path": ["cycles_bake", "cycles_bake"],
+      "bytes_lod0": 13448,
+      "bytes_lod1": 7548,
+      "thumb": {
+        "engine_tried": ["BLENDER_EEVEE_NEXT:ok"],
+        "engine": "BLENDER_EEVEE_NEXT",
+        "seconds": 14.39,
+        "png_bytes": 32958,
+        "webp_bytes": 1912
+      },
+      "bytes_opt_lod0": 5800,
+      "bytes_opt_lod1": 4672
+    },
+    {
+      "id": "bookcaseOpenLow",
+      "src_bytes": 11520,
+      "timings": {
+        "import": 0.0079,
+        "apply_transforms": 0.0002,
+        "join_merge": 0,
+        "pivot": 0.0005,
+        "lod": 0.0021,
+        "ao": 0.0067,
+        "export": 0.0096
+      },
+      "notes": [],
+      "mesh_objects_in": 1,
+      "materials_before": 1,
+      "material_slots_before": 1,
+      "material_slots_after": 1,
+      "materials_after": 1,
+      "size_xyz_m": [0.4, 0.25, 0.4],
+      "tris_lod0": 184,
+      "tris_lod1": 92,
+      "ao_path": ["cycles_bake", "cycles_bake"],
+      "bytes_lod0": 15740,
+      "bytes_lod1": 7516,
+      "bytes_opt_lod0": 4980,
+      "bytes_opt_lod1": 3220
+    }
+  ],
+  "script_seconds": 17.326,
+  "gltf_transform_seconds_per_file_approx": 1.7,
+  "blender_process_wall_seconds": 19.3
+}
