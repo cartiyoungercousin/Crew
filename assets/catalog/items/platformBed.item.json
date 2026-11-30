@@ -1,0 +1,55 @@
+{
+  "schema": 2,
+  "id": "platformBed",
+  "name": "Platform Bed",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 780
+  },
+  "comfort": 15,
+  "def": "platformBed",
+  "footprint": {
+    "w": 2.5,
+    "d": 2.5
+  },
+  "height": 1.1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "linen",
+      "name": "Linen",
+      "swatch": "#E8DCC6"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "swatch": "#4A505C"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "swatch": "#B9623F"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "#7C8455"
+    },
+    {
+      "id": "petrol",
+      "name": "Petrol",
+      "swatch": "#2F5D6E"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "bed",
+    "bedroom",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/platformBed",
+  "license": "Crew-Original",
+  "rest": "bed"
+}

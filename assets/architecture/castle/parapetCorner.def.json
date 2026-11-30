@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "castle/parapetCorner",
+  "set": "castle",
+  "module": "parapetCorner",
+  "kind": "parapet",
+  "class": "facade",
+  "description": "Battlement corner: a merlon on the corner",
+  "model": "architecture/castle/parapetCorner",
+  "size": {
+    "d": 0.25,
+    "h": 1.51,
+    "w": 0.25
+  },
+  "bbox": {
+    "max": [
+      0.085,
+      1.51,
+      0.085
+    ],
+    "min": [
+      -0.165,
+      0,
+      -0.165
+    ]
+  },
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25,
+    "dx": -0.04,
+    "dz": -0.04
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "parapet"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "parapet"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stoneA": "#CFC5B3",
+    "stoneB": "#BDB2A0"
+  },
+  "tris": 20,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "parapet",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

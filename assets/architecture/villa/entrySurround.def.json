@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "villa/entrySurround",
+  "set": "villa",
+  "module": "entrySurround",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Entrance surround (overlay, wall frame, origin = door centre on the wall line): a walnut header, a walnut jamb strip and a glazed side-light with charcoal muntins on the hinge (left) side",
+  "model": "architecture/villa/entrySurround",
+  "size": {
+    "d": 0.1,
+    "h": 2.33,
+    "w": 1.66
+  },
+  "bbox": {
+    "max": [
+      0.62,
+      2.33,
+      -0.095
+    ],
+    "min": [
+      -1.04,
+      0,
+      -0.195
+    ]
+  },
+  "footprint": {
+    "w": 1.66,
+    "d": 0.1,
+    "dx": -0.21,
+    "dz": -0.145
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.095
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "frame": "#5A4636",
+    "glass": "#CFE9F7",
+    "walnut": "#8A5A3B"
+  },
+  "meta": {
+    "place": "wall frame: at the front d100, origin = the door centre on the wall line, y = the level floor; the side-light covers the neighbouring 0.5 m wall on the hinge (left) side"
+  },
+  "tris": 222,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "surround",
+    "sidelight",
+    "entrance"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

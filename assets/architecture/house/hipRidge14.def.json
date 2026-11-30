@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "id": "house/hipRidge14",
+  "set": "house",
+  "module": "hipRidge14",
+  "kind": "roof",
+  "class": "large",
+  "description": "Hip roof ridge bay for a 14 m span: 1 m of ridge from x = 0 toward +x (scale x to fit)",
+  "model": "architecture/house/hipRidge14",
+  "lods": [
+    "architecture/house/hipRidge14.lod1",
+    "architecture/house/hipRidge14.lod2"
+  ],
+  "size": {
+    "d": 15.246,
+    "h": 4.6315,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      1,
+      4.6315,
+      7.623
+    ],
+    "min": [
+      0,
+      0,
+      -7.623
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 15.246,
+    "dx": 0.5,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "hipEnd",
+        "hipRidge"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "roof",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "hipEnd",
+        "hipRidge"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "roof",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "id": "wallplate",
+      "kind": "wall-top",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "dormer"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "dormer",
+      "kind": "attach",
+      "x": 0.5,
+      "y": 0.52,
+      "z": -3.75
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "ridge": {
+      "virtual": true,
+      "x": 0.5,
+      "y": 4.5615,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "gutter": "#DDD7CA",
+    "ridge": "#95A4BB",
+    "roofA": "#6F7F96",
+    "roofB": "#64748D",
+    "roofC": "#7B8BA2",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "roof": {
+      "bay": 1,
+      "eaveTopY": 0.231,
+      "kind": "hip",
+      "overhang": 0.5,
+      "part": "ridge",
+      "pitchDeg": 30,
+      "ridgeY": 4.561,
+      "scaleX": [
+        0.25,
+        2
+      ],
+      "span": 14,
+      "wallLineY": 0.52,
+      "wallTopY": 3
+    }
+  },
+  "tris": 536,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "hip",
+    "ridge"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

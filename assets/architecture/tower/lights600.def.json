@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "tower/lights600",
+  "set": "tower",
+  "module": "lights600",
+  "kind": "roofGear",
+  "class": "facade",
+  "description": "String lights 6 m: two cedar poles 2.7 m tall with a drooping line of warm emissive bulbs and a second shorter swag",
+  "model": "architecture/tower/lights600",
+  "lods": [
+    "architecture/tower/lights600.lod1",
+    "architecture/tower/lights600.lod2"
+  ],
+  "size": {
+    "d": 0.24,
+    "h": 2.79,
+    "w": 6.24
+  },
+  "bbox": {
+    "max": [
+      3.12,
+      2.79,
+      0.12
+    ],
+    "min": [
+      -3.12,
+      0,
+      -0.12
+    ]
+  },
+  "footprint": {
+    "w": 6.24,
+    "d": 0.24,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "roof-plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "glow": {
+      "x": 0,
+      "y": 2.2,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "bulb"
+  ],
+  "materials": {
+    "bulb": "#FFE3AE",
+    "cedar": "#D9A877",
+    "steel": "#2B2A3A"
+  },
+  "meta": {
+    "attach": {
+      "covers": "a 6 m run on the terrace",
+      "level": "roof"
+    }
+  },
+  "tris": 802,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "lights",
+    "night"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "oakBarrel",
+  "name": "Oak Barrel",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 2,
+  "def": "oakBarrel",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 0.9,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "decor",
+    "cellar"
+  ],
+  "thumbnail": "ui/catalog/oakBarrel",
+  "license": "Crew-Original"
+}

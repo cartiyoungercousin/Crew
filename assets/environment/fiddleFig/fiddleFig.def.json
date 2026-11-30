@@ -1,0 +1,36 @@
+{
+  "model": "environment/fiddleFig/fiddleFig",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "leafA": "#5FA873",
+    "leafB": "#8CC98A",
+    "pot": "#E0906A",
+    "soil": "#6E4630",
+    "trunk": "#A9794F",
+    "pot_cream": "#FFF9EE",
+    "pot_sky": "#74B9E8",
+    "pot_mint": "#7CC9A2"
+  },
+  "height": 1.49,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_fiddle_fig.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_fiddle_fig.py): a tall potted fiddle-leaf fig with a slim trunk and big two-tone leaves."
+}

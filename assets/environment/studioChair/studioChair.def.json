@@ -1,0 +1,33 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {
+    "seat": {
+      "nominalSeatY": 0.475,
+      "x": 0,
+      "y": 0.475,
+      "z": 0,
+      "yaw": 0
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 0.8,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "studioChair"
+  },
+  "note": "Tub Chair: built in code (house/world/catalog), 0.5 x 0.5 x 0.8 m (w x d x h), front is +z. A round seat and a wrapped back on slim walnut legs, for a table or a desk."
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "villa/briseF200",
+  "set": "villa",
+  "module": "briseF200",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Brise-soleil fins 30 cm deep over a 2 m floor-to-ceiling glass wall (wall frame, same origin and yaw as the f200 module)",
+  "model": "architecture/villa/briseF200",
+  "size": {
+    "d": 0.32,
+    "h": 2.78,
+    "w": 1.96
+  },
+  "bbox": {
+    "max": [
+      0.98,
+      2.78,
+      -0.095
+    ],
+    "min": [
+      -0.98,
+      0,
+      -0.415
+    ]
+  },
+  "footprint": {
+    "w": 1.96,
+    "d": 0.32,
+    "dx": 0,
+    "dz": -0.255
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.095
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "fin": "#D9A877",
+    "finDark": "#C99863",
+    "frame": "#5A4636"
+  },
+  "meta": {
+    "place": "wall frame: one over every f300 / f200 glass wall (briseF300 / briseF200), same x, y (the level floor), z and yaw as the glass module"
+  },
+  "tris": 124,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "brise",
+    "fins",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

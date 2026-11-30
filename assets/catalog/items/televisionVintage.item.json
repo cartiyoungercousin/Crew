@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "televisionVintage",
+  "name": "Retro TV",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 3,
+  "def": "televisionVintage",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "height": 0.4,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "tech",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/televisionVintage",
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 2,
+  "id": "cornerSofa",
+  "name": "Corner Sofa",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 1150
+  },
+  "comfort": 17,
+  "def": "cornerSofa",
+  "footprint": {
+    "w": 3,
+    "d": 2
+  },
+  "height": 0.8,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "linen",
+      "name": "Linen",
+      "swatch": "#E8DCC6"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "swatch": "#4A505C"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "swatch": "#B9623F"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "#7C8455"
+    },
+    {
+      "id": "petrol",
+      "name": "Petrol",
+      "swatch": "#2F5D6E"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "sofa",
+    "cozy",
+    "living",
+    "statement"
+  ],
+  "thumbnail": "ui/catalog/cornerSofa",
+  "license": "Crew-Original",
+  "rest": "sofa"
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "tower/parapetCorner",
+  "set": "tower",
+  "module": "parapetCorner",
+  "kind": "parapet",
+  "class": "facade",
+  "description": "Parapet outside corner (runs leave along +x and +z)",
+  "model": "architecture/tower/parapetCorner",
+  "size": {
+    "d": 0.22,
+    "h": 0.84,
+    "w": 0.22
+  },
+  "bbox": {
+    "max": [
+      0.065,
+      0.84,
+      0.065
+    ],
+    "min": [
+      -0.155,
+      0,
+      -0.155
+    ]
+  },
+  "footprint": {
+    "w": 0.22,
+    "d": 0.22,
+    "dx": -0.045,
+    "dz": -0.045
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "parapet"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "parapet"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brick": "#D9805F",
+    "copperL": "#9DCBB0",
+    "roofIn": "#EFE6D6"
+  },
+  "tris": 52,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "parapet",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "pool/ladder",
+  "set": "pool",
+  "module": "ladder",
+  "kind": "ladder",
+  "class": "pool",
+  "description": "Pool ladder on an edge cell: two curved rails over the coping, three treads. Outside toward -z",
+  "model": "architecture/pool/ladder",
+  "size": {
+    "d": 0.7,
+    "h": 2.017,
+    "w": 0.58
+  },
+  "bbox": {
+    "max": [
+      0.29,
+      0.952,
+      -0.28
+    ],
+    "min": [
+      -0.29,
+      -1.065,
+      -0.98
+    ]
+  },
+  "footprint": {
+    "w": 0.58,
+    "d": 0.7,
+    "dx": 0,
+    "dz": -0.63
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "basin"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "wall",
+      "kind": "pool-cell",
+      "x": 0,
+      "y": 0,
+      "z": -0.5
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "climb": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -1.2
+    },
+    "water_in": {
+      "x": 0,
+      "y": -0.15,
+      "yaw": 3.1416,
+      "z": -0.1
+    }
+  },
+  "materials": {
+    "flange": "#F5E7D2",
+    "steel": "#DCD6CC",
+    "steelDark": "#B8B0A4"
+  },
+  "tris": 636,
+  "budget": {
+    "class": "pool",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "pool",
+    "ladder"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/pool.py"
+  }
+}

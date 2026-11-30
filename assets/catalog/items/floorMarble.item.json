@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorMarble",
+  "name": "Marble Tile",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 180
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorMarble",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#E6E1D8",
+      "#D6D0C5"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "id": "lampSquareFloor",
+  "name": "Square Floor Lamp",
+  "category": "light",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 3,
+  "def": "lampSquareFloor",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 1.6,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "lamps"
+  ],
+  "thumbnail": "ui/catalog/lampSquareFloor",
+  "license": "CC0-1.0"
+}

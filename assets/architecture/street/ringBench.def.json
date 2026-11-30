@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "street/ringBench",
+  "set": "street",
+  "module": "ringBench",
+  "kind": "island",
+  "class": "module",
+  "description": "Ring bench, 36 degrees of an arc at r 3.0..3.55 round the fountain, centred on the island centre (angle 0 = +x): timber seat slats, a curved back rail and stone feet; put six at 60 degree steps (36 degrees of bench, a 24 degree gap)",
+  "model": "architecture/street/ringBench",
+  "size": {
+    "d": 2.2126,
+    "h": 0.9,
+    "w": 0.723
+  },
+  "bbox": {
+    "max": [
+      3.58,
+      0.95,
+      1.1063
+    ],
+    "min": [
+      2.857,
+      0.05,
+      -1.1063
+    ]
+  },
+  "footprint": {
+    "w": 0.723,
+    "d": 2.213,
+    "dx": 3.219,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ringBench"
+      ],
+      "dx": 0.309,
+      "dz": 0.9511,
+      "id": "end-",
+      "kind": "run",
+      "x": 3.1195,
+      "y": 0.05,
+      "z": -1.0136
+    },
+    {
+      "accepts": [
+        "ringBench"
+      ],
+      "dx": 0.309,
+      "dz": -0.9511,
+      "id": "end+",
+      "kind": "run",
+      "x": 3.1195,
+      "y": 0.05,
+      "z": 1.0136
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "sit": {
+      "virtual": true,
+      "x": 3.2,
+      "y": 0.5,
+      "yaw": 4.7124,
+      "z": 0
+    }
+  },
+  "materials": {
+    "slat": "#D9A877",
+    "slatB": "#E3B98C",
+    "stone": "#CFC3B2"
+  },
+  "meta": {
+    "street": {
+      "arcDeg": 36,
+      "innerRadius": 3,
+      "outerRadius": 3.58
+    }
+  },
+  "tris": 140,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "culdesac",
+    "island",
+    "bench"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

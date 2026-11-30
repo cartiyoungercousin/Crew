@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "id": "frameWide",
+  "name": "Wide Landscape Print",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 55
+  },
+  "comfort": 1,
+  "def": "frameWide",
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dz": 0.027
+  },
+  "height": 0.6,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "swatch": "#D9C2EC"
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "swatch": "#F7E2BE"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#D6EEDF"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall art",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/frameWide",
+  "license": "Crew-Original"
+}

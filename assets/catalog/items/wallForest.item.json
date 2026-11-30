@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallForest",
+  "name": "Forest Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallForest",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#6F937D",
+      "#476B57"
+    ]
+  }
+}

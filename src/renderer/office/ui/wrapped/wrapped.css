@@ -1,0 +1,346 @@
+/* Crew Wrapped (ui/wrapped): the window that shows the shareable stat card */
+
+.wrapped-modal {
+  --modal-width: 900px;
+}
+.wrapped-modal .modal-body {
+  gap: var(--sp-3);
+}
+
+.wrapped-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+.wrapped-controls .select {
+  min-width: 200px;
+}
+
+.wrapped-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: min(430px, 49vh);
+  min-height: 240px;
+  padding: var(--sp-4) var(--sp-4) var(--sp-2);
+  /* a card that is being turned may lean out over the frame, like a thing held in front of it */
+  z-index: 1;
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+}
+.wrapped-scene {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-1);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  animation: wrapped-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.wrapped-air {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  width: 100%;
+  min-height: 0;
+  container-type: size;
+  perspective: 1900px;
+}
+.wrapped-hold {
+  --card-w: min(94cqw, 93cqh * var(--card-ratio));
+  width: var(--card-w);
+  aspect-ratio: var(--card-ratio);
+  transform-style: preserve-3d;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.wrapped-hold:active {
+  cursor: grabbing;
+}
+.wrapped-solid {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  will-change: transform;
+  --round: calc(var(--card-w) * var(--card-round));
+}
+.wrapped-card,
+.wrapped-sheet {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--round);
+}
+.wrapped-card {
+  display: block;
+  backface-visibility: hidden;
+  transform: translateZ(5px);
+}
+.wrapped-card-back {
+  transform: rotateY(180deg) translateZ(5px);
+}
+/* the edge: thin sheets of the same metal, brighter the more it is seen side on */
+.wrapped-sheet {
+  background: color-mix(
+    in oklab,
+    var(--edge-hi) calc(var(--edge-light, 0.35) * 100%),
+    var(--edge-lo)
+  );
+}
+.wrapped-sheet:first-child {
+  box-shadow: var(--shadow-md);
+}
+.wrapped-flip {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+}
+@keyframes wrapped-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--sp-1)) scale(0.992);
+  }
+}
+
+.wrapped-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  max-width: 40ch;
+  text-align: center;
+  animation: cz-fade-in var(--dur-base) var(--ease-enter) backwards;
+}
+.wrapped-empty button {
+  margin-top: var(--sp-2);
+}
+.wrapped-empty-title {
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+}
+
+/* the line under the preview keeps its height, so a message appearing moves nothing */
+.wrapped-note {
+  min-height: calc(var(--sp-4) + var(--sp-1));
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.wrapped-note[data-tone='ok'] {
+  color: var(--st-done-deep);
+}
+.wrapped-note[data-tone='warn'] {
+  color: var(--st-waiting-deep);
+}
+
+.wrapped-looks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-right: auto;
+}
+.wp-wrapped {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-1) var(--sp-4) var(--sp-3);
+  border-bottom: var(--border-hair) solid var(--c-hairline);
+}
+.wp-wrapped-card {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-enter);
+}
+/* (no fill on hover: the base button hover would show coral round the picture's corners) */
+.wp-wrapped-card:hover:not(:disabled) {
+  background: none;
+  transform: translateY(-1px);
+}
+.wp-wrapped-card canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+.wp-wrapped-empty {
+  margin: 0;
+  padding: var(--sp-3) 0;
+  font: var(--type-small);
+}
+.wp-wrapped-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.wp-wrapped-title {
+  flex: 1;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.wp-wrapped-row button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.wrapped-hide {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  cursor: pointer;
+}
+.wrapped-hide:hover {
+  color: var(--c-text);
+}
+.wrapped-modal .modal-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.wrapped-modal .modal-actions .segmented span {
+  padding: var(--sp-1) var(--sp-3);
+}
+
+/* the entry points: "Wrapped" in the Dashboard's tab row and in the Wallet's header */
+.wrapped-open {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-left: auto;
+  color: var(--c-text-2);
+}
+.wrapped-open:hover {
+  color: var(--c-text);
+}
+
+.wrapped-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  /* the same height before the numbers are here, so nothing moves when they come */
+  min-height: 78px;
+}
+.wrapped-cards-words {
+  display: flex;
+  gap: var(--sp-3);
+  justify-content: space-between;
+  min-height: 18px;
+  font: var(--type-small);
+}
+.wrapped-shelves {
+  /* two rows that never change their height: Automatic and the ranks, then the rest */
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-4);
+  min-height: 54px;
+}
+.wrapped-shelves label {
+  position: relative;
+  display: block;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+.wrapped-shelves label[data-locked] {
+  cursor: default;
+}
+.wrapped-shelves input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.wrapped-shelf {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.wrapped-shelf-name,
+.wrapped-more {
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.wrapped-more {
+  align-self: center;
+  padding-left: var(--sp-1);
+}
+.wrapped-swatches {
+  display: flex;
+  gap: 3px;
+}
+.wrapped-swatch {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 22px;
+  border-radius: var(--radius-sm);
+  transition: transform var(--dur-fast) var(--ease-enter);
+}
+.wrapped-shelves label:not([data-locked]):hover .wrapped-swatch {
+  transform: translateY(-1px);
+}
+.wrapped-swatch-locked {
+  background: var(--c-hairline);
+  color: var(--c-text-2);
+}
+.wrapped-auto {
+  justify-self: start;
+}
+.wrapped-auto > span {
+  display: flex;
+  gap: var(--sp-1);
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 var(--sp-3);
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-sm);
+  font: var(--type-small);
+}
+.wrapped-auto small {
+  color: var(--c-text-2);
+  font: inherit;
+}
+.wrapped-shelves input:checked + * {
+  outline: 2px solid var(--c-text);
+  outline-offset: 1px;
+}
+.wrapped-shelves input:focus-visible + * {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+/* unlocked since the last time: a small dot, this once */
+.wrapped-swatches label[data-new]::after {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--c-raised);
+  border-radius: var(--radius-pill);
+  background: var(--c-primary);
+  content: '';
+}
+.wrapped-one-finish {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--sp-1) var(--sp-3);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}

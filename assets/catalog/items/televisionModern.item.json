@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "televisionModern",
+  "name": "Flat TV",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 260
+  },
+  "comfort": 3,
+  "def": "televisionModern",
+  "footprint": {
+    "w": 1.25,
+    "d": 0.25
+  },
+  "height": 0.73,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "tech",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/televisionModern",
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "environment/slippers/slippers",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "foot": "#F6EBD8",
+    "pom": "#FFF9EE",
+    "sole": "#C49B6E",
+    "upper": "#EE8FB8",
+    "upper_sky": "#74B9E8",
+    "upper_mint": "#7CC9A2",
+    "upper_lilac": "#C19BE0",
+    "upper_butter": "#E8C547"
+  },
+  "height": 0.11,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_slippers.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_slippers.py): a pair of fluffy closed-toe slippers."
+}

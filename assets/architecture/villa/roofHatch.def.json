@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "villa/roofHatch",
+  "set": "villa",
+  "module": "roofHatch",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Roof access hatch 1.0 x 1.0 m (origin = centre on the membrane): a 0.35 m stucco curb, a charcoal lid with a stone-white rim, brass handle and hinges",
+  "model": "architecture/villa/roofHatch",
+  "size": {
+    "d": 1.18,
+    "h": 0.47,
+    "w": 1.18
+  },
+  "bbox": {
+    "max": [
+      0.59,
+      0.47,
+      0.59
+    ],
+    "min": [
+      -0.59,
+      0,
+      -0.59
+    ]
+  },
+  "footprint": {
+    "w": 1.18,
+    "d": 1.18,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof"
+      ],
+      "id": "surface",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brass": "#C79A3E",
+    "frame": "#5A4636",
+    "stoneCap": "#9C8F80",
+    "stucco": "#FAF4EA"
+  },
+  "meta": {
+    "place": "on the roof membrane on the main roof, at least 1.5 m from a parapet (the lid hinges on the +z side)"
+  },
+  "tris": 304,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "hatch",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

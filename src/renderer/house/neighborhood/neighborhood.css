@@ -1,0 +1,226 @@
+/* The bot street's screens (Crew House) */
+
+/* the tool tray waits while "Click to look around" is up (both sit at the bottom centre */
+.house-stage:has(.fp-hint) .ht-tray {
+  visibility: hidden;
+}
+
+.bn-tip {
+  position: absolute;
+  left: 50%;
+  top: var(--sp-5);
+  translate: -50% 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  max-width: min(620px, calc(100% - 2 * var(--sp-5)));
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--radius-bubble);
+  background: color-mix(in srgb, var(--c-ink) 82%, transparent);
+  color: var(--c-white);
+  font: var(--type-ui);
+  pointer-events: auto;
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.bn-tip button {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--c-white) 16%, transparent);
+  color: inherit;
+  cursor: pointer;
+}
+
+.bn-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--c-ink) 28%, transparent);
+  pointer-events: auto;
+}
+.bn-panel {
+  width: min(460px, calc(100% - 2 * var(--sp-6)));
+  display: grid;
+  gap: var(--sp-3);
+  padding: var(--sp-4) var(--sp-5);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-lg);
+  color: var(--c-text);
+  font: var(--type-body);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.bn-panel header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bn-panel h2 {
+  margin: 0;
+  font: var(--type-modal);
+}
+.bn-panel p {
+  margin: 0;
+}
+.bn-x {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  cursor: pointer;
+}
+.bn-card {
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+  border: 2px dashed var(--c-primary);
+  font-weight: 700;
+}
+.bn-small {
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.bn-actions {
+  display: flex;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+.bn-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 8px 16px;
+  border: var(--border-hair) solid var(--c-secondary-edge);
+  border-radius: var(--radius-pill);
+  background: var(--c-raised);
+  color: var(--c-text);
+  font: var(--type-ui);
+  cursor: pointer;
+}
+.bn-btn:hover {
+  background: var(--c-sunken);
+}
+.bn-primary {
+  border-color: var(--c-primary-edge);
+  background: var(--c-primary);
+  color: var(--c-primary-text);
+}
+.bn-primary:hover {
+  background: var(--c-primary-hover);
+}
+.bn-soon {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-micro);
+}
+.bn-list {
+  display: grid;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bn-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-md);
+  background: var(--c-raised);
+  border: var(--border-hair) solid var(--c-border);
+}
+.bn-list li > div {
+  display: grid;
+  gap: 2px;
+}
+.bn-dot {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin-top: 4px;
+  border-radius: 50%;
+  background: var(--accent, var(--c-text-3));
+}
+.bn-empty {
+  border-style: dashed;
+}
+.bn-empty .bn-dot {
+  background: transparent;
+  border: 2px dashed var(--c-text-3);
+}
+.bn-tag {
+  margin-left: 4px;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--accent, var(--c-sunken));
+  color: var(--c-ink);
+  font: var(--type-micro);
+}
+.bn-said {
+  min-height: 18px;
+}
+
+.bn-prank {
+  position: absolute;
+  left: 50%;
+  bottom: 150px;
+  translate: -50% 0;
+  z-index: 6;
+  display: grid;
+  gap: var(--sp-2);
+  justify-items: center;
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--radius-bubble);
+  background: var(--c-panel);
+  border: var(--border-hair) solid var(--c-border);
+  box-shadow: var(--shadow-lg);
+  color: var(--c-text);
+  font: var(--type-ui);
+  pointer-events: auto;
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.bn-error {
+  color: var(--c-danger);
+}
+
+/* a floating note over a bot ("Bot Pebble spent 40 Beans repairing") */
+.bn-note {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-panel) 94%, transparent);
+  border: var(--border-hair) solid var(--c-border);
+  color: var(--c-text);
+  font: var(--type-ui);
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: var(--shadow-md);
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bn-tip,
+  .bn-panel,
+  .bn-prank {
+    animation: none;
+  }
+  .bn-ready {
+    transition: none;
+  }
+}

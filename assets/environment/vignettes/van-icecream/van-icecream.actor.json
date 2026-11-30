@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "id": "van-icecream",
+  "name": "Ice-cream van",
+  "kind": "vehicle",
+  "model": "van-icecream.glb",
+  "manifestId": "environment/vignettes/van-icecream/van-icecream",
+  "scale": 0.3453,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 1.079,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 1.83,
+    "h": 2.419,
+    "d": 2.752
+  },
+  "worldSize": {
+    "w": 0.632,
+    "h": 0.835,
+    "d": 0.95
+  },
+  "deskRatio": 0.528,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "drive": {
+      "duration": 1,
+      "loop": true
+    },
+    "idle": {
+      "duration": 1,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "body": "body",
+    "wheels": [
+      "wheel_rl",
+      "wheel_rr",
+      "wheel_fl",
+      "wheel_fr"
+    ]
+  },
+  "nodeNotes": {
+    "wheelPivot": "each wheel node's origin is the wheel centre; spin about local X (negative rotation.x = rolling forward)"
+  },
+  "metrics": {
+    "wheelRadius": 0.3,
+    "wheelCircumference": 1.8849
+  },
+  "anchors": {
+    "origin": "ground, centred under the body; front is +z",
+    "paintMaterial": "paint"
+  },
+  "emissive": {
+    "materials": [
+      "lit_headlight",
+      "lit_taillight"
+    ],
+    "nodes": [],
+    "lights": [
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.55,
+          0.451,
+          1.104
+        ],
+        "color": "#FFE9A8",
+        "size": 0.063
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.447,
+          0.412,
+          1.154
+        ],
+        "color": "#FFE9A8",
+        "size": 0.103
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.447,
+          0.412,
+          1.154
+        ],
+        "color": "#FFE9A8",
+        "size": 0.103
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.55,
+          0.451,
+          1.104
+        ],
+        "color": "#FFE9A8",
+        "size": 0.063
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.447,
+          0.469,
+          1.13
+        ],
+        "color": "#FFE9A8",
+        "size": 0.103
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.447,
+          0.469,
+          1.13
+        ],
+        "color": "#FFE9A8",
+        "size": 0.103
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.413,
+          0.465,
+          -1.445
+        ],
+        "color": "#FF4B4B",
+        "size": 0.138
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.413,
+          0.465,
+          -1.445
+        ],
+        "color": "#FF4B4B",
+        "size": 0.138
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Mint",
+      "materials": {}
+    },
+    {
+      "id": "pink",
+      "name": "Strawberry",
+      "materials": {
+        "paint": "#FFB3CB"
+      }
+    },
+    {
+      "id": "butter",
+      "name": "Lemon",
+      "materials": {
+        "paint": "#FFE08A"
+      }
+    },
+    {
+      "id": "sky",
+      "name": "Blueberry",
+      "materials": {
+        "paint": "#A9D3F7"
+      }
+    }
+  ],
+  "materials": [
+    "awning",
+    "cherry",
+    "cone",
+    "glass",
+    "lit_headlight",
+    "lit_taillight",
+    "paint",
+    "plate",
+    "scoop_a",
+    "scoop_b",
+    "tire",
+    "trim",
+    "trim_dark"
+  ],
+  "budget": {
+    "tris": 1378,
+    "limit": 2500
+  },
+  "bytes": 74892,
+  "license": "CC0-1.0",
+  "sources": [
+    "Kenney Car Kit"
+  ],
+  "notes": [
+    "Derived work: Kenney Car Kit (CC0) flattened from its colormap to palette materials, wheels decimated and kept as nodes.",
+    "The cone on the roof is its own node (roof_cone): it can spin or bob."
+  ]
+}

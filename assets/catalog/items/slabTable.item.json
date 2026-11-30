@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "slabTable",
+  "name": "Slab Coffee Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 260
+  },
+  "comfort": 5,
+  "def": "slabTable",
+  "footprint": {
+    "w": 1.25,
+    "d": 0.75
+  },
+  "height": 0.39,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "#8A5A3B"
+    },
+    {
+      "id": "marble",
+      "name": "Marble",
+      "swatch": "#EEEBE6"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "#3E3530"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "table",
+    "living"
+  ],
+  "thumbnail": "ui/catalog/slabTable",
+  "license": "Crew-Original"
+}

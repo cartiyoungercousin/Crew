@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "mushrooms",
+  "name": "Mushroom Ring",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 35
+  },
+  "comfort": 3,
+  "def": "mushrooms",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.75
+  },
+  "height": 0.41,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard"
+  ],
+  "thumbnail": "ui/catalog/mushrooms",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

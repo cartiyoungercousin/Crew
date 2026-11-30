@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "bookcaseClosedDoors",
+  "name": "Bookcase with Doors",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 230
+  },
+  "comfort": 3,
+  "def": "bookcaseClosedDoors",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "height": 1.7,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "#E0906A"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "darkWood",
+      "name": "DarkWood",
+      "swatch": "#A9794F"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "shelf"
+  ],
+  "thumbnail": "ui/catalog/bookcaseClosedDoors",
+  "license": "CC0-1.0"
+}

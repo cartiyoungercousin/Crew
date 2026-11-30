@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallPearl",
+  "name": "Pearl Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallPearl",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#EDEEF0",
+      "#BCC3CE"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "id": "galleryRunner",
+  "name": "Gallery Runner",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 260
+  },
+  "comfort": 5,
+  "def": "galleryRunner",
+  "footprint": {
+    "w": 1.25,
+    "d": 5
+  },
+  "height": 0.02,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "#B96A4A"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "rug",
+    "hall"
+  ],
+  "thumbnail": "ui/catalog/galleryRunner",
+  "license": "Crew-Original"
+}

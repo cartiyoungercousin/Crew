@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "castle/roofDeck200",
+  "set": "castle",
+  "module": "roofDeck200",
+  "kind": "roof",
+  "class": "facade",
+  "description": "Flagstone terrace deck 2.00 m",
+  "model": "architecture/castle/roofDeck200",
+  "size": {
+    "d": 2,
+    "h": 0.2,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.2,
+      1
+    ],
+    "min": [
+      -1,
+      0,
+      -1
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 2,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e+x",
+      "kind": "edge",
+      "x": 1,
+      "y": 0.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "e-x",
+      "kind": "edge",
+      "x": -1,
+      "y": 0.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "e+z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0.2,
+      "z": 1
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "e-z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0.2,
+      "z": -1
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "surface": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.2,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "ceil": "#FFF9EE",
+    "joint": "#A69B88",
+    "slabEdge": "#BDB2A0",
+    "stoneA": "#CFC5B3",
+    "stoneB": "#BDB2A0"
+  },
+  "tris": 44,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "terrace",
+    "flagstone"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

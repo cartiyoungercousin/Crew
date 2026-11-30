@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "rugRounded",
+  "name": "Rounded Rug",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 200
+  },
+  "comfort": 6,
+  "def": "rugRounded",
+  "footprint": {
+    "w": 4,
+    "d": 2
+  },
+  "height": 0.02,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "rugs"
+  ],
+  "thumbnail": "ui/catalog/rugRounded",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

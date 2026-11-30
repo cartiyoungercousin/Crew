@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorLinen",
+  "name": "Linen Carpet",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorLinen",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#DACBB2",
+      "#CFBFA4"
+    ]
+  }
+}

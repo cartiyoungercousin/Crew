@@ -1,0 +1,48 @@
+{
+  "model": "environment/wardrobe/wardrobe",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 0.5
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.721,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "body": "#D9A877",
+    "gap": "#6E4630",
+    "knob": "#E8C547",
+    "panel": "#EBCDA3",
+    "plinth": "#A9794F",
+    "body_white": "#FFF9EE",
+    "panel_white": "#F6EBD8",
+    "plinth_white": "#EAD3B5",
+    "body_sage": "#A9C4A4",
+    "panel_sage": "#BBD3B6",
+    "plinth_sage": "#8EAE8A",
+    "body_sky": "#A9CCE6",
+    "panel_sky": "#BCD9EE",
+    "plinth_sky": "#82AFD4"
+  },
+  "height": 1.9,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_wardrobe.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_wardrobe.py): a tall timber wardrobe on a plinth with a stepped crown, two raised-panel doors, brass knobs and a deep drawer. Back wall only."
+}

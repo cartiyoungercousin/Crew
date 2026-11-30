@@ -1,0 +1,18 @@
+{
+  "model": "environment/cardboardBoxClosed/cardboardBoxClosed",
+  "scale": 1.6,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.34,
+    "d": 0.34
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "note": "A box of deliveries next to the inbox table."
+}

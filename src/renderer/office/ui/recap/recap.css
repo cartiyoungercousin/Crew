@@ -1,0 +1,92 @@
+/* "Since you last looked" */
+.recap {
+  position: fixed;
+  right: var(--sp-4);
+  bottom: var(--sp-4);
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  width: 340px;
+  max-width: calc(100vw - var(--sp-4) * 2);
+  padding: var(--sp-4);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--edge-light), var(--shadow-lg);
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.presence[data-closing] > .recap {
+  animation: cz-fade-out var(--dur-base) var(--ease-exit) forwards;
+}
+.recap h2 {
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+}
+.recap ul {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0 calc(var(--sp-2) * -1);
+  padding: 0;
+  list-style: none;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+/* (button.… outranks the theme's button rules: centred, nowrap, 32 px tall, the primary fill on hover) */
+button.recap-line {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--sp-2);
+  width: 100%;
+  min-height: 0;
+  padding: var(--sp-1) var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  white-space: normal;
+  cursor: pointer;
+}
+button.recap-line:hover:not(:disabled) {
+  background: var(--c-sunken);
+  color: var(--c-text);
+}
+button.recap-line:active:not(:disabled) {
+  background: var(--c-border);
+  box-shadow: none;
+  scale: none;
+}
+.recap-line .icon {
+  flex: none;
+  margin-top: 1px;
+}
+/* the icon carries the kind's colour (the words stay quiet), so a needs-you line is found at a glance */
+.recap-line[data-kind='needs'] {
+  color: var(--c-text);
+  font-weight: 600;
+}
+.recap-line[data-kind='needs'] .icon {
+  color: var(--st-waiting-deep);
+}
+.recap-line[data-kind='failed'] .icon {
+  color: var(--st-error-deep);
+}
+.recap-line[data-kind='done'] .icon {
+  color: var(--st-done-deep);
+}
+.recap-line[data-kind='stopped'] .icon {
+  color: var(--c-text-3);
+}
+/* under the words of the lines above, not under their icons */
+.recap-more {
+  padding: var(--sp-1) var(--sp-2) var(--sp-1) calc(var(--sp-2) * 2 + 14px);
+  color: var(--c-text-3);
+}
+.recap-actions {
+  display: flex;
+  justify-content: flex-end;
+}

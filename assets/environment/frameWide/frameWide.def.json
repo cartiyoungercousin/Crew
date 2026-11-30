@@ -1,0 +1,54 @@
+{
+  "model": "environment/frameWide/frameWide",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dz": 0.027
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "far": "#9FA9E6",
+    "frame": "#D9A877",
+    "mid": "#8CC98A",
+    "mount": "#FFF9EE",
+    "near": "#5FA873",
+    "sky": "#C6E6F7",
+    "snow": "#FFFDF6",
+    "sun": "#E8C547",
+    "sky_dusk": "#D9C2EC",
+    "sun_dusk": "#EE8FB8",
+    "far_dusk": "#7F8AD6",
+    "mid_dusk": "#8E9BEA",
+    "near_dusk": "#6F7CD0",
+    "frame_dusk": "#8A5A3B",
+    "sky_autumn": "#F7E2BE",
+    "sun_autumn": "#F6B26B",
+    "far_autumn": "#C98F6E",
+    "mid_autumn": "#E8B05E",
+    "near_autumn": "#E0906A",
+    "frame_autumn": "#A9794F",
+    "sky_mint": "#D6EEDF",
+    "far_mint": "#7CC9A2",
+    "near_mint": "#3F8B6A",
+    "frame_mint": "#FFF9EE"
+  },
+  "height": 0.6,
+  "mountY": 1.5,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_frame_wide.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_frame_wide.py): a timber frame round a layered landscape print (sky, sun, snow-capped peaks, pines, two hills). Three colourways."
+}

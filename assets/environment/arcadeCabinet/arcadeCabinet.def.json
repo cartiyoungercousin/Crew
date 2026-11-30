@@ -1,0 +1,83 @@
+{
+  "model": "environment/arcadeCabinet/arcadeCabinet",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.8944,
+      "yaw": 3.1416
+    },
+    "screen": {
+      "x": 0,
+      "y": 1.2422,
+      "z": 0.1717,
+      "w": 0.56,
+      "h": 0.44
+    },
+    "activity": {
+      "kind": "arcade",
+      "slots": [
+        {
+          "x": 0,
+          "z": 0.8546,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "stand"
+        }
+      ],
+      "animatedNode": "screen",
+      "points": {
+        "coin": {
+          "x": 0,
+          "y": 0.43,
+          "z": 0.3146,
+          "yaw": 0
+        }
+      }
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "butter": "#E8C547",
+    "cabBody": "#8E9BEA",
+    "cabDark": "#2B2A3A",
+    "coral": "#F28B82",
+    "deck": "#4A4A6A",
+    "lettering": "#5A4636",
+    "lilac": "#C19BE0",
+    "marquee": "#FFE08A",
+    "mint": "#7CC9A2",
+    "screen": "#6FE3D8",
+    "sky": "#74B9E8",
+    "cabBody_coral": "#F28B82",
+    "cabBody_mint": "#7CC9A2",
+    "cabBody_lilac": "#C19BE0"
+  },
+  "emissive": [
+    "screen",
+    "marquee"
+  ],
+  "height": 1.82,
+  "nodes": [
+    "screen"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/arcade.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/arcade.py): tapered cabinet, lit marquee with a pixel-art CREW wordmark, tilted glowing screen node, slanted deck with joystick and six buttons, coin door and side-art stripes."
+}

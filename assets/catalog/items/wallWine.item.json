@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallWine",
+  "name": "Wine Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallWine",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#A9626A",
+      "#763C46"
+    ]
+  }
+}

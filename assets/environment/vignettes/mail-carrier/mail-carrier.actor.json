@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "mail-carrier",
+  "name": "Mail carrier",
+  "kind": "person",
+  "model": "mail-carrier.glb",
+  "manifestId": "environment/vignettes/mail-carrier/mail-carrier",
+  "scale": 0.4918,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 1.537,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 0.452,
+    "h": 1.057,
+    "d": 0.39
+  },
+  "worldSize": {
+    "w": 0.222,
+    "h": 0.52,
+    "d": 0.192
+  },
+  "deskRatio": 0.289,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "idle": {
+      "duration": 2.5,
+      "loop": true
+    },
+    "walk": {
+      "duration": 1.3333,
+      "loop": true
+    },
+    "run": {
+      "duration": 0.9333,
+      "loop": true
+    },
+    "wave": {
+      "duration": 2,
+      "loop": true
+    },
+    "cheer": {
+      "duration": 1,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "armature": "rig",
+    "mesh": "body"
+  },
+  "anchors": {
+    "satchel": "box on the left hip (+x), strap across the chest",
+    "origin": "between the feet, on the ground; faces +z; left hand is +x"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Postal blue",
+      "materials": {}
+    },
+    {
+      "id": "red",
+      "name": "Postal red",
+      "materials": {
+        "shirt": "#F28B82",
+        "cap": "#E5484D",
+        "cap_brim": "#C23A40",
+        "bag": "#E0906A"
+      }
+    },
+    {
+      "id": "green",
+      "name": "Park green",
+      "materials": {
+        "shirt": "#8CC98A",
+        "cap": "#5FA873",
+        "cap_brim": "#4A8C5C",
+        "pants": "#6B6F5A"
+      }
+    }
+  ],
+  "materials": [
+    "bag",
+    "bag_flap",
+    "blush",
+    "cap",
+    "cap_brim",
+    "eye",
+    "hair",
+    "letter",
+    "pants",
+    "shirt",
+    "shoes",
+    "skin",
+    "strap"
+  ],
+  "budget": {
+    "tris": 1302,
+    "limit": 1500
+  },
+  "bytes": 202088,
+  "license": "CC0-1.0",
+  "sources": [
+    "Quaternius Universal Base Characters",
+    "Quaternius Universal Animation Library 1 and 2"
+  ],
+  "notes": [
+    "Derived work: Quaternius Universal Base Characters (rig and body, voxel-remeshed, decimated, re-proportioned and re-coloured; head, hands and shoes rebuilt as primitives; hair decimated) with animations retargeted from the Quaternius Universal Animation Library. Both CC0."
+  ]
+}

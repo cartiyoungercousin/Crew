@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "cottage/porchPost",
+  "set": "cottage",
+  "module": "porchPost",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Porch post 0.12 square with a base block, chamfered shaft and a bracketed capital, 2.6 m",
+  "model": "architecture/cottage/porchPost",
+  "size": {
+    "d": 0.68,
+    "h": 2.58,
+    "w": 0.68
+  },
+  "bbox": {
+    "max": [
+      0.34,
+      2.58,
+      0.34
+    ],
+    "min": [
+      -0.34,
+      0,
+      -0.34
+    ]
+  },
+  "footprint": {
+    "w": 0.68,
+    "d": 0.68,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porchRoof"
+      ],
+      "id": "top",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.58,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "porchRail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "rail-x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "timber": "#D9A877",
+    "trim": "#FFF9EE"
+  },
+  "tris": 352,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "post"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

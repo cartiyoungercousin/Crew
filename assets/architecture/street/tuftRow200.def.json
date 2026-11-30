@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "street/tuftRow200",
+  "set": "street",
+  "module": "tuftRow200",
+  "kind": "ground",
+  "class": "module",
+  "description": "Darker grass tufts along a fence line, 2 m",
+  "model": "architecture/street/tuftRow200",
+  "size": {
+    "d": 0.2196,
+    "h": 0.1632,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.1672,
+      0.1064
+    ],
+    "min": [
+      -1,
+      0.004,
+      -0.1132
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.22,
+    "dx": 0,
+    "dz": -0.003
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "edge"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "edge",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "edge"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "edge",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "edge": "#8DB27F",
+    "tuft": "#84AA76"
+  },
+  "tris": 48,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ground",
+    "fence",
+    "tufts"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

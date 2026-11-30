@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 2.4,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "oakBookcase"
+  },
+  "note": "Tall Bookcase: built in code (house/world/catalog), 1.5 x 0.5 x 2.4 m (w x d x h), front is +z. Cupboards below, five boards of books above, up to the ceiling."
+}

@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "balloon-kid",
+  "name": "Kid with a balloon",
+  "kind": "person",
+  "model": "balloon-kid.glb",
+  "manifestId": "environment/vignettes/balloon-kid/balloon-kid",
+  "scale": 0.3722,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 1.163,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 0.615,
+    "h": 1.075,
+    "d": 0.466
+  },
+  "worldSize": {
+    "w": 0.229,
+    "h": 0.4,
+    "d": 0.173
+  },
+  "deskRatio": 0.222,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "idle": {
+      "duration": 2.5,
+      "loop": true
+    },
+    "walk": {
+      "duration": 1.3333,
+      "loop": true
+    },
+    "run": {
+      "duration": 0.9333,
+      "loop": true
+    },
+    "wave": {
+      "duration": 2,
+      "loop": true
+    },
+    "cheer": {
+      "duration": 1,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "armature": "rig",
+    "mesh": "body",
+    "balloon": "balloon"
+  },
+  "nodeNotes": {
+    "balloonString": "included in the balloon node"
+  },
+  "anchors": {
+    "balloon": "child of the hand_r bone; floats along the forearm direction (the right arm is held up in every clip)",
+    "origin": "between the feet, on the ground; faces +z; left hand is +x"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Pink balloon",
+      "materials": {}
+    },
+    {
+      "id": "sky",
+      "name": "Sky balloon",
+      "materials": {
+        "balloon": "#74B9E8",
+        "balloon_hi": "#D0ECFF",
+        "shirt": "#F28B82",
+        "pants": "#4B5C84"
+      }
+    },
+    {
+      "id": "sun",
+      "name": "Sunny balloon",
+      "materials": {
+        "balloon": "#E8C547",
+        "balloon_hi": "#FFF1B8",
+        "shirt": "#7CC9A2",
+        "pants": "#8E9BEA"
+      }
+    }
+  ],
+  "materials": [
+    "balloon",
+    "balloon_hi",
+    "blush",
+    "eye",
+    "hair",
+    "pants",
+    "shirt",
+    "shoes",
+    "skin",
+    "string"
+  ],
+  "budget": {
+    "tris": 1300,
+    "limit": 1500
+  },
+  "bytes": 194608,
+  "license": "CC0-1.0",
+  "sources": [
+    "Quaternius Universal Base Characters",
+    "Quaternius Universal Animation Library 1 and 2"
+  ],
+  "notes": [
+    "Derived work: Quaternius Universal Base Characters (rig and body, voxel-remeshed, decimated, re-proportioned and re-coloured; head, hands and shoes rebuilt as primitives; hair decimated) with animations retargeted from the Quaternius Universal Animation Library. Both CC0."
+  ]
+}

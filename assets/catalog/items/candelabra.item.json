@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "candelabra",
+  "name": "Standing Candelabra",
+  "category": "light",
+  "price": {
+    "currency": "beans",
+    "amount": 150
+  },
+  "comfort": 4,
+  "def": "candelabra",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 1.65,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "lamp",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/candelabra",
+  "license": "Crew-Original"
+}

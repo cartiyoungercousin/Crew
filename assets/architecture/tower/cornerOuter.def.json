@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "tower/cornerOuter",
+  "set": "tower",
+  "module": "cornerOuter",
+  "kind": "corner",
+  "class": "facade",
+  "description": "Outside corner: brick with cream quoins; runs leave along +x and +z",
+  "model": "architecture/tower/cornerOuter",
+  "lods": [
+    "architecture/tower/cornerOuter.lod1",
+    "architecture/tower/cornerOuter.lod2"
+  ],
+  "size": {
+    "d": 0.39,
+    "h": 3,
+    "w": 0.39
+  },
+  "bbox": {
+    "max": [
+      0.185,
+      3,
+      0.185
+    ],
+    "min": [
+      -0.205,
+      0,
+      -0.205
+    ]
+  },
+  "footprint": {
+    "w": 0.39,
+    "d": 0.39,
+    "dx": -0.01,
+    "dz": -0.01
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brick": "#D9805F",
+    "trim": "#FFF9EE",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {},
+  "tris": 732,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

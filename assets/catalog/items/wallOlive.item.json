@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallOlive",
+  "name": "Olive Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallOlive",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#C4C9A2",
+      "#858C60"
+    ]
+  }
+}

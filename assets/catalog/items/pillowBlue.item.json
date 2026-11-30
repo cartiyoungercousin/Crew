@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "pillowBlue",
+  "name": "Blue Pillow",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 30
+  },
+  "comfort": 2,
+  "def": "pillowBlue",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.25
+  },
+  "height": 0.22,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "#F28B82"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/pillowBlue",
+  "license": "CC0-1.0"
+}

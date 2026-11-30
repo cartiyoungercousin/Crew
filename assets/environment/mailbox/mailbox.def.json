@@ -1,0 +1,46 @@
+{
+  "model": "environment/mailbox/mailbox",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "bloom": "#EE8FB8",
+    "body": "#8E9BEA",
+    "brass": "#E8C547",
+    "dark": "#2B2A3A",
+    "door": "#6F7CD0",
+    "flag": "#E5484D",
+    "leaf": "#8CC98A",
+    "post": "#D9A877",
+    "postDark": "#A9794F",
+    "body_coral": "#F28B82",
+    "door_coral": "#D9726A",
+    "body_mint": "#7CC9A2",
+    "door_mint": "#5FA98A",
+    "body_butter": "#E8C547",
+    "door_butter": "#C9A93A"
+  },
+  "height": 1.23,
+  "nodes": [
+    "flag"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/mailbox.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/mailbox.py): bevelled post with brace, rounded-top box with an arched door, name plate, a red flag on a hinge (node flag, rotatable) and a tuft of flowers."
+}

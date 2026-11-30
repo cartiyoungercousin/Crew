@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "mailbox",
+  "name": "Mailbox",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 55
+  },
+  "comfort": 2,
+  "def": "mailbox",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 1.23,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "#F28B82"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "yard",
+    "mailbox"
+  ],
+  "thumbnail": "ui/catalog/mailbox",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard"
+  ],
+  "maxPerHome": 1
+}

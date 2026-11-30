@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "studioTable",
+  "name": "Long Studio Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 760
+  },
+  "comfort": 9,
+  "def": "studioTable",
+  "footprint": {
+    "w": 3.5,
+    "d": 1.25
+  },
+  "height": 0.76,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "#8A5A3B"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "#F3EEE6"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "#3E3530"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "table",
+    "meeting",
+    "dining"
+  ],
+  "thumbnail": "ui/catalog/studioTable",
+  "license": "Crew-Original",
+  "workSpot": {
+    "seats": 8
+  }
+}

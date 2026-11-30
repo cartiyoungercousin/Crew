@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "skyscraper/roofTree",
+  "set": "skyscraper",
+  "module": "roofTree",
+  "kind": "roofprop",
+  "class": "module",
+  "description": "Round tree 2.5 m in a terracotta pot for the roof garden (place three, turned differently). Origin = pot centre on the deck",
+  "model": "architecture/skyscraper/roofTree",
+  "size": {
+    "d": 1.5111,
+    "h": 3.0238,
+    "w": 1.7973
+  },
+  "bbox": {
+    "max": [
+      0.9348,
+      3.0238,
+      0.7556
+    ],
+    "min": [
+      -0.8625,
+      0,
+      -0.7556
+    ]
+  },
+  "footprint": {
+    "w": 1.797,
+    "d": 1.511,
+    "dx": 0.036,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "leafA": "#8CC98A",
+    "leafB": "#5FA873",
+    "soil": "#8A5A3B",
+    "terra": "#E0906A"
+  },
+  "tris": 258,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "garden",
+    "tree"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}
