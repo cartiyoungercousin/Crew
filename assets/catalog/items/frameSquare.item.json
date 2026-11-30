@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "id": "frameSquare",
+  "name": "Square Print",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 35
+  },
+  "comfort": 1,
+  "def": "frameSquare",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.25,
+    "dz": 0.027
+  },
+  "height": 0.55,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "swatch": "#CDB6EA"
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "swatch": "#F6C9B8"
+    },
+    {
+      "id": "mist",
+      "name": "Mist",
+      "swatch": "#D5DEF0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall art",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/frameSquare",
+  "license": "Crew-Original"
+}

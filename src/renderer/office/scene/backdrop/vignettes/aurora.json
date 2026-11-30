@@ -1,0 +1,186 @@
+{
+  "vignettes": [
+    {
+      "id": "aurora-meteor-left",
+      "rarity": "uncommon",
+      "stage": "sky",
+      "weight": 3,
+      "presets": ["night"],
+      "duration": 4,
+      "note": "Aurora Night: a shooting star from the upper left, a soft wide trail over a bright thin one.",
+      "actors": [],
+      "beats": [
+        {
+          "at": 0.2,
+          "spawn": {
+            "sprite": "streak",
+            "n": 1,
+            "from": { "sx": 0.08, "sy": 0.1 },
+            "angle": [17, 17],
+            "speed": [600, 600],
+            "life": [1.7, 1.7],
+            "size": [2.7, 2.7],
+            "tints": ["#BFE3FF"],
+            "alpha": 0.34,
+            "rot": [17, 17]
+          }
+        },
+        {
+          "at": 0.2,
+          "spawn": {
+            "sprite": "streak",
+            "n": 1,
+            "from": { "sx": 0.08, "sy": 0.1 },
+            "angle": [17, 17],
+            "speed": [600, 600],
+            "life": [1.7, 1.7],
+            "size": [1.5, 1.5],
+            "tints": ["#FFFDF6"],
+            "alpha": 1,
+            "rot": [17, 17]
+          }
+        },
+        {
+          "at": 0.2,
+          "spawn": {
+            "sprite": "star4",
+            "n": 1,
+            "from": { "sx": 0.08, "sy": 0.1 },
+            "angle": [17, 17],
+            "speed": [600, 600],
+            "life": [1.1, 1.1],
+            "size": [0.8, 0.8],
+            "tints": ["#FFFFFF"],
+            "alpha": 0.9,
+            "grow": -0.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "aurora-meteor-right",
+      "rarity": "uncommon",
+      "stage": "sky",
+      "weight": 3,
+      "presets": ["night"],
+      "duration": 4,
+      "note": "Aurora Night: a shooting star from the upper right, heading left.",
+      "actors": [],
+      "beats": [
+        {
+          "at": 0.2,
+          "spawn": {
+            "sprite": "streak",
+            "n": 1,
+            "from": { "sx": 0.92, "sy": 0.12 },
+            "angle": [163, 163],
+            "speed": [580, 580],
+            "life": [1.7, 1.7],
+            "size": [2.6, 2.6],
+            "tints": ["#CDBBFF"],
+            "alpha": 0.32,
+            "rot": [163, 163]
+          }
+        },
+        {
+          "at": 0.2,
+          "spawn": {
+            "sprite": "streak",
+            "n": 1,
+            "from": { "sx": 0.92, "sy": 0.12 },
+            "angle": [163, 163],
+            "speed": [580, 580],
+            "life": [1.7, 1.7],
+            "size": [1.4, 1.4],
+            "tints": ["#FFFDF6"],
+            "alpha": 1,
+            "rot": [163, 163]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aurora-meteor-high",
+      "rarity": "uncommon",
+      "stage": "sky",
+      "weight": 2,
+      "presets": ["night"],
+      "duration": 4,
+      "note": "Aurora Night: a long, shallow shooting star across the top of the sky.",
+      "actors": [],
+      "beats": [
+        {
+          "at": 0.2,
+          "spawn": {
+            "sprite": "streak",
+            "n": 1,
+            "from": { "sx": 0.28, "sy": 0.05 },
+            "angle": [9, 9],
+            "speed": [760, 760],
+            "life": [1.9, 1.9],
+            "size": [3.2, 3.2],
+            "tints": ["#C2F5E3"],
+            "alpha": 0.3,
+            "rot": [9, 9]
+          }
+        },
+        {
+          "at": 0.2,
+          "spawn": {
+            "sprite": "streak",
+            "n": 1,
+            "from": { "sx": 0.28, "sy": 0.05 },
+            "angle": [9, 9],
+            "speed": [760, 760],
+            "life": [1.9, 1.9],
+            "size": [1.7, 1.7],
+            "tints": ["#FFFDF6"],
+            "alpha": 1,
+            "rot": [9, 9]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aurora-meteor-pair",
+      "rarity": "rare",
+      "stage": "sky",
+      "presets": ["night"],
+      "duration": 5,
+      "note": "Aurora Night: two shooting stars, a breath apart.",
+      "actors": [],
+      "beats": [
+        {
+          "at": 0.2,
+          "spawn": {
+            "sprite": "streak",
+            "n": 1,
+            "from": { "sx": 0.5, "sy": 0.06 },
+            "angle": [24, 24],
+            "speed": [620, 620],
+            "life": [1.6, 1.6],
+            "size": [2, 2],
+            "tints": ["#FFFDF6"],
+            "alpha": 1,
+            "rot": [24, 24]
+          }
+        },
+        {
+          "at": 0.9,
+          "spawn": {
+            "sprite": "streak",
+            "n": 1,
+            "from": { "sx": 0.58, "sy": 0.04 },
+            "angle": [28, 28],
+            "speed": [680, 680],
+            "life": [1.6, 1.6],
+            "size": [1.6, 1.6],
+            "tints": ["#D8EEFF"],
+            "alpha": 0.95,
+            "rot": [28, 28]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+/* The plan checklist pinned at the top of an agent's chat */
+.plan {
+  flex: none;
+  min-width: 0;
+  padding: var(--sp-2) var(--pad-panel) var(--sp-2);
+  border-bottom: var(--border-hair) solid var(--c-hairline);
+  background: var(--c-panel);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.plan-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  min-height: var(--h-compact);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--c-text);
+  font: var(--type-ui);
+  text-align: left;
+}
+.plan-head[data-static='true'] {
+  cursor: default;
+}
+button.plan-head:hover {
+  background: transparent;
+  color: var(--c-text);
+}
+.plan-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  color: var(--c-text-2);
+}
+.plan[data-done='true'] .plan-icon {
+  color: var(--st-done-deep);
+}
+.plan-title {
+  flex: none;
+}
+.plan-bar {
+  flex: 1;
+  min-width: 24px;
+  height: 4px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--c-sunken);
+}
+.plan-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--st-working);
+  transition: width var(--dur-slow) var(--ease-standard);
+}
+.plan[data-done='true'] .plan-bar-fill {
+  background: var(--st-done);
+}
+.plan-count {
+  flex: none;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  font-variant-numeric: tabular-nums;
+}
+.plan-chevron {
+  flex: none;
+  display: grid;
+  place-items: center;
+  color: var(--c-text-3);
+  transition: transform var(--dur-base) var(--ease-standard);
+}
+.plan-chevron[data-open='true'] {
+  transform: rotate(90deg);
+}
+
+.plan-now-wrap,
+.plan-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition:
+    grid-template-rows var(--dur-base) var(--ease-standard),
+    visibility var(--dur-press) linear var(--dur-base);
+  visibility: hidden;
+}
+.plan-now-wrap[data-open='true'],
+.plan-body[data-open='true'] {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition:
+    grid-template-rows var(--dur-base) var(--ease-standard),
+    visibility var(--dur-press) linear;
+}
+.plan-now {
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  padding-left: calc(var(--sp-2) + 14px);
+}
+.plan-list {
+  min-height: 0;
+  margin: 0;
+  padding: var(--sp-1) 0 0;
+  overflow: hidden;
+  list-style: none;
+}
+
+.plan-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  padding: var(--sp-1) 0;
+  color: var(--c-text);
+  font: var(--type-small);
+  transition: color var(--dur-base) var(--ease-standard);
+}
+.plan-mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  margin-top: 0;
+  border: var(--border-w) solid var(--c-line-strong);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--st-done-ink);
+  transition:
+    background var(--dur-base) var(--ease-standard),
+    border-color var(--dur-base) var(--ease-standard);
+}
+.plan-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.plan-item[data-status='in_progress'] .plan-mark {
+  border-color: var(--st-working);
+  background: var(--st-working-tint);
+  animation: cz-pulse var(--dur-pulse) var(--ease-standard) infinite;
+}
+.plan-item[data-status='in_progress'] .plan-label {
+  font-weight: 600;
+}
+.plan-item[data-status='completed'] {
+  color: var(--c-text-2);
+}
+.plan-item[data-status='completed'] .plan-mark {
+  border-color: var(--st-done);
+  background: var(--st-done);
+}
+.plan-item[data-status='completed'] .plan-mark .icon {
+  animation: cz-pop-in var(--dur-base) var(--ease-overshoot) backwards;
+}
+.plan-item[data-status='completed'] .plan-label {
+  text-decoration: line-through;
+  text-decoration-color: var(--c-text-3);
+}

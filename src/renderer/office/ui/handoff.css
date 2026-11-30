@@ -1,0 +1,27 @@
+/* Taking a session to Claude and back: one quiet row under the chat status line. Tokens only. */
+.handoff-bar {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-1) var(--sp-3);
+}
+.handoff-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.handoff-text,
+.handoff-note {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.handoff-menu {
+  display: inline-flex;
+  gap: var(--sp-2);
+}
+.handoff-problem {
+  display: grid;
+  gap: var(--sp-2);
+  justify-items: start;
+}

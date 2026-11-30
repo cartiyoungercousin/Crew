@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallBlush",
+  "name": "Rose Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 70
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallBlush",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#FADCD8",
+      "#E8B4B0"
+    ]
+  }
+}

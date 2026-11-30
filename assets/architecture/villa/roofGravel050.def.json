@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "villa/roofGravel050",
+  "set": "villa",
+  "module": "roofGravel050",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Roof gravel inset panel 0.5 m (sits on the membrane, y = 0 is the membrane top)",
+  "model": "architecture/villa/roofGravel050",
+  "size": {
+    "d": 0.5,
+    "h": 0.0015,
+    "w": 0.5
+  },
+  "bbox": {
+    "max": [
+      0.25,
+      0.0055,
+      0.25
+    ],
+    "min": [
+      -0.25,
+      0.004,
+      -0.25
+    ]
+  },
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof"
+      ],
+      "id": "surface",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "gravelA": "#C3BAAB",
+    "gravelB": "#9A9285",
+    "gravelC": "#DAD3C6"
+  },
+  "meta": {
+    "place": "on the roof membrane (y = top-level floor + 3.2): fill the roof rect inset 1.0 m from the parapets on the 0.25 grid, greedily with 2 / 1 / 0.5 m panels"
+  },
+  "tris": 18,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "gravel",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

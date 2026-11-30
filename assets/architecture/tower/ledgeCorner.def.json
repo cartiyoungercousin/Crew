@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "tower/ledgeCorner",
+  "set": "tower",
+  "module": "ledgeCorner",
+  "kind": "ledge",
+  "class": "facade",
+  "description": "Setback ledge outside corner (mitred; runs leave along +x and +z)",
+  "model": "architecture/tower/ledgeCorner",
+  "size": {
+    "d": 0.415,
+    "h": 0.4,
+    "w": 0.415
+  },
+  "bbox": {
+    "max": [
+      0,
+      0.35,
+      0
+    ],
+    "min": [
+      -0.415,
+      -0.05,
+      -0.415
+    ]
+  },
+  "footprint": {
+    "w": 0.415,
+    "d": 0.415,
+    "dx": -0.207,
+    "dz": -0.207
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ledge"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "ledge"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stoneA": "#DDD0BA",
+    "trim": "#FFF9EE"
+  },
+  "tris": 52,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ledge",
+    "setback",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

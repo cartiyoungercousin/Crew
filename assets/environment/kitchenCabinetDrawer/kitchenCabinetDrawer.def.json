@@ -1,0 +1,29 @@
+{
+  "model": "environment/kitchenCabinetDrawer/kitchenCabinetDrawer",
+  "scale": [1.8605, 2.1111, 1.2222],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.8,
+    "d": 0.55
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.85,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "wood": "#A9BFD6",
+    "woodDark": "#93AAC3",
+    "metal": "#DCD6CC"
+  },
+  "note": "Filing cabinet (shared workspace)."
+}

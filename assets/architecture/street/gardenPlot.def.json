@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "street/gardenPlot",
+  "set": "street",
+  "module": "gardenPlot",
+  "kind": "lot",
+  "class": "module",
+  "description": "Community garden plot 7 x 3.8 m: three raised timber beds (carrots, lettuce, tomatoes on stakes), a scarecrow in a butter hat and a coral watering can",
+  "model": "architecture/street/gardenPlot",
+  "size": {
+    "d": 3.2,
+    "h": 1.665,
+    "w": 6.6885
+  },
+  "bbox": {
+    "max": [
+      3.51,
+      1.66,
+      1.6
+    ],
+    "min": [
+      -3.1785,
+      -0.005,
+      -1.6
+    ]
+  },
+  "footprint": {
+    "w": 6.688,
+    "d": 3.2,
+    "dx": 0.166,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "tend": {
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 2.2
+    }
+  },
+  "materials": {
+    "butter": "#E8C547",
+    "leaf": "#8CC98A",
+    "leafB": "#5FA873",
+    "red": "#F28B82",
+    "soil": "#8A5A3B",
+    "wood": "#D9A877"
+  },
+  "meta": {
+    "garden": {
+      "beds": 3,
+      "crops": [
+        "carrots",
+        "lettuce",
+        "tomatoes"
+      ]
+    }
+  },
+  "tris": 1300,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "lot",
+    "garden",
+    "scarecrow"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

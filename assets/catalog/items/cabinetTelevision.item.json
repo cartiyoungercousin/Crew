@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "cabinetTelevision",
+  "name": "TV Cabinet",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 210
+  },
+  "comfort": 2,
+  "def": "cabinetTelevision",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.5
+  },
+  "height": 0.54,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "#E0906A"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "darkWood",
+      "name": "DarkWood",
+      "swatch": "#A9794F"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/cabinetTelevision",
+  "license": "CC0-1.0"
+}

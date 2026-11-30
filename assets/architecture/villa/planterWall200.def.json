@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "villa/planterWall200",
+  "set": "villa",
+  "module": "planterWall200",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Planter wall 2 m long, 0.58 m high (origin = centre of the back edge on the terrain, planting toward -z): stucco body, dark stone cap, soil trough with shrubs and blooms",
+  "model": "architecture/villa/planterWall200",
+  "lods": [
+    "architecture/villa/planterWall200.lod1",
+    "architecture/villa/planterWall200.lod2"
+  ],
+  "size": {
+    "d": 0.48,
+    "h": 0.955,
+    "w": 2.0945
+  },
+  "bbox": {
+    "max": [
+      1.0571,
+      0.655,
+      0.025
+    ],
+    "min": [
+      -1.0373,
+      -0.3,
+      -0.455
+    ]
+  },
+  "footprint": {
+    "w": 2.094,
+    "d": 0.48,
+    "dx": 0.01,
+    "dz": -0.215
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "terrain"
+      ],
+      "id": "ground",
+      "kind": "attach",
+      "x": 0,
+      "y": -0.3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "leaf": "#8CC98A",
+    "leafDark": "#5FA873",
+    "stoneCap": "#9C8F80",
+    "stucco": "#FAF4EA"
+  },
+  "meta": {
+    "place": "on the lawn in front of the facade either side of the stoop: origin = the centre of the back edge, y = 0 (the module carries the terrain level), the planting faces -z; 0.55 m in front of the facade"
+  },
+  "tris": 428,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "entrance",
+    "planter",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

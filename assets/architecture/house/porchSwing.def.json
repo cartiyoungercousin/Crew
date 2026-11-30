@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "house/porchSwing",
+  "set": "house",
+  "module": "porchSwing",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Porch swing 1.1 m wide on two chains: honey seat, slatted back, arms, a peach cushion; origin = the ceiling hook centre, the seat hangs 1.9 m below, the back is toward +z",
+  "model": "architecture/house/porchSwing",
+  "size": {
+    "d": 0.512,
+    "h": 1.94,
+    "w": 1.2
+  },
+  "bbox": {
+    "max": [
+      0.6,
+      0,
+      0.272
+    ],
+    "min": [
+      -0.6,
+      -1.94,
+      -0.24
+    ]
+  },
+  "footprint": {
+    "w": 1.2,
+    "d": 0.512,
+    "dx": 0,
+    "dz": 0.016
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porchRoof"
+      ],
+      "id": "hook",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "seat": {
+      "x": 0,
+      "y": -1.83,
+      "yaw": 3.1416,
+      "z": 0
+    }
+  },
+  "materials": {
+    "chain": "#E8D2AA",
+    "cushion": "#F6C9B8",
+    "timber": "#D9A877",
+    "trim": "#FFF9EE"
+  },
+  "tris": 128,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "swing"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

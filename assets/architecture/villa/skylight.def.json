@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "villa/skylight",
+  "set": "villa",
+  "module": "skylight",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Roof skylight 1.0 x 2.4 m (origin = footprint centre on the membrane): a 0.3 m stucco curb with a dark cap, a charcoal frame, two sloped glass panes meeting at a ridge along z; the glass is emissive (the night glow)",
+  "model": "architecture/villa/skylight",
+  "size": {
+    "d": 2.46,
+    "h": 0.635,
+    "w": 1.06
+  },
+  "bbox": {
+    "max": [
+      0.53,
+      0.635,
+      1.23
+    ],
+    "min": [
+      -0.53,
+      0,
+      -1.23
+    ]
+  },
+  "footprint": {
+    "w": 1.06,
+    "d": 2.46,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof"
+      ],
+      "id": "surface",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": 0.62,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "frame": "#5A4636",
+    "glass": "#CFE9F7",
+    "stoneCap": "#9C8F80",
+    "stucco": "#FAF4EA"
+  },
+  "meta": {
+    "place": "on the roof membrane over the stairwell / a hall (x 1.0 across, z 2.4 along); two in the Villa: at 25 % and 68 % of the hall length"
+  },
+  "tris": 138,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "skylight",
+    "light"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "tower/waterTower",
+  "set": "tower",
+  "module": "waterTower",
+  "kind": "roofGear",
+  "class": "facade",
+  "description": "Cedar water tower 2.1 m across on steel legs (4.3 m tall): staves, steel bands, a copper cone roof and a ladder",
+  "model": "architecture/tower/waterTower",
+  "lods": [
+    "architecture/tower/waterTower.lod1",
+    "architecture/tower/waterTower.lod2"
+  ],
+  "size": {
+    "d": 2.2,
+    "h": 4.25,
+    "w": 2.2
+  },
+  "bbox": {
+    "max": [
+      1.1,
+      4.25,
+      1.1
+    ],
+    "min": [
+      -1.1,
+      0,
+      -1.1
+    ]
+  },
+  "footprint": {
+    "w": 2.2,
+    "d": 2.2,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "roof-plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "cedar": "#D9A877",
+    "cedarD": "#B98450",
+    "copper": "#7FB596",
+    "copperL": "#9DCBB0",
+    "steel": "#2B2A3A",
+    "steelL": "#4E4C63"
+  },
+  "meta": {
+    "attach": {
+      "covers": "a 2.1 x 2.1 m patch of the terrace",
+      "level": "roof"
+    }
+  },
+  "tris": 824,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "waterTower",
+    "cedar"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

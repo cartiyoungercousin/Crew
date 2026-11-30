@@ -1,0 +1,35 @@
+{
+  "model": "environment/kitchenCabinet/kitchenCabinet",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.75,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "metal": "#DCD6CC",
+    "wood": "#D9A877",
+    "woodDark": "#A9794F"
+  },
+  "height": 0.9,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "kitchenCabinet"
+  },
+  "note": "Kitchen Cabinet: Kenney Furniture Kit model, scaled to 0.8 x 0.6 x 0.9 m (w x d x h), front is +z."
+}

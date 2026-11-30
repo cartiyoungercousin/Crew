@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "pool/basinFloor",
+  "set": "pool",
+  "module": "basinFloor",
+  "kind": "basin",
+  "class": "pool",
+  "description": "Pool interior cell: tiled floor at -1.4 m",
+  "model": "architecture/pool/basinFloor",
+  "size": {
+    "d": 1,
+    "h": 0,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      -1.4,
+      0.5
+    ],
+    "min": [
+      -0.5,
+      -1.4,
+      -0.5
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 1,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "n",
+      "kind": "pool-cell",
+      "x": 0,
+      "y": 0,
+      "z": -0.5
+    },
+    {
+      "accepts": [
+        "pool"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "s",
+      "kind": "pool-cell",
+      "x": 0,
+      "y": 0,
+      "z": 0.5
+    },
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e",
+      "kind": "pool-cell",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "w",
+      "kind": "pool-cell",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "water"
+      ],
+      "id": "water",
+      "kind": "water",
+      "x": 0,
+      "y": -0.15,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "swim": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.15,
+      "yaw": 0,
+      "z": 0
+    },
+    "swim_a": {
+      "x": -0.2,
+      "y": -0.15,
+      "yaw": 0.7854,
+      "z": -0.2
+    },
+    "swim_b": {
+      "x": 0.2,
+      "y": -0.15,
+      "yaw": 3.927,
+      "z": 0.2
+    }
+  },
+  "materials": {
+    "poolTile": "#BFE6EE",
+    "poolTileLight": "#CDEFF4"
+  },
+  "meta": {
+    "pool": {
+      "cell": 1,
+      "coping": 0.25,
+      "depth": 1.4,
+      "waterY": -0.15
+    }
+  },
+  "tris": 32,
+  "budget": {
+    "class": "pool",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "pool",
+    "floor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/pool.py"
+  }
+}

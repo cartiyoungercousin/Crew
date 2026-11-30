@@ -1,0 +1,42 @@
+{
+  "model": "environment/loungeSofaOttoman/loungeSofaOttoman",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "anchors": {
+    "seat": {
+      "node": "seat",
+      "nominalSeatY": 0.183,
+      "x": 0,
+      "y": 0.183,
+      "z": 0,
+      "yaw": 0
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpet": "#F6B26B",
+    "wood": "#D9A877",
+    "carpet_sky": "#74B9E8",
+    "carpet_mint": "#7CC9A2",
+    "carpet_butter": "#E8C547",
+    "carpet_rose": "#EE8FB8",
+    "carpet_lilac": "#C19BE0"
+  },
+  "height": 0.37,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "loungeSofaOttoman"
+  },
+  "note": "Ottoman: Kenney Furniture Kit model, scaled to 0.7 x 0.716 x 0.366 m (w x d x h), front is +z."
+}

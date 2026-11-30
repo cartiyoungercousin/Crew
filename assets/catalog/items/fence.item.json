@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "fence",
+  "name": "Picket Fence",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 45
+  },
+  "comfort": 1,
+  "def": "fence",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.25
+  },
+  "height": 0.85,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "fences"
+  ],
+  "thumbnail": "ui/catalog/fence",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

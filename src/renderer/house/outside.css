@@ -1,0 +1,59 @@
+/* Crew House: the switch between the office and the house, and the way back. */
+
+/* The house fades in over the office (the office is paused underneath */
+.house-stage:not([hidden]) {
+  animation: house-arrive var(--dur-base, 180ms) var(--ease-enter, ease-out) both;
+}
+@keyframes house-arrive {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-reduced-motion='off']) .house-stage:not([hidden]) {
+    animation: none;
+  }
+}
+:root[data-reduced-motion='on'] .house-stage:not([hidden]) {
+  animation: none;
+}
+
+/* "Office" in the top-right corner while walking (the map has its own button there) */
+.hb-back {
+  position: absolute;
+  top: var(--sp-4);
+  right: var(--sp-4);
+  z-index: 5;
+  pointer-events: auto;
+  font-family: var(--font-ui);
+}
+.hb-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 32px;
+  padding: 0 var(--sp-3) 0 var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-ink) 72%, transparent);
+  color: var(--c-white);
+  font: var(--type-ui);
+  cursor: pointer;
+}
+.hb-btn:hover {
+  background: color-mix(in srgb, var(--c-ink) 86%, transparent);
+}
+.hb-btn:focus-visible {
+  outline: 2px solid var(--c-white);
+  outline-offset: 2px;
+}
+.hb-count {
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--c-primary);
+  color: var(--c-primary-text);
+  font: 600 11px/18px var(--font-ui);
+}

@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "tower/podiumW300",
+  "set": "tower",
+  "module": "podiumW300",
+  "kind": "podium",
+  "class": "facade",
+  "description": "Stone podium cladding for a 3.0 m window wall: arched stone opening, sage fanlight, sill",
+  "model": "architecture/tower/podiumW300",
+  "size": {
+    "d": 0.22,
+    "h": 3.6,
+    "w": 3.06
+  },
+  "bbox": {
+    "max": [
+      1.53,
+      3.3,
+      -0.115
+    ],
+    "min": [
+      -1.53,
+      -0.3,
+      -0.335
+    ]
+  },
+  "footprint": {
+    "w": 3.06,
+    "d": 0.22,
+    "dx": 0,
+    "dz": -0.225
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "podium",
+        "portal",
+        "shopfront"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1.5,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "podium",
+        "portal",
+        "shopfront"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1.5,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "wall",
+        "window",
+        "door"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.115
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "copperL": "#9DCBB0",
+    "steel": "#2B2A3A",
+    "stoneA": "#DDD0BA",
+    "stoneB": "#CDBFA5",
+    "stoneD": "#A99B84",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "the level-0 wall modules (terrain -0.3 to the slab at 3.2)",
+      "level": 0,
+      "over": "window",
+      "proud": 0.1
+    },
+    "opening": {
+      "arch": true,
+      "h": 1.3,
+      "sill": 0.9,
+      "w": 2.8
+    }
+  },
+  "tris": 326,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "podium",
+    "cladding",
+    "arch",
+    "window"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

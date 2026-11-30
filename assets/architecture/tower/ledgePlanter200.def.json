@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "tower/ledgePlanter200",
+  "set": "tower",
+  "module": "ledgePlanter200",
+  "kind": "planter",
+  "class": "facade",
+  "description": "Ledge planter 2 m with blooms and trailing ivy",
+  "model": "architecture/tower/ledgePlanter200",
+  "lods": [
+    "architecture/tower/ledgePlanter200.lod1",
+    "architecture/tower/ledgePlanter200.lod2"
+  ],
+  "size": {
+    "d": 0.3862,
+    "h": 1.0315,
+    "w": 1.91
+  },
+  "bbox": {
+    "max": [
+      0.955,
+      0.5625,
+      -0.1125
+    ],
+    "min": [
+      -0.955,
+      -0.469,
+      -0.4987
+    ]
+  },
+  "footprint": {
+    "w": 1.91,
+    "d": 0.386,
+    "dx": 0,
+    "dz": -0.306
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ledge"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "ledge",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.265
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "bloomC": "#C19BE0",
+    "cedar": "#D9A877",
+    "leaf": "#8CC98A",
+    "leafD": "#5FA873"
+  },
+  "meta": {
+    "attach": {
+      "covers": "on top of ledge200 / ledge100",
+      "level": "setback",
+      "recolor": [
+        "bloomA",
+        "bloomB",
+        "bloomC"
+      ]
+    }
+  },
+  "tris": 584,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "planter",
+    "ledge",
+    "vines"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

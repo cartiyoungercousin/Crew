@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "street/roadCrosswalk8",
+  "set": "street",
+  "module": "roadCrosswalk8",
+  "kind": "road",
+  "class": "large",
+  "description": "Zebra crossing 8 x 8 m laid over two roadStraight4 (a decal 4 mm above the road): seven bars across the carriageway and a stop line per lane",
+  "model": "architecture/street/roadCrosswalk8",
+  "size": {
+    "d": 5.4,
+    "h": 0,
+    "w": 7.2
+  },
+  "bbox": {
+    "max": [
+      3.6,
+      -0.115,
+      2.7
+    ],
+    "min": [
+      -3.6,
+      -0.115,
+      -2.7
+    ]
+  },
+  "footprint": {
+    "w": 7.2,
+    "d": 5.4,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "road"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "street",
+      "x": 0,
+      "y": -0.12,
+      "z": -4
+    },
+    {
+      "accepts": [
+        "road"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "z+",
+      "kind": "street",
+      "x": 0,
+      "y": -0.12,
+      "z": 4
+    },
+    {
+      "accepts": [
+        "road",
+        "curb",
+        "sidewalk"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "street",
+      "x": -4,
+      "y": -0.12,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "road",
+        "curb",
+        "sidewalk"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "street",
+      "x": 4,
+      "y": -0.12,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "walk_a": {
+      "virtual": true,
+      "x": -4.2,
+      "y": 0,
+      "yaw": 1.5708,
+      "z": 0
+    },
+    "walk_b": {
+      "virtual": true,
+      "x": 4.2,
+      "y": 0,
+      "yaw": 4.7124,
+      "z": 0
+    }
+  },
+  "materials": {
+    "line": "#F6EBD8"
+  },
+  "meta": {
+    "street": {
+      "length": 8,
+      "overlay": "roadStraight4 x2",
+      "width": 8,
+      "zebra": {
+        "bandM": 3.2,
+        "bars": 7
+      }
+    }
+  },
+  "tris": 18,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "road",
+    "crosswalk",
+    "decal"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

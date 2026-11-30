@@ -1,0 +1,24 @@
+{
+  "model": "environment/pizzaBox/pizzaBox",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.39,
+  "source": {
+    "pack": "Kenney Food Kit",
+    "license": "CC0-1.0",
+    "model": "pizza-box"
+  },
+  "note": "Pizza Box: Kenney Food Kit model, scaled to 0.42 x 0.424 x 0.393 m (w x d x h), front is +z."
+}
