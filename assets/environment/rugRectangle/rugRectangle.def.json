@@ -1,0 +1,33 @@
+{
+  "model": "environment/rugRectangle/rugRectangle",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": false,
+  "outline": false,
+  "cover": {
+    "w": 2.5,
+    "d": 1.5
+  },
+  "materials": {
+    "carpet": "#9CC7BE",
+    "carpetDarker": "#F6EBD8",
+    "carpet_coral": "#F28B82",
+    "carpet_butter": "#E8C547",
+    "carpet_lilac": "#C19BE0",
+    "carpet_rose": "#EE8FB8"
+  },
+  "height": 0.03,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "rugRectangle"
+  },
+  "note": "Rectangle Rug: Kenney Furniture Kit model, scaled to 2.4 x 1.4 x 0.025 m (w x d x h), front is +z."
+}

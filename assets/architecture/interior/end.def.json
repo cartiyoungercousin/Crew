@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "interior/end",
+  "set": "interior",
+  "module": "end",
+  "kind": "post",
+  "class": "module",
+  "description": "End cap for a free-ending wall: runs along +x, the end faces -x",
+  "model": "architecture/interior/end",
+  "size": {
+    "d": 0.204,
+    "h": 3,
+    "w": 0.156
+  },
+  "bbox": {
+    "max": [
+      0.078,
+      3,
+      0.126
+    ],
+    "min": [
+      -0.078,
+      0,
+      -0.078
+    ]
+  },
+  "footprint": {
+    "w": 0.156,
+    "d": 0.204,
+    "dx": 0,
+    "dz": 0.024
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window",
+        "arch"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wainB": "#EAD3B5",
+    "wallA": "#FBF1E1",
+    "wallB": "#F5E7D2"
+  },
+  "tris": 270,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "end"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

@@ -1,0 +1,221 @@
+/* Where the chat lives, and taking a session to Claude and back: one quiet row under the chat status line. */
+.handoff-bar {
+  container: handoff / inline-size;
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-1) var(--sp-3);
+}
+.handoff-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.handoff-wrap {
+  flex-wrap: wrap;
+}
+.handoff-text,
+.handoff-note {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.handoff-problem {
+  display: grid;
+  gap: var(--sp-2);
+  justify-items: start;
+}
+
+/* ---- the line: one row, never wraps. */
+.handoff-home {
+  gap: var(--sp-1);
+}
+.handoff-home-text {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: baseline;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  white-space: pre;
+}
+.handoff-home-text > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.handoff-home-lead {
+  flex: 0 1 auto;
+}
+.handoff-home-name {
+  flex: 0 10 auto;
+  color: var(--c-text);
+}
+.handoff-home-in,
+.handoff-home-after {
+  flex: none;
+}
+/* the ellipsis lands on the left ("…uments/Crew"): a right-to-left box, the path itself kept left-to-right */
+.handoff-home-folder {
+  flex: 0 100 auto;
+  min-width: 4ch;
+  direction: rtl;
+  text-align: left;
+  color: var(--c-text);
+}
+.handoff-home-folder > bdi {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.handoff-home-hint {
+  flex: 0 1000 auto;
+  margin-inline-start: var(--sp-2);
+  color: var(--c-text-3);
+}
+.handoff-home-folder[data-wide='true'] {
+  display: none;
+}
+@container handoff (min-width: 520px) {
+  .handoff-home {
+    gap: var(--sp-2);
+  }
+  .handoff-home-folder[data-wide='true'] {
+    display: block;
+  }
+  .handoff-home-folder[data-wide='false'] {
+    display: none;
+  }
+}
+@container handoff (max-width: 519.98px) {
+  .handoff-home-name,
+  .handoff-home-hint {
+    display: none;
+  }
+}
+/* the line opens the note on Crew and the Claude app: plain text with an info icon, a soft fill on hover */
+.handoff-home-toggle {
+  all: unset;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-1);
+  margin-inline-start: calc(var(--sp-1) * -1);
+  border-radius: var(--radius-sm);
+  color: var(--c-text-3);
+  cursor: pointer;
+}
+/* (button.…:not(:disabled) outranks the theme's own button hover and press fills */
+button.handoff-home-toggle:hover:not(:disabled),
+button.handoff-home-toggle[aria-expanded='true']:not(:disabled) {
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+}
+button.handoff-home-toggle:active:not(:disabled) {
+  background: var(--c-border);
+  box-shadow: none;
+}
+.handoff-home-toggle:focus-visible {
+  outline: 2px solid var(--c-focus, var(--c-primary));
+  outline-offset: 1px;
+}
+.handoff-home-toggle > svg {
+  flex: none;
+}
+.handoff-home > button:not(.handoff-home-toggle) {
+  flex: none;
+}
+/* an action that is not offered right now (a turn is running): it looks off, and a press says why */
+.handoff-home > button[data-blocked='true'],
+.handoff-home > button[data-blocked='true']:hover:not(:disabled) {
+  background: transparent;
+  color: var(--c-text-3);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+.handoff-open {
+  padding: 0 var(--sp-2);
+}
+.handoff-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+}
+/* a narrow chat keeps the copy button to its icon (the words are its name and tooltip) */
+@container handoff (max-width: 559.98px) {
+  .handoff-copy {
+    width: var(--h-compact);
+    min-width: var(--h-compact);
+    padding: 0;
+    justify-content: center;
+  }
+  .handoff-copy-label {
+    display: none;
+  }
+}
+.handoff-away-chip {
+  flex: none;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  line-height: var(--h-compact);
+}
+
+.context-menu [data-blocked='true'] {
+  color: var(--c-text-3);
+  cursor: not-allowed;
+}
+.handoff-menu-note {
+  max-width: 260px;
+  overflow-wrap: anywhere;
+  margin: 0;
+  padding: var(--sp-1) var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.context-menu .error-note {
+  max-width: 260px;
+}
+
+.handoff-first {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+}
+.handoff-first p {
+  flex: 1 1 16em;
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  overflow-wrap: anywhere;
+}
+.handoff-first strong {
+  color: var(--c-text);
+  font-weight: 600;
+}
+
+/* "Crew and the Claude app": the short note under the line */
+.handoff-about {
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+}
+.handoff-about ul {
+  display: grid;
+  gap: var(--sp-1);
+  margin: 0;
+  padding-inline-start: var(--sp-4);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}

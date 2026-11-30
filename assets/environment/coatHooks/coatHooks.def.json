@@ -1,0 +1,44 @@
+{
+  "model": "environment/coatHooks/coatHooks",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dx": -0.021,
+    "dz": 0.073
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "coat": "#F28B82",
+    "coatDark": "#E0706A",
+    "dark": "#A9794F",
+    "hat": "#F2DC9B",
+    "rail": "#D9A877",
+    "scarf": "#74B9E8",
+    "stripe": "#FFF9EE",
+    "coat_sky": "#74B9E8",
+    "coatDark_sky": "#5E9FD0",
+    "scarf_sky": "#F28B82",
+    "coat_mint": "#7CC9A2",
+    "coatDark_mint": "#4FA882",
+    "scarf_mint": "#E8C547"
+  },
+  "height": 0.62,
+  "mountY": 1.5,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_coat_hooks.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_coat_hooks.py): a timber rail with three hooks holding a coat, a striped scarf and a straw hat."
+}

@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "skyscraper/antenna",
+  "set": "skyscraper",
+  "module": "antenna",
+  "kind": "roofprop",
+  "class": "module",
+  "description": "Rooftop antenna mast 5 m with cross arms and a blink light (emissive `beacon`). Origin = base centre on the deck",
+  "model": "architecture/skyscraper/antenna",
+  "size": {
+    "d": 1.26,
+    "h": 5.23,
+    "w": 1.8
+  },
+  "bbox": {
+    "max": [
+      0.9,
+      5.23,
+      0.63
+    ],
+    "min": [
+      -0.9,
+      0,
+      -0.63
+    ]
+  },
+  "footprint": {
+    "w": 1.8,
+    "d": 1.26,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "blink": {
+      "virtual": true,
+      "x": 0,
+      "y": 5.1,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "beacon"
+  ],
+  "materials": {
+    "beacon": "#FF7A6B",
+    "cream": "#F8EBD3",
+    "steel": "#9C9489"
+  },
+  "tris": 308,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "antenna"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

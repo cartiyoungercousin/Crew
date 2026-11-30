@@ -1,0 +1,65 @@
+/* "Since you last looked" */
+.recap {
+  position: fixed;
+  right: var(--sp-4);
+  bottom: var(--sp-4);
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  width: 340px;
+  max-width: calc(100vw - var(--sp-4) * 2);
+  padding: var(--sp-4);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.presence[data-closing] > .recap {
+  animation: cz-fade-out var(--dur-base) var(--ease-exit) forwards;
+}
+.recap h2 {
+  font: var(--type-title);
+}
+.recap ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.recap-line {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  width: 100%;
+  padding: var(--sp-1) var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.recap-line:hover {
+  background: var(--c-hover, var(--c-border));
+}
+.recap-line .icon {
+  flex: none;
+  margin-top: 2px;
+}
+.recap-line[data-kind='needs'] {
+  color: var(--c-text);
+}
+.recap-more {
+  padding: var(--sp-1) var(--sp-2);
+}
+.recap-actions {
+  display: flex;
+  justify-content: flex-end;
+}

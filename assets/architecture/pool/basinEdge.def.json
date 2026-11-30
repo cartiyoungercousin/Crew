@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "pool/basinEdge",
+  "set": "pool",
+  "module": "basinEdge",
+  "kind": "basin",
+  "class": "pool",
+  "description": "Pool edge cell: coping, tiled wall with waterline band, floor. Outside toward -z",
+  "model": "architecture/pool/basinEdge",
+  "size": {
+    "d": 1.25,
+    "h": 1.4,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      0,
+      0.5
+    ],
+    "min": [
+      -0.5,
+      -1.4,
+      -0.75
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 1.25,
+    "dx": 0,
+    "dz": -0.125
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "n",
+      "kind": "pool-cell",
+      "x": 0,
+      "y": 0,
+      "z": -0.5
+    },
+    {
+      "accepts": [
+        "pool"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "s",
+      "kind": "pool-cell",
+      "x": 0,
+      "y": 0,
+      "z": 0.5
+    },
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e",
+      "kind": "pool-cell",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "w",
+      "kind": "pool-cell",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "water"
+      ],
+      "id": "water",
+      "kind": "water",
+      "x": 0,
+      "y": -0.15,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "perch": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.62
+    },
+    "swim": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.15,
+      "yaw": 0,
+      "z": 0
+    },
+    "swim_a": {
+      "x": 0,
+      "y": -0.15,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "coping": "#F5E7D2",
+    "dirt": "#B98D63",
+    "poolTile": "#BFE6EE",
+    "poolTileDark": "#8FCEDD",
+    "poolTileLight": "#CDEFF4"
+  },
+  "meta": {
+    "pool": {
+      "cell": 1,
+      "coping": 0.25,
+      "depth": 1.4,
+      "waterY": -0.15
+    }
+  },
+  "tris": 102,
+  "budget": {
+    "class": "pool",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "pool",
+    "edge"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/pool.py"
+  }
+}

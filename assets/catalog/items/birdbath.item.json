@@ -1,0 +1,32 @@
+{
+  "schema": 2,
+  "id": "birdbath",
+  "name": "Stone Birdbath",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 3,
+  "def": "birdbath",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.85,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "yard",
+    "garden"
+  ],
+  "thumbnail": "ui/catalog/birdbath",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}

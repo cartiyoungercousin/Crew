@@ -1,0 +1,878 @@
+{
+  "generatedBy": "scripts/assets-pipeline.mjs",
+  "blender": "4.5.10 LTS",
+  "items": {
+    "total": 134,
+    "newModels": 97,
+    "artPass": 25
+  },
+  "perCategory": {
+    "seating": {
+      "items": 19,
+      "newModels": 16,
+      "tris": 3366,
+      "maxTris": 836,
+      "maxTex": 0,
+      "glbBytes": 146960,
+      "thumbBytes": 189614
+    },
+    "desk": {
+      "items": 3,
+      "newModels": 2,
+      "tris": 448,
+      "maxTris": 250,
+      "maxTex": 0,
+      "glbBytes": 15312,
+      "thumbBytes": 28682
+    },
+    "table": {
+      "items": 8,
+      "newModels": 6,
+      "tris": 898,
+      "maxTris": 238,
+      "maxTex": 0,
+      "glbBytes": 41320,
+      "thumbBytes": 96156
+    },
+    "storage": {
+      "items": 11,
+      "newModels": 9,
+      "tris": 2836,
+      "maxTris": 830,
+      "maxTex": 0,
+      "glbBytes": 99004,
+      "thumbBytes": 85152
+    },
+    "decor": {
+      "items": 32,
+      "newModels": 23,
+      "tris": 4734,
+      "maxTris": 750,
+      "maxTex": 512,
+      "glbBytes": 243828,
+      "thumbBytes": 326526
+    },
+    "light": {
+      "items": 7,
+      "newModels": 5,
+      "tris": 1926,
+      "maxTris": 1080,
+      "maxTex": 0,
+      "glbBytes": 68112,
+      "thumbBytes": 55620
+    },
+    "rug": {
+      "items": 8,
+      "newModels": 6,
+      "tris": 484,
+      "maxTris": 204,
+      "maxTex": 512,
+      "glbBytes": 27144,
+      "thumbBytes": 55402
+    },
+    "plant": {
+      "items": 19,
+      "newModels": 15,
+      "tris": 9219,
+      "maxTris": 3182,
+      "maxTex": 512,
+      "glbBytes": 798288,
+      "thumbBytes": 173786
+    },
+    "station": {
+      "items": 9,
+      "newModels": 9,
+      "tris": 15612,
+      "maxTris": 2876,
+      "maxTex": 0,
+      "glbBytes": 487320,
+      "thumbBytes": 91332
+    },
+    "floor": {
+      "items": 6,
+      "newModels": 0,
+      "tris": 0,
+      "maxTris": 0,
+      "maxTex": 0,
+      "glbBytes": 0,
+      "thumbBytes": 33530
+    },
+    "wall": {
+      "items": 6,
+      "newModels": 0,
+      "tris": 0,
+      "maxTris": 0,
+      "maxTex": 0,
+      "glbBytes": 0,
+      "thumbBytes": 43310
+    },
+    "car": {
+      "items": 6,
+      "newModels": 6,
+      "tris": 12836,
+      "maxTris": 2474,
+      "maxTex": 512,
+      "glbBytes": 744384,
+      "thumbBytes": 64048
+    }
+  },
+  "budgets": {
+    "furniture": {
+      "tris": 3000,
+      "tex": 512,
+      "materials": 6,
+      "sizeMin": 0.04,
+      "sizeMax": 6
+    },
+    "nature": {
+      "tris": 6000,
+      "tex": 512,
+      "materials": 6,
+      "sizeMin": 0.04,
+      "sizeMax": 8
+    },
+    "car": {
+      "tris": 8000,
+      "tex": 1024,
+      "materials": 3,
+      "sizeMin": 1.5,
+      "sizeMax": 8
+    },
+    "station": {
+      "tris": 3000,
+      "tex": 512,
+      "materials": 12,
+      "sizeMin": 0.5,
+      "sizeMax": 6
+    },
+    "paint": {
+      "tris": 200,
+      "tex": 512,
+      "materials": 4,
+      "sizeMin": 0.04,
+      "sizeMax": 6
+    }
+  },
+  "timingsSeconds": {
+    "kit_import + vehicle_prep": 23.9,
+    "lod": 2.5,
+    "bake_ao": 9,
+    "recolor (KHR_materials_variants)": 0.6,
+    "validate (budgets)": 5.9,
+    "gltf-transform optimize (meshopt + WebP)": 19.3,
+    "verify shipped GLBs": 0.1,
+    "thumbnails (one Blender process)": 28.8,
+    "write defs + items": 0.1,
+    "contact sheet": 1.8,
+    "catalog-build": 0.3,
+    "total": 92.5
+  },
+  "bytesOnDisk": {
+    "environmentNew": 2750189,
+    "thumbnails": 1243158
+  },
+  "shipped": {
+    "chair": {
+      "tris": 170,
+      "maxTex": 0,
+      "bytes": 6440,
+      "budget": "furniture"
+    },
+    "chairCushion": {
+      "tris": 198,
+      "maxTex": 0,
+      "bytes": 8508,
+      "budget": "furniture"
+    },
+    "chairModernCushion": {
+      "tris": 92,
+      "maxTex": 0,
+      "bytes": 6460,
+      "budget": "furniture"
+    },
+    "chairRounded": {
+      "tris": 280,
+      "maxTex": 0,
+      "bytes": 8384,
+      "budget": "furniture"
+    },
+    "loungeChair": {
+      "tris": 128,
+      "maxTex": 0,
+      "bytes": 7504,
+      "budget": "furniture"
+    },
+    "loungeChairRelax": {
+      "tris": 188,
+      "maxTex": 0,
+      "bytes": 9976,
+      "budget": "furniture"
+    },
+    "loungeDesignSofa": {
+      "tris": 116,
+      "maxTex": 0,
+      "bytes": 6732,
+      "budget": "furniture"
+    },
+    "loungeDesignSofaCorner": {
+      "tris": 176,
+      "maxTex": 0,
+      "bytes": 7688,
+      "budget": "furniture"
+    },
+    "loungeSofaLong": {
+      "tris": 186,
+      "maxTex": 0,
+      "bytes": 8356,
+      "budget": "furniture"
+    },
+    "loungeSofaOttoman": {
+      "tris": 84,
+      "maxTex": 0,
+      "bytes": 6412,
+      "budget": "furniture"
+    },
+    "benchCushion": {
+      "tris": 196,
+      "maxTex": 0,
+      "bytes": 8520,
+      "budget": "furniture"
+    },
+    "stoolBarSquare": {
+      "tris": 142,
+      "maxTex": 0,
+      "bytes": 7284,
+      "budget": "furniture"
+    },
+    "bedSingle": {
+      "tris": 214,
+      "maxTex": 0,
+      "bytes": 11624,
+      "budget": "furniture"
+    },
+    "bedDouble": {
+      "tris": 264,
+      "maxTex": 0,
+      "bytes": 12484,
+      "budget": "furniture"
+    },
+    "deskCorner": {
+      "tris": 250,
+      "maxTex": 0,
+      "bytes": 7956,
+      "budget": "furniture"
+    },
+    "tableCross": {
+      "tris": 178,
+      "maxTex": 0,
+      "bytes": 6456,
+      "budget": "furniture"
+    },
+    "tableCloth": {
+      "tris": 144,
+      "maxTex": 0,
+      "bytes": 7116,
+      "budget": "furniture"
+    },
+    "tableRound": {
+      "tris": 80,
+      "maxTex": 0,
+      "bytes": 4640,
+      "budget": "furniture"
+    },
+    "tableCoffeeGlass": {
+      "tris": 140,
+      "maxTex": 0,
+      "bytes": 6244,
+      "budget": "furniture"
+    },
+    "sideTable": {
+      "tris": 118,
+      "maxTex": 0,
+      "bytes": 6764,
+      "budget": "furniture"
+    },
+    "sideTableDrawers": {
+      "tris": 238,
+      "maxTex": 0,
+      "bytes": 10100,
+      "budget": "furniture"
+    },
+    "bookcaseOpen": {
+      "tris": 320,
+      "maxTex": 0,
+      "bytes": 8512,
+      "budget": "furniture"
+    },
+    "bookcaseClosedDoors": {
+      "tris": 296,
+      "maxTex": 0,
+      "bytes": 9140,
+      "budget": "furniture"
+    },
+    "bookcaseClosedWide": {
+      "tris": 372,
+      "maxTex": 0,
+      "bytes": 9768,
+      "budget": "furniture"
+    },
+    "cabinetTelevision": {
+      "tris": 154,
+      "maxTex": 0,
+      "bytes": 5532,
+      "budget": "furniture"
+    },
+    "cabinetBedDrawer": {
+      "tris": 182,
+      "maxTex": 0,
+      "bytes": 9236,
+      "budget": "furniture"
+    },
+    "kitchenCabinet": {
+      "tris": 114,
+      "maxTex": 0,
+      "bytes": 7304,
+      "budget": "furniture"
+    },
+    "kitchenFridge": {
+      "tris": 250,
+      "maxTex": 0,
+      "bytes": 10032,
+      "budget": "furniture"
+    },
+    "kitchenStove": {
+      "tris": 830,
+      "maxTex": 0,
+      "bytes": 23844,
+      "budget": "furniture"
+    },
+    "kitchenSink": {
+      "tris": 318,
+      "maxTex": 0,
+      "bytes": 15636,
+      "budget": "furniture"
+    },
+    "televisionModern": {
+      "tris": 72,
+      "maxTex": 0,
+      "bytes": 5128,
+      "budget": "furniture"
+    },
+    "televisionVintage": {
+      "tris": 280,
+      "maxTex": 0,
+      "bytes": 12116,
+      "budget": "furniture"
+    },
+    "laptop": {
+      "tris": 68,
+      "maxTex": 0,
+      "bytes": 6488,
+      "budget": "furniture"
+    },
+    "bear": {
+      "tris": 134,
+      "maxTex": 0,
+      "bytes": 8392,
+      "budget": "furniture"
+    },
+    "pillowBlue": {
+      "tris": 50,
+      "maxTex": 0,
+      "bytes": 4196,
+      "budget": "furniture"
+    },
+    "pillowLong": {
+      "tris": 50,
+      "maxTex": 0,
+      "bytes": 4320,
+      "budget": "furniture"
+    },
+    "cardboardBoxOpen": {
+      "tris": 60,
+      "maxTex": 0,
+      "bytes": 4480,
+      "budget": "furniture"
+    },
+    "lampRoundTable": {
+      "tris": 76,
+      "maxTex": 0,
+      "bytes": 5252,
+      "budget": "furniture"
+    },
+    "lampSquareFloor": {
+      "tris": 60,
+      "maxTex": 0,
+      "bytes": 4848,
+      "budget": "furniture"
+    },
+    "lampWall": {
+      "tris": 42,
+      "maxTex": 0,
+      "bytes": 4500,
+      "budget": "furniture"
+    },
+    "bathroomMirror": {
+      "tris": 72,
+      "maxTex": 0,
+      "bytes": 6720,
+      "budget": "furniture"
+    },
+    "rugRectangle": {
+      "tris": 28,
+      "maxTex": 0,
+      "bytes": 4080,
+      "budget": "furniture"
+    },
+    "rugSquare": {
+      "tris": 28,
+      "maxTex": 0,
+      "bytes": 4052,
+      "budget": "furniture"
+    },
+    "rugDoormat": {
+      "tris": 204,
+      "maxTex": 0,
+      "bytes": 3736,
+      "budget": "furniture"
+    },
+    "mug": {
+      "tris": 232,
+      "maxTex": 512,
+      "bytes": 10268,
+      "budget": "furniture"
+    },
+    "cake": {
+      "tris": 750,
+      "maxTex": 512,
+      "bytes": 23888,
+      "budget": "furniture"
+    },
+    "cupcake": {
+      "tris": 204,
+      "maxTex": 512,
+      "bytes": 9492,
+      "budget": "furniture"
+    },
+    "donut": {
+      "tris": 180,
+      "maxTex": 512,
+      "bytes": 10076,
+      "budget": "furniture"
+    },
+    "croissant": {
+      "tris": 162,
+      "maxTex": 512,
+      "bytes": 9532,
+      "budget": "furniture"
+    },
+    "pizzaBox": {
+      "tris": 84,
+      "maxTex": 512,
+      "bytes": 6908,
+      "budget": "furniture"
+    },
+    "cactusTall": {
+      "tris": 122,
+      "maxTex": 0,
+      "bytes": 5224,
+      "budget": "furniture"
+    },
+    "cactusShort": {
+      "tris": 116,
+      "maxTex": 0,
+      "bytes": 4920,
+      "budget": "furniture"
+    },
+    "fernBig": {
+      "tris": 360,
+      "maxTex": 512,
+      "bytes": 62852,
+      "budget": "nature"
+    },
+    "treeDefault": {
+      "tris": 114,
+      "maxTex": 0,
+      "bytes": 6316,
+      "budget": "furniture"
+    },
+    "treeOak": {
+      "tris": 196,
+      "maxTex": 0,
+      "bytes": 7976,
+      "budget": "furniture"
+    },
+    "treePine": {
+      "tris": 98,
+      "maxTex": 0,
+      "bytes": 5916,
+      "budget": "furniture"
+    },
+    "oakTree": {
+      "tris": 3182,
+      "maxTex": 512,
+      "bytes": 148600,
+      "budget": "nature"
+    },
+    "pineTree": {
+      "tris": 1646,
+      "maxTex": 512,
+      "bytes": 73848,
+      "budget": "nature"
+    },
+    "bushLarge": {
+      "tris": 60,
+      "maxTex": 0,
+      "bytes": 3960,
+      "budget": "furniture"
+    },
+    "bushFlowers": {
+      "tris": 1368,
+      "maxTex": 512,
+      "bytes": 118700,
+      "budget": "nature"
+    },
+    "flowerRed": {
+      "tris": 76,
+      "maxTex": 0,
+      "bytes": 5236,
+      "budget": "furniture"
+    },
+    "flowerPatch": {
+      "tris": 755,
+      "maxTex": 512,
+      "bytes": 115904,
+      "budget": "nature"
+    },
+    "mushrooms": {
+      "tris": 880,
+      "maxTex": 512,
+      "bytes": 45824,
+      "budget": "nature"
+    },
+    "rockLarge": {
+      "tris": 80,
+      "maxTex": 0,
+      "bytes": 5492,
+      "budget": "furniture"
+    },
+    "mossyRock": {
+      "tris": 342,
+      "maxTex": 512,
+      "bytes": 30752,
+      "budget": "nature"
+    },
+    "logStack": {
+      "tris": 310,
+      "maxTex": 0,
+      "bytes": 11480,
+      "budget": "furniture"
+    },
+    "stumpSeat": {
+      "tris": 96,
+      "maxTex": 0,
+      "bytes": 5888,
+      "budget": "furniture"
+    },
+    "firePit": {
+      "tris": 264,
+      "maxTex": 0,
+      "bytes": 7536,
+      "budget": "furniture"
+    },
+    "gardenSign": {
+      "tris": 44,
+      "maxTex": 0,
+      "bytes": 5812,
+      "budget": "furniture"
+    },
+    "stepStones": {
+      "tris": 164,
+      "maxTex": 0,
+      "bytes": 4908,
+      "budget": "furniture"
+    },
+    "fence": {
+      "tris": 88,
+      "maxTex": 512,
+      "bytes": 7064,
+      "budget": "furniture"
+    },
+    "fenceCorner": {
+      "tris": 204,
+      "maxTex": 512,
+      "bytes": 9512,
+      "budget": "furniture"
+    },
+    "planter": {
+      "tris": 204,
+      "maxTex": 512,
+      "bytes": 10512,
+      "budget": "furniture"
+    },
+    "treeCone": {
+      "tris": 42,
+      "maxTex": 512,
+      "bytes": 6380,
+      "budget": "furniture"
+    },
+    "pathStones": {
+      "tris": 48,
+      "maxTex": 512,
+      "bytes": 5344,
+      "budget": "furniture"
+    },
+    "driveway": {
+      "tris": 12,
+      "maxTex": 512,
+      "bytes": 5024,
+      "budget": "furniture"
+    },
+    "mailbox": {
+      "tris": 716,
+      "maxTex": 0,
+      "bytes": 30708,
+      "budget": "station"
+    },
+    "poolTable": {
+      "tris": 2876,
+      "maxTex": 0,
+      "bytes": 116580,
+      "budget": "station"
+    },
+    "pingPongTable": {
+      "tris": 1272,
+      "maxTex": 0,
+      "bytes": 40912,
+      "budget": "station"
+    },
+    "arcadeCabinet": {
+      "tris": 1112,
+      "maxTex": 0,
+      "bytes": 40096,
+      "budget": "station"
+    },
+    "basketballHoop": {
+      "tris": 1196,
+      "maxTex": 0,
+      "bytes": 39988,
+      "budget": "station"
+    },
+    "gameNook": {
+      "tris": 2002,
+      "maxTex": 0,
+      "bytes": 50180,
+      "budget": "station"
+    },
+    "readingNook": {
+      "tris": 2422,
+      "maxTex": 0,
+      "bytes": 61224,
+      "budget": "station"
+    },
+    "gardenBed": {
+      "tris": 2568,
+      "maxTex": 0,
+      "bytes": 70472,
+      "budget": "station"
+    },
+    "benchDesk": {
+      "tris": 198,
+      "maxTex": 0,
+      "bytes": 7356,
+      "budget": "furniture"
+    },
+    "poolLounger": {
+      "tris": 1432,
+      "maxTex": 0,
+      "bytes": 38424,
+      "budget": "station"
+    },
+    "poolFloat": {
+      "tris": 732,
+      "maxTex": 0,
+      "bytes": 29444,
+      "budget": "station"
+    },
+    "poolUmbrella": {
+      "tris": 288,
+      "maxTex": 0,
+      "bytes": 13468,
+      "budget": "station"
+    },
+    "poolLights": {
+      "tris": 1080,
+      "maxTex": 0,
+      "bytes": 31608,
+      "budget": "station"
+    },
+    "lampPost": {
+      "tris": 668,
+      "maxTex": 0,
+      "bytes": 21904,
+      "budget": "station"
+    },
+    "parkBench": {
+      "tris": 836,
+      "maxTex": 0,
+      "bytes": 24700,
+      "budget": "station"
+    },
+    "carSedan": {
+      "tris": 2032,
+      "maxTex": 512,
+      "bytes": 57696,
+      "budget": "car"
+    },
+    "carHatchback": {
+      "tris": 2088,
+      "maxTex": 512,
+      "bytes": 58988,
+      "budget": "car"
+    },
+    "carSuv": {
+      "tris": 2474,
+      "maxTex": 512,
+      "bytes": 66792,
+      "budget": "car"
+    },
+    "carSportsSedan": {
+      "tris": 2088,
+      "maxTex": 512,
+      "bytes": 58264,
+      "budget": "car"
+    },
+    "carLuxurySuv": {
+      "tris": 2086,
+      "maxTex": 512,
+      "bytes": 58820,
+      "budget": "car"
+    },
+    "carRaceFuture": {
+      "tris": 2068,
+      "maxTex": 512,
+      "bytes": 58816,
+      "budget": "car"
+    },
+    "frameSquare": {
+      "tris": 560,
+      "maxTex": 0,
+      "bytes": 21324,
+      "budget": "station"
+    },
+    "frameWide": {
+      "tris": 520,
+      "maxTex": 0,
+      "bytes": 23180,
+      "budget": "station"
+    },
+    "frameTall": {
+      "tris": 548,
+      "maxTex": 0,
+      "bytes": 20400,
+      "budget": "station"
+    },
+    "corkBoard": {
+      "tris": 912,
+      "maxTex": 0,
+      "bytes": 28504,
+      "budget": "station"
+    },
+    "coatHooks": {
+      "tris": 1460,
+      "maxTex": 0,
+      "bytes": 40684,
+      "budget": "station"
+    },
+    "upperCabinets": {
+      "tris": 1210,
+      "maxTex": 0,
+      "bytes": 34192,
+      "budget": "station"
+    },
+    "hangingPans": {
+      "tris": 1316,
+      "maxTex": 0,
+      "bytes": 34796,
+      "budget": "station"
+    },
+    "memoBoard": {
+      "tris": 884,
+      "maxTex": 0,
+      "bytes": 25760,
+      "budget": "station"
+    },
+    "wallShelf": {
+      "tris": 756,
+      "maxTex": 0,
+      "bytes": 29008,
+      "budget": "station"
+    },
+    "shoeRack": {
+      "tris": 1692,
+      "maxTex": 0,
+      "bytes": 46136,
+      "budget": "station"
+    },
+    "wardrobe": {
+      "tris": 928,
+      "maxTex": 0,
+      "bytes": 27600,
+      "budget": "station"
+    },
+    "nightstandLamp": {
+      "tris": 896,
+      "maxTex": 0,
+      "bytes": 32052,
+      "budget": "station"
+    },
+    "kitchenCounterDressed": {
+      "tris": 1390,
+      "maxTex": 0,
+      "bytes": 41288,
+      "budget": "station"
+    },
+    "floorCushions": {
+      "tris": 1376,
+      "maxTex": 0,
+      "bytes": 36360,
+      "budget": "station"
+    },
+    "fiddleFig": {
+      "tris": 1056,
+      "maxTex": 0,
+      "bytes": 32976,
+      "budget": "station"
+    },
+    "plantStand": {
+      "tris": 960,
+      "maxTex": 0,
+      "bytes": 27580,
+      "budget": "station"
+    },
+    "rugRunner": {
+      "tris": 664,
+      "maxTex": 0,
+      "bytes": 13516,
+      "budget": "station"
+    },
+    "slippers": {
+      "tris": 552,
+      "maxTex": 0,
+      "bytes": 17096,
+      "budget": "furniture"
+    },
+    "quiltBasket": {
+      "tris": 1500,
+      "maxTex": 0,
+      "bytes": 42016,
+      "budget": "station"
+    },
+    "bookPile": {
+      "tris": 522,
+      "maxTex": 0,
+      "bytes": 22076,
+      "budget": "furniture"
+    }
+  }
+}

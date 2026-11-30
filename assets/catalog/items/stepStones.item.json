@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "stepStones",
+  "name": "Stepping Stones",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 70
+  },
+  "comfort": 2,
+  "def": "stepStones",
+  "footprint": {
+    "w": 1.75,
+    "d": 1.5
+  },
+  "height": 0.06,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "paths"
+  ],
+  "thumbnail": "ui/catalog/stepStones",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

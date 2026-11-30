@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "street/curb2",
+  "set": "street",
+  "module": "curb2",
+  "kind": "curb",
+  "class": "module",
+  "description": "Curb 2 m",
+  "model": "architecture/street/curb2",
+  "size": {
+    "d": 2,
+    "h": 0.33,
+    "w": 0.15
+  },
+  "bbox": {
+    "max": [
+      0.075,
+      0.03,
+      1
+    ],
+    "min": [
+      -0.075,
+      -0.3,
+      -1
+    ]
+  },
+  "footprint": {
+    "w": 0.15,
+    "d": 2,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "curb"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "accepts": [
+        "curb"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "z+",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": 1
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "curb": "#E3DACB"
+  },
+  "tris": 12,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "curb"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

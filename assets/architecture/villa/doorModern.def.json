@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "villa/doorModern",
+  "set": "villa",
+  "module": "doorModern",
+  "kind": "leaf",
+  "class": "facade",
+  "description": "Villa front door leaf (node leaf): walnut pivot door, vertical planks and a long brass pull, inset 14 cm in the reveal (pivot 0.2 m from the left edge)",
+  "model": "architecture/villa/doorModern",
+  "size": {
+    "d": 0.155,
+    "h": 2.06,
+    "w": 0.86
+  },
+  "bbox": {
+    "max": [
+      0.43,
+      2.06,
+      0.1025
+    ],
+    "min": [
+      -0.43,
+      0,
+      -0.0525
+    ]
+  },
+  "footprint": {
+    "w": 0.86,
+    "d": 0.155,
+    "dx": 0,
+    "dz": 0.025
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "id": "hinge",
+      "kind": "hinge",
+      "x": -0.23,
+      "y": 0,
+      "z": 0.045
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "leaf"
+  ],
+  "materials": {
+    "brass": "#C79A3E",
+    "door": "#8A5A3B",
+    "doorDark": "#6F452B"
+  },
+  "meta": {
+    "place": "the exterior d100 leaf: picked by the id doorFront (doorModern is the same door); origin = the door module origin",
+    "swing": {
+      "axis": "y",
+      "nodes": [
+        "leaf"
+      ],
+      "open_deg": 90,
+      "pivot": "offset 0.2 m from the left edge, in the reveal plane"
+    }
+  },
+  "tris": 268,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "leaf",
+    "pivot"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

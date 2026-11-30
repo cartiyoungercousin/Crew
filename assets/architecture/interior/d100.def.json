@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "interior/d100",
+  "set": "interior",
+  "module": "d100",
+  "kind": "door",
+  "class": "module",
+  "description": "Wall with a door opening, 1 m module, 0.9 m clear x 2.1 m",
+  "model": "architecture/interior/d100",
+  "size": {
+    "d": 0.25,
+    "h": 3,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      3,
+      0.125
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.125
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "leaf"
+      ],
+      "hinge": "left",
+      "id": "leaf",
+      "kind": "leaf",
+      "x": -0.43,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.55
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "trim": "#FFF9EE",
+    "wallA": "#FBF1E1",
+    "wallB": "#F5E7D2"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]",
+    "wallB": "wall.colors[0]"
+  },
+  "meta": {
+    "opening": {
+      "h": 2.1,
+      "w": 0.9
+    }
+  },
+  "tris": 250,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "opening"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

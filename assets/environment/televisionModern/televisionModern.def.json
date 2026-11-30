@@ -1,0 +1,28 @@
+{
+  "model": "environment/televisionModern/televisionModern",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.25,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "metal": "#DCD6CC",
+    "metalDark": "#8E8579"
+  },
+  "height": 0.73,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "televisionModern"
+  },
+  "note": "Flat TV: Kenney Furniture Kit model, scaled to 1.1 x 0.206 x 0.73 m (w x d x h), front is +z."
+}

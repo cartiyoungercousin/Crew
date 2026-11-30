@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "id": "zebra",
+  "name": "Zebra",
+  "kind": "animal",
+  "model": "zebra.glb",
+  "manifestId": "environment/vignettes/zebra/zebra",
+  "scale": 0.7358,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 2.299,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 0.335,
+    "h": 1.077,
+    "d": 1.223
+  },
+  "worldSize": {
+    "w": 0.246,
+    "h": 0.792,
+    "d": 0.9
+  },
+  "deskRatio": 0.5,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "idle": {
+      "duration": 6.2667,
+      "loop": true
+    },
+    "walk": {
+      "duration": 2.6667,
+      "loop": true
+    },
+    "run": {
+      "duration": 0.8333,
+      "loop": true
+    },
+    "jump": {
+      "duration": 1.5,
+      "loop": false
+    }
+  },
+  "nodes": {
+    "armature": "rig",
+    "mesh": "body"
+  },
+  "anchors": {
+    "origin": "between the feet on the ground; faces +z"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Classic",
+      "materials": {}
+    },
+    {
+      "id": "pastel",
+      "name": "Pastel",
+      "materials": {
+        "stripe": "#8E9BEA"
+      }
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "materials": {
+        "stripe": "#C75A7A"
+      }
+    }
+  ],
+  "materials": [
+    "coat",
+    "stripe"
+  ],
+  "budget": {
+    "tris": 1354,
+    "limit": 1500
+  },
+  "bytes": 220356,
+  "license": "CC0-1.0",
+  "sources": [
+    "Quaternius Farm Animals"
+  ],
+  "notes": [
+    "Derived work: Quaternius Farm Animals (CC0) re-scaled, recoloured to the toon palette, grounded and re-timed to 30 fps. The pack ships without a License file; CC0 is stated on https://quaternius.com/packs/farmanimal.html (checked 2026-11-18)."
+  ]
+}

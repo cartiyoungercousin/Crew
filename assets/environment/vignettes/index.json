@@ -1,0 +1,932 @@
+{
+  "schema": 1,
+  "note": "Every vignette actor. Reference actors by manifest id (manifestId); load <actor>/<actor>.actor.json for clips, nodes, scale and variants. Built by tools/blender/vignettes/run.mjs.",
+  "actors": [
+    {
+      "id": "balloon-kid",
+      "name": "Kid with a balloon",
+      "kind": "person",
+      "manifestId": "environment/vignettes/balloon-kid/balloon-kid",
+      "model": "balloon-kid/balloon-kid.glb",
+      "actor": "balloon-kid/balloon-kid.actor.json",
+      "scale": 0.3722,
+      "engineSize": 1.163,
+      "worldSize": {
+        "w": 0.229,
+        "h": 0.4,
+        "d": 0.173
+      },
+      "tris": 1300,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "cheer"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "sun"
+      ]
+    },
+    {
+      "id": "dog-walker",
+      "name": "Dog walker and pug",
+      "kind": "person",
+      "manifestId": "environment/vignettes/dog-walker/dog-walker",
+      "model": "dog-walker/dog-walker.glb",
+      "actor": "dog-walker/dog-walker.actor.json",
+      "scale": 0.5027,
+      "engineSize": 1.571,
+      "worldSize": {
+        "w": 0.262,
+        "h": 0.52,
+        "d": 0.448
+      },
+      "tris": 1496,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "cheer"
+      ],
+      "variants": [
+        "default",
+        "coral",
+        "mint"
+      ]
+    },
+    {
+      "id": "jogger",
+      "name": "Jogger",
+      "kind": "person",
+      "manifestId": "environment/vignettes/jogger/jogger",
+      "model": "jogger/jogger.glb",
+      "actor": "jogger/jogger.actor.json",
+      "scale": 0.4891,
+      "engineSize": 1.528,
+      "worldSize": {
+        "w": 0.185,
+        "h": 0.5,
+        "d": 0.17
+      },
+      "tris": 1433,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "cheer"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "sunny"
+      ]
+    },
+    {
+      "id": "juggler",
+      "name": "Juggler",
+      "kind": "person",
+      "manifestId": "environment/vignettes/juggler/juggler",
+      "model": "juggler/juggler.glb",
+      "actor": "juggler/juggler.actor.json",
+      "scale": 0.4653,
+      "engineSize": 1.454,
+      "worldSize": {
+        "w": 0.176,
+        "h": 0.52,
+        "d": 0.188
+      },
+      "tris": 1499,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "cheer",
+        "juggle"
+      ],
+      "variants": [
+        "default",
+        "circus",
+        "mint"
+      ]
+    },
+    {
+      "id": "mail-carrier",
+      "name": "Mail carrier",
+      "kind": "person",
+      "manifestId": "environment/vignettes/mail-carrier/mail-carrier",
+      "model": "mail-carrier/mail-carrier.glb",
+      "actor": "mail-carrier/mail-carrier.actor.json",
+      "scale": 0.4918,
+      "engineSize": 1.537,
+      "worldSize": {
+        "w": 0.222,
+        "h": 0.52,
+        "d": 0.192
+      },
+      "tris": 1302,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "cheer"
+      ],
+      "variants": [
+        "default",
+        "red",
+        "green"
+      ]
+    },
+    {
+      "id": "marshal",
+      "name": "Ground marshal",
+      "kind": "person",
+      "manifestId": "environment/vignettes/marshal/marshal",
+      "model": "marshal/marshal.glb",
+      "actor": "marshal/marshal.actor.json",
+      "scale": 0.4864,
+      "engineSize": 1.52,
+      "worldSize": {
+        "w": 0.228,
+        "h": 0.52,
+        "d": 0.174
+      },
+      "tris": 1290,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "cheer",
+        "wave_batons"
+      ],
+      "variants": [
+        "default",
+        "orange",
+        "navy"
+      ]
+    },
+    {
+      "id": "person",
+      "name": "Person",
+      "kind": "person",
+      "manifestId": "environment/vignettes/person/person",
+      "model": "person/person.glb",
+      "actor": "person/person.actor.json",
+      "scale": 0.473,
+      "engineSize": 1.478,
+      "worldSize": {
+        "w": 0.214,
+        "h": 0.5,
+        "d": 0.168
+      },
+      "tris": 1016,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "cheer"
+      ],
+      "variants": [
+        "default",
+        "coral",
+        "mint",
+        "butter"
+      ]
+    },
+    {
+      "id": "cow",
+      "name": "Cow",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/cow/cow",
+      "model": "cow/cow.glb",
+      "actor": "cow/cow.actor.json",
+      "scale": 0.5608,
+      "engineSize": 1.752,
+      "worldSize": {
+        "w": 0.248,
+        "h": 0.516,
+        "d": 0.78
+      },
+      "tris": 796,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "abducted"
+      ],
+      "variants": [
+        "default",
+        "brown",
+        "pink"
+      ]
+    },
+    {
+      "id": "ducks",
+      "name": "Mother duck and ducklings",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/ducks/ducks",
+      "model": "ducks/ducks.glb",
+      "actor": "ducks/ducks.actor.json",
+      "scale": 0.3486,
+      "engineSize": 1.089,
+      "worldSize": {
+        "w": 0.103,
+        "h": 0.138,
+        "d": 0.5
+      },
+      "tris": 1080,
+      "clips": [
+        "waddle",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "mallard"
+      ]
+    },
+    {
+      "id": "elephant",
+      "name": "Elephant",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/elephant/elephant",
+      "model": "elephant/elephant.glb",
+      "actor": "elephant/elephant.actor.json",
+      "scale": 0.3424,
+      "engineSize": 1.07,
+      "worldSize": {
+        "w": 0.538,
+        "h": 0.521,
+        "d": 0.8
+      },
+      "tris": 796,
+      "clips": [
+        "walk",
+        "idle",
+        "trumpet"
+      ],
+      "variants": [
+        "default",
+        "rose",
+        "lilac"
+      ]
+    },
+    {
+      "id": "giraffe",
+      "name": "Giraffe",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/giraffe/giraffe",
+      "model": "giraffe/giraffe.glb",
+      "actor": "giraffe/giraffe.actor.json",
+      "scale": 0.2893,
+      "engineSize": 0.904,
+      "worldSize": {
+        "w": 0.214,
+        "h": 1,
+        "d": 0.664
+      },
+      "tris": 1220,
+      "clips": [
+        "walk",
+        "run",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "pastel",
+        "mint"
+      ]
+    },
+    {
+      "id": "horse",
+      "name": "Horse",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/horse/horse",
+      "model": "horse/horse.glb",
+      "actor": "horse/horse.actor.json",
+      "scale": 0.6675,
+      "engineSize": 2.086,
+      "worldSize": {
+        "w": 0.246,
+        "h": 0.762,
+        "d": 0.9
+      },
+      "tris": 690,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "jump"
+      ],
+      "variants": [
+        "default",
+        "black",
+        "palomino"
+      ]
+    },
+    {
+      "id": "llama",
+      "name": "Llama",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/llama/llama",
+      "model": "llama/llama.glb",
+      "actor": "llama/llama.actor.json",
+      "scale": 0.5483,
+      "engineSize": 1.713,
+      "worldSize": {
+        "w": 0.173,
+        "h": 0.7,
+        "d": 0.563
+      },
+      "tris": 662,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "jump"
+      ],
+      "variants": [
+        "default",
+        "brown",
+        "rose"
+      ]
+    },
+    {
+      "id": "pig",
+      "name": "Pig",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/pig/pig",
+      "model": "pig/pig.glb",
+      "actor": "pig/pig.actor.json",
+      "scale": 0.6928,
+      "engineSize": 2.165,
+      "worldSize": {
+        "w": 0.161,
+        "h": 0.264,
+        "d": 0.55
+      },
+      "tris": 562,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "jump"
+      ],
+      "variants": [
+        "default",
+        "spotted",
+        "rose"
+      ]
+    },
+    {
+      "id": "pug",
+      "name": "Pug",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/pug/pug",
+      "model": "pug/pug.glb",
+      "actor": "pug/pug.actor.json",
+      "scale": 1.0026,
+      "engineSize": 3.133,
+      "worldSize": {
+        "w": 0.174,
+        "h": 0.334,
+        "d": 0.42
+      },
+      "tris": 644,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "jump"
+      ],
+      "variants": [
+        "default",
+        "black",
+        "cream"
+      ]
+    },
+    {
+      "id": "sheep",
+      "name": "Sheep",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/sheep/sheep",
+      "model": "sheep/sheep.glb",
+      "actor": "sheep/sheep.actor.json",
+      "scale": 0.6542,
+      "engineSize": 2.044,
+      "worldSize": {
+        "w": 0.177,
+        "h": 0.383,
+        "d": 0.5
+      },
+      "tris": 612,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "jump"
+      ],
+      "variants": [
+        "default",
+        "cream",
+        "lilac"
+      ]
+    },
+    {
+      "id": "whale",
+      "name": "Whale",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/whale/whale",
+      "model": "whale/whale.glb",
+      "actor": "whale/whale.actor.json",
+      "scale": 0.2755,
+      "engineSize": 0.861,
+      "worldSize": {
+        "w": 0.482,
+        "h": 0.301,
+        "d": 1
+      },
+      "tris": 276,
+      "clips": [
+        "swim",
+        "breach",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "rose",
+        "mint"
+      ]
+    },
+    {
+      "id": "zebra",
+      "name": "Zebra",
+      "kind": "animal",
+      "manifestId": "environment/vignettes/zebra/zebra",
+      "model": "zebra/zebra.glb",
+      "actor": "zebra/zebra.actor.json",
+      "scale": 0.7358,
+      "engineSize": 2.299,
+      "worldSize": {
+        "w": 0.246,
+        "h": 0.792,
+        "d": 0.9
+      },
+      "tris": 1354,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "jump"
+      ],
+      "variants": [
+        "default",
+        "pastel",
+        "rose"
+      ]
+    },
+    {
+      "id": "bus",
+      "name": "Bus",
+      "kind": "vehicle",
+      "manifestId": "environment/vignettes/bus/bus",
+      "model": "bus/bus.glb",
+      "actor": "bus/bus.actor.json",
+      "scale": 0.2267,
+      "engineSize": 0.708,
+      "worldSize": {
+        "w": 0.423,
+        "h": 0.387,
+        "d": 1.08
+      },
+      "tris": 580,
+      "clips": [
+        "drive",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "mint",
+        "coral"
+      ]
+    },
+    {
+      "id": "car-sedan",
+      "name": "Sedan",
+      "kind": "vehicle",
+      "manifestId": "environment/vignettes/car-sedan/car-sedan",
+      "model": "car-sedan/car-sedan.glb",
+      "actor": "car-sedan/car-sedan.actor.json",
+      "scale": 0.3526,
+      "engineSize": 1.102,
+      "worldSize": {
+        "w": 0.529,
+        "h": 0.413,
+        "d": 0.9
+      },
+      "tris": 1104,
+      "clips": [
+        "drive",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "mint",
+        "butter"
+      ]
+    },
+    {
+      "id": "car-sports",
+      "name": "Sports hatchback",
+      "kind": "vehicle",
+      "manifestId": "environment/vignettes/car-sports/car-sports",
+      "model": "car-sports/car-sports.glb",
+      "actor": "car-sports/car-sports.actor.json",
+      "scale": 0.3333,
+      "engineSize": 1.042,
+      "worldSize": {
+        "w": 0.433,
+        "h": 0.326,
+        "d": 0.95
+      },
+      "tris": 1160,
+      "clips": [
+        "drive",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "coral",
+        "lilac",
+        "butter"
+      ]
+    },
+    {
+      "id": "car-suv",
+      "name": "SUV",
+      "kind": "vehicle",
+      "manifestId": "environment/vignettes/car-suv/car-suv",
+      "model": "car-suv/car-suv.glb",
+      "actor": "car-suv/car-suv.actor.json",
+      "scale": 0.3515,
+      "engineSize": 1.098,
+      "worldSize": {
+        "w": 0.527,
+        "h": 0.395,
+        "d": 0.95
+      },
+      "tris": 1546,
+      "clips": [
+        "drive",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "periwinkle",
+        "apricot",
+        "rose"
+      ]
+    },
+    {
+      "id": "car-taxi",
+      "name": "Taxi",
+      "kind": "vehicle",
+      "manifestId": "environment/vignettes/car-taxi/car-taxi",
+      "model": "car-taxi/car-taxi.glb",
+      "actor": "car-taxi/car-taxi.actor.json",
+      "scale": 0.3453,
+      "engineSize": 1.079,
+      "worldSize": {
+        "w": 0.518,
+        "h": 0.474,
+        "d": 0.95
+      },
+      "tris": 1144,
+      "clips": [
+        "drive",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "cream",
+        "mint"
+      ]
+    },
+    {
+      "id": "train",
+      "name": "Train",
+      "kind": "vehicle",
+      "manifestId": "environment/vignettes/train/train",
+      "model": "train/train.glb",
+      "actor": "train/train.actor.json",
+      "scale": 0.151,
+      "engineSize": 0.472,
+      "worldSize": {
+        "w": 0.167,
+        "h": 0.272,
+        "d": 1.079
+      },
+      "tris": 1206,
+      "clips": [
+        "chug",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "mint"
+      ]
+    },
+    {
+      "id": "van-delivery",
+      "name": "Delivery van",
+      "kind": "vehicle",
+      "manifestId": "environment/vignettes/van-delivery/van-delivery",
+      "model": "van-delivery/van-delivery.glb",
+      "actor": "van-delivery/van-delivery.actor.json",
+      "scale": 0.3077,
+      "engineSize": 0.962,
+      "worldSize": {
+        "w": 0.462,
+        "h": 0.471,
+        "d": 1
+      },
+      "tris": 1164,
+      "clips": [
+        "drive",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "mint",
+        "rose"
+      ]
+    },
+    {
+      "id": "van-icecream",
+      "name": "Ice-cream van",
+      "kind": "vehicle",
+      "manifestId": "environment/vignettes/van-icecream/van-icecream",
+      "model": "van-icecream/van-icecream.glb",
+      "actor": "van-icecream/van-icecream.actor.json",
+      "scale": 0.3453,
+      "engineSize": 1.079,
+      "worldSize": {
+        "w": 0.632,
+        "h": 0.835,
+        "d": 0.95
+      },
+      "tris": 1378,
+      "clips": [
+        "drive",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "pink",
+        "butter",
+        "sky"
+      ]
+    },
+    {
+      "id": "toy-plane",
+      "name": "Toy plane",
+      "kind": "aircraft",
+      "manifestId": "environment/vignettes/toy-plane/toy-plane",
+      "model": "toy-plane/toy-plane.glb",
+      "actor": "toy-plane/toy-plane.actor.json",
+      "scale": 0.287,
+      "engineSize": 0.897,
+      "worldSize": {
+        "w": 1,
+        "h": 0.443,
+        "d": 0.859
+      },
+      "tris": 660,
+      "clips": [
+        "prop",
+        "taxi",
+        "takeoff",
+        "fly",
+        "landing"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "butter",
+        "mint"
+      ]
+    },
+    {
+      "id": "balloon",
+      "name": "Hot-air balloon",
+      "kind": "craft",
+      "manifestId": "environment/vignettes/balloon/balloon",
+      "model": "balloon/balloon.glb",
+      "actor": "balloon/balloon.actor.json",
+      "scale": 0.244,
+      "engineSize": 0.762,
+      "worldSize": {
+        "w": 0.58,
+        "h": 1,
+        "d": 0.58
+      },
+      "tris": 272,
+      "clips": [
+        "float",
+        "burn"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "butter",
+        "lilac"
+      ]
+    },
+    {
+      "id": "blimp",
+      "name": "Blimp",
+      "kind": "craft",
+      "manifestId": "environment/vignettes/blimp/blimp",
+      "model": "blimp/blimp.glb",
+      "actor": "blimp/blimp.actor.json",
+      "scale": 0.2701,
+      "engineSize": 0.844,
+      "worldSize": {
+        "w": 0.388,
+        "h": 0.535,
+        "d": 1.08
+      },
+      "tris": 372,
+      "clips": [
+        "fly",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "mint"
+      ]
+    },
+    {
+      "id": "sailboat",
+      "name": "Sailboat",
+      "kind": "craft",
+      "manifestId": "environment/vignettes/sailboat/sailboat",
+      "model": "sailboat/sailboat.glb",
+      "actor": "sailboat/sailboat.actor.json",
+      "scale": 0.261,
+      "engineSize": 0.816,
+      "worldSize": {
+        "w": 0.222,
+        "h": 0.8,
+        "d": 0.596
+      },
+      "tris": 242,
+      "clips": [
+        "sail",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "mint"
+      ]
+    },
+    {
+      "id": "ufo",
+      "name": "UFO",
+      "kind": "craft",
+      "manifestId": "environment/vignettes/ufo/ufo",
+      "model": "ufo/ufo.glb",
+      "actor": "ufo/ufo.actor.json",
+      "scale": 0.3042,
+      "engineSize": 0.951,
+      "worldSize": {
+        "w": 0.622,
+        "h": 0.8,
+        "d": 0.622
+      },
+      "tris": 422,
+      "clips": [
+        "hover",
+        "beam",
+        "beam_on",
+        "beam_off"
+      ],
+      "variants": [
+        "default",
+        "lilac",
+        "peach"
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Little railway bridge",
+      "kind": "prop",
+      "manifestId": "environment/vignettes/bridge/bridge",
+      "model": "bridge/bridge.glb",
+      "actor": "bridge/bridge.actor.json",
+      "scale": 0.2334,
+      "engineSize": 0.729,
+      "worldSize": {
+        "w": 0.35,
+        "h": 0.309,
+        "d": 1.079
+      },
+      "tris": 244,
+      "clips": [],
+      "variants": [
+        "default",
+        "warm",
+        "mossy"
+      ]
+    },
+    {
+      "id": "ferris-wheel",
+      "name": "Ferris wheel",
+      "kind": "prop",
+      "manifestId": "environment/vignettes/ferris-wheel/ferris-wheel",
+      "model": "ferris-wheel/ferris-wheel.glb",
+      "actor": "ferris-wheel/ferris-wheel.actor.json",
+      "scale": 0.2747,
+      "engineSize": 0.858,
+      "worldSize": {
+        "w": 0.986,
+        "h": 1,
+        "d": 0.246
+      },
+      "tris": 1348,
+      "clips": [
+        "spin",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "pastel"
+      ]
+    },
+    {
+      "id": "runway-light",
+      "name": "Runway light",
+      "kind": "prop",
+      "manifestId": "environment/vignettes/runway-light/runway-light",
+      "model": "runway-light/runway-light.glb",
+      "actor": "runway-light/runway-light.actor.json",
+      "scale": 0.3603,
+      "engineSize": 1.126,
+      "worldSize": {
+        "w": 0.108,
+        "h": 0.12,
+        "d": 0.108
+      },
+      "tris": 96,
+      "clips": [
+        "blink",
+        "glow"
+      ],
+      "variants": [
+        "default",
+        "amber",
+        "green"
+      ]
+    },
+    {
+      "id": "tent",
+      "name": "Circus tent",
+      "kind": "prop",
+      "manifestId": "environment/vignettes/tent/tent",
+      "model": "tent/tent.glb",
+      "actor": "tent/tent.actor.json",
+      "scale": 0.3048,
+      "engineSize": 0.953,
+      "worldSize": {
+        "w": 0.8,
+        "h": 0.767,
+        "d": 0.8
+      },
+      "tris": 200,
+      "clips": [
+        "popup",
+        "idle"
+      ],
+      "variants": [
+        "default",
+        "sky",
+        "mint",
+        "lilac"
+      ]
+    }
+  ]
+}

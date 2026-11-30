@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "interior/pendant",
+  "set": "interior",
+  "module": "pendant",
+  "kind": "dressing",
+  "class": "module",
+  "description": "Ceiling pendant lamp: cord, a rounded dome shade (paint slot shade) and a glowing bulb; authored at the room frame, canopy at y = 3.0",
+  "model": "architecture/interior/pendant",
+  "size": {
+    "d": 0.444,
+    "h": 0.712,
+    "w": 0.444
+  },
+  "bbox": {
+    "max": [
+      0.222,
+      3,
+      0.222
+    ],
+    "min": [
+      -0.222,
+      2.288,
+      -0.222
+    ]
+  },
+  "footprint": {
+    "w": 0.444,
+    "d": 0.444,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ceiling"
+      ],
+      "id": "ceiling",
+      "kind": "mount",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": 2.32,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "brass": "#E7C98A",
+    "glow": "#FFE3AE",
+    "shade": "#FFE9B0"
+  },
+  "paint": {
+    "shade": "item.accent"
+  },
+  "meta": {
+    "attach": {
+      "frame": "origin on the floor under the lamp (y = 0 is the finished floor), canopy at y = 3.0",
+      "to": "ceiling"
+    },
+    "light": {
+      "anchor": "light",
+      "color": "#FFE3AE",
+      "intensity": "night",
+      "pool": "interior/lampPool"
+    }
+  },
+  "tris": 366,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "dressing",
+    "lamp",
+    "ceiling",
+    "emissive"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

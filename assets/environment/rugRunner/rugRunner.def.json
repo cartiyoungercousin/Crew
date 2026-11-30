@@ -1,0 +1,39 @@
+{
+  "model": "environment/rugRunner/rugRunner",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": false,
+  "outline": false,
+  "cover": {
+    "w": 0.75,
+    "d": 2.5
+  },
+  "materials": {
+    "base": "#F6EBD8",
+    "butter": "#E8C547",
+    "coral": "#F28B82",
+    "teal": "#9CC7BE",
+    "coral_sky": "#74B9E8",
+    "butter_sky": "#7CC9A2",
+    "coral_lilac": "#C19BE0",
+    "butter_lilac": "#EE8FB8",
+    "coral_terra": "#E0906A",
+    "teal_terra": "#74B9E8"
+  },
+  "height": 0.02,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_rug_runner.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_rug_runner.py): a striped hallway runner with a fringe at both ends. Lies along z at yaw 0."
+}

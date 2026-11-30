@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "festoonPosts",
+  "name": "Festoon Light Posts",
+  "category": "light",
+  "price": {
+    "currency": "beans",
+    "amount": 160
+  },
+  "comfort": 5,
+  "def": "festoonPosts",
+  "footprint": {
+    "w": 3,
+    "d": 0.25
+  },
+  "height": 2.5,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "yard",
+    "lights",
+    "lamps"
+  ],
+  "thumbnail": "ui/catalog/festoonPosts",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}

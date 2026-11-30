@@ -1,0 +1,42 @@
+{
+  "model": "environment/loungeSofa/loungeSofa",
+  "scale": [1.6327, 1.6304, 1.6585],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.6,
+    "d": 0.68
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.9,
+      "yaw": 3.1416
+    },
+    "seats": [
+      {
+        "x": -0.288,
+        "y": 0.375,
+        "z": 0.034,
+        "yaw": 0
+      },
+      {
+        "x": 0.288,
+        "y": 0.375,
+        "z": 0.034,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpet": "#F6C9B8",
+    "wood": "#D9A877"
+  },
+  "note": "Sofa in the front-left lounge corner (seen from behind: its back is toward the camera)."
+}

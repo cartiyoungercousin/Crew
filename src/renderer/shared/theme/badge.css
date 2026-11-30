@@ -1,0 +1,81 @@
+/* The state badge: a coloured shape with a white rim and an icon, one per semantic state */
+
+.state-badge {
+  --b-fill: var(--st-idle);
+  --b-ink: var(--st-idle-ink);
+  position: relative;
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  animation: cz-pop-in var(--dur-base) var(--ease-overshoot) backwards;
+}
+.state-badge[data-size='md'] {
+  width: var(--icon-md);
+  height: var(--icon-md);
+}
+.state-badge[data-size='lg'] {
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+}
+.state-badge[data-state='working'] {
+  --b-fill: var(--st-working);
+  --b-ink: var(--st-working-ink);
+}
+.state-badge[data-state='thinking'] {
+  --b-fill: var(--st-thinking);
+  --b-ink: var(--st-thinking-ink);
+}
+.state-badge[data-state='waiting'] {
+  --b-fill: var(--st-waiting);
+  --b-ink: var(--st-waiting-ink);
+  animation:
+    cz-pop-in var(--dur-slow) var(--ease-overshoot) backwards,
+    cz-hop var(--dur-pulse) var(--ease-standard) var(--dur-pulse) infinite;
+}
+.state-badge[data-state='error'] {
+  --b-fill: var(--st-error);
+  --b-ink: var(--st-error-ink);
+  animation:
+    cz-pop-in var(--dur-base) var(--ease-overshoot) backwards,
+    cz-shake calc(var(--dur-base) * 2.2) var(--ease-standard) var(--dur-base) 1;
+}
+.state-badge[data-state='done'] {
+  --b-fill: var(--st-done);
+  --b-ink: var(--st-done-ink);
+}
+
+.sbadge-shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: var(--b-fill);
+  stroke: var(--c-white);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  filter: drop-shadow(0 1px 0 color-mix(in srgb, var(--c-ink) 28%, transparent));
+}
+.sbadge-glyph {
+  position: relative;
+  color: var(--b-ink);
+}
+
+/* little life in each badge (constant motion, so linear is fine for the gear) */
+.state-badge[data-state='working'] .sbadge-glyph {
+  animation: cz-spin calc(var(--dur-loop) * 2.5) linear infinite;
+}
+.state-badge[data-state='thinking'] .sbadge-glyph circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cz-bob var(--dur-loop) var(--ease-standard) infinite;
+}
+.state-badge[data-state='thinking'] .sbadge-glyph circle:nth-child(2) {
+  animation-delay: calc(var(--dur-loop) * 0.12);
+}
+.state-badge[data-state='thinking'] .sbadge-glyph circle:nth-child(3) {
+  animation-delay: calc(var(--dur-loop) * 0.24);
+}

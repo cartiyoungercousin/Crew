@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "villa/glassRail200",
+  "set": "villa",
+  "module": "glassRail200",
+  "kind": "rail",
+  "class": "facade",
+  "description": "Glass railing 2 m, 1.1 m high",
+  "model": "architecture/villa/glassRail200",
+  "size": {
+    "d": 0.06,
+    "h": 1.1,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      1.1,
+      0.03
+    ],
+    "min": [
+      -1,
+      0,
+      -0.03
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.06,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "rail",
+        "parapet"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "rail",
+        "parapet"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 1.1,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "alpha": {
+    "glass": 0.3
+  },
+  "materials": {
+    "glass": "#CFE9F7",
+    "steel": "#DCD6CC",
+    "steelDark": "#B8B0A4"
+  },
+  "tris": 108,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "rail",
+    "terrace"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 2,
+  "id": "quiltBasket",
+  "name": "Quilt Basket",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 60
+  },
+  "comfort": 2,
+  "def": "quiltBasket",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.44,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "rose",
+      "name": "Rose quilt",
+      "swatch": "#EE8FB8"
+    },
+    {
+      "id": "cool",
+      "name": "Cool quilt",
+      "swatch": "#8E9BEA"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "cozy",
+    "bedroom"
+  ],
+  "thumbnail": "ui/catalog/quiltBasket",
+  "license": "Crew-Original"
+}

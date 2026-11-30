@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "desk",
+  "name": "Work Desk",
+  "category": "desk",
+  "price": {
+    "currency": "beans",
+    "amount": 150
+  },
+  "comfort": 1,
+  "def": "desk",
+  "footprint": {
+    "w": 0.9,
+    "d": 1.8
+  },
+  "height": 0.6,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "desk",
+    "office"
+  ],
+  "thumbnail": "ui/catalog/desk",
+  "license": "CC0-1.0",
+  "workSpot": {
+    "seats": 1
+  },
+  "ownedByDefault": true
+}

@@ -1,0 +1,143 @@
+
+
+.inline-edit {
+  position: relative;
+  /* the header classes it is used with clip their text; the soft note under the field must not be clipped */
+  overflow: visible;
+  text-overflow: clip;
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+}
+.inline-edit-text {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+  /* the negative side margins pull the text's padding outside its row */
+  max-width: calc(100% + var(--sp-1) * 2);
+  min-height: 0;
+  padding: 0 var(--sp-1);
+  margin: 0 calc(var(--sp-1) * -1);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  text-shadow: none;
+  animation: cz-pop-in var(--dur-slow) var(--ease-overshoot) backwards;
+}
+.inline-edit-text:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--c-raised) 60%, transparent);
+  box-shadow: none;
+  transform: none;
+}
+.inline-edit-text:active:not(:disabled) {
+  background: var(--c-sunken);
+  box-shadow: none;
+  transform: scale(var(--press-scale));
+}
+.inline-edit-value {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.inline-edit-text[data-empty='true'] .inline-edit-value {
+  color: var(--c-text-3);
+  font-weight: 600;
+}
+/* the pencil takes no room until the pointer or focus is on the text, so a long name keeps its space */
+.inline-edit-pencil {
+  flex: none;
+  width: 0;
+  height: var(--sp-3);
+  margin-left: calc(var(--sp-1) * -1);
+  opacity: 0;
+  transition:
+    width var(--dur-fast) var(--ease-standard),
+    opacity var(--dur-fast) var(--ease-standard);
+}
+.inline-edit-text:hover .inline-edit-pencil,
+.inline-edit-text:focus-visible .inline-edit-pencil {
+  width: var(--sp-3);
+  margin-left: 0;
+  opacity: 0.6;
+}
+.inline-edit-input[type='text'] {
+  width: 100%;
+  min-width: 8ch;
+  min-height: 0;
+  padding: 0 var(--sp-2);
+  border: var(--border-w) solid var(--c-focus);
+  border-radius: var(--radius-sm);
+  background: var(--c-raised);
+  box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--c-focus) 25%, transparent);
+  color: var(--c-text);
+  font: inherit;
+}
+.inline-edit-input[type='text']:focus {
+  outline: none;
+}
+
+/* a soft heads-up or error under a field */
+.inline-note {
+  position: absolute;
+  top: calc(100% + var(--sp-1));
+  left: 0;
+  z-index: var(--z-menu);
+  width: max-content;
+  max-width: 280px;
+  padding: 1px var(--sp-3);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
+  font: var(--type-small);
+  font-weight: 600;
+  white-space: normal;
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.inline-note[data-tone='warn'] {
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+}
+.inline-note[data-tone='error'] {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+.inline-note-flow {
+  position: static;
+  margin-top: var(--sp-1);
+  box-shadow: none;
+}
+
+/* agent settings: the identity fields */
+.identity-row {
+  align-items: start;
+}
+.identity-row .setting-label {
+  line-height: calc(var(--sp-5) + var(--sp-2));
+}
+.identity-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+.identity-input {
+  width: 100%;
+}
+.identity-input[data-saved] {
+  animation: cz-pop-in var(--dur-slow) var(--ease-overshoot) backwards;
+}
+.identity-row .swatches {
+  padding-top: var(--sp-1);
+}
+
+/* right-click menu on a character */
+.context-menu {
+  position: fixed;
+  right: auto;
+  min-width: 180px;
+  transform-origin: top left;
+}

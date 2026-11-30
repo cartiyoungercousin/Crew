@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "firePit",
+  "name": "Fire Pit",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 260
+  },
+  "comfort": 10,
+  "def": "firePit",
+  "footprint": {
+    "w": 1.25,
+    "d": 1
+  },
+  "height": 0.16,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/firePit",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ],
+  "maxPerHome": 2
+}

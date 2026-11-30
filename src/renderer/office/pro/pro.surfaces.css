@@ -1,0 +1,388 @@
+/* Professional mode, surface by surface: how the shared screens look as an operations console. */
+
+:root[data-mode='pro'] .wfb-sticker {
+  transform: none;
+  gap: var(--sp-2);
+}
+:root[data-mode='pro'] .wfb-sticker-face {
+  width: var(--sticker);
+  height: var(--sticker);
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: 0;
+  background: var(--c-sunken);
+  box-shadow: inset 3px 0 0 var(--rim);
+}
+:root[data-mode='pro'] .wfb-sticker-initial {
+  color: var(--c-text);
+  font: var(--type-ui);
+  font-weight: 600;
+  font-size: calc(var(--sticker) * 0.42);
+}
+:root[data-mode='pro'] .wfb-sticker-name {
+  transform: none;
+}
+:root[data-mode='pro'] .wfb-sticker[data-missing] .wfb-sticker-face {
+  background: var(--c-sunken);
+  filter: none;
+}
+/* the chat header's avatar */
+:root[data-mode='pro'] .avatar {
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: 0;
+  background: var(--c-sunken);
+  box-shadow: inset 3px 0 0 var(--accent);
+  color: var(--c-text);
+  font: var(--type-ui);
+  font-weight: 600;
+}
+:root[data-mode='pro'] .swatch,
+:root[data-mode='pro'] .swatch.custom {
+  border-radius: 0;
+}
+
+
+/* the summary strip: hairline-divided cells, a small caps label over a mono figure */
+:root[data-mode='pro'] .dash-stats {
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 0;
+  padding: 0;
+  border-bottom: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-panel);
+  overflow-x: auto;
+}
+:root[data-mode='pro'] .dash-stat {
+  flex: none;
+  justify-content: space-between;
+  min-width: 96px;
+  gap: var(--sp-1);
+  padding: var(--sp-2) var(--sp-3);
+  border-right: var(--border-hair) solid var(--c-border);
+}
+:root[data-mode='pro'] .dash-stat dt {
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+  text-transform: var(--pro-caps);
+  white-space: nowrap;
+}
+:root[data-mode='pro'] .dash-stat dd {
+  font: var(--type-hero);
+  font-size: var(--pro-size-kpi);
+  line-height: 22px;
+  font-weight: 600;
+}
+:root[data-mode='pro'] .dash-stat[data-tone='warn'] {
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+}
+:root[data-mode='pro'] .dash-stat[data-tone='warn'] dt,
+:root[data-mode='pro'] .dash-stat[data-tone='warn'] dd {
+  color: var(--st-waiting-ink);
+}
+:root[data-mode='pro'] .dash-stat[data-tone='dim'] dd {
+  color: var(--c-text-3);
+}
+:root[data-mode='pro'] .dash-stats-sep {
+  display: none;
+}
+
+/* the tab row and the room filter */
+:root[data-mode='pro'] .dash-tabs {
+  border-bottom: var(--border-hair) solid var(--c-border);
+  background: var(--c-panel);
+}
+:root[data-mode='pro'] .dash-tab {
+  border-radius: 0;
+}
+:root[data-mode='pro'] .dash-tab[aria-selected='true'] {
+  background: var(--c-raised);
+  border-color: transparent;
+  box-shadow: inset 0 -2px 0 var(--c-text);
+  color: var(--c-text);
+}
+:root[data-mode='pro'] .dash-tab-badge {
+  border-radius: 0;
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+}
+:root[data-mode='pro'] .wrapped-open {
+  display: none; /* Wrapped is a Crew keepsake; the plain Export report stays */
+}
+:root[data-mode='pro'] .dash-filter {
+  padding: var(--sp-2) var(--sp-3);
+  gap: 0;
+  border-bottom: var(--border-hair) solid var(--c-border);
+  background: var(--c-panel);
+}
+:root[data-mode='pro'] .dash-chip {
+  border-radius: 0;
+  border-color: var(--c-border);
+}
+:root[data-mode='pro'] .dash-chip + .dash-chip {
+  margin-left: -1px;
+}
+:root[data-mode='pro'] .dash-chip[aria-pressed='true'] {
+  border-color: var(--c-text);
+  background: var(--c-text);
+  color: var(--c-app-bg);
+  position: relative;
+}
+:root[data-mode='pro'] .dash-chip[aria-pressed='true'] .dash-chip-count {
+  color: var(--c-app-bg);
+}
+:root[data-mode='pro'] .dash-chip-needs {
+  border-radius: 0;
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+}
+
+/* a project is a band over its table; "needs you" is the same band in amber */
+:root[data-mode='pro'] .dash-head {
+  align-items: center;
+  padding: var(--sp-1) var(--sp-3);
+  border-block: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-raised);
+}
+:root[data-mode='pro'] .dash-head h2 {
+  font: var(--type-micro);
+  font-size: var(--pro-size-caps);
+  letter-spacing: var(--tracking-micro);
+  text-transform: var(--pro-caps);
+}
+:root[data-mode='pro'] .dash-count {
+  border-radius: 0;
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+}
+:root[data-mode='pro'] .dash-head-note {
+  font: var(--type-small);
+}
+:root[data-mode='pro'] .dash-folder {
+  font: var(--type-code);
+  font-size: var(--pro-size-caps);
+  color: var(--c-text-3);
+}
+:root[data-mode='pro'] .dash-needs:has(.dash-need) .dash-head {
+  border-block-color: var(--st-waiting);
+  background: var(--st-waiting-tint);
+}
+:root[data-mode='pro'] .dash-needs:has(.dash-need) .dash-head h2,
+:root[data-mode='pro'] .dash-needs:has(.dash-need) .dash-head-note {
+  color: var(--st-waiting-deep);
+}
+:root[data-mode='pro'] .dash-quiet {
+  padding: var(--sp-2) var(--sp-3);
+}
+:root[data-mode='pro'] .dash-list > li + li {
+  border-top: var(--border-hair) solid var(--c-border);
+}
+
+/* column heads: the same columns as the rows below them */
+:root[data-mode='pro'] .dash-colheads {
+  display: grid;
+  grid-template-columns: var(--pro-cols);
+  column-gap: var(--sp-3);
+  align-items: center;
+  height: 20px;
+  padding: 0 var(--sp-3) 0 calc(var(--sp-3) + 3px);
+  border-bottom: var(--border-hair) solid var(--c-border);
+  background: var(--c-sunken);
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+  text-transform: var(--pro-caps);
+}
+:root[data-mode='pro'] .dash-colheads span:last-child {
+  text-align: right;
+}
+:root[data-mode='pro'] .dash-colheads span:nth-child(4) {
+  text-align: right;
+}
+:root[data-mode='pro'] {
+  --pro-cols: 240px 148px minmax(0, 1fr) 84px auto;
+}
+
+/* needs you: one dense line per request, the buttons are Approve and Deny */
+:root[data-mode='pro'] .dash-need {
+  grid-template-columns: 200px minmax(0, 1fr) 3.5rem auto;
+  padding: var(--sp-1) var(--sp-3) var(--sp-1) calc(var(--sp-3) + 3px);
+  animation: none;
+  background: transparent;
+}
+:root[data-mode='pro'] .dash-need-who {
+  gap: var(--sp-2);
+}
+:root[data-mode='pro'] .dash-kind {
+  border-radius: 0;
+  padding: 0 var(--sp-2);
+}
+:root[data-mode='pro'] .dash-target {
+  border-radius: 0;
+  border: var(--border-hair) solid var(--c-border);
+}
+:root[data-mode='pro'] .dash-need-wait {
+  font-size: var(--pro-size-mono);
+}
+
+/* one agent: a row of a table */
+:root[data-mode='pro'] .dash-row {
+  grid-template-columns: var(--pro-cols);
+  column-gap: var(--sp-3);
+  padding: 0 var(--sp-3) 0 calc(var(--sp-3) + 3px);
+  animation: none;
+}
+:root[data-mode='pro'] .dash-row:hover {
+  background: var(--c-raised);
+}
+:root[data-mode='pro'] .dash-row[data-status='waiting'] {
+  background: color-mix(in srgb, var(--st-waiting) 8%, var(--c-panel));
+}
+:root[data-mode='pro'] .dash-row[data-status='error'] {
+  background: color-mix(in srgb, var(--st-error) 8%, var(--c-panel));
+}
+:root[data-mode='pro'] .dash-row[data-selected='true'] .dash-toggle {
+  background: var(--c-raised);
+  box-shadow: inset 0 0 0 var(--border-hair) var(--c-text);
+}
+:root[data-mode='pro'] .dash-toggle {
+  min-height: 34px;
+  padding: 0 var(--sp-1);
+  border-color: transparent;
+  gap: var(--sp-2);
+}
+:root[data-mode='pro'] .dash-name strong {
+  font-weight: 600;
+}
+:root[data-mode='pro'] .dash-terminal {
+  border-radius: 0;
+}
+:root[data-mode='pro'] .engine-chip {
+  border-radius: 0;
+}
+
+/* status: a state badge and a word on a flat tint, in a fixed-width cell */
+:root[data-mode='pro'] .dash-status {
+  padding: 1px var(--sp-2) 1px var(--sp-1);
+  border-radius: 0;
+  border: var(--border-hair) solid transparent;
+  font-weight: 600;
+}
+:root[data-mode='pro'] .dash-status[data-status='waiting'] {
+  border-color: var(--st-waiting);
+}
+:root[data-mode='pro'] .dash-status[data-status='error'],
+:root[data-mode='pro'] .dash-status[data-status='blocked'] {
+  border-color: var(--st-error);
+}
+:root[data-mode='pro'] .dash-activity {
+  font: var(--type-body);
+}
+:root[data-mode='pro'] .dash-activity-text {
+  animation: none;
+}
+:root[data-mode='pro'] .dash-time {
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 14px;
+}
+:root[data-mode='pro'] .dash-badge,
+:root[data-mode='pro'] .dash-queued {
+  border-radius: 0;
+}
+:root[data-mode='pro'] .dash-actions .dash-stop {
+  border-color: var(--c-line-strong);
+}
+/* the agent's monogram in a row: small, square, its colour as a bar */
+:root[data-mode='pro'] .dash-toggle .wfb-sticker {
+  --sticker: 22px !important;
+}
+:root[data-mode='pro'] .dash-preview {
+  display: none; /* the latest reply is in the chat beside the table; the row keeps to what the agent is doing */
+}
+:root[data-mode='pro'] .dash-sub {
+  margin-top: 0;
+  padding-bottom: var(--sp-1);
+}
+:root[data-mode='pro'] .dash-steps-bar {
+  border-radius: 0;
+}
+:root[data-mode='pro'] .dash-steps-bar span {
+  border-radius: 0;
+}
+:root[data-mode='pro'] .dash-meta {
+  padding-bottom: var(--sp-1);
+}
+:root[data-mode='pro'] .dash-detail {
+  border-top: var(--border-hair) dashed var(--c-border);
+}
+:root[data-mode='pro'] .dash-empty {
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: 0;
+  background: var(--c-panel);
+}
+:root[data-mode='pro'] .dash-empty h2 {
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+  text-transform: none;
+}
+
+:root[data-mode='pro'] .chat {
+  margin: 0;
+  border: 0;
+  border-left: var(--border-hair) solid var(--c-line-strong);
+  border-radius: 0;
+  background: var(--c-panel);
+  box-shadow: none;
+  animation: none;
+}
+:root[data-mode='pro'] .presence[data-closing] > .chat {
+  animation: none;
+}
+:root[data-mode='pro'] .chat-header {
+  border-bottom: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-raised);
+}
+/* the header's three buttons are words, not icons */
+:root[data-mode='pro'] .chat-header > button.icon-button {
+  width: auto;
+  min-width: 0;
+  padding: 0 var(--sp-2);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-sm);
+  font: var(--type-small);
+}
+:root[data-mode='pro'] .chat-header > button.icon-button .icon {
+  display: none;
+}
+:root[data-mode='pro'] .chat-header > button.speaker-toggle::before {
+  content: 'Voice';
+}
+:root[data-mode='pro'] .chat-header > button.speaker-toggle[data-muted='true']::before {
+  content: 'Voice off';
+}
+:root[data-mode='pro'] .chat-header > button[aria-label='Agent settings']::before {
+  content: 'Settings';
+}
+:root[data-mode='pro'] .chat-header > button[aria-label='Close chat']::before {
+  content: 'Close';
+}
+
+:root[data-mode='pro'] .rm-card[data-current='true'] .rm-name {
+  text-decoration-color: var(--c-text);
+}
+:root[data-mode='pro'] .q-row[data-pinned='true'] {
+  border-left-color: var(--c-text);
+}
+:root[data-mode='pro'] .rn[data-current='true'] {
+  box-shadow: 0 0 0 2px var(--c-text);
+}
+:root[data-mode='pro'] .rn[data-current='true'][data-selected='true'] {
+  border-color: var(--c-text);
+}
+:root[data-mode='pro'] .rn[data-kind='prompt'] {
+  border-left-color: var(--accent, var(--c-text));
+}
+:root[data-mode='pro'] .mod-scheme-switch {
+  display: none; /* the console has its own scheme (Settings > Appearance); the Modules view follows it */
+}

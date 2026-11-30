@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "bookPile",
+  "name": "Book Pile",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 25
+  },
+  "comfort": 1,
+  "def": "bookPile",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.48,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "pastel",
+      "name": "Pastel",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "cozy",
+    "books"
+  ],
+  "thumbnail": "ui/catalog/bookPile",
+  "license": "Crew-Original"
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "id": "skyscraper/cornerSign",
+  "set": "skyscraper",
+  "module": "cornerSign",
+  "kind": "sign",
+  "class": "facade",
+  "description": "Corner blade sign: a brass bracket on the corner column carries a hanging cream board with glowing CAFE letters that faces the diagonal (runs leave along +x and +z; place it at the shop corner of level 0)",
+  "model": "architecture/skyscraper/cornerSign",
+  "lods": [
+    "architecture/skyscraper/cornerSign.lod1",
+    "architecture/skyscraper/cornerSign.lod2"
+  ],
+  "size": {
+    "d": 0.8019,
+    "h": 0.66,
+    "w": 0.8019
+  },
+  "bbox": {
+    "max": [
+      -0.247,
+      2.72,
+      -0.247
+    ],
+    "min": [
+      -1.0488,
+      2.06,
+      -1.0488
+    ]
+  },
+  "footprint": {
+    "w": 0.802,
+    "d": 0.802,
+    "dx": -0.648,
+    "dz": -0.648
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "corner"
+      ],
+      "dx": -1,
+      "dz": -1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.3,
+      "z": -0.3
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "text": {
+      "virtual": true,
+      "x": -0.7243,
+      "y": 2.3,
+      "yaw": 3.927,
+      "z": -0.7243
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "board": "#B86A4B",
+    "brass": "#D9A441",
+    "cream": "#F8EBD3",
+    "glow": "#FFE3AE"
+  },
+  "tris": 600,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "sign",
+    "shopfront",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

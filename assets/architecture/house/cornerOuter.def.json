@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "house/cornerOuter",
+  "set": "house",
+  "module": "cornerOuter",
+  "kind": "corner",
+  "class": "facade",
+  "description": "Outside corner: white corner boards, boarded skirt and belt course wrapping round; runs leave along +x and +z (faces -x and -z are the facade)",
+  "model": "architecture/house/cornerOuter",
+  "size": {
+    "d": 0.275,
+    "h": 3,
+    "w": 0.275
+  },
+  "bbox": {
+    "max": [
+      0.075,
+      3,
+      0.075
+    ],
+    "min": [
+      -0.2,
+      0,
+      -0.2
+    ]
+  },
+  "footprint": {
+    "w": 0.275,
+    "d": 0.275,
+    "dx": -0.062,
+    "dz": -0.062
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "siding": "#A9C4A4",
+    "sidingDark": "#86A683",
+    "trim": "#FFF9EE",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {},
+  "tris": 240,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

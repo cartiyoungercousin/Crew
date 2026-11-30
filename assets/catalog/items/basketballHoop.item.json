@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "basketballHoop",
+  "name": "Basketball Hoop",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 400
+  },
+  "comfort": 8,
+  "def": "basketballHoop",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 2.44,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky pad",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint pad",
+      "swatch": "#7CC9A2"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "games",
+    "yard",
+    "sport"
+  ],
+  "thumbnail": "ui/catalog/basketballHoop",
+  "license": "Crew-Original",
+  "activity": "basketball",
+  "rooms": [
+    "yard",
+    "garage"
+  ],
+  "maxPerHome": 1
+}

@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "villa/cornerOuter",
+  "set": "villa",
+  "module": "cornerOuter",
+  "kind": "corner",
+  "class": "facade",
+  "description": "Outside corner with a softly rounded stucco edge; runs leave along +x and +z",
+  "model": "architecture/villa/cornerOuter",
+  "size": {
+    "d": 0.22,
+    "h": 3,
+    "w": 0.22
+  },
+  "bbox": {
+    "max": [
+      0.075,
+      3,
+      0.075
+    ],
+    "min": [
+      -0.145,
+      0,
+      -0.145
+    ]
+  },
+  "footprint": {
+    "w": 0.22,
+    "d": 0.22,
+    "dx": -0.035,
+    "dz": -0.035
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "frame": "#5A4636",
+    "stucco": "#FAF4EA",
+    "wallA": "#FBF1E1"
+  },
+  "tris": 76,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

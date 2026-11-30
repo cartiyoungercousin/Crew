@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.5,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "neonSign"
+  },
+  "note": "Neon Wave Sign: built in code (house/world/catalog), 1 x 0.25 x 0.5 m (w x d x h), front is +z. A glowing wave in bent glass tube."
+}

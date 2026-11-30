@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.75,
+    "d": 0.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 1.6,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "fireplace"
+  },
+  "note": "Stone Fireplace: built in code (house/world/catalog), 1.75 x 0.75 x 1.6 m (w x d x h), front is +z. A fieldstone hearth with a mantel. Press E to light a crackling fire."
+}
