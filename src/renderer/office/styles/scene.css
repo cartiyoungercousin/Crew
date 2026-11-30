@@ -1,0 +1,446 @@
+
+
+.status-label {
+  --accent: var(--accent-fallback);
+  --halo: var(--c-panel);
+  position: absolute;
+  /* above thought bubbles (their z-index is their screen y), below a full approval card (+10000) */
+  z-index: 5000;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  box-sizing: border-box;
+  max-width: var(--label-max-width);
+  padding: 0;
+  color: var(--c-text);
+  font: var(--type-ui);
+  text-shadow:
+    0 0 2px var(--halo),
+    0 0 3px var(--halo),
+    0 0 6px var(--halo),
+    0 0 10px color-mix(in srgb, var(--halo) 80%, transparent);
+  white-space: nowrap;
+  animation: cz-fade-in var(--dur-slow) var(--ease-enter) backwards;
+  will-change: transform;
+}
+/* only a label whose text was cut off takes the mouse (for the tooltip with the whole sentence) */
+.status-label[data-tip] {
+  pointer-events: auto;
+}
+.sl-badge {
+  display: inline-flex;
+  flex: none;
+  margin-right: 2px;
+}
+.sl-name {
+  flex: none;
+  max-width: 96px;
+  overflow: hidden;
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  text-overflow: ellipsis;
+}
+.sl-text {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font-weight: 500;
+  text-overflow: ellipsis;
+}
+/* an agent that looks off track */
+.sl-offtrack {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  margin-right: 2px;
+  border-radius: 50%;
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+  font: 700 10px/1 var(--font-ui, inherit);
+  text-shadow: none;
+}
+.status-label[data-offtrack='true'] .sl-text {
+  color: var(--st-waiting-deep);
+}
+.label-layer[data-scene='night'] .status-label[data-offtrack='true'] .sl-text {
+  color: var(--st-waiting);
+}
+.status-label[data-tone='approval'] .sl-text {
+  color: var(--c-text);
+}
+.status-label[data-tone='error'] .sl-text {
+  color: var(--st-error-deep);
+}
+.sl-timer {
+  flex: none;
+  color: var(--st-waiting-deep);
+  font: var(--type-timer);
+  letter-spacing: var(--tracking-micro);
+  font-variant-numeric: tabular-nums;
+  animation: cz-fade-in var(--dur-base) var(--ease-enter) backwards;
+}
+.sl-timer[data-late='true'] {
+  color: var(--st-error-deep);
+}
+/* an idle agent is just its name, a little quieter */
+.status-label[data-idle='true'][data-named='true'] {
+  opacity: 0.8;
+}
+.status-label[data-idle='true'][data-named='true'] .sl-badge,
+.status-label[data-idle='true'][data-named='true'] .sl-text {
+  display: none;
+}
+.status-label-small {
+  max-width: 160px;
+  font: var(--type-small);
+}
+.status-label-small .sl-name {
+  text-decoration: none;
+}
+
+/* ---- a planned label (labelPlan.ts) */
+.status-label[data-planned='true'] {
+  max-width: 340px;
+  /* a label that gives way, or comes back, does it softly */
+  transition: opacity var(--dur-slow) var(--ease-standard);
+}
+.status-label[data-planned='true'] .sl-name {
+  max-width: 208px;
+}
+/* a helper under the pointer says its whole task and what it does */
+.status-label[data-fullname='true'] {
+  max-width: 440px;
+}
+.status-label[data-fullname='true'] .sl-name {
+  max-width: 300px;
+}
+.status-label[data-planned='true'] .sl-text:empty,
+.status-label[data-planned='true'][data-textdrop='true'] .sl-text {
+  display: none;
+}
+.status-label[data-planned='true'] .sl-lead {
+  display: none;
+}
+.sl-helpers {
+  flex: none;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  white-space: nowrap;
+}
+.sl-helpers::before {
+  content: '·';
+  margin-right: var(--sp-1);
+  color: var(--c-text-3);
+}
+/* a quiet helper label: smaller and dimmer, no badge (its pose and thought cloud say what it does) */
+.status-label[data-calm='true'] {
+  opacity: 0.85;
+  font: var(--type-small);
+}
+.status-label[data-calm='true'] .sl-badge {
+  display: none;
+}
+.status-label[data-calm='true'] .sl-name {
+  max-width: 120px;
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+}
+/* a label that lost its place to another one fades out and lets the mouse through */
+.status-label[data-faded='true'] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* by night the room is dark: the halo turns to ink and the text to cream */
+.label-layer[data-scene='night'] .status-label,
+.label-layer[data-scene='night'] .tray-badge {
+  --halo: var(--c-ink);
+  color: var(--c-panel);
+}
+.label-layer[data-scene='night'] .sl-text,
+.label-layer[data-scene='night'] .sl-helpers {
+  color: color-mix(in srgb, var(--c-panel) 80%, transparent);
+}
+.label-layer[data-scene='night'] .status-label[data-tone='error'] .sl-text,
+.label-layer[data-scene='night'] .sl-timer[data-late='true'] {
+  color: var(--st-error-ink);
+}
+.label-layer[data-scene='night'] .sl-timer {
+  color: var(--st-waiting);
+}
+
+/* a label pushed away from its character keeps a thin line back to it */
+.status-leader {
+  position: absolute;
+  z-index: 4999;
+  left: 0;
+  top: 0;
+  width: var(--leader-w);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-ink) 55%, transparent);
+  pointer-events: none;
+  will-change: transform;
+}
+.status-leader::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: var(--sp-1);
+  height: var(--sp-1);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--c-ink) 55%, transparent);
+  translate: -50% 0;
+}
+.status-leader[data-end='bottom']::after {
+  bottom: calc(var(--sp-1) / -2);
+}
+.status-leader[data-end='top']::after {
+  top: calc(var(--sp-1) / -2);
+}
+
+.scene-bubble {
+  --tail-x: 50%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: max-content;
+  max-width: var(--bubble-max-width);
+  pointer-events: none; /* only the card takes clicks, so the camera works around it */
+  will-change: transform;
+}
+.scene-bubble[data-leaving] .sb-card {
+  animation: sb-out var(--dur-fast) var(--ease-exit) forwards;
+  pointer-events: none;
+}
+.sb-card {
+  --bubble-line: color-mix(in srgb, var(--c-line-strong) 80%, transparent);
+  position: relative;
+  box-sizing: border-box;
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-bubble) solid var(--bubble-border, var(--bubble-line));
+  border-radius: var(--radius-bubble);
+  background: var(--bubble-bg, var(--c-panel));
+  box-shadow: var(--shadow-bubble);
+  color: var(--c-text);
+  font: var(--type-ui);
+  font-weight: 500;
+  pointer-events: auto;
+  transform-origin: var(--tail-x) 100%;
+  animation: sb-in var(--dur-base) var(--ease-enter) backwards;
+}
+.sb-card::after {
+  content: '';
+  position: absolute;
+  box-sizing: border-box;
+  width: var(--tail-size);
+  height: var(--tail-size);
+  /* default: the tail hangs below the card, pointing down at the character */
+  left: var(--tail-x);
+  bottom: 0;
+  border: var(--border-bubble) solid var(--bubble-border, var(--bubble-line));
+  border-top: 0;
+  border-left: 0;
+  border-bottom-right-radius: 3px;
+  background: inherit;
+  transform: translate(-50%, 50%) rotate(45deg);
+}
+.scene-bubble[data-flipped='true'] .sb-card,
+.scene-bubble[data-edge='top'] .sb-card {
+  transform-origin: var(--tail-x) 0;
+}
+.scene-bubble[data-flipped='true'] .sb-card::after,
+.scene-bubble[data-edge='top'] .sb-card::after {
+  top: 0;
+  bottom: auto;
+  border: var(--border-bubble) solid var(--bubble-border, var(--bubble-line));
+  border-right: 0;
+  border-bottom: 0;
+  border-bottom-right-radius: 0;
+  border-top-left-radius: 3px;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.scene-bubble[data-edge='left'] .sb-card::after {
+  left: 0;
+  top: var(--tail-x);
+  bottom: auto;
+  border: var(--border-bubble) solid var(--bubble-border, var(--bubble-line));
+  border-top: 0;
+  border-right: 0;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 3px;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.scene-bubble[data-edge='right'] .sb-card::after {
+  left: auto;
+  right: 0;
+  top: var(--tail-x);
+  bottom: auto;
+  border: var(--border-bubble) solid var(--bubble-border, var(--bubble-line));
+  border-bottom: 0;
+  border-left: 0;
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 3px;
+  transform: translate(50%, -50%) rotate(45deg);
+}
+@keyframes sb-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--sp-1));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes sb-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* ---- the thought "..." */
+.sb-thought .sb-card {
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-pill);
+}
+.sb-thought .sb-card::after {
+  display: none;
+}
+.sb-puff {
+  position: absolute;
+  box-sizing: border-box;
+  border: var(--border-bubble) solid var(--bubble-line);
+  border-radius: 50%;
+  background: var(--bubble-bg, var(--c-panel));
+  pointer-events: none;
+}
+.sb-puff-a {
+  top: calc(100% + 3px);
+  left: calc(var(--tail-x) + var(--tip-dx, 0px) * 0.34);
+  width: 10px;
+  height: 10px;
+  translate: -50% 0;
+}
+.sb-puff-b {
+  top: calc(100% + 14px);
+  left: calc(var(--tail-x) + var(--tip-dx, 0px) * 0.8);
+  width: 7px;
+  height: 7px;
+  translate: -50% 0;
+}
+/* pinned to a screen edge or flipped below: the circles lead up to the head instead */
+.sb-thought[data-flipped='true'] .sb-puff-a,
+.sb-thought[data-edge] .sb-puff-a {
+  top: auto;
+  bottom: calc(100% + 3px);
+}
+.sb-thought[data-flipped='true'] .sb-puff-b,
+.sb-thought[data-edge] .sb-puff-b {
+  top: auto;
+  bottom: calc(100% + 14px);
+}
+.sb-dots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: var(--sp-4);
+}
+.sb-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--st-thinking);
+  animation: cz-bob var(--dur-loop) var(--ease-standard) infinite;
+}
+.sb-dots span:nth-child(2) {
+  animation-delay: calc(var(--dur-loop) * 0.12);
+}
+.sb-dots span:nth-child(3) {
+  animation-delay: calc(var(--dur-loop) * 0.24);
+}
+
+.sb-approval .sb-card {
+  min-width: 200px;
+  padding: var(--sp-3);
+}
+.ab-full {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.ab-title {
+  min-width: 0;
+  font: var(--type-ui);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.ab-title code {
+  padding: 0;
+  background: transparent;
+  font: var(--type-code);
+  font-weight: 500;
+}
+.ab-danger {
+  color: var(--st-error-deep);
+  font: var(--type-small);
+}
+.ab-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+}
+.ab-more {
+  margin-left: auto;
+}
+
+/* a request that would sit on top of another one fades away until its turn */
+.scene-bubble[data-collapsed='true'] {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--dur-base) var(--ease-exit),
+    visibility var(--dur-base) step-end;
+}
+.scene-bubble[data-collapsed='true'] .sb-card {
+  pointer-events: none;
+}
+.scene-bubble[data-collapsed='false'] {
+  transition: opacity var(--dur-base) var(--ease-enter);
+}
+
+/* a label that stands in for a collapsed bubble is a button: glyph, name and timer only, the rest on hover */
+.status-label[data-clickable='true'] {
+  pointer-events: auto;
+  cursor: pointer;
+}
+.status-label[data-clickable='true']:not(:hover) .sl-text {
+  display: none;
+}
+.status-label[data-clickable='true']:hover .sl-name {
+  text-decoration-thickness: 3px;
+}
+
+.tray-badge {
+  --accent: var(--accent-fallback);
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--c-text);
+  font: var(--type-small);
+  font-weight: 600;
+  text-shadow:
+    0 0 2px var(--c-panel),
+    0 0 4px var(--c-panel),
+    0 0 8px var(--c-panel);
+  white-space: nowrap;
+  animation: cz-fade-in var(--dur-slow) var(--ease-enter) backwards;
+  will-change: transform;
+}

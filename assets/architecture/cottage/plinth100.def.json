@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "cottage/plinth100",
+  "set": "cottage",
+  "module": "plinth100",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "Stone plinth 1.00 m (terrain -0.3 to +0.14)",
+  "model": "architecture/cottage/plinth100",
+  "size": {
+    "d": 0.075,
+    "h": 0.436,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      0.14,
+      -0.105
+    ],
+    "min": [
+      -0.5,
+      -0.296,
+      -0.18
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.075,
+    "dx": 0,
+    "dz": -0.142
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": -0.105
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": -0.105
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stoneA": "#CFC3B2",
+    "stoneB": "#DCD2C2",
+    "stoneCap": "#E8DFD0"
+  },
+  "tris": 48,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

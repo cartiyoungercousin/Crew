@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "tower/fireLadder",
+  "set": "tower",
+  "module": "fireLadder",
+  "kind": "fireEscape",
+  "class": "facade",
+  "description": "Drop ladder at the foot of the fire escape: from the last landing height 0.3 down to the terrain -0.3",
+  "model": "architecture/tower/fireLadder",
+  "size": {
+    "d": 0.37,
+    "h": 1.25,
+    "w": 0.54
+  },
+  "bbox": {
+    "max": [
+      0.27,
+      0.95,
+      -0.115
+    ],
+    "min": [
+      -0.27,
+      -0.3,
+      -0.485
+    ]
+  },
+  "footprint": {
+    "w": 0.54,
+    "d": 0.37,
+    "dx": 0,
+    "dz": -0.3
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "fireEscapeA",
+        "fireEscapeB"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "top",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.3,
+      "z": -0.115
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "steel": "#2B2A3A"
+  },
+  "tris": 114,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "fireEscape",
+    "ladder",
+    "steel"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "carCompact",
+  "name": "City Compact",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 2200
+  },
+  "comfort": 2,
+  "def": "carCompact",
+  "footprint": {
+    "w": 1.75,
+    "d": 3.5
+  },
+  "height": 1.55,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#9ED6B8"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#F2CF6B"
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "#F08A6E"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "vehicle",
+    "garage"
+  ],
+  "thumbnail": "ui/catalog/carCompact",
+  "license": "Crew-Original",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

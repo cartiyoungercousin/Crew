@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "villa/pergola",
+  "set": "villa",
+  "module": "pergola",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Terrace pergola 5.0 x 3.2 m, 2.6 m high (origin = footprint centre on the deck): four charcoal posts, honey beams and rafters with slats on top, three swags of emissive string lights under it",
+  "model": "architecture/villa/pergola",
+  "lods": [
+    "architecture/villa/pergola.lod1",
+    "architecture/villa/pergola.lod2"
+  ],
+  "size": {
+    "d": 3.2,
+    "h": 2.74,
+    "w": 5.2
+  },
+  "bbox": {
+    "max": [
+      2.6,
+      2.74,
+      1.6
+    ],
+    "min": [
+      -2.6,
+      0,
+      -1.6
+    ]
+  },
+  "footprint": {
+    "w": 5.2,
+    "d": 3.2,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 1.8
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": 2.2,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "beam": "#D9A877",
+    "beamDark": "#C99863",
+    "cord": "#5A4636",
+    "glow": "#FFE3AE",
+    "post": "#5A4636"
+  },
+  "meta": {
+    "place": "on the roof terrace deck (y = floor + 0.045), long side parallel to the back wall, 0.2 m off it, centred on the indoor room (or its glass door) that borders the terrace"
+  },
+  "tris": 1232,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "terrace",
+    "pergola",
+    "light",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

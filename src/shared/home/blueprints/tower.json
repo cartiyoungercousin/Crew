@@ -1,0 +1,3582 @@
+{
+  "schema": 2,
+  "tier": "tower",
+  "name": "Tower",
+  "price": 12000,
+  "style": "tower",
+  "lot": {
+    "w": 40,
+    "d": 48
+  },
+  "floors": [
+    {
+      "level": -1,
+      "kind": "fitted",
+      "rooms": [
+        {
+          "id": "bhall",
+          "name": "Stair hall",
+          "kind": "hall",
+          "rect": {
+            "minX": 19,
+            "maxX": 23,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "gym",
+          "name": "Gym",
+          "kind": "gym",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallSky"
+        },
+        {
+          "id": "parking",
+          "name": "Parking",
+          "kind": "garage",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        }
+      ],
+      "doors": [
+        {
+          "id": "bhall-gym",
+          "rooms": [
+            "bhall",
+            "gym"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 12,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "bhall-parking",
+          "rooms": [
+            "bhall",
+            "parking"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 13,
+          "width": 2,
+          "module": "a200"
+        }
+      ],
+      "windows": []
+    },
+    {
+      "level": 0,
+      "kind": "fitted",
+      "rooms": [
+        {
+          "id": "hall",
+          "name": "Hall",
+          "kind": "hall",
+          "rect": {
+            "minX": 19,
+            "maxX": 23,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "living",
+          "name": "Living room",
+          "kind": "living",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 6,
+            "maxZ": 12
+          },
+          "floorMat": "floorHoney",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "kitchen",
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 12,
+            "maxZ": 20
+          },
+          "floorMat": "floorBirch",
+          "wallMat": "wallMint"
+        },
+        {
+          "id": "office",
+          "name": "Home office",
+          "kind": "office",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 6,
+            "maxZ": 12
+          },
+          "floorMat": "floorBirch",
+          "wallMat": "wallPeriwinkle"
+        },
+        {
+          "id": "den",
+          "name": "Den",
+          "kind": "lounge",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 12,
+            "maxZ": 20
+          },
+          "floorMat": "floorWalnut",
+          "wallMat": "wallButter"
+        },
+        {
+          "id": "frontyard",
+          "name": "Front yard",
+          "kind": "yard",
+          "rect": {
+            "minX": 2,
+            "maxX": 38,
+            "minZ": 0,
+            "maxZ": 6
+          },
+          "floorMat": "floorHoney",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "pool",
+          "name": "Pool and deck",
+          "kind": "pool",
+          "rect": {
+            "minX": 10,
+            "maxX": 30,
+            "minZ": 20,
+            "maxZ": 30
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "yard",
+          "name": "Back yard",
+          "kind": "yard",
+          "rect": {
+            "minX": 2,
+            "maxX": 38,
+            "minZ": 30,
+            "maxZ": 46
+          },
+          "floorMat": "floorHoney",
+          "wallMat": "wallCream"
+        }
+      ],
+      "doors": [
+        {
+          "id": "front",
+          "rooms": [
+            "hall",
+            "frontyard"
+          ],
+          "axis": "z",
+          "at": 6,
+          "center": 21,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "hall-living",
+          "rooms": [
+            "hall",
+            "living"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 8,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "hall-kitchen",
+          "rooms": [
+            "hall",
+            "kitchen"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 18,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "hall-office",
+          "rooms": [
+            "hall",
+            "office"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 8,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "hall-den",
+          "rooms": [
+            "hall",
+            "den"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 18,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "living-kitchen",
+          "rooms": [
+            "living",
+            "kitchen"
+          ],
+          "axis": "z",
+          "at": 12,
+          "center": 17,
+          "width": 2,
+          "module": "a200"
+        },
+        {
+          "id": "kitchen-pool",
+          "rooms": [
+            "kitchen",
+            "pool"
+          ],
+          "axis": "z",
+          "at": 20,
+          "center": 16,
+          "width": 2,
+          "module": "d200"
+        },
+        {
+          "id": "den-pool",
+          "rooms": [
+            "den",
+            "pool"
+          ],
+          "axis": "z",
+          "at": 20,
+          "center": 25,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "hall-pool",
+          "rooms": [
+            "hall",
+            "pool"
+          ],
+          "axis": "z",
+          "at": 20,
+          "center": 21,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "pool-yard",
+          "rooms": [
+            "pool",
+            "yard"
+          ],
+          "axis": "z",
+          "at": 30,
+          "center": 20,
+          "width": 2,
+          "module": "a200"
+        }
+      ],
+      "windows": [
+        {
+          "id": "w-living-n0",
+          "roomId": "living",
+          "axis": "z",
+          "at": 6,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-living-n1",
+          "roomId": "living",
+          "axis": "z",
+          "at": 6,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-living-w2",
+          "roomId": "living",
+          "axis": "x",
+          "at": 13,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-living-w3",
+          "roomId": "living",
+          "axis": "x",
+          "at": 13,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-kitchen-w4",
+          "roomId": "kitchen",
+          "axis": "x",
+          "at": 13,
+          "center": 14,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-kitchen-w5",
+          "roomId": "kitchen",
+          "axis": "x",
+          "at": 13,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-kitchen-w6",
+          "roomId": "kitchen",
+          "axis": "x",
+          "at": 13,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-office-n7",
+          "roomId": "office",
+          "axis": "z",
+          "at": 6,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-office-e8",
+          "roomId": "office",
+          "axis": "x",
+          "at": 27,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-office-e9",
+          "roomId": "office",
+          "axis": "x",
+          "at": 27,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-den-e10",
+          "roomId": "den",
+          "axis": "x",
+          "at": 27,
+          "center": 14,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-den-e11",
+          "roomId": "den",
+          "axis": "x",
+          "at": 27,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-den-e12",
+          "roomId": "den",
+          "axis": "x",
+          "at": 27,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "kind": "fitted",
+      "rooms": [
+        {
+          "id": "core1",
+          "name": "Core",
+          "kind": "hall",
+          "rect": {
+            "minX": 19,
+            "maxX": 23,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "workroom",
+          "name": "Work room",
+          "kind": "office",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 6,
+            "maxZ": 14
+          },
+          "floorMat": "floorSage",
+          "wallMat": "wallPeriwinkle"
+        },
+        {
+          "id": "meeting",
+          "name": "Meeting room",
+          "kind": "meeting",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 14,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallMint"
+        },
+        {
+          "id": "study",
+          "name": "Study",
+          "kind": "office",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 6,
+            "maxZ": 12
+          },
+          "floorMat": "floorSage",
+          "wallMat": "wallPeriwinkle"
+        },
+        {
+          "id": "library",
+          "name": "Library",
+          "kind": "lounge",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 12,
+            "maxZ": 20
+          },
+          "floorMat": "floorWalnut",
+          "wallMat": "wallButter"
+        }
+      ],
+      "doors": [
+        {
+          "id": "core1-workroom",
+          "rooms": [
+            "core1",
+            "workroom"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 9,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core1-meeting",
+          "rooms": [
+            "core1",
+            "meeting"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 18,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core1-study",
+          "rooms": [
+            "core1",
+            "study"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 8,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core1-library",
+          "rooms": [
+            "core1",
+            "library"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 18,
+          "width": 1,
+          "module": "d100"
+        }
+      ],
+      "windows": [
+        {
+          "id": "w-core1-n0",
+          "roomId": "core1",
+          "axis": "z",
+          "at": 6,
+          "center": 21,
+          "width": 1,
+          "module": "w100"
+        },
+        {
+          "id": "w-core1-s1",
+          "roomId": "core1",
+          "axis": "z",
+          "at": 20,
+          "center": 21,
+          "width": 1,
+          "module": "w100"
+        },
+        {
+          "id": "w-workroom-n2",
+          "roomId": "workroom",
+          "axis": "z",
+          "at": 6,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-workroom-n3",
+          "roomId": "workroom",
+          "axis": "z",
+          "at": 6,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-workroom-w4",
+          "roomId": "workroom",
+          "axis": "x",
+          "at": 13,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-workroom-w5",
+          "roomId": "workroom",
+          "axis": "x",
+          "at": 13,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-meeting-s6",
+          "roomId": "meeting",
+          "axis": "z",
+          "at": 20,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-meeting-s7",
+          "roomId": "meeting",
+          "axis": "z",
+          "at": 20,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-meeting-w8",
+          "roomId": "meeting",
+          "axis": "x",
+          "at": 13,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-meeting-w9",
+          "roomId": "meeting",
+          "axis": "x",
+          "at": 13,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-study-n10",
+          "roomId": "study",
+          "axis": "z",
+          "at": 6,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-study-e11",
+          "roomId": "study",
+          "axis": "x",
+          "at": 27,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-study-e12",
+          "roomId": "study",
+          "axis": "x",
+          "at": 27,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-library-s13",
+          "roomId": "library",
+          "axis": "z",
+          "at": 20,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-library-e14",
+          "roomId": "library",
+          "axis": "x",
+          "at": 27,
+          "center": 14,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-library-e15",
+          "roomId": "library",
+          "axis": "x",
+          "at": 27,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-library-e16",
+          "roomId": "library",
+          "axis": "x",
+          "at": 27,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "kind": "fitted",
+      "rooms": [
+        {
+          "id": "core2",
+          "name": "Core",
+          "kind": "hall",
+          "rect": {
+            "minX": 19,
+            "maxX": 23,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "gameroom",
+          "name": "Game room",
+          "kind": "game",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 6,
+            "maxZ": 14
+          },
+          "floorMat": "floorWalnut",
+          "wallMat": "wallLilac"
+        },
+        {
+          "id": "lounge",
+          "name": "Lounge",
+          "kind": "lounge",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 14,
+            "maxZ": 20
+          },
+          "floorMat": "floorHoney",
+          "wallMat": "wallBlush"
+        },
+        {
+          "id": "playroom",
+          "name": "Play room",
+          "kind": "game",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 6,
+            "maxZ": 14
+          },
+          "floorMat": "floorWalnut",
+          "wallMat": "wallButter"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade",
+          "kind": "lounge",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 14,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallLilac"
+        }
+      ],
+      "doors": [
+        {
+          "id": "core2-gameroom",
+          "rooms": [
+            "core2",
+            "gameroom"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 9,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core2-lounge",
+          "rooms": [
+            "core2",
+            "lounge"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 18,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core2-playroom",
+          "rooms": [
+            "core2",
+            "playroom"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 8,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core2-arcade",
+          "rooms": [
+            "core2",
+            "arcade"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 18,
+          "width": 1,
+          "module": "d100"
+        }
+      ],
+      "windows": [
+        {
+          "id": "w-core2-n0",
+          "roomId": "core2",
+          "axis": "z",
+          "at": 6,
+          "center": 21,
+          "width": 1,
+          "module": "w100"
+        },
+        {
+          "id": "w-core2-s1",
+          "roomId": "core2",
+          "axis": "z",
+          "at": 20,
+          "center": 21,
+          "width": 1,
+          "module": "w100"
+        },
+        {
+          "id": "w-gameroom-n2",
+          "roomId": "gameroom",
+          "axis": "z",
+          "at": 6,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-gameroom-n3",
+          "roomId": "gameroom",
+          "axis": "z",
+          "at": 6,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-gameroom-w4",
+          "roomId": "gameroom",
+          "axis": "x",
+          "at": 13,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-gameroom-w5",
+          "roomId": "gameroom",
+          "axis": "x",
+          "at": 13,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-lounge-s6",
+          "roomId": "lounge",
+          "axis": "z",
+          "at": 20,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-lounge-s7",
+          "roomId": "lounge",
+          "axis": "z",
+          "at": 20,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-lounge-w8",
+          "roomId": "lounge",
+          "axis": "x",
+          "at": 13,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-lounge-w9",
+          "roomId": "lounge",
+          "axis": "x",
+          "at": 13,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-playroom-n10",
+          "roomId": "playroom",
+          "axis": "z",
+          "at": 6,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-playroom-e11",
+          "roomId": "playroom",
+          "axis": "x",
+          "at": 27,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-playroom-e12",
+          "roomId": "playroom",
+          "axis": "x",
+          "at": 27,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-arcade-s13",
+          "roomId": "arcade",
+          "axis": "z",
+          "at": 20,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-arcade-e14",
+          "roomId": "arcade",
+          "axis": "x",
+          "at": 27,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-arcade-e15",
+          "roomId": "arcade",
+          "axis": "x",
+          "at": 27,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "kind": "fitted",
+      "rooms": [
+        {
+          "id": "core3",
+          "name": "Core",
+          "kind": "hall",
+          "rect": {
+            "minX": 19,
+            "maxX": 23,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "bedroom1",
+          "name": "Bedroom",
+          "kind": "bedroom",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 6,
+            "maxZ": 12
+          },
+          "floorMat": "floorBlush",
+          "wallMat": "wallBlush"
+        },
+        {
+          "id": "bedroom2",
+          "name": "Guest room",
+          "kind": "bedroom",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 12,
+            "maxZ": 20
+          },
+          "floorMat": "floorBirch",
+          "wallMat": "wallLilac"
+        },
+        {
+          "id": "bedroom3",
+          "name": "Kids room",
+          "kind": "bedroom",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorHoney",
+          "wallMat": "wallMint"
+        }
+      ],
+      "doors": [
+        {
+          "id": "core3-bedroom1",
+          "rooms": [
+            "core3",
+            "bedroom1"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 8,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core3-bedroom2",
+          "rooms": [
+            "core3",
+            "bedroom2"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 18,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core3-bedroom3",
+          "rooms": [
+            "core3",
+            "bedroom3"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 12,
+          "width": 1,
+          "module": "d100"
+        }
+      ],
+      "windows": [
+        {
+          "id": "w-core3-n0",
+          "roomId": "core3",
+          "axis": "z",
+          "at": 6,
+          "center": 21,
+          "width": 1,
+          "module": "w100"
+        },
+        {
+          "id": "w-core3-s1",
+          "roomId": "core3",
+          "axis": "z",
+          "at": 20,
+          "center": 21,
+          "width": 1,
+          "module": "w100"
+        },
+        {
+          "id": "w-bedroom1-n2",
+          "roomId": "bedroom1",
+          "axis": "z",
+          "at": 6,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom1-n3",
+          "roomId": "bedroom1",
+          "axis": "z",
+          "at": 6,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom1-w4",
+          "roomId": "bedroom1",
+          "axis": "x",
+          "at": 13,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom1-w5",
+          "roomId": "bedroom1",
+          "axis": "x",
+          "at": 13,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom2-s6",
+          "roomId": "bedroom2",
+          "axis": "z",
+          "at": 20,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom2-s7",
+          "roomId": "bedroom2",
+          "axis": "z",
+          "at": 20,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom2-w8",
+          "roomId": "bedroom2",
+          "axis": "x",
+          "at": 13,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom2-w9",
+          "roomId": "bedroom2",
+          "axis": "x",
+          "at": 13,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom3-n10",
+          "roomId": "bedroom3",
+          "axis": "z",
+          "at": 6,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom3-s11",
+          "roomId": "bedroom3",
+          "axis": "z",
+          "at": 20,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom3-e12",
+          "roomId": "bedroom3",
+          "axis": "x",
+          "at": 27,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom3-e13",
+          "roomId": "bedroom3",
+          "axis": "x",
+          "at": 27,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom3-e14",
+          "roomId": "bedroom3",
+          "axis": "x",
+          "at": 27,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-bedroom3-e15",
+          "roomId": "bedroom3",
+          "axis": "x",
+          "at": 27,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "fitted",
+      "rooms": [
+        {
+          "id": "core4",
+          "name": "Core",
+          "kind": "hall",
+          "rect": {
+            "minX": 19,
+            "maxX": 23,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "penthouse",
+          "name": "Penthouse",
+          "kind": "living",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 6,
+            "maxZ": 14
+          },
+          "floorMat": "floorHoney",
+          "wallMat": "wallCream"
+        },
+        {
+          "id": "cinema",
+          "name": "Cinema",
+          "kind": "lounge",
+          "rect": {
+            "minX": 13,
+            "maxX": 19,
+            "minZ": 14,
+            "maxZ": 20
+          },
+          "floorMat": "floorWalnut",
+          "wallMat": "wallLilac"
+        },
+        {
+          "id": "suite",
+          "name": "Suite",
+          "kind": "bedroom",
+          "rect": {
+            "minX": 23,
+            "maxX": 27,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorBlush",
+          "wallMat": "wallBlush"
+        }
+      ],
+      "doors": [
+        {
+          "id": "core4-penthouse",
+          "rooms": [
+            "core4",
+            "penthouse"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 9,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core4-cinema",
+          "rooms": [
+            "core4",
+            "cinema"
+          ],
+          "axis": "x",
+          "at": 19,
+          "center": 18,
+          "width": 1,
+          "module": "d100"
+        },
+        {
+          "id": "core4-suite",
+          "rooms": [
+            "core4",
+            "suite"
+          ],
+          "axis": "x",
+          "at": 23,
+          "center": 12,
+          "width": 1,
+          "module": "d100"
+        }
+      ],
+      "windows": [
+        {
+          "id": "w-core4-n0",
+          "roomId": "core4",
+          "axis": "z",
+          "at": 6,
+          "center": 21,
+          "width": 1,
+          "module": "w100"
+        },
+        {
+          "id": "w-core4-s1",
+          "roomId": "core4",
+          "axis": "z",
+          "at": 20,
+          "center": 21,
+          "width": 1,
+          "module": "w100"
+        },
+        {
+          "id": "w-penthouse-n2",
+          "roomId": "penthouse",
+          "axis": "z",
+          "at": 6,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-penthouse-n3",
+          "roomId": "penthouse",
+          "axis": "z",
+          "at": 6,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-penthouse-w4",
+          "roomId": "penthouse",
+          "axis": "x",
+          "at": 13,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-penthouse-w5",
+          "roomId": "penthouse",
+          "axis": "x",
+          "at": 13,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-cinema-s6",
+          "roomId": "cinema",
+          "axis": "z",
+          "at": 20,
+          "center": 15,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-cinema-s7",
+          "roomId": "cinema",
+          "axis": "z",
+          "at": 20,
+          "center": 17,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-cinema-w8",
+          "roomId": "cinema",
+          "axis": "x",
+          "at": 13,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-cinema-w9",
+          "roomId": "cinema",
+          "axis": "x",
+          "at": 13,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-suite-n10",
+          "roomId": "suite",
+          "axis": "z",
+          "at": 6,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-suite-s11",
+          "roomId": "suite",
+          "axis": "z",
+          "at": 20,
+          "center": 25,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-suite-e12",
+          "roomId": "suite",
+          "axis": "x",
+          "at": 27,
+          "center": 8,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-suite-e13",
+          "roomId": "suite",
+          "axis": "x",
+          "at": 27,
+          "center": 10,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-suite-e14",
+          "roomId": "suite",
+          "axis": "x",
+          "at": 27,
+          "center": 16,
+          "width": 1.5,
+          "module": "w150"
+        },
+        {
+          "id": "w-suite-e15",
+          "roomId": "suite",
+          "axis": "x",
+          "at": 27,
+          "center": 18,
+          "width": 1.5,
+          "module": "w150"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "kind": "fitted",
+      "rooms": [
+        {
+          "id": "rooftop",
+          "name": "Roof terrace",
+          "kind": "terrace",
+          "rect": {
+            "minX": 13,
+            "maxX": 27,
+            "minZ": 6,
+            "maxZ": 20
+          },
+          "floorMat": "floorSlate",
+          "wallMat": "wallCream"
+        }
+      ],
+      "doors": [],
+      "windows": []
+    }
+  ],
+  "connectors": [
+    {
+      "id": "elevator",
+      "kind": "elevator",
+      "module": "elevator",
+      "levels": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rect": {
+        "minX": 20,
+        "maxX": 22,
+        "minZ": 9.5,
+        "maxZ": 11.5
+      },
+      "yaw": 0,
+      "entries": [
+        {
+          "level": -1,
+          "at": {
+            "x": 21,
+            "z": 12.7
+          },
+          "roomId": "bhall"
+        },
+        {
+          "level": 0,
+          "at": {
+            "x": 21,
+            "z": 12.7
+          },
+          "roomId": "hall"
+        },
+        {
+          "level": 1,
+          "at": {
+            "x": 21,
+            "z": 12.7
+          },
+          "roomId": "core1"
+        },
+        {
+          "level": 2,
+          "at": {
+            "x": 21,
+            "z": 12.7
+          },
+          "roomId": "core2"
+        },
+        {
+          "level": 3,
+          "at": {
+            "x": 21,
+            "z": 12.7
+          },
+          "roomId": "core3"
+        },
+        {
+          "level": 4,
+          "at": {
+            "x": 21,
+            "z": 12.7
+          },
+          "roomId": "core4"
+        },
+        {
+          "level": 5,
+          "at": {
+            "x": 21,
+            "z": 12.7
+          },
+          "roomId": "rooftop"
+        }
+      ]
+    },
+    {
+      "id": "stairs-0",
+      "kind": "stairs",
+      "module": "stairU",
+      "levels": [
+        -1,
+        0
+      ],
+      "rect": {
+        "minX": 19.75,
+        "maxX": 22.5,
+        "minZ": 13.5,
+        "maxZ": 16.5
+      },
+      "yaw": 0,
+      "entries": [
+        {
+          "level": -1,
+          "at": {
+            "x": 20.5,
+            "z": 17
+          },
+          "roomId": "bhall"
+        },
+        {
+          "level": 0,
+          "at": {
+            "x": 21.75,
+            "z": 17
+          },
+          "roomId": "hall"
+        }
+      ]
+    },
+    {
+      "id": "stairs-1",
+      "kind": "stairs",
+      "module": "stairU",
+      "levels": [
+        0,
+        1
+      ],
+      "rect": {
+        "minX": 19.75,
+        "maxX": 22.5,
+        "minZ": 13.5,
+        "maxZ": 16.5
+      },
+      "yaw": 0,
+      "entries": [
+        {
+          "level": 0,
+          "at": {
+            "x": 20.5,
+            "z": 17
+          },
+          "roomId": "hall"
+        },
+        {
+          "level": 1,
+          "at": {
+            "x": 21.75,
+            "z": 17
+          },
+          "roomId": "core1"
+        }
+      ]
+    },
+    {
+      "id": "stairs-2",
+      "kind": "stairs",
+      "module": "stairU",
+      "levels": [
+        1,
+        2
+      ],
+      "rect": {
+        "minX": 19.75,
+        "maxX": 22.5,
+        "minZ": 13.5,
+        "maxZ": 16.5
+      },
+      "yaw": 0,
+      "entries": [
+        {
+          "level": 1,
+          "at": {
+            "x": 20.5,
+            "z": 17
+          },
+          "roomId": "core1"
+        },
+        {
+          "level": 2,
+          "at": {
+            "x": 21.75,
+            "z": 17
+          },
+          "roomId": "core2"
+        }
+      ]
+    },
+    {
+      "id": "stairs-3",
+      "kind": "stairs",
+      "module": "stairU",
+      "levels": [
+        2,
+        3
+      ],
+      "rect": {
+        "minX": 19.75,
+        "maxX": 22.5,
+        "minZ": 13.5,
+        "maxZ": 16.5
+      },
+      "yaw": 0,
+      "entries": [
+        {
+          "level": 2,
+          "at": {
+            "x": 20.5,
+            "z": 17
+          },
+          "roomId": "core2"
+        },
+        {
+          "level": 3,
+          "at": {
+            "x": 21.75,
+            "z": 17
+          },
+          "roomId": "core3"
+        }
+      ]
+    },
+    {
+      "id": "stairs-4",
+      "kind": "stairs",
+      "module": "stairU",
+      "levels": [
+        3,
+        4
+      ],
+      "rect": {
+        "minX": 19.75,
+        "maxX": 22.5,
+        "minZ": 13.5,
+        "maxZ": 16.5
+      },
+      "yaw": 0,
+      "entries": [
+        {
+          "level": 3,
+          "at": {
+            "x": 20.5,
+            "z": 17
+          },
+          "roomId": "core3"
+        },
+        {
+          "level": 4,
+          "at": {
+            "x": 21.75,
+            "z": 17
+          },
+          "roomId": "core4"
+        }
+      ]
+    },
+    {
+      "id": "stairs-5",
+      "kind": "stairs",
+      "module": "stairU",
+      "levels": [
+        4,
+        5
+      ],
+      "rect": {
+        "minX": 19.75,
+        "maxX": 22.5,
+        "minZ": 13.5,
+        "maxZ": 16.5
+      },
+      "yaw": 0,
+      "entries": [
+        {
+          "level": 4,
+          "at": {
+            "x": 20.5,
+            "z": 17
+          },
+          "roomId": "core4"
+        },
+        {
+          "level": 5,
+          "at": {
+            "x": 21.75,
+            "z": 17
+          },
+          "roomId": "rooftop"
+        }
+      ]
+    }
+  ],
+  "roofs": [
+    {
+      "rect": {
+        "minX": 13,
+        "maxX": 27,
+        "minZ": 6,
+        "maxZ": 20
+      },
+      "kind": "terrace",
+      "level": 4
+    }
+  ],
+  "entrance": {
+    "roomId": "hall",
+    "at": {
+      "x": 21,
+      "z": 7
+    }
+  },
+  "gate": {
+    "at": {
+      "x": 21,
+      "z": 0
+    }
+  },
+  "workSeats": 20,
+  "starter": [
+    {
+      "key": "kitchen-table",
+      "itemId": "tableCross",
+      "roomId": "kitchen",
+      "x": 16.5,
+      "z": 15.5,
+      "rot": 0
+    },
+    {
+      "key": "office-desk-1",
+      "itemId": "desk",
+      "roomId": "office",
+      "x": 26.25,
+      "z": 8.25,
+      "rot": 180
+    },
+    {
+      "key": "office-desk-2",
+      "itemId": "desk",
+      "roomId": "office",
+      "x": 26.25,
+      "z": 10.5,
+      "rot": 180
+    },
+    {
+      "key": "workroom-bench-1",
+      "itemId": "benchDesk",
+      "roomId": "workroom",
+      "x": 14.75,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "key": "workroom-bench-2",
+      "itemId": "benchDesk",
+      "roomId": "workroom",
+      "x": 17.25,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "key": "meeting-table",
+      "itemId": "tableCross",
+      "roomId": "meeting",
+      "x": 16,
+      "z": 17,
+      "rot": 0
+    },
+    {
+      "key": "study-desk-1",
+      "itemId": "desk",
+      "roomId": "study",
+      "x": 26.25,
+      "z": 8.25,
+      "rot": 180
+    },
+    {
+      "key": "study-desk-2",
+      "itemId": "desk",
+      "roomId": "study",
+      "x": 26.25,
+      "z": 10.5,
+      "rot": 180
+    },
+    {
+      "key": "hall-doormat",
+      "itemId": "rugDoormat",
+      "roomId": "hall",
+      "x": 21,
+      "z": 6.5,
+      "rot": 0
+    },
+    {
+      "key": "hall-coats",
+      "itemId": "coatHooks",
+      "roomId": "hall",
+      "x": 19,
+      "z": 7,
+      "rot": 90
+    },
+    {
+      "key": "living-sofa",
+      "itemId": "loungeSofa",
+      "roomId": "living",
+      "x": 13.5,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "living-coffee",
+      "itemId": "tableCoffee",
+      "roomId": "living",
+      "x": 15.5,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "living-rug",
+      "itemId": "rugRectangle",
+      "roomId": "living",
+      "x": 15.75,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "living-tv",
+      "itemId": "cabinetTelevision",
+      "roomId": "living",
+      "x": 18.5,
+      "z": 10.75,
+      "rot": 270
+    },
+    {
+      "key": "living-bookcase-1",
+      "itemId": "bookcaseOpen",
+      "roomId": "living",
+      "x": 14,
+      "z": 6.5,
+      "rot": 0
+    },
+    {
+      "key": "living-bookcase-2",
+      "itemId": "bookcaseClosedDoors",
+      "roomId": "living",
+      "x": 15,
+      "z": 6.5,
+      "rot": 0
+    },
+    {
+      "key": "living-lamp",
+      "itemId": "lampRoundFloor",
+      "roomId": "living",
+      "x": 13.25,
+      "z": 7.5,
+      "rot": 90
+    },
+    {
+      "key": "living-plant-1",
+      "itemId": "fernBig",
+      "roomId": "living",
+      "x": 16.5,
+      "z": 6.75,
+      "rot": 0
+    },
+    {
+      "key": "living-plant-2",
+      "itemId": "pottedPlant",
+      "roomId": "living",
+      "x": 18,
+      "z": 10.75,
+      "rot": 180
+    },
+    {
+      "key": "living-chair",
+      "itemId": "loungeChair",
+      "roomId": "living",
+      "x": 17.5,
+      "z": 9.5,
+      "rot": 225
+    },
+    {
+      "key": "living-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "living",
+      "x": 13,
+      "z": 6.75,
+      "rot": 90
+    },
+    {
+      "key": "living-frame-square",
+      "itemId": "frameSquare",
+      "roomId": "living",
+      "x": 15,
+      "z": 12,
+      "rot": 180
+    },
+    {
+      "key": "living-frame-tall",
+      "itemId": "frameTall",
+      "roomId": "living",
+      "x": 15.75,
+      "z": 12,
+      "rot": 180
+    },
+    {
+      "key": "living-fig",
+      "itemId": "fiddleFig",
+      "roomId": "living",
+      "x": 13.5,
+      "z": 11.5,
+      "rot": 0
+    },
+    {
+      "key": "living-cushions",
+      "itemId": "floorCushions",
+      "roomId": "living",
+      "x": 14.5,
+      "z": 11,
+      "rot": 0
+    },
+    {
+      "key": "living-stand",
+      "itemId": "plantStand",
+      "roomId": "living",
+      "x": 18.5,
+      "z": 6.5,
+      "rot": 0
+    },
+    {
+      "key": "living-slippers",
+      "itemId": "slippers",
+      "roomId": "living",
+      "x": 17,
+      "z": 10.75,
+      "rot": 15
+    },
+    {
+      "key": "kitchen-fridge",
+      "itemId": "kitchenFridge",
+      "roomId": "kitchen",
+      "x": 13.5,
+      "z": 13,
+      "rot": 90
+    },
+    {
+      "key": "kitchen-cab-1",
+      "itemId": "kitchenCounterDressed",
+      "roomId": "kitchen",
+      "x": 13.5,
+      "z": 13.75,
+      "rot": 90
+    },
+    {
+      "key": "kitchen-sink",
+      "itemId": "kitchenSink",
+      "roomId": "kitchen",
+      "x": 13.5,
+      "z": 14.5,
+      "rot": 90
+    },
+    {
+      "key": "kitchen-stove",
+      "itemId": "kitchenStove",
+      "roomId": "kitchen",
+      "x": 13.5,
+      "z": 15.25,
+      "rot": 90
+    },
+    {
+      "key": "kitchen-cab-2",
+      "itemId": "kitchenCabinet",
+      "roomId": "kitchen",
+      "x": 13.5,
+      "z": 16,
+      "rot": 90
+    },
+    {
+      "key": "kitchen-bin",
+      "itemId": "trashcan",
+      "roomId": "kitchen",
+      "x": 13.25,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "kitchen-plant",
+      "itemId": "pottedPlant",
+      "roomId": "kitchen",
+      "x": 18.5,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "kitchen-uppers",
+      "itemId": "upperCabinets",
+      "roomId": "kitchen",
+      "x": 13,
+      "z": 12.5,
+      "rot": 90
+    },
+    {
+      "key": "kitchen-pans",
+      "itemId": "hangingPans",
+      "roomId": "kitchen",
+      "x": 13,
+      "z": 19.25,
+      "rot": 90
+    },
+    {
+      "key": "kitchen-memo",
+      "itemId": "memoBoard",
+      "roomId": "kitchen",
+      "x": 14.5,
+      "z": 12,
+      "rot": 0
+    },
+    {
+      "key": "kitchen-runner",
+      "itemId": "rugRunner",
+      "roomId": "kitchen",
+      "x": 14.5,
+      "z": 15,
+      "rot": 0
+    },
+    {
+      "key": "kitchen-stand",
+      "itemId": "plantStand",
+      "roomId": "kitchen",
+      "x": 18.5,
+      "z": 12.5,
+      "rot": 0
+    },
+    {
+      "key": "office-bookcase",
+      "itemId": "bookcaseClosedWide",
+      "roomId": "office",
+      "x": 23.5,
+      "z": 10.5,
+      "rot": 90
+    },
+    {
+      "key": "office-plant",
+      "itemId": "pottedPlant",
+      "roomId": "office",
+      "x": 23.5,
+      "z": 11.5,
+      "rot": 90
+    },
+    {
+      "key": "office-lamp",
+      "itemId": "lampSquareFloor",
+      "roomId": "office",
+      "x": 23.75,
+      "z": 6.25,
+      "rot": 0
+    },
+    {
+      "key": "office-cork",
+      "itemId": "corkBoard",
+      "roomId": "office",
+      "x": 23,
+      "z": 7,
+      "rot": 90
+    },
+    {
+      "key": "office-frame",
+      "itemId": "frameTall",
+      "roomId": "office",
+      "x": 23,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "office-shelf",
+      "itemId": "wallShelf",
+      "roomId": "office",
+      "x": 27,
+      "z": 11.5,
+      "rot": 270
+    },
+    {
+      "key": "office-books",
+      "itemId": "bookPile",
+      "roomId": "office",
+      "x": 24,
+      "z": 11.25,
+      "rot": 0
+    },
+    {
+      "key": "office-rug",
+      "itemId": "rugSquare",
+      "roomId": "office",
+      "x": 25.5,
+      "z": 9.25,
+      "rot": 0
+    },
+    {
+      "key": "den-console",
+      "itemId": "gameNook",
+      "roomId": "den",
+      "x": 25.5,
+      "z": 13.75,
+      "rot": 0
+    },
+    {
+      "key": "den-reading",
+      "itemId": "readingNook",
+      "roomId": "den",
+      "x": 25.25,
+      "z": 16.75,
+      "rot": 0
+    },
+    {
+      "key": "den-plant",
+      "itemId": "pottedPlant",
+      "roomId": "den",
+      "x": 23.5,
+      "z": 17.25,
+      "rot": 90
+    },
+    {
+      "key": "den-frame",
+      "itemId": "frameWide",
+      "roomId": "den",
+      "x": 23,
+      "z": 15,
+      "rot": 90
+    },
+    {
+      "key": "gym-rug-1",
+      "itemId": "rugRound",
+      "roomId": "gym",
+      "x": 16,
+      "z": 9,
+      "rot": 0
+    },
+    {
+      "key": "gym-bench-1",
+      "itemId": "benchCushion",
+      "roomId": "gym",
+      "x": 13.5,
+      "z": 7,
+      "rot": 90
+    },
+    {
+      "key": "gym-bench-2",
+      "itemId": "benchCushion",
+      "roomId": "gym",
+      "x": 13.5,
+      "z": 8,
+      "rot": 90
+    },
+    {
+      "key": "gym-books",
+      "itemId": "bookcaseOpenLow",
+      "roomId": "gym",
+      "x": 18.5,
+      "z": 9,
+      "rot": 270
+    },
+    {
+      "key": "gym-plant-1",
+      "itemId": "pottedPlant",
+      "roomId": "gym",
+      "x": 18.5,
+      "z": 6.5,
+      "rot": 0
+    },
+    {
+      "key": "gym-plant-2",
+      "itemId": "cactusTall",
+      "roomId": "gym",
+      "x": 18.5,
+      "z": 11.25,
+      "rot": 270
+    },
+    {
+      "key": "gym-frame",
+      "itemId": "frameWide",
+      "roomId": "gym",
+      "x": 13,
+      "z": 10.5,
+      "rot": 90
+    },
+    {
+      "key": "workroom-bookcase",
+      "itemId": "bookcaseClosedWide",
+      "roomId": "workroom",
+      "x": 14.5,
+      "z": 13.5,
+      "rot": 180
+    },
+    {
+      "key": "workroom-plant",
+      "itemId": "pottedPlant",
+      "roomId": "workroom",
+      "x": 18.5,
+      "z": 13.5,
+      "rot": 180
+    },
+    {
+      "key": "workroom-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "workroom",
+      "x": 13,
+      "z": 6.75,
+      "rot": 90
+    },
+    {
+      "key": "workroom-frame",
+      "itemId": "frameTall",
+      "roomId": "workroom",
+      "x": 16.5,
+      "z": 14,
+      "rot": 180
+    },
+    {
+      "key": "workroom-rug",
+      "itemId": "rugSquare",
+      "roomId": "workroom",
+      "x": 16,
+      "z": 9.5,
+      "rot": 0
+    },
+    {
+      "key": "meeting-books",
+      "itemId": "bookcaseOpenLow",
+      "roomId": "meeting",
+      "x": 18,
+      "z": 14.5,
+      "rot": 0
+    },
+    {
+      "key": "meeting-plant",
+      "itemId": "fernBig",
+      "roomId": "meeting",
+      "x": 18.25,
+      "z": 19.25,
+      "rot": 180
+    },
+    {
+      "key": "meeting-frame",
+      "itemId": "frameWide",
+      "roomId": "meeting",
+      "x": 13,
+      "z": 14.75,
+      "rot": 90
+    },
+    {
+      "key": "meeting-cork",
+      "itemId": "corkBoard",
+      "roomId": "meeting",
+      "x": 13,
+      "z": 19.25,
+      "rot": 90
+    },
+    {
+      "key": "study-bookcase",
+      "itemId": "bookcaseClosedWide",
+      "roomId": "study",
+      "x": 23.5,
+      "z": 10.5,
+      "rot": 90
+    },
+    {
+      "key": "study-plant",
+      "itemId": "pottedPlant",
+      "roomId": "study",
+      "x": 23.5,
+      "z": 11.5,
+      "rot": 90
+    },
+    {
+      "key": "study-lamp",
+      "itemId": "lampSquareFloor",
+      "roomId": "study",
+      "x": 23.75,
+      "z": 6.25,
+      "rot": 0
+    },
+    {
+      "key": "study-cork",
+      "itemId": "corkBoard",
+      "roomId": "study",
+      "x": 23,
+      "z": 7,
+      "rot": 90
+    },
+    {
+      "key": "study-frame",
+      "itemId": "frameTall",
+      "roomId": "study",
+      "x": 23,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "study-shelf",
+      "itemId": "wallShelf",
+      "roomId": "study",
+      "x": 27,
+      "z": 11.5,
+      "rot": 270
+    },
+    {
+      "key": "study-books",
+      "itemId": "bookPile",
+      "roomId": "study",
+      "x": 24,
+      "z": 11.25,
+      "rot": 0
+    },
+    {
+      "key": "study-rug",
+      "itemId": "rugSquare",
+      "roomId": "study",
+      "x": 25.5,
+      "z": 9.25,
+      "rot": 0
+    },
+    {
+      "key": "library-books-1",
+      "itemId": "bookcaseOpen",
+      "roomId": "library",
+      "x": 23.5,
+      "z": 13,
+      "rot": 90
+    },
+    {
+      "key": "library-books-2",
+      "itemId": "bookcaseOpen",
+      "roomId": "library",
+      "x": 23.5,
+      "z": 14,
+      "rot": 90
+    },
+    {
+      "key": "library-books-3",
+      "itemId": "bookcaseClosedDoors",
+      "roomId": "library",
+      "x": 23.5,
+      "z": 15,
+      "rot": 90
+    },
+    {
+      "key": "library-books-4",
+      "itemId": "bookcaseClosedWide",
+      "roomId": "library",
+      "x": 25.5,
+      "z": 12.5,
+      "rot": 0
+    },
+    {
+      "key": "library-reading",
+      "itemId": "readingNook",
+      "roomId": "library",
+      "x": 25.25,
+      "z": 17.5,
+      "rot": 0
+    },
+    {
+      "key": "library-plant",
+      "itemId": "pottedPlant",
+      "roomId": "library",
+      "x": 26.5,
+      "z": 13,
+      "rot": 270
+    },
+    {
+      "key": "library-frame",
+      "itemId": "frameTall",
+      "roomId": "library",
+      "x": 27,
+      "z": 15,
+      "rot": 270
+    },
+    {
+      "key": "library-shelf",
+      "itemId": "wallShelf",
+      "roomId": "library",
+      "x": 24.5,
+      "z": 12,
+      "rot": 0
+    },
+    {
+      "key": "gameroom-pool",
+      "itemId": "poolTable",
+      "roomId": "gameroom",
+      "x": 16,
+      "z": 8,
+      "rot": 0
+    },
+    {
+      "key": "gameroom-pingpong",
+      "itemId": "pingPongTable",
+      "roomId": "gameroom",
+      "x": 16,
+      "z": 11,
+      "rot": 0
+    },
+    {
+      "key": "gameroom-arcade",
+      "itemId": "arcadeCabinet",
+      "roomId": "gameroom",
+      "x": 18.25,
+      "z": 12.5,
+      "rot": 270
+    },
+    {
+      "key": "gameroom-lamp",
+      "itemId": "lampSquareFloor",
+      "roomId": "gameroom",
+      "x": 13.25,
+      "z": 6.5,
+      "rot": 90
+    },
+    {
+      "key": "gameroom-plant",
+      "itemId": "pottedPlant",
+      "roomId": "gameroom",
+      "x": 18.5,
+      "z": 6.75,
+      "rot": 270
+    },
+    {
+      "key": "gameroom-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "gameroom",
+      "x": 13,
+      "z": 11.25,
+      "rot": 90
+    },
+    {
+      "key": "gameroom-frame-square",
+      "itemId": "frameSquare",
+      "roomId": "gameroom",
+      "x": 16,
+      "z": 14,
+      "rot": 180
+    },
+    {
+      "key": "gameroom-cushions",
+      "itemId": "floorCushions",
+      "roomId": "gameroom",
+      "x": 17.5,
+      "z": 9.5,
+      "rot": 0
+    },
+    {
+      "key": "lounge-sofa",
+      "itemId": "loungeDesignSofa",
+      "roomId": "lounge",
+      "x": 13.5,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "lounge-coffee",
+      "itemId": "tableCoffeeGlass",
+      "roomId": "lounge",
+      "x": 15.5,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "lounge-rug",
+      "itemId": "rugRounded",
+      "roomId": "lounge",
+      "x": 15.75,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "lounge-tv",
+      "itemId": "cabinetTelevision",
+      "roomId": "lounge",
+      "x": 18.5,
+      "z": 16.75,
+      "rot": 270
+    },
+    {
+      "key": "lounge-chair",
+      "itemId": "loungeChairRelax",
+      "roomId": "lounge",
+      "x": 17.25,
+      "z": 19,
+      "rot": 225
+    },
+    {
+      "key": "lounge-plant",
+      "itemId": "pottedPlant",
+      "roomId": "lounge",
+      "x": 18.5,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "lounge-lamp",
+      "itemId": "lampSquareFloor",
+      "roomId": "lounge",
+      "x": 13.25,
+      "z": 19.25,
+      "rot": 90
+    },
+    {
+      "key": "lounge-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "lounge",
+      "x": 13,
+      "z": 14.75,
+      "rot": 90
+    },
+    {
+      "key": "lounge-frame-tall",
+      "itemId": "frameTall",
+      "roomId": "lounge",
+      "x": 16,
+      "z": 20,
+      "rot": 180
+    },
+    {
+      "key": "lounge-cushions",
+      "itemId": "floorCushions",
+      "roomId": "lounge",
+      "x": 14.5,
+      "z": 19,
+      "rot": 0
+    },
+    {
+      "key": "playroom-arcade",
+      "itemId": "arcadeCabinet",
+      "roomId": "playroom",
+      "x": 26.25,
+      "z": 8,
+      "rot": 270
+    },
+    {
+      "key": "playroom-sofa",
+      "itemId": "loungeDesignSofa",
+      "roomId": "playroom",
+      "x": 23.5,
+      "z": 10.5,
+      "rot": 90
+    },
+    {
+      "key": "playroom-rug",
+      "itemId": "rugSquare",
+      "roomId": "playroom",
+      "x": 25,
+      "z": 9.5,
+      "rot": 0
+    },
+    {
+      "key": "playroom-table",
+      "itemId": "tableCoffee",
+      "roomId": "playroom",
+      "x": 25,
+      "z": 9.5,
+      "rot": 0
+    },
+    {
+      "key": "playroom-plant",
+      "itemId": "pottedPlant",
+      "roomId": "playroom",
+      "x": 26.5,
+      "z": 11.5,
+      "rot": 270
+    },
+    {
+      "key": "playroom-frame",
+      "itemId": "frameWide",
+      "roomId": "playroom",
+      "x": 23,
+      "z": 10.5,
+      "rot": 90
+    },
+    {
+      "key": "playroom-cushions",
+      "itemId": "floorCushions",
+      "roomId": "playroom",
+      "x": 24.5,
+      "z": 7.5,
+      "rot": 0
+    },
+    {
+      "key": "arcade-sofa",
+      "itemId": "loungeDesignSofa",
+      "roomId": "arcade",
+      "x": 23.5,
+      "z": 16.5,
+      "rot": 90
+    },
+    {
+      "key": "arcade-coffee",
+      "itemId": "tableCoffeeGlass",
+      "roomId": "arcade",
+      "x": 25,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "arcade-tv",
+      "itemId": "cabinetTelevision",
+      "roomId": "arcade",
+      "x": 26.5,
+      "z": 17,
+      "rot": 270
+    },
+    {
+      "key": "arcade-plant",
+      "itemId": "pottedPlant",
+      "roomId": "arcade",
+      "x": 26.5,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "arcade-lamp",
+      "itemId": "lampSquareFloor",
+      "roomId": "arcade",
+      "x": 26.5,
+      "z": 14.25,
+      "rot": 0
+    },
+    {
+      "key": "arcade-frame",
+      "itemId": "frameWide",
+      "roomId": "arcade",
+      "x": 23,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "bedroom1-bed",
+      "itemId": "bedDouble",
+      "roomId": "bedroom1",
+      "x": 14.25,
+      "z": 8.5,
+      "rot": 90
+    },
+    {
+      "key": "bedroom1-night-1",
+      "itemId": "nightstandLamp",
+      "roomId": "bedroom1",
+      "x": 13.5,
+      "z": 7.25,
+      "rot": 90
+    },
+    {
+      "key": "bedroom1-night-2",
+      "itemId": "cabinetBedDrawer",
+      "roomId": "bedroom1",
+      "x": 13.5,
+      "z": 10,
+      "rot": 90
+    },
+    {
+      "key": "bedroom1-rug",
+      "itemId": "rugSquare",
+      "roomId": "bedroom1",
+      "x": 16,
+      "z": 8.5,
+      "rot": 0
+    },
+    {
+      "key": "bedroom1-bookcase",
+      "itemId": "bookcaseOpenLow",
+      "roomId": "bedroom1",
+      "x": 18.5,
+      "z": 10.5,
+      "rot": 270
+    },
+    {
+      "key": "bedroom1-plant",
+      "itemId": "pottedPlant",
+      "roomId": "bedroom1",
+      "x": 18.5,
+      "z": 11.5,
+      "rot": 180
+    },
+    {
+      "key": "bedroom1-wardrobe",
+      "itemId": "wardrobe",
+      "roomId": "bedroom1",
+      "x": 16.5,
+      "z": 11.5,
+      "rot": 180
+    },
+    {
+      "key": "bedroom1-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "bedroom1",
+      "x": 13,
+      "z": 6.75,
+      "rot": 90
+    },
+    {
+      "key": "bedroom1-frame-square",
+      "itemId": "frameSquare",
+      "roomId": "bedroom1",
+      "x": 13,
+      "z": 11,
+      "rot": 90
+    },
+    {
+      "key": "bedroom1-quilt",
+      "itemId": "quiltBasket",
+      "roomId": "bedroom1",
+      "x": 16,
+      "z": 8.5,
+      "rot": 90
+    },
+    {
+      "key": "bedroom1-slippers",
+      "itemId": "slippers",
+      "roomId": "bedroom1",
+      "x": 14,
+      "z": 6.75,
+      "rot": 60
+    },
+    {
+      "key": "bedroom2-bed",
+      "itemId": "bedSingle",
+      "roomId": "bedroom2",
+      "x": 14.25,
+      "z": 15,
+      "rot": 90
+    },
+    {
+      "key": "bedroom2-night-1",
+      "itemId": "nightstandLamp",
+      "roomId": "bedroom2",
+      "x": 13.5,
+      "z": 13.5,
+      "rot": 90
+    },
+    {
+      "key": "bedroom2-night-2",
+      "itemId": "cabinetBedDrawer",
+      "roomId": "bedroom2",
+      "x": 13.5,
+      "z": 16.5,
+      "rot": 90
+    },
+    {
+      "key": "bedroom2-rug",
+      "itemId": "rugSquare",
+      "roomId": "bedroom2",
+      "x": 16,
+      "z": 15,
+      "rot": 0
+    },
+    {
+      "key": "bedroom2-bookcase",
+      "itemId": "bookcaseOpenLow",
+      "roomId": "bedroom2",
+      "x": 18.5,
+      "z": 16.5,
+      "rot": 270
+    },
+    {
+      "key": "bedroom2-plant",
+      "itemId": "pottedPlant",
+      "roomId": "bedroom2",
+      "x": 18.5,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "bedroom2-wardrobe",
+      "itemId": "wardrobe",
+      "roomId": "bedroom2",
+      "x": 16.5,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "bedroom2-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "bedroom2",
+      "x": 13,
+      "z": 14.75,
+      "rot": 90
+    },
+    {
+      "key": "bedroom2-frame-square",
+      "itemId": "frameSquare",
+      "roomId": "bedroom2",
+      "x": 13,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "bedroom2-quilt",
+      "itemId": "quiltBasket",
+      "roomId": "bedroom2",
+      "x": 16,
+      "z": 15,
+      "rot": 90
+    },
+    {
+      "key": "bedroom2-slippers",
+      "itemId": "slippers",
+      "roomId": "bedroom2",
+      "x": 14,
+      "z": 12.75,
+      "rot": 60
+    },
+    {
+      "key": "bedroom3-bed",
+      "itemId": "bedSingle",
+      "roomId": "bedroom3",
+      "x": 24.25,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "bedroom3-night-1",
+      "itemId": "nightstandLamp",
+      "roomId": "bedroom3",
+      "x": 23.5,
+      "z": 7.5,
+      "rot": 90
+    },
+    {
+      "key": "bedroom3-night-2",
+      "itemId": "cabinetBedDrawer",
+      "roomId": "bedroom3",
+      "x": 23.5,
+      "z": 10.5,
+      "rot": 90
+    },
+    {
+      "key": "bedroom3-rug",
+      "itemId": "rugSquare",
+      "roomId": "bedroom3",
+      "x": 26,
+      "z": 9,
+      "rot": 0
+    },
+    {
+      "key": "bedroom3-bookcase",
+      "itemId": "bookcaseOpenLow",
+      "roomId": "bedroom3",
+      "x": 26.5,
+      "z": 10.5,
+      "rot": 270
+    },
+    {
+      "key": "bedroom3-plant",
+      "itemId": "pottedPlant",
+      "roomId": "bedroom3",
+      "x": 26.5,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "bedroom3-wardrobe",
+      "itemId": "wardrobe",
+      "roomId": "bedroom3",
+      "x": 25,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "bedroom3-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "bedroom3",
+      "x": 23,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "bedroom3-frame-square",
+      "itemId": "frameSquare",
+      "roomId": "bedroom3",
+      "x": 23,
+      "z": 11.25,
+      "rot": 90
+    },
+    {
+      "key": "bedroom3-quilt",
+      "itemId": "quiltBasket",
+      "roomId": "bedroom3",
+      "x": 26,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "bedroom3-slippers",
+      "itemId": "slippers",
+      "roomId": "bedroom3",
+      "x": 24,
+      "z": 6.75,
+      "rot": 60
+    },
+    {
+      "key": "penthouse-sofa",
+      "itemId": "loungeSofa",
+      "roomId": "penthouse",
+      "x": 13.5,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "penthouse-coffee",
+      "itemId": "tableCoffee",
+      "roomId": "penthouse",
+      "x": 15.5,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "penthouse-rug",
+      "itemId": "rugRectangle",
+      "roomId": "penthouse",
+      "x": 15.75,
+      "z": 9,
+      "rot": 90
+    },
+    {
+      "key": "penthouse-tv",
+      "itemId": "cabinetTelevision",
+      "roomId": "penthouse",
+      "x": 18.5,
+      "z": 10.75,
+      "rot": 270
+    },
+    {
+      "key": "penthouse-bookcase-1",
+      "itemId": "bookcaseOpen",
+      "roomId": "penthouse",
+      "x": 14,
+      "z": 6.5,
+      "rot": 0
+    },
+    {
+      "key": "penthouse-bookcase-2",
+      "itemId": "bookcaseClosedDoors",
+      "roomId": "penthouse",
+      "x": 15,
+      "z": 6.5,
+      "rot": 0
+    },
+    {
+      "key": "penthouse-lamp",
+      "itemId": "lampRoundFloor",
+      "roomId": "penthouse",
+      "x": 13.25,
+      "z": 7.5,
+      "rot": 90
+    },
+    {
+      "key": "penthouse-plant-1",
+      "itemId": "fernBig",
+      "roomId": "penthouse",
+      "x": 16.5,
+      "z": 6.75,
+      "rot": 0
+    },
+    {
+      "key": "penthouse-plant-2",
+      "itemId": "pottedPlant",
+      "roomId": "penthouse",
+      "x": 18.5,
+      "z": 13.5,
+      "rot": 180
+    },
+    {
+      "key": "penthouse-chair",
+      "itemId": "loungeChair",
+      "roomId": "penthouse",
+      "x": 17.25,
+      "z": 9.5,
+      "rot": 225
+    },
+    {
+      "key": "penthouse-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "penthouse",
+      "x": 13,
+      "z": 6.75,
+      "rot": 90
+    },
+    {
+      "key": "penthouse-frame-square",
+      "itemId": "frameSquare",
+      "roomId": "penthouse",
+      "x": 15,
+      "z": 14,
+      "rot": 180
+    },
+    {
+      "key": "penthouse-frame-tall",
+      "itemId": "frameTall",
+      "roomId": "penthouse",
+      "x": 16.25,
+      "z": 14,
+      "rot": 180
+    },
+    {
+      "key": "penthouse-fig",
+      "itemId": "fiddleFig",
+      "roomId": "penthouse",
+      "x": 13.5,
+      "z": 11.5,
+      "rot": 0
+    },
+    {
+      "key": "penthouse-cushions",
+      "itemId": "floorCushions",
+      "roomId": "penthouse",
+      "x": 14.5,
+      "z": 11,
+      "rot": 0
+    },
+    {
+      "key": "penthouse-stand",
+      "itemId": "plantStand",
+      "roomId": "penthouse",
+      "x": 18.5,
+      "z": 6.5,
+      "rot": 0
+    },
+    {
+      "key": "penthouse-slippers",
+      "itemId": "slippers",
+      "roomId": "penthouse",
+      "x": 17,
+      "z": 11.25,
+      "rot": 15
+    },
+    {
+      "key": "cinema-tv",
+      "itemId": "cabinetTelevision",
+      "roomId": "cinema",
+      "x": 18.5,
+      "z": 16.75,
+      "rot": 270
+    },
+    {
+      "key": "cinema-sofa",
+      "itemId": "loungeDesignSofaCorner",
+      "roomId": "cinema",
+      "x": 15,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "cinema-rug",
+      "itemId": "rugRectangle",
+      "roomId": "cinema",
+      "x": 16,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "cinema-lamp",
+      "itemId": "lampSquareFloor",
+      "roomId": "cinema",
+      "x": 13.75,
+      "z": 14.25,
+      "rot": 0
+    },
+    {
+      "key": "cinema-plant",
+      "itemId": "fernBig",
+      "roomId": "cinema",
+      "x": 18,
+      "z": 19.25,
+      "rot": 180
+    },
+    {
+      "key": "cinema-frame",
+      "itemId": "frameWide",
+      "roomId": "cinema",
+      "x": 13,
+      "z": 14.75,
+      "rot": 90
+    },
+    {
+      "key": "suite-bed",
+      "itemId": "bedDouble",
+      "roomId": "suite",
+      "x": 24.25,
+      "z": 8.5,
+      "rot": 90
+    },
+    {
+      "key": "suite-night-1",
+      "itemId": "nightstandLamp",
+      "roomId": "suite",
+      "x": 23.5,
+      "z": 7.25,
+      "rot": 90
+    },
+    {
+      "key": "suite-night-2",
+      "itemId": "cabinetBedDrawer",
+      "roomId": "suite",
+      "x": 23.5,
+      "z": 10,
+      "rot": 90
+    },
+    {
+      "key": "suite-rug",
+      "itemId": "rugSquare",
+      "roomId": "suite",
+      "x": 26,
+      "z": 8.5,
+      "rot": 0
+    },
+    {
+      "key": "suite-bookcase",
+      "itemId": "bookcaseOpenLow",
+      "roomId": "suite",
+      "x": 26.5,
+      "z": 10.5,
+      "rot": 270
+    },
+    {
+      "key": "suite-plant",
+      "itemId": "pottedPlant",
+      "roomId": "suite",
+      "x": 26.5,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "suite-wardrobe",
+      "itemId": "wardrobe",
+      "roomId": "suite",
+      "x": 25,
+      "z": 19.5,
+      "rot": 180
+    },
+    {
+      "key": "suite-frame-wide",
+      "itemId": "frameWide",
+      "roomId": "suite",
+      "x": 23,
+      "z": 8.5,
+      "rot": 90
+    },
+    {
+      "key": "suite-frame-square",
+      "itemId": "frameSquare",
+      "roomId": "suite",
+      "x": 23,
+      "z": 11,
+      "rot": 90
+    },
+    {
+      "key": "suite-quilt",
+      "itemId": "quiltBasket",
+      "roomId": "suite",
+      "x": 26,
+      "z": 8.5,
+      "rot": 90
+    },
+    {
+      "key": "suite-slippers",
+      "itemId": "slippers",
+      "roomId": "suite",
+      "x": 24,
+      "z": 6.75,
+      "rot": 60
+    },
+    {
+      "key": "pool-float",
+      "itemId": "poolFloat",
+      "roomId": "pool",
+      "x": 20,
+      "z": 26,
+      "rot": 0
+    },
+    {
+      "key": "pool-lounger-1",
+      "itemId": "poolLounger",
+      "roomId": "pool",
+      "x": 28.5,
+      "z": 23.5,
+      "rot": 0
+    },
+    {
+      "key": "pool-lounger-2",
+      "itemId": "poolLounger",
+      "roomId": "pool",
+      "x": 28.5,
+      "z": 26.5,
+      "rot": 0
+    },
+    {
+      "key": "pool-umbrella",
+      "itemId": "poolUmbrella",
+      "roomId": "pool",
+      "x": 28.5,
+      "z": 28.75,
+      "rot": 0
+    },
+    {
+      "key": "pool-lights-1",
+      "itemId": "poolLights",
+      "roomId": "pool",
+      "x": 14,
+      "z": 21.5,
+      "rot": 0
+    },
+    {
+      "key": "pool-lights-2",
+      "itemId": "poolLights",
+      "roomId": "pool",
+      "x": 26,
+      "z": 21.5,
+      "rot": 0
+    },
+    {
+      "key": "front-mailbox",
+      "itemId": "mailbox",
+      "roomId": "frontyard",
+      "x": 26,
+      "z": 1.25,
+      "rot": 0
+    },
+    {
+      "key": "front-lamp",
+      "itemId": "lampPost",
+      "roomId": "frontyard",
+      "x": 12,
+      "z": 1.5,
+      "rot": 0
+    },
+    {
+      "key": "front-path-1",
+      "itemId": "pathStones",
+      "roomId": "frontyard",
+      "x": 21,
+      "z": 1.25,
+      "rot": 0
+    },
+    {
+      "key": "front-path-2",
+      "itemId": "pathStones",
+      "roomId": "frontyard",
+      "x": 21,
+      "z": 3.5,
+      "rot": 0
+    },
+    {
+      "key": "hoop",
+      "itemId": "basketballHoop",
+      "roomId": "yard",
+      "x": 20,
+      "z": 36,
+      "rot": 0
+    },
+    {
+      "key": "yard-bench",
+      "itemId": "parkBench",
+      "roomId": "yard",
+      "x": 29,
+      "z": 33,
+      "rot": 180
+    },
+    {
+      "key": "yard-garden",
+      "itemId": "gardenBed",
+      "roomId": "yard",
+      "x": 30,
+      "z": 35,
+      "rot": 0
+    },
+    {
+      "key": "kitchen-table-chair-1",
+      "itemId": "chair",
+      "roomId": "kitchen",
+      "x": 16.25,
+      "z": 16.25,
+      "rot": 180
+    },
+    {
+      "key": "kitchen-table-chair-2",
+      "itemId": "chair",
+      "roomId": "kitchen",
+      "x": 16.75,
+      "z": 16.25,
+      "rot": 180
+    },
+    {
+      "key": "kitchen-table-chair-3",
+      "itemId": "chair",
+      "roomId": "kitchen",
+      "x": 16.25,
+      "z": 14.75,
+      "rot": 0
+    },
+    {
+      "key": "kitchen-table-chair-4",
+      "itemId": "chair",
+      "roomId": "kitchen",
+      "x": 16.75,
+      "z": 14.75,
+      "rot": 0
+    },
+    {
+      "key": "kitchen-table-chair-5",
+      "itemId": "chair",
+      "roomId": "kitchen",
+      "x": 17.75,
+      "z": 15.5,
+      "rot": 270
+    },
+    {
+      "key": "kitchen-table-chair-6",
+      "itemId": "chair",
+      "roomId": "kitchen",
+      "x": 15.25,
+      "z": 15.5,
+      "rot": 90
+    },
+    {
+      "key": "office-desk-1-chair-1",
+      "itemId": "chairDesk",
+      "roomId": "office",
+      "x": 25.25,
+      "z": 8.25,
+      "rot": 90
+    },
+    {
+      "key": "office-desk-2-chair-1",
+      "itemId": "chairDesk",
+      "roomId": "office",
+      "x": 25.25,
+      "z": 10.5,
+      "rot": 90
+    },
+    {
+      "key": "workroom-bench-1-chair-1",
+      "itemId": "chairDesk",
+      "roomId": "workroom",
+      "x": 14.25,
+      "z": 8,
+      "rot": 180
+    },
+    {
+      "key": "workroom-bench-1-chair-2",
+      "itemId": "chairDesk",
+      "roomId": "workroom",
+      "x": 15.25,
+      "z": 8,
+      "rot": 180
+    },
+    {
+      "key": "workroom-bench-2-chair-1",
+      "itemId": "chairDesk",
+      "roomId": "workroom",
+      "x": 16.75,
+      "z": 8,
+      "rot": 180
+    },
+    {
+      "key": "workroom-bench-2-chair-2",
+      "itemId": "chairDesk",
+      "roomId": "workroom",
+      "x": 17.75,
+      "z": 8,
+      "rot": 180
+    },
+    {
+      "key": "meeting-table-chair-1",
+      "itemId": "chair",
+      "roomId": "meeting",
+      "x": 15.75,
+      "z": 17.75,
+      "rot": 180
+    },
+    {
+      "key": "meeting-table-chair-2",
+      "itemId": "chair",
+      "roomId": "meeting",
+      "x": 16.25,
+      "z": 17.75,
+      "rot": 180
+    },
+    {
+      "key": "meeting-table-chair-3",
+      "itemId": "chair",
+      "roomId": "meeting",
+      "x": 15.75,
+      "z": 16.25,
+      "rot": 0
+    },
+    {
+      "key": "meeting-table-chair-4",
+      "itemId": "chair",
+      "roomId": "meeting",
+      "x": 16.25,
+      "z": 16.25,
+      "rot": 0
+    },
+    {
+      "key": "meeting-table-chair-5",
+      "itemId": "chair",
+      "roomId": "meeting",
+      "x": 17.25,
+      "z": 17,
+      "rot": 270
+    },
+    {
+      "key": "meeting-table-chair-6",
+      "itemId": "chair",
+      "roomId": "meeting",
+      "x": 14.75,
+      "z": 17,
+      "rot": 90
+    },
+    {
+      "key": "study-desk-1-chair-1",
+      "itemId": "chairDesk",
+      "roomId": "study",
+      "x": 25.25,
+      "z": 8.25,
+      "rot": 90
+    },
+    {
+      "key": "study-desk-2-chair-1",
+      "itemId": "chairDesk",
+      "roomId": "study",
+      "x": 25.25,
+      "z": 10.5,
+      "rot": 90
+    }
+  ],
+  "garage": {
+    "roomId": "parking",
+    "bays": [
+      {
+        "minX": 23.5,
+        "maxX": 26.25,
+        "minZ": 7,
+        "maxZ": 11
+      },
+      {
+        "minX": 23.5,
+        "maxX": 26.25,
+        "minZ": 12,
+        "maxZ": 16
+      }
+    ]
+  },
+  "driveways": [
+    {
+      "id": "drive",
+      "rect": {
+        "minX": 26.5,
+        "maxX": 29.5,
+        "minZ": 0.5,
+        "maxZ": 5
+      },
+      "rot": 0,
+      "size": "car"
+    }
+  ],
+  "expansionSlots": [
+    {
+      "id": "lab",
+      "level": 0,
+      "price": 800,
+      "room": {
+        "id": "lab",
+        "name": "Lab",
+        "kind": "nook",
+        "rect": {
+          "minX": 27,
+          "maxX": 32,
+          "minZ": 6,
+          "maxZ": 12
+        },
+        "floorMat": "floorSlate",
+        "wallMat": "wallSky"
+      },
+      "door": {
+        "id": "lab-door",
+        "rooms": [
+          "office",
+          "lab"
+        ],
+        "axis": "x",
+        "at": 27,
+        "center": 6.75,
+        "width": 1,
+        "module": "d100"
+      }
+    }
+  ],
+  "unlocks": [
+    "rugs",
+    "lamps",
+    "plants",
+    "yard",
+    "arcade",
+    "garden",
+    "pool",
+    "cars",
+    "gym"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "rainShower",
+  "name": "Glass Rain Shower",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 480
+  },
+  "comfort": 6,
+  "def": "rainShower",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 2.25,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "bathroom",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/rainShower",
+  "license": "Crew-Original"
+}

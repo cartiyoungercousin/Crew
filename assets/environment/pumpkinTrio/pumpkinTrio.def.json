@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.3,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "pumpkinTrio"
+  },
+  "note": "Pumpkin Trio: built in code (house/world/catalog), 0.75 x 0.5 x 0.3 m (w x d x h), front is +z. Three pumpkins for the porch or the hall."
+}

@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "interior/fTile05",
+  "set": "interior",
+  "module": "fTile05",
+  "kind": "floor",
+  "class": "module",
+  "description": "Ceramic tile floor 0.50 m",
+  "model": "architecture/interior/fTile05",
+  "size": {
+    "d": 0.5,
+    "h": 0.2,
+    "w": 0.5
+  },
+  "bbox": {
+    "max": [
+      0.25,
+      0,
+      0.25
+    ],
+    "min": [
+      -0.25,
+      -0.2,
+      -0.25
+    ]
+  },
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "floor",
+        "slab",
+        "wall"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e+x",
+      "kind": "edge",
+      "x": 0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab",
+        "wall"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "e-x",
+      "kind": "edge",
+      "x": -0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab",
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "e+z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0,
+      "z": 0.25
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab",
+        "wall"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "e-z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0,
+      "z": -0.25
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "ceil": "#FFF9EE",
+    "floorA": "#E3BE94",
+    "grout": "#F6EBD8",
+    "slabEdge": "#EAD3B5"
+  },
+  "paint": {
+    "floorA": "floor.colors[0]"
+  },
+  "meta": {},
+  "tris": 54,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "floor",
+    "tile"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

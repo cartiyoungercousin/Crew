@@ -1,0 +1,24 @@
+{
+  "model": "environment/chairDesk/chairDesk",
+  "scale": 1.15,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {
+    "seat": {
+      "node": "chair",
+      "nominalSeatY": 0.265
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpet": "#8FA9C4",
+    "metalMedium": "#8FA9C4"
+  },
+  "note": "Swivel chair. The \"carpet\" upholstery is recoloured per desk (accent 50% with cream). yaw 0: the Chair class turns the whole model with the character (front is +z)."
+}

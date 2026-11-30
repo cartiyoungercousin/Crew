@@ -1,0 +1,63 @@
+/* "Claude Code sessions found" card (bottom left, like the cast card */
+.attach-existing {
+  position: absolute;
+  left: var(--sp-4);
+  bottom: var(--sp-4);
+  z-index: 5;
+  display: grid;
+  gap: var(--sp-2);
+  width: min(340px, calc(100% - var(--sp-5) * 2));
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-lg);
+  color: var(--c-text);
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.cast-refresh ~ .attach-existing {
+  bottom: calc(var(--sp-4) + 190px);
+}
+.attach-existing h2 {
+  margin: 0;
+  font: var(--type-title);
+}
+.attach-existing p {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.attach-existing .attach-names {
+  color: var(--c-text);
+}
+.attach-actions {
+  display: flex;
+  gap: var(--sp-2);
+  justify-content: flex-end;
+  margin-top: var(--sp-1);
+}
+.attach-hint {
+  position: absolute;
+  left: var(--sp-4);
+  bottom: var(--sp-4);
+  z-index: 4;
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  max-width: min(460px, calc(100% - var(--sp-5) * 2));
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-panel);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.attach-hint .link {
+  flex: none;
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  .attach-existing {
+    animation: none;
+  }
+}

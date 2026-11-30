@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "parkBench",
+  "name": "Park Bench",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 150
+  },
+  "comfort": 4,
+  "def": "parkBench",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.75
+  },
+  "height": 0.91,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint slats",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "sky",
+      "name": "Sky slats",
+      "swatch": "#74B9E8"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "bench",
+    "yard",
+    "street"
+  ],
+  "thumbnail": "ui/catalog/parkBench",
+  "license": "Crew-Original",
+  "rest": "sofa",
+  "rooms": [
+    "yard"
+  ]
+}

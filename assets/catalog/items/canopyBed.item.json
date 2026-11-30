@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "canopyBed",
+  "name": "Canopy Bed",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 1400
+  },
+  "comfort": 18,
+  "def": "canopyBed",
+  "footprint": {
+    "w": 2,
+    "d": 2.5
+  },
+  "height": 2.3,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "ivory",
+      "name": "Ivory drapes",
+      "swatch": "#F2E6D2"
+    },
+    {
+      "id": "blush",
+      "name": "Blush drapes",
+      "swatch": "#F3C2B8"
+    },
+    {
+      "id": "sage",
+      "name": "Sage drapes",
+      "swatch": "#A9C3A0"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "bed",
+    "bedroom",
+    "statement",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/canopyBed",
+  "license": "Crew-Original",
+  "rest": "bed"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "plantStand",
+  "name": "Plant Stand",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 55
+  },
+  "comfort": 2,
+  "def": "plantStand",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.85,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky pot",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "butter",
+      "name": "Butter pot",
+      "swatch": "#E8C547"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac pot",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "plants",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/plantStand",
+  "license": "Crew-Original"
+}

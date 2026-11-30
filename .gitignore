@@ -1,0 +1,31 @@
+node_modules/
+out/
+dist/
+release/
+coverage/
+*.tsbuildinfo
+*.log
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.env
+.env.*
+.dev.vars
+.wrangler/
+__pycache__/
+*.pyc
+
+# raw downloads for the asset pipeline
+assets/incoming/
+
+# Microsoft Store packaging
+store-identity.json
+.store-test/
+
+# scratch folders from the e2e scripts
+.*-e2e/

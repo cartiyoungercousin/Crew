@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "floorCushions",
+  "name": "Floor Cushions",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 85
+  },
+  "comfort": 3,
+  "def": "floorCushions",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 0.35,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mellow",
+      "name": "Mellow",
+      "swatch": "#F6B26B"
+    },
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "swatch": "#8E9BEA"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "cozy",
+    "den"
+  ],
+  "thumbnail": "ui/catalog/floorCushions",
+  "license": "Crew-Original",
+  "rooms": [
+    "lounge",
+    "game",
+    "living",
+    "nook",
+    "basement"
+  ]
+}

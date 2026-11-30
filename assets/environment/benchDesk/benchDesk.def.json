@@ -1,0 +1,48 @@
+{
+  "model": "environment/benchDesk/benchDesk",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.25,
+    "d": 1.25
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 1.0375,
+      "yaw": 3.1416
+    },
+    "seats": [
+      {
+        "x": -0.44,
+        "y": 0,
+        "z": 1.038,
+        "yaw": 3.142
+      },
+      {
+        "x": 0.44,
+        "y": 0,
+        "z": 1.038,
+        "yaw": 3.142
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "metal": "#DCD6CC",
+    "wood": "#D9A877"
+  },
+  "height": 1.15,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "desk"
+  },
+  "note": "A two-seat bench desk: Kenney Furniture Kit desk scaled to 2.2 m wide; two work seats side by side (anchors.seats)."
+}

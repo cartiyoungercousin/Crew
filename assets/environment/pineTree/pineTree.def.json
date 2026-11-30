@@ -1,0 +1,24 @@
+{
+  "model": "environment/pineTree/pineTree",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 3.5,
+    "d": 3.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 4.6,
+  "source": {
+    "pack": "Quaternius Stylized Nature MegaKit",
+    "license": "CC0-1.0",
+    "model": "Pine_5"
+  },
+  "note": "Storybook Pine: Quaternius Stylized Nature MegaKit model, scaled to 3.385 x 3.281 x 4.6 m (w x d x h), front is +z."
+}

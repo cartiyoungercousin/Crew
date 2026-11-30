@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 1.6,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "marbleBust"
+  },
+  "note": "Marble Bust: built in code (house/world/catalog), 0.5 x 0.5 x 1.6 m (w x d x h), front is +z. A classical head on a fluted plinth."
+}

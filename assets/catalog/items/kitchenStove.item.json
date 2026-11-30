@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "kitchenStove",
+  "name": "Stove",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 340
+  },
+  "comfort": 2,
+  "def": "kitchenStove",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 0.9,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "kitchen"
+  ],
+  "thumbnail": "ui/catalog/kitchenStove",
+  "license": "CC0-1.0",
+  "rooms": [
+    "kitchen"
+  ]
+}

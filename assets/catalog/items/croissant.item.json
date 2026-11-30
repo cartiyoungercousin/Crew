@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "croissant",
+  "name": "Croissant",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 25
+  },
+  "comfort": 1,
+  "def": "croissant",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.09,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "treats"
+  ],
+  "thumbnail": "ui/catalog/croissant",
+  "license": "CC0-1.0"
+}

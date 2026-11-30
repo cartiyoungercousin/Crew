@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "shoeRack",
+  "name": "Shoe Rack",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 65
+  },
+  "comfort": 1,
+  "def": "shoeRack",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25
+  },
+  "height": 0.55,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "white",
+      "name": "Whitewash",
+      "swatch": "#FFF9EE"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C4A4"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "hall",
+    "storage",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/shoeRack",
+  "license": "Crew-Original",
+  "rooms": [
+    "hall",
+    "lobby",
+    "living",
+    "lounge"
+  ]
+}

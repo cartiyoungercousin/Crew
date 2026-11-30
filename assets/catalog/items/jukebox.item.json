@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "jukebox",
+  "name": "Jukebox",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 520
+  },
+  "comfort": 6,
+  "def": "jukebox",
+  "footprint": {
+    "w": 1,
+    "d": 0.75
+  },
+  "height": 1.6,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "music",
+    "game",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/jukebox",
+  "license": "Crew-Original"
+}

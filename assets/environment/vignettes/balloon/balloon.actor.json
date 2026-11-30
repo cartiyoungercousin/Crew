@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "balloon",
+  "name": "Hot-air balloon",
+  "kind": "craft",
+  "model": "balloon.glb",
+  "manifestId": "environment/vignettes/balloon/balloon",
+  "scale": 0.244,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.762,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 2.375,
+    "h": 4.099,
+    "d": 2.375
+  },
+  "worldSize": {
+    "w": 0.58,
+    "h": 1,
+    "d": 0.58
+  },
+  "deskRatio": 0.556,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "float": {
+      "duration": 4,
+      "loop": true
+    },
+    "burn": {
+      "duration": 1,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "root": "balloon",
+    "envelope": "envelope",
+    "basket": "basket",
+    "burner": "flame"
+  },
+  "nodeNotes": {
+    "burnerGlow": "flame (material lit_burner)"
+  },
+  "anchors": {
+    "origin": "ground under the basket; swings about it. burner flame node `flame` sits above the basket (scale it for the glow)"
+  },
+  "emissive": {
+    "materials": [
+      "lit_burner"
+    ],
+    "nodes": [
+      "flame"
+    ],
+    "lights": [
+      {
+        "material": "lit_burner",
+        "node": "flame",
+        "at": [
+          0.017,
+          1.217,
+          0
+        ],
+        "color": "#FF8A2B",
+        "size": 0.267
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Coral",
+      "materials": {}
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "materials": {
+        "stripe_a": "#74B9E8"
+      }
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "materials": {
+        "stripe_a": "#E8C547"
+      }
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "materials": {
+        "stripe_a": "#C19BE0"
+      }
+    }
+  ],
+  "materials": [
+    "lit_burner",
+    "metal",
+    "rope",
+    "stripe_a",
+    "stripe_b",
+    "wicker",
+    "wicker_dark"
+  ],
+  "budget": {
+    "tris": 272,
+    "limit": 1500
+  },
+  "bytes": 25180,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "float (loop sway + bob) and burn (flame flare + small lift)."
+  ]
+}

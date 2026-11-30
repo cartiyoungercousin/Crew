@@ -1,0 +1,29 @@
+{
+  "model": "environment/beanbag/beanbag",
+  "scale": 0.65,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.9,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "beanbag_cover": "#8E9BEA",
+    "beanbag_alt": "#A9B4F2",
+    "beanbag_seam": "#6F7DD0"
+  },
+  "note": "The owner's beanbag in the lounge corner (Crew-Original, built in Blender: tools/blender/roster/build_props.py). The owner's avatar lounges on it with a newspaper."
+}

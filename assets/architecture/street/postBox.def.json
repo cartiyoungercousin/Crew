@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "street/postBox",
+  "set": "street",
+  "module": "postBox",
+  "kind": "furniture",
+  "class": "module",
+  "description": "Post box 1.2 m: a sky-blue arched box on a slate stand with a cream mail slot and plate",
+  "model": "architecture/street/postBox",
+  "size": {
+    "d": 0.4095,
+    "h": 1.1755,
+    "w": 0.46
+  },
+  "bbox": {
+    "max": [
+      0.23,
+      1.1755,
+      0.2095
+    ],
+    "min": [
+      -0.23,
+      0,
+      -0.2
+    ]
+  },
+  "footprint": {
+    "w": 0.46,
+    "d": 0.41,
+    "dx": 0,
+    "dz": 0.005
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk",
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "use": {
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.7
+    }
+  },
+  "materials": {
+    "body": "#74B9E8",
+    "bodyDark": "#5C9FCF",
+    "ink": "#5A4636",
+    "plate": "#FFF9EE",
+    "stand": "#4A4A6A"
+  },
+  "tris": 380,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "street",
+    "mail"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

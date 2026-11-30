@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "villa/terracePlanter200",
+  "set": "villa",
+  "module": "terracePlanter200",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Terrace planter 2 m long, 0.55 m box with tall slim shrubs (1.5 m, they clear the glass rail) and low flowering bushes (origin = centre on the deck): stand it inside the glass rail",
+  "model": "architecture/villa/terracePlanter200",
+  "size": {
+    "d": 0.48,
+    "h": 1.78,
+    "w": 2.04
+  },
+  "bbox": {
+    "max": [
+      1.02,
+      1.78,
+      0.24
+    ],
+    "min": [
+      -1.02,
+      0,
+      -0.24
+    ]
+  },
+  "footprint": {
+    "w": 2.04,
+    "d": 0.48,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "box": "#5A4636",
+    "leaf": "#8CC98A",
+    "leafDark": "#5FA873",
+    "rim": "#D9A877"
+  },
+  "meta": {
+    "place": "on the terrace deck, 0.38 m inside every glass-rail run (long side along the run, yaw = the run yaw), 2 m pieces centred along the run with a 1 m filler"
+  },
+  "tris": 370,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "terrace",
+    "planter",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "model": "environment/gardenBed/gardenBed",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.25,
+    "d": 1.25
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.9989,
+      "yaw": 3.1416
+    },
+    "activity": {
+      "kind": "garden",
+      "slots": [
+        {
+          "x": 0.2167,
+          "z": 0.8961,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "crouch",
+          "prop": "wateringCan"
+        }
+      ],
+      "points": {
+        "can": {
+          "x": -1.0233,
+          "y": 0.17,
+          "z": 0.4461,
+          "yaw": 0
+        },
+        "gardener": {
+          "x": 0.3167,
+          "y": 0.265,
+          "z": 0.2261,
+          "yaw": 3.1416
+        }
+      }
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "butter": "#E8C547",
+    "can": "#74B9E8",
+    "carrot": "#F6B26B",
+    "coral": "#F28B82",
+    "leaf": "#8CC98A",
+    "mint": "#7CC9A2",
+    "paper": "#FFFDF6",
+    "pumpkin": "#F08A5D",
+    "soil": "#8A6445",
+    "wood": "#D9A877",
+    "woodDark": "#A9794F"
+  },
+  "height": 0.59,
+  "source": {
+    "pack": "Kenney Nature Kit",
+    "license": "CC0-1.0",
+    "kitbash": [
+      "tools/blender/stations/garden_bed.py",
+      "Kenney Nature Kit parts"
+    ]
+  },
+  "note": "Hand-arranged in Blender (tools/blender/stations/garden_bed.py): raised bed of bevelled boards with CC0 Nature Kit crops (repainted), seed packets on stakes, a trowel and a watering can. The arrangement is Crew-original."
+}

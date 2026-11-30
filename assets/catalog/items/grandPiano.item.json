@@ -1,0 +1,39 @@
+{
+  "schema": 2,
+  "id": "grandPiano",
+  "name": "Grand Piano",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 1800
+  },
+  "comfort": 14,
+  "def": "grandPiano",
+  "footprint": {
+    "w": 1.75,
+    "d": 2.5
+  },
+  "height": 1.6,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "#2B2F3A"
+    },
+    {
+      "id": "white",
+      "name": "White lacquer",
+      "swatch": "#FBF8F2"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "music",
+    "statement",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/grandPiano",
+  "license": "Crew-Original"
+}

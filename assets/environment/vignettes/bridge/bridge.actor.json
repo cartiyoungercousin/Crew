@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "bridge",
+  "name": "Little railway bridge",
+  "kind": "prop",
+  "model": "bridge.glb",
+  "manifestId": "environment/vignettes/bridge/bridge",
+  "scale": 0.2334,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.729,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 1.5,
+    "h": 1.325,
+    "d": 4.625
+  },
+  "worldSize": {
+    "w": 0.35,
+    "h": 0.309,
+    "d": 1.079
+  },
+  "deskRatio": 0.599,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {},
+  "nodes": {
+    "root": "bridge",
+    "body": "bridge_body"
+  },
+  "anchors": {
+    "origin": "ground, centred; the track runs along z (three.js); the rails sit 1.7 m above the origin (authored m)",
+    "rails": "top of the sleepers at y = 1.88 m authored"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Stone",
+      "materials": {}
+    },
+    {
+      "id": "warm",
+      "name": "Warm stone",
+      "materials": {
+        "stone": "#E3CDA8",
+        "stone_dark": "#C9B28C"
+      }
+    },
+    {
+      "id": "mossy",
+      "name": "Mossy",
+      "materials": {
+        "stone": "#B7C9A8",
+        "stone_dark": "#97AE86"
+      }
+    }
+  ],
+  "materials": [
+    "bed",
+    "rail",
+    "sleeper",
+    "stone",
+    "stone_dark"
+  ],
+  "budget": {
+    "tris": 244,
+    "limit": 1500
+  },
+  "bytes": 14356,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Static (no clips); stone arch with parapets, rails and sleepers for the train."
+  ]
+}
