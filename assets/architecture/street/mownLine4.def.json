@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "street/mownLine4",
+  "set": "street",
+  "module": "mownLine4",
+  "kind": "ground",
+  "class": "module",
+  "description": "Mown band 4 m x 0.7 m (lighter, ragged edges): the outline of a lot footprint",
+  "model": "architecture/street/mownLine4",
+  "size": {
+    "d": 0.9246,
+    "h": 0,
+    "w": 4
+  },
+  "bbox": {
+    "max": [
+      2,
+      0.007,
+      0.4623
+    ],
+    "min": [
+      -2,
+      0.007,
+      -0.4623
+    ]
+  },
+  "footprint": {
+    "w": 4,
+    "d": 0.925,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "mown",
+        "surveyStake"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "ground",
+      "x": -2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "mown",
+        "surveyStake"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "ground",
+      "x": 2,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "mown": "#BAE9AE"
+  },
+  "tris": 20,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ground",
+    "lot",
+    "survey"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

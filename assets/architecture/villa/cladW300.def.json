@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "villa/cladW300",
+  "set": "villa",
+  "module": "cladW300",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Timber cladding overlay for the 3.0 m window wall: boards above and below the opening and at the jambs (wall frame)",
+  "model": "architecture/villa/cladW300",
+  "lods": [
+    "architecture/villa/cladW300.lod1",
+    "architecture/villa/cladW300.lod2"
+  ],
+  "size": {
+    "d": 0.052,
+    "h": 2.81,
+    "w": 3
+  },
+  "bbox": {
+    "max": [
+      1.5,
+      2.84,
+      -0.095
+    ],
+    "min": [
+      -1.5,
+      0.03,
+      -0.147
+    ]
+  },
+  "footprint": {
+    "w": 3,
+    "d": 0.052,
+    "dx": 0,
+    "dz": -0.121
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.095
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "frame": "#5A4636",
+    "slat": "#D9A877",
+    "slatDark": "#C99863"
+  },
+  "meta": {
+    "place": "wall frame: one on every module of the exterior runs of a timber-clad room (blueprint flag clad: \"timber\"), same id suffix (wall2 -> cladWall2, w200 -> cladW200, f300 -> cladF300, d100 -> cladD100), same x, y, z and yaw"
+  },
+  "tris": 432,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "cladding",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

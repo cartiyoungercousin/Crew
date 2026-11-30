@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "cottage/doormat",
+  "set": "cottage",
+  "module": "doormat",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Coir doormat 0.9 x 0.55 m with a dark border and a coral HOME (origin = centre on the deck, top 1.8 cm above it)",
+  "model": "architecture/cottage/doormat",
+  "size": {
+    "d": 0.55,
+    "h": 0.024,
+    "w": 0.9
+  },
+  "bbox": {
+    "max": [
+      0.45,
+      0.024,
+      0.275
+    ],
+    "min": [
+      -0.45,
+      0,
+      -0.275
+    ]
+  },
+  "footprint": {
+    "w": 0.9,
+    "d": 0.55,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porch"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "coir": "#C9A66E",
+    "coirDark": "#A07F4F",
+    "coral": "#F28B82"
+  },
+  "meta": {
+    "place": "on the deck in front of the door: x = the door centre, z = -0.58, y = 0 (the deck top)"
+  },
+  "tris": 184,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

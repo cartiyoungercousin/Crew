@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "oakStool",
+  "name": "Oak Stool",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 45
+  },
+  "comfort": 1,
+  "def": "oakStool",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.47,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "chair",
+    "dining"
+  ],
+  "thumbnail": "ui/catalog/oakStool",
+  "license": "Crew-Original"
+}

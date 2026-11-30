@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "id": "mei",
+  "name": "Mei",
+  "tagline": "Quick, precise and a little competitive; the tests were green before lunch.",
+  "bio": "Mei counts on her fingers when she plans, taps her temple when she has it, and is on the next task before the last one is merged. Fast, exact, generous in a code review and nearly undefeated at the ping-pong table.",
+  "kind": "glb",
+  "rig": "universal",
+  "group": "people",
+  "model": "mei.glb",
+  "scale": 0.95,
+  "heightOffset": 0,
+  "headScale": 1.12,
+  "presentation": "feminine",
+  "inRandomPool": true,
+  "bubbleAttach": [
+    0,
+    0,
+    0
+  ],
+  "accent": "#E58FA8",
+  "voice": null,
+  "footsteps": "sneakers",
+  "animations": {
+    "idle": [
+      {
+        "ref": "clip:Sitting_Idle_Loop",
+        "weight": 4
+      },
+      {
+        "ref": "clip:Idle_Loop",
+        "weight": 4
+      },
+      {
+        "ref": "proc:idle.rest",
+        "weight": 3
+      },
+      {
+        "ref": "proc:idle.lookAround",
+        "weight": 1.4
+      },
+      {
+        "ref": "proc:idle.stretch",
+        "weight": 1.2
+      },
+      {
+        "ref": "proc:idle.chin",
+        "weight": 1.1
+      },
+      "proc:idle.tapDesk",
+      {
+        "ref": "proc:idle.sip",
+        "weight": 0.9
+      },
+      {
+        "ref": "proc:idle.phone",
+        "weight": 0.8
+      },
+      {
+        "ref": "proc:idle.handsBehindHead",
+        "weight": 0.9
+      },
+      {
+        "ref": "proc:idle.swivel",
+        "weight": 0.7
+      },
+      {
+        "ref": "proc:idle.yawn",
+        "weight": 0.6
+      },
+      {
+        "ref": "clip:Sitting_Talking_Loop",
+        "weight": 0.7
+      },
+      {
+        "ref": "clip:Idle_FoldArms_Loop",
+        "weight": 2
+      },
+      {
+        "ref": "clip:Idle_TalkingPhone_Loop",
+        "weight": 0.9
+      },
+      {
+        "ref": "clip:Idle_Talking_Loop",
+        "weight": 0.6
+      },
+      {
+        "ref": "clip:Consume",
+        "weight": 0.6
+      },
+      {
+        "ref": "clip:Idle_No_Loop",
+        "weight": 0.5
+      }
+    ],
+    "walk": [
+      {
+        "ref": "clip:Walk_Loop",
+        "weight": 3
+      },
+      "clip:Walk_Formal_Loop",
+      {
+        "ref": "proc:locomotion.walk",
+        "weight": 0.02
+      }
+    ],
+    "run": [
+      {
+        "ref": "clip:Jog_Fwd_Loop",
+        "weight": 3
+      },
+      "clip:Sprint_Loop",
+      {
+        "ref": "proc:locomotion.run",
+        "weight": 0.02
+      }
+    ],
+    "sit": [
+      {
+        "ref": "clip:Sitting_Idle_Loop",
+        "weight": 3
+      },
+      "proc:idle.rest"
+    ],
+    "standUp": [
+      {
+        "ref": "clip:Idle_Loop",
+        "weight": 3
+      },
+      "proc:idle.stand"
+    ],
+    "type": [
+      {
+        "ref": "proc:type.fast",
+        "weight": 5
+      },
+      {
+        "ref": "proc:type.slow",
+        "weight": 2
+      },
+      {
+        "ref": "proc:type.lean",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:type.scroll",
+        "weight": 1.2
+      }
+    ],
+    "read": [
+      {
+        "ref": "proc:read.pages",
+        "weight": 4
+      },
+      {
+        "ref": "proc:read.lean",
+        "weight": 2.6
+      },
+      {
+        "ref": "proc:read.scan",
+        "weight": 2
+      }
+    ],
+    "think": [
+      {
+        "ref": "proc:think.chin",
+        "weight": 4
+      },
+      {
+        "ref": "proc:think.hold",
+        "weight": 2.5
+      },
+      {
+        "ref": "proc:think.scratch",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:think.lookUp",
+        "weight": 1.2
+      }
+    ],
+    "runCommand": [
+      {
+        "ref": "proc:run.button",
+        "weight": 4
+      },
+      {
+        "ref": "proc:run.focus",
+        "weight": 2
+      }
+    ],
+    "web": [
+      "proc:web.globe",
+      {
+        "ref": "clip:Interact",
+        "weight": 0.8
+      }
+    ],
+    "needsApproval": [
+      {
+        "ref": "proc:approval.wave",
+        "weight": 3
+      },
+      {
+        "ref": "proc:approval.waveBoth",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:approval.point",
+        "weight": 1.5
+      }
+    ],
+    "celebrate": [
+      {
+        "ref": "clip:Dance_Loop",
+        "weight": 1.2
+      },
+      {
+        "ref": "proc:celebrate.arms",
+        "weight": 2
+      },
+      {
+        "ref": "proc:celebrate.fistPump",
+        "weight": 2
+      },
+      {
+        "ref": "proc:celebrate.clap",
+        "weight": 2.2
+      },
+      {
+        "ref": "proc:celebrate.thumbsUp",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:celebrate.cheer",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:celebrate.dance",
+        "weight": 0.4
+      },
+      {
+        "ref": "clip:Yes",
+        "weight": 0.9
+      }
+    ],
+    "slump": [
+      {
+        "ref": "proc:slump.headInHands",
+        "weight": 3
+      },
+      {
+        "ref": "proc:slump.desk",
+        "weight": 2
+      },
+      {
+        "ref": "proc:slump.temples",
+        "weight": 2
+      },
+      {
+        "ref": "proc:slump.ceiling",
+        "weight": 1.5
+      }
+    ],
+    "shrug": [
+      {
+        "ref": "proc:shrug.crossed",
+        "weight": 3
+      },
+      {
+        "ref": "proc:shrug.open",
+        "weight": 2
+      }
+    ],
+    "subagentSend": [
+      "proc:subagent.send"
+    ],
+    "pickUp": [
+      {
+        "ref": "clip:PickUp_Table",
+        "weight": 3
+      },
+      "proc:pickUp"
+    ],
+    "carry": [
+      {
+        "ref": "clip:Idle_Loop",
+        "weight": 3
+      },
+      "proc:idle.stand"
+    ],
+    "handOver": [
+      "proc:handOver"
+    ],
+    "receive": [
+      {
+        "ref": "clip:Yes",
+        "weight": 3
+      },
+      "proc:receive"
+    ],
+    "wave": [
+      "proc:wave"
+    ],
+    "entrance": [
+      {
+        "ref": "clip:Walk_Loop",
+        "weight": 3
+      },
+      {
+        "ref": "proc:locomotion.walk",
+        "weight": 0.02
+      }
+    ],
+    "exit": [
+      {
+        "ref": "clip:Walk_Loop",
+        "weight": 3
+      },
+      {
+        "ref": "proc:locomotion.walk",
+        "weight": 0.02
+      }
+    ]
+  },
+  "signatures": [
+    {
+      "id": "templeTap",
+      "label": "Tapping her temple",
+      "ref": "proc:sig.mei.templeTap",
+      "states": [
+        "think",
+        "read"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "countFingers",
+      "label": "Counting on her fingers",
+      "ref": "proc:sig.mei.countFingers",
+      "states": [
+        "think",
+        "type"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "victoryWiggle",
+      "label": "A tiny victory wiggle",
+      "ref": "proc:sig.mei.victoryWiggle",
+      "states": [
+        "celebrate"
+      ],
+      "weight": 1.5
+    }
+  ],
+  "variants": [
+    {
+      "id": "teal",
+      "label": "Teal turtleneck",
+      "tints": [
+        {
+          "match": "roll",
+          "color": "#3E9A91"
+        },
+        {
+          "match": "turtleneck",
+          "color": "#4FB3A9"
+        },
+        {
+          "match": "hair|brow",
+          "color": "#4A3024"
+        }
+      ]
+    },
+    {
+      "id": "mustard",
+      "label": "Mustard turtleneck, dark jeans",
+      "tints": [
+        {
+          "match": "roll",
+          "color": "#C79A2E"
+        },
+        {
+          "match": "turtleneck",
+          "color": "#E0B23F"
+        },
+        {
+          "match": "jeans_trim",
+          "color": "#34415F"
+        },
+        {
+          "match": "jeans",
+          "color": "#3F4E6E"
+        }
+      ]
+    }
+  ],
+  "handoff": {
+    "style": "hands",
+    "hand": "right"
+  },
+  "entrance": "walk",
+  "expressions": {}
+}

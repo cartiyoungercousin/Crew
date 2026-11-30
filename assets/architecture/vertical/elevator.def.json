@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "id": "vertical/elevator",
+  "set": "vertical",
+  "module": "elevator",
+  "kind": "elevator",
+  "class": "vertical",
+  "description": "Elevator: shaft per level (2.0 x 2.0), animated cab (1.74 x 1.74) and sliding doors as nodes",
+  "model": "architecture/vertical/elevator",
+  "lods": [
+    "architecture/vertical/elevator.lod1",
+    "architecture/vertical/elevator.lod2"
+  ],
+  "size": {
+    "d": 2.07,
+    "h": 3.204,
+    "w": 2.06
+  },
+  "bbox": {
+    "max": [
+      1.03,
+      3.2,
+      1.04
+    ],
+    "min": [
+      -1.03,
+      -0.004,
+      -1.03
+    ]
+  },
+  "footprint": {
+    "w": 2.06,
+    "d": 2.07,
+    "dx": 0,
+    "dz": 0.005
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "floor"
+      ],
+      "clearance": 1.2,
+      "dx": 0,
+      "dz": 1,
+      "id": "door",
+      "kind": "door",
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "accepts": [
+        "elevator"
+      ],
+      "id": "above",
+      "kind": "stack",
+      "x": 0,
+      "y": 3.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "elevator"
+      ],
+      "id": "below",
+      "kind": "stack",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "cab_display": {
+      "x": 0,
+      "y": 2.29,
+      "yaw": 3.1416,
+      "z": 0.757
+    },
+    "cab_panel": {
+      "x": 0.67,
+      "y": 1.25,
+      "yaw": 3.1416,
+      "z": 0.757
+    },
+    "cab_stand": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0.1
+    },
+    "call": {
+      "x": 0.73,
+      "y": 1.15,
+      "yaw": 0,
+      "z": 1.022
+    },
+    "display": {
+      "x": 0,
+      "y": 2.49,
+      "yaw": 0,
+      "z": 1.028
+    },
+    "exit": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 1.9
+    }
+  },
+  "nodes": [
+    "cab",
+    "cab_door_l",
+    "cab_door_r",
+    "door_l",
+    "door_r"
+  ],
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "door": "#CFE3DC",
+    "frame": "#F8EEDD",
+    "glow": "#FFE3AE",
+    "shaft": "#EAD9C2",
+    "shaftDark": "#6E645A",
+    "wood": "#D9A877"
+  },
+  "meta": {
+    "connector": {
+      "capacity": 4,
+      "kind": "elevator",
+      "levelHeight": 3.2,
+      "secondsPerLevel": 1.5
+    },
+    "nodes": {
+      "cab": "moves in y: 3.2 per level",
+      "cab_door_l": "slides -0.5 in x to open",
+      "cab_door_r": "slides +0.5 in x to open",
+      "door_l": "landing door, slides -0.5 in x to open",
+      "door_r": "landing door, slides +0.5 in x to open"
+    }
+  },
+  "tris": 2432,
+  "budget": {
+    "class": "vertical",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "elevator"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/vertical.py"
+  }
+}

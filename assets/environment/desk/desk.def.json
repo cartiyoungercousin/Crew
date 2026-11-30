@@ -1,0 +1,44 @@
+{
+  "model": "environment/desk/desk",
+  "scale": [2.4523, 1.5625, 2.2959],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 1.5708,
+  "footprint": {
+    "w": 1.8,
+    "d": 0.9
+  },
+  "anchors": {
+    "interact": {
+      "x": 1.15,
+      "z": 0,
+      "yaw": -1.5708
+    },
+    "seats": [
+      {
+        "x": 0.9,
+        "y": 0,
+        "z": 0,
+        "yaw": -1.57
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "woodDark": "#A9794F"
+  },
+  "paint": {
+    "texture": "textures/wood_table_001",
+    "tint": "#D9A877",
+    "metersPerRepeat": 1.8,
+    "materials": ["wood"],
+    "saturation": 0.15,
+    "contrast": 0.4,
+    "luminance": 0.96
+  },
+  "note": "Work desk: 1.8 long x 0.9 deep x 0.6 high. Stretched to the old desk footprint; yaw PI/2 puts the front on +x (chair side)."
+}

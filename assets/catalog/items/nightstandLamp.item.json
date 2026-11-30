@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "nightstandLamp",
+  "name": "Bedside Table & Lamp",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 3,
+  "def": "nightstandLamp",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.96,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "coral",
+      "name": "Coral lamp",
+      "swatch": "#F28B82"
+    },
+    {
+      "id": "sky",
+      "name": "Sky lamp",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac lamp",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "bedroom",
+    "lamps",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/nightstandLamp",
+  "license": "Crew-Original",
+  "rooms": [
+    "bedroom",
+    "lounge",
+    "living"
+  ]
+}

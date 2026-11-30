@@ -1,0 +1,10 @@
+node_modules
+out
+dist
+package-lock.json
+SPEC.md
+ASSETS.md
+src/renderer/shared/credits.json
+src/renderer/office/scene/backdrop/vignettes/actors.runtime.json
+src/shared/home/blueprints/*.json
+.landing-e2e

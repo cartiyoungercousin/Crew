@@ -1,0 +1,34 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "anchors": {
+    "seats": [
+      {
+        "x": 0,
+        "y": 0.46,
+        "z": 0.08,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 1.2,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "wingChair"
+  },
+  "note": "Wing Chair: built in code (house/world/catalog), 1 x 1 x 1.2 m (w x d x h), front is +z. A tall buttoned back with wings against the draught. Made for a fire and a book."
+}

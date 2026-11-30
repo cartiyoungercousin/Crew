@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorEspresso",
+  "name": "Espresso Planks",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 140
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorEspresso",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#75513C",
+      "#694634"
+    ]
+  }
+}

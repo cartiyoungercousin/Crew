@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "id": "kitchenCoffeeMachine",
+  "name": "Coffee Machine",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 2,
+  "def": "kitchenCoffeeMachine",
+  "footprint": null,
+  "height": 0.52,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "coffee"
+  ],
+  "thumbnail": "ui/catalog/kitchenCoffeeMachine",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "fountain",
+  "name": "Tiered Fountain",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 650
+  },
+  "comfort": 9,
+  "def": "fountain",
+  "footprint": {
+    "w": 1.5,
+    "d": 1.5
+  },
+  "height": 1.7,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "yard",
+    "calm",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/fountain",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}

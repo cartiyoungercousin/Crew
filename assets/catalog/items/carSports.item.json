@@ -1,0 +1,50 @@
+{
+  "schema": 2,
+  "id": "carSports",
+  "name": "Sports Roadster",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 9000
+  },
+  "comfort": 5,
+  "def": "carSports",
+  "footprint": {
+    "w": 2,
+    "d": 4.25
+  },
+  "height": 1.2,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "red",
+      "name": "Red",
+      "swatch": "#D9534A"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "swatch": "#F2CF6B"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "swatch": "#5876A8"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "vehicle",
+    "garage",
+    "statement"
+  ],
+  "thumbnail": "ui/catalog/carSports",
+  "license": "Crew-Original",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

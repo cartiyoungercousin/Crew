@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "runway-light",
+  "name": "Runway light",
+  "kind": "prop",
+  "model": "runway-light.glb",
+  "manifestId": "environment/vignettes/runway-light/runway-light",
+  "scale": 0.3603,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 1.126,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 0.3,
+    "h": 0.333,
+    "d": 0.3
+  },
+  "worldSize": {
+    "w": 0.108,
+    "h": 0.12,
+    "d": 0.108
+  },
+  "deskRatio": 0.067,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "blink": {
+      "duration": 1,
+      "loop": true
+    },
+    "glow": {
+      "duration": 1,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "lamp": "lamp"
+  },
+  "anchors": {
+    "origin": "ground"
+  },
+  "emissive": {
+    "materials": [
+      "lit_runway"
+    ],
+    "nodes": [
+      "lamp"
+    ],
+    "lights": [
+      {
+        "material": "lit_runway",
+        "node": "lamp",
+        "at": [
+          0,
+          0.262,
+          0
+        ],
+        "color": "#9ED0FF",
+        "size": 0.094
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Blue",
+      "materials": {}
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "materials": {
+        "lit_runway": "#FFE3A8"
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "materials": {
+        "lit_runway": "#BFF5D0"
+      }
+    }
+  ],
+  "materials": [
+    "base",
+    "lit_runway",
+    "stem"
+  ],
+  "budget": {
+    "tris": 96,
+    "limit": 1500
+  },
+  "bytes": 9484,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Tiny taxiway / runway edge light. blink toggles the lamp node (scale 0.001); glow pulses it."
+  ]
+}

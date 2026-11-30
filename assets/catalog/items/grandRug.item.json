@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "grandRug",
+  "name": "Grand Persian Carpet",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 720
+  },
+  "comfort": 10,
+  "def": "grandRug",
+  "footprint": {
+    "w": 5,
+    "d": 3.5
+  },
+  "height": 0.03,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "#B96A4A"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "rug",
+    "cozy",
+    "living"
+  ],
+  "thumbnail": "ui/catalog/grandRug",
+  "license": "Crew-Original"
+}

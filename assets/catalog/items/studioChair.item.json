@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "id": "studioChair",
+  "name": "Tub Chair",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 3,
+  "def": "studioChair",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.8,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "linen",
+      "name": "Linen",
+      "swatch": "#E8DCC6"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "swatch": "#4A505C"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "swatch": "#B9623F"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "#7C8455"
+    },
+    {
+      "id": "petrol",
+      "name": "Petrol",
+      "swatch": "#2F5D6E"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "chair",
+    "dining"
+  ],
+  "thumbnail": "ui/catalog/studioChair",
+  "license": "Crew-Original"
+}

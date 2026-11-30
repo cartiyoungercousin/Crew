@@ -1,0 +1,105 @@
+
+
+.fx-layer {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-tooltip);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.fx-burst {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.fx-burst-glow,
+.fx-burst-ring,
+.fx-burst-mote {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  translate: -50% -50%;
+}
+
+.fx-burst-glow {
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--accent-butter) 55%, transparent) 0%,
+    color-mix(in srgb, var(--accent-apricot) 22%, transparent) 45%,
+    transparent 70%
+  );
+  opacity: 0;
+  animation: fx-bloom calc(var(--dur-base) * 5) var(--ease-enter) forwards; /* 900 ms */
+}
+
+.fx-burst-ring {
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid color-mix(in srgb, var(--accent-apricot) 80%, transparent);
+  opacity: 0;
+  animation: fx-ring calc(var(--dur-slow) * 3.2) var(--ease-enter) calc(var(--dur-fast) / 2)
+    forwards; /* 800 ms after 60 */
+}
+
+.fx-burst-mote {
+  width: 5px;
+  height: 5px;
+  background: var(--accent-butter);
+  box-shadow: 0 0 6px color-mix(in srgb, var(--accent-butter) 70%, transparent);
+  opacity: 0;
+  animation: fx-mote calc(var(--dur-slow) * 4) var(--ease-enter) forwards; /* 1 s */
+}
+
+@keyframes fx-bloom {
+  0% {
+    opacity: 0;
+    scale: 0.4;
+  }
+  30% {
+    opacity: 1;
+    scale: 1;
+  }
+  100% {
+    opacity: 0;
+    scale: 1.15;
+  }
+}
+
+@keyframes fx-ring {
+  0% {
+    opacity: 0.9;
+    scale: 0.6;
+  }
+  100% {
+    opacity: 0;
+    scale: 3.2;
+  }
+}
+
+@keyframes fx-mote {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.6);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--fx-dx), var(--fx-dy)) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-reduced-motion='off']) .fx-layer {
+    display: none;
+  }
+}
+:root[data-reduced-motion='on'] .fx-layer {
+  display: none;
+}

@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "comment": "Adaptive music moods and sound-effect events. Values follow docs/ART_DIRECTION.md section 9. File ids are assets/manifest.json ids.",
+  "crossfadeSec": 4,
+  "minStateHoldSec": 10,
+  "tracks": {
+    "lofi-hip-hop-loop": {
+      "id": "audio/music/lofi-hip-hop-loop",
+      "title": "Lofi Hip Hop Loop",
+      "artist": "omfgdude",
+      "bpm": null,
+      "key": null,
+      "license": "CC0-1.0",
+      "sourceUrl": "https://opengameart.org/content/lofi-hip-hop-loop",
+      "loop": true
+    },
+    "chill-lofi-inspired": {
+      "id": "audio/music/chill-lofi-inspired",
+      "title": "Chill lofi inspired",
+      "artist": "omfgdude",
+      "bpm": null,
+      "key": null,
+      "license": "CC0-1.0",
+      "sourceUrl": "https://opengameart.org/content/chill-lofi-inspired"
+    },
+    "chill-loopable": {
+      "id": "audio/music/chill-loopable",
+      "title": "Chill (Loopable)",
+      "artist": "Pro Sensory",
+      "bpm": null,
+      "key": null,
+      "license": "CC0-1.0",
+      "sourceUrl": "https://opengameart.org/content/chill-loopable",
+      "loop": true
+    },
+    "jazz-improvisation-looped": {
+      "id": "audio/music/jazz-improvisation-looped",
+      "title": "jazz improvisation looped",
+      "artist": "Pro Sensory",
+      "bpm": null,
+      "key": null,
+      "license": "CC0-1.0",
+      "sourceUrl": "https://opengameart.org/content/jazz-improvisation-looped",
+      "loop": true
+    },
+    "space-jazz": {
+      "id": "audio/music/space-jazz",
+      "title": "Space Jazz",
+      "artist": "Kevin MacLeod",
+      "bpm": null,
+      "key": null,
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100030"
+    },
+    "deuces": {
+      "id": "audio/music/deuces",
+      "title": "Deuces",
+      "artist": "Kevin MacLeod",
+      "bpm": null,
+      "key": null,
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700075"
+    }
+  },
+  "moods": {
+    "calm": {
+      "description": "Empty office or everyone idle (daytime).",
+      "tracks": [
+        {
+          "track": "lofi-hip-hop-loop",
+          "gainDb": -10.5,
+          "lowpassHz": 1800,
+          "rate": 1
+        },
+        {
+          "track": "chill-lofi-inspired",
+          "gainDb": -12,
+          "lowpassHz": 1800,
+          "rate": 1
+        },
+        {
+          "track": "chill-loopable",
+          "gainDb": -12.5,
+          "lowpassHz": 1800,
+          "rate": 1
+        }
+      ]
+    },
+    "focused": {
+      "description": "One agent working: lo-fi opened up. Two or more working (daytime only): the jazz tracks, filter scales with the working count.",
+      "tracks": [
+        {
+          "track": "chill-lofi-inspired",
+          "when": {
+            "working": [
+              1,
+              1
+            ]
+          },
+          "gainDb": -9,
+          "lowpassHz": 6000,
+          "rate": 1
+        },
+        {
+          "track": "lofi-hip-hop-loop",
+          "when": {
+            "working": [
+              1,
+              1
+            ]
+          },
+          "gainDb": -7.7,
+          "lowpassHz": 6000,
+          "rate": 1
+        },
+        {
+          "track": "jazz-improvisation-looped",
+          "when": {
+            "working": [
+              2,
+              99
+            ],
+            "daytimeOnly": true
+          },
+          "gainDb": -8.3,
+          "lowpassHz": {
+            "min": 8000,
+            "max": 16000,
+            "scaleWith": "working",
+            "from": 2,
+            "to": 5
+          },
+          "rate": 1
+        },
+        {
+          "track": "space-jazz",
+          "when": {
+            "working": [
+              2,
+              99
+            ],
+            "daytimeOnly": true
+          },
+          "gainDb": -3.8,
+          "lowpassHz": {
+            "min": 8000,
+            "max": 16000,
+            "scaleWith": "working",
+            "from": 2,
+            "to": 5
+          },
+          "rate": 1
+        },
+        {
+          "track": "deuces",
+          "when": {
+            "working": [
+              2,
+              99
+            ],
+            "daytimeOnly": true
+          },
+          "gainDb": -6,
+          "lowpassHz": {
+            "min": 8000,
+            "max": 16000,
+            "scaleWith": "working",
+            "from": 2,
+            "to": 5
+          },
+          "rate": 1
+        }
+      ]
+    },
+    "late-night": {
+      "description": "By the real clock, softer and slower. Never the jazz track.",
+      "tracks": [
+        {
+          "track": "lofi-hip-hop-loop",
+          "gainDb": -13.5,
+          "lowpassHz": 1200,
+          "rate": 0.96
+        },
+        {
+          "track": "chill-loopable",
+          "gainDb": -15.5,
+          "lowpassHz": 1200,
+          "rate": 0.96
+        },
+        {
+          "track": "chill-lofi-inspired",
+          "gainDb": -14.8,
+          "lowpassHz": 1200,
+          "rate": 0.96
+        }
+      ]
+    }
+  },
+  "events": {
+    "hover": {
+      "gainDb": -27,
+      "maxPerSecond": 6,
+      "note": "tick",
+      "files": [
+        "audio/sfx/hover/tick_001",
+        "audio/sfx/hover/tick_002",
+        "audio/sfx/hover/tick_004"
+      ],
+      "rate": 0.75
+    },
+    "press": {
+      "gainDb": -15,
+      "note": "click",
+      "files": [
+        "audio/sfx/press/click_001",
+        "audio/sfx/press/click_002",
+        "audio/sfx/press/click_003"
+      ],
+      "rate": 0.8
+    },
+    "toggle": {
+      "gainDb": -15,
+      "note": "switch",
+      "files": [
+        "audio/sfx/toggle/toggle_001",
+        "audio/sfx/toggle/toggle_002",
+        "audio/sfx/toggle/toggle_003",
+        "audio/sfx/toggle/toggle_004"
+      ],
+      "rate": 0.8
+    },
+    "panelOpen": {
+      "gainDb": -19,
+      "note": "maximize",
+      "files": [
+        "audio/sfx/panelOpen/maximize_001",
+        "audio/sfx/panelOpen/maximize_002",
+        "audio/sfx/panelOpen/maximize_003"
+      ],
+      "rate": 0.8
+    },
+    "panelClose": {
+      "gainDb": -19,
+      "note": "minimize",
+      "files": [
+        "audio/sfx/panelClose/minimize_001",
+        "audio/sfx/panelClose/minimize_002",
+        "audio/sfx/panelClose/minimize_003"
+      ],
+      "rate": 0.8
+    },
+    "streamPop": {
+      "gainDb": -32,
+      "maxPerSecond": 8,
+      "note": "drop; very quiet, throttled",
+      "files": [
+        "audio/sfx/streamPop/drop_001",
+        "audio/sfx/streamPop/drop_002",
+        "audio/sfx/streamPop/drop_003",
+        "audio/sfx/streamPop/drop_004"
+      ],
+      "rate": 0.75
+    },
+    "approvalKnock": {
+      "gainDb": -8,
+      "repeat": {
+        "count": 2,
+        "gapMs": 140
+      },
+      "note": "impactWood_light, played twice 140 ms apart",
+      "files": [
+        "audio/sfx/approvalKnock/impactWood_light_000",
+        "audio/sfx/approvalKnock/impactWood_light_001",
+        "audio/sfx/approvalKnock/impactWood_light_002",
+        "audio/sfx/approvalKnock/impactWood_light_003"
+      ]
+    },
+    "doneChime": {
+      "gainDb": -11,
+      "note": "confirmation",
+      "files": [
+        "audio/sfx/doneChime/confirmation_001",
+        "audio/sfx/doneChime/confirmation_002",
+        "audio/sfx/doneChime/confirmation_003"
+      ],
+      "rate": 0.8
+    },
+    "coin": {
+      "gainDb": -16,
+      "maxPerSecond": 7,
+      "pitchVariance": 0.015,
+      "note": "the Beans coin clink: two chips knocking; the player raises the pitch step by step inside a combo (rateScale), never more than 7 a second",
+      "files": [
+        "audio/sfx/coin/chips-collide-1",
+        "audio/sfx/coin/chips-collide-2",
+        "audio/sfx/coin/chips-collide-3",
+        "audio/sfx/coin/chips-collide-4"
+      ],
+      "rate": 0.8
+    },
+    "alarmRing": {
+      "gainDb": -9,
+      "repeat": {
+        "count": 3,
+        "gapMs": 190
+      },
+      "note": "the workflow alarm clock: the done chime rung three times 190 ms apart",
+      "files": [
+        "audio/sfx/doneChime/confirmation_001",
+        "audio/sfx/doneChime/confirmation_002",
+        "audio/sfx/doneChime/confirmation_003"
+      ],
+      "rate": 0.8
+    },
+    "ring": {
+      "gainDb": -15,
+      "pitchVariance": 0.02,
+      "note": "an agent is calling you: one gentle two-note question chirp (Kenney Interface Sounds); the call ring plays it every few seconds a few times, then stops",
+      "files": [
+        "audio/sfx/ring/question_001",
+        "audio/sfx/ring/question_002",
+        "audio/sfx/ring/question_003"
+      ],
+      "rate": 0.75
+    },
+    "errorThud": {
+      "gainDb": -10,
+      "note": "impactSoft_heavy",
+      "files": [
+        "audio/sfx/errorThud/impactSoft_heavy_000",
+        "audio/sfx/errorThud/impactSoft_heavy_001",
+        "audio/sfx/errorThud/impactSoft_heavy_002",
+        "audio/sfx/errorThud/impactSoft_heavy_003"
+      ]
+    },
+    "handoffPaper": {
+      "gainDb": -14,
+      "note": "paper shuffle (layer of handoff)",
+      "files": [
+        "audio/sfx/handoffPaper/bookFlip2",
+        "audio/sfx/handoffPaper/bookFlip3",
+        "audio/sfx/handoffPaper/bookPlace1"
+      ]
+    },
+    "handoffWhoosh": {
+      "gainDb": -14,
+      "note": "cloth whoosh (layer of handoff)",
+      "files": [
+        "audio/sfx/handoffWhoosh/cloth1",
+        "audio/sfx/handoffWhoosh/cloth2",
+        "audio/sfx/handoffWhoosh/cloth3"
+      ]
+    },
+    "subagentPop": {
+      "gainDb": -16,
+      "note": "pluck",
+      "files": [
+        "audio/sfx/subagentPop/pluck_001",
+        "audio/sfx/subagentPop/pluck_002"
+      ],
+      "rate": 0.75
+    },
+    "footstepWood": {
+      "gainDb": -16,
+      "pitchVariance": 0.06,
+      "maxPerSecond": 6,
+      "note": "footstep_wood",
+      "files": [
+        "audio/sfx/footstepWood/footstep_wood_000",
+        "audio/sfx/footstepWood/footstep_wood_001",
+        "audio/sfx/footstepWood/footstep_wood_002",
+        "audio/sfx/footstepWood/footstep_wood_003"
+      ]
+    },
+    "chairCreak": {
+      "gainDb": -18,
+      "note": "creak",
+      "files": [
+        "audio/sfx/chairCreak/creak1",
+        "audio/sfx/chairCreak/creak2",
+        "audio/sfx/chairCreak/creak3"
+      ]
+    },
+    "keyboard": {
+      "gainDb": -28,
+      "maxPerSecond": 10,
+      "note": "clicks, randomised",
+      "files": [
+        "audio/sfx/keyboard/click_004",
+        "audio/sfx/keyboard/click_005",
+        "audio/sfx/keyboard/ui-click2",
+        "audio/sfx/keyboard/ui-click4"
+      ],
+      "rate": 0.8
+    },
+    "pageFlip": {
+      "gainDb": -16,
+      "note": "bookFlip",
+      "files": [
+        "audio/sfx/pageFlip/bookFlip1",
+        "audio/sfx/pageFlip/bookFlip2",
+        "audio/sfx/pageFlip/bookFlip3"
+      ]
+    },
+    "commandClunk": {
+      "gainDb": -12,
+      "note": "impactPlate_medium",
+      "files": [
+        "audio/sfx/commandClunk/impactPlate_medium_000",
+        "audio/sfx/commandClunk/impactPlate_medium_001",
+        "audio/sfx/commandClunk/impactPlate_medium_002"
+      ]
+    },
+    "stingerDone": {
+      "gainDb": -16,
+      "kind": "stinger",
+      "note": "Music Jingles pizzicato, bright",
+      "files": [
+        "audio/sfx/stingerDone/jingles_PIZZI01",
+        "audio/sfx/stingerDone/jingles_PIZZI03",
+        "audio/sfx/stingerDone/jingles_PIZZI12"
+      ],
+      "rate": 0.85
+    },
+    "stingerApproval": {
+      "gainDb": -18,
+      "kind": "stinger",
+      "note": "Music Jingles steel, gentle attention",
+      "files": [
+        "audio/sfx/stingerApproval/jingles_STEEL04",
+        "audio/sfx/stingerApproval/jingles_STEEL09",
+        "audio/sfx/stingerApproval/jingles_STEEL08"
+      ],
+      "rate": 0.8
+    },
+    "stingerError": {
+      "gainDb": -17,
+      "kind": "stinger",
+      "note": "Music Jingles sax, soft and low",
+      "files": [
+        "audio/sfx/stingerError/jingles_SAX01",
+        "audio/sfx/stingerError/jingles_SAX02",
+        "audio/sfx/stingerError/jingles_SAX12"
+      ],
+      "rate": 0.92
+    },
+    "handoff": {
+      "gainDb": 0,
+      "layers": [
+        "handoffPaper",
+        "handoffWhoosh"
+      ],
+      "note": "paper shuffle plus whoosh played together"
+    }
+  }
+}

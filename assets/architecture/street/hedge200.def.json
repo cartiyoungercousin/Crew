@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "street/hedge200",
+  "set": "street",
+  "module": "hedge200",
+  "kind": "hedge",
+  "class": "module",
+  "description": "Hedge 2 m (0.9 m high)",
+  "model": "architecture/street/hedge200",
+  "size": {
+    "d": 0.62,
+    "h": 1.04,
+    "w": 2.02
+  },
+  "bbox": {
+    "max": [
+      1.02,
+      1.04,
+      0.31
+    ],
+    "min": [
+      -1,
+      0,
+      -0.31
+    ]
+  },
+  "footprint": {
+    "w": 2.02,
+    "d": 0.62,
+    "dx": 0.01,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "hedge",
+        "fence"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "hedge",
+        "fence"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloom": "#F28B82",
+    "leaf": "#8CC98A",
+    "leafDark": "#5FA873"
+  },
+  "tris": 314,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "hedge",
+    "lot"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

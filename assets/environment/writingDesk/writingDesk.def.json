@@ -1,0 +1,34 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 0.75
+  },
+  "anchors": {
+    "seats": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0.7,
+        "yaw": 3.142
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 0.755,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "writingDesk"
+  },
+  "note": "Writing Desk: built in code (house/world/catalog), 1.5 x 0.75 x 0.755 m (w x d x h), front is +z. Turned legs, a leather top and pigeonholes full of letters."
+}

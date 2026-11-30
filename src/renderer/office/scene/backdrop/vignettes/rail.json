@@ -1,0 +1,94 @@
+{
+  "vignettes": [
+    {
+      "id": "train-bridge",
+      "rarity": "uncommon",
+      "stage": "rail",
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 40,
+      "mirror": true,
+      "note": "A little train crosses its bridge, puffing. Blender models: environment/vignettes/train/train (engine and cars in one model), environment/vignettes/bridge/bridge.",
+      "actors": [
+        {
+          "id": "bridge",
+          "model": "environment/vignettes/bridge/bridge"
+        },
+        {
+          "id": "train",
+          "model": "environment/vignettes/train/train"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "bridge",
+          "set": {
+            "x": 0.5,
+            "s": 0.03
+          }
+        },
+        {
+          "at": 0,
+          "actor": "train",
+          "set": {
+            "x": -0.14
+          }
+        },
+        {
+          "at": 0.2,
+          "actor": "bridge",
+          "to": {
+            "s": 1
+          },
+          "dur": 1.6,
+          "ease": "overshoot"
+        },
+        {
+          "at": 2,
+          "actor": "train",
+          "to": {
+            "x": 1.2
+          },
+          "dur": 34
+        },
+        {
+          "at": 2,
+          "spawn": {
+            "sprite": "puff",
+            "n": 26,
+            "dur": 32,
+            "from": {
+              "actor": "train",
+              "dy": -40
+            },
+            "angle": [-110, -70],
+            "speed": [6, 12],
+            "life": [2, 3],
+            "size": [0.4, 0.7],
+            "grow": 0.4,
+            "wind": -8,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.6
+          }
+        },
+        {
+          "at": 2,
+          "actor": "train",
+          "clip": {
+            "name": "chug"
+          }
+        },
+        {
+          "at": 38,
+          "actor": "bridge",
+          "to": {
+            "s": 0.03
+          },
+          "dur": 1.6,
+          "ease": "in"
+        }
+      ],
+      "big": true
+    }
+  ]
+}

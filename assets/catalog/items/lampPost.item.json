@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "lampPost",
+  "name": "Lamp Post",
+  "category": "light",
+  "price": {
+    "currency": "beans",
+    "amount": 110
+  },
+  "comfort": 3,
+  "def": "lampPost",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "height": 3.28,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "lamps",
+    "yard",
+    "street"
+  ],
+  "thumbnail": "ui/catalog/lampPost",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard"
+  ]
+}

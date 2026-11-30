@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "id": "atelierRug",
+  "name": "Atelier Rug",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 640
+  },
+  "comfort": 9,
+  "def": "atelierRug",
+  "footprint": {
+    "w": 5,
+    "d": 3.5
+  },
+  "height": 0.02,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "#D9C3A0"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "swatch": "#C0714C"
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "swatch": "#6B7484"
+    },
+    {
+      "id": "petrol",
+      "name": "Petrol",
+      "swatch": "#3A6C7D"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "#8D9565"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "rug",
+    "living"
+  ],
+  "thumbnail": "ui/catalog/atelierRug",
+  "license": "Crew-Original"
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "house/bayRoof300",
+  "set": "house",
+  "module": "bayRoof300",
+  "kind": "roof",
+  "class": "facade",
+  "description": "Bay window mini hip roof: three slate planes (24 degrees) meeting at hip caps, white fascia, flat soffit at y = 2.34; origin = wall line centre, y = 0 is the bay's floor",
+  "model": "architecture/house/bayRoof300",
+  "size": {
+    "d": 0.8937,
+    "h": 0.482,
+    "w": 3.5844
+  },
+  "bbox": {
+    "max": [
+      1.7922,
+      2.822,
+      -0.0117
+    ],
+    "min": [
+      -1.7922,
+      2.34,
+      -0.9054
+    ]
+  },
+  "footprint": {
+    "w": 3.584,
+    "d": 0.894,
+    "dx": 0,
+    "dz": -0.459
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "bay"
+      ],
+      "id": "bay",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.34,
+      "z": -0.423
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.64,
+      "z": -0.123
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "ridge": "#95A4BB",
+    "roofA": "#6F7F96",
+    "roofB": "#64748D",
+    "roofC": "#7B8BA2",
+    "trim": "#FFF9EE"
+  },
+  "tris": 156,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "bay",
+    "roof"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

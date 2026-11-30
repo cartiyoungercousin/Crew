@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "planter",
+  "name": "Hedge Planter",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 5,
+  "def": "planter",
+  "footprint": {
+    "w": 1.25,
+    "d": 1
+  },
+  "height": 0.49,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "bushes"
+  ],
+  "thumbnail": "ui/catalog/planter",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

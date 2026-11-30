@@ -1,0 +1,299 @@
+{
+  "schema": 1,
+  "id": "cat",
+  "name": "Miso",
+  "tagline": "An independent contractor with a flexible schedule.",
+  "bio": "Miso reviews pull requests from the middle of the keyboard, knocks things off desks when the stand-up runs long, and arrives for the celebration just after it ends. Accepts feedback; ignores it.",
+  "kind": "glb",
+  "rig": "quadruped",
+  "group": "animals",
+  "animalSeat": "desk",
+  "model": "cat.glb",
+  "scale": 0.3,
+  "heightOffset": 0,
+  "headScale": 1,
+  "portrait": {
+    "distance": 2.7
+  },
+  "presentation": "neutral",
+  "inRandomPool": true,
+  "bubbleAttach": [
+    0,
+    0,
+    0
+  ],
+  "accent": "#F6B26B",
+  "voice": null,
+  "footsteps": "padded",
+  "animations": {
+    "idle": [
+      {
+        "ref": "proc:animal.sit",
+        "weight": 5
+      },
+      {
+        "ref": "proc:animal.sitLook",
+        "weight": 1.6
+      },
+      {
+        "ref": "proc:animal.sitYawn",
+        "weight": 0.8
+      },
+      {
+        "ref": "proc:animal.sitStretch",
+        "weight": 0.8
+      },
+      {
+        "ref": "clip:Idle",
+        "weight": 3
+      },
+      {
+        "ref": "proc:animal.stand",
+        "weight": 2
+      }
+    ],
+    "walk": [
+      {
+        "ref": "proc:animal.trot",
+        "weight": 3
+      }
+    ],
+    "run": [
+      {
+        "ref": "proc:animal.trotRun",
+        "weight": 3
+      }
+    ],
+    "sit": [
+      {
+        "ref": "proc:animal.sit",
+        "weight": 3
+      }
+    ],
+    "standUp": [
+      {
+        "ref": "clip:Idle",
+        "weight": 3
+      },
+      {
+        "ref": "proc:animal.stand",
+        "weight": 1
+      }
+    ],
+    "type": [
+      {
+        "ref": "proc:animal.type",
+        "weight": 5
+      },
+      {
+        "ref": "proc:animal.typeSlow",
+        "weight": 2
+      },
+      {
+        "ref": "proc:animal.typeScroll",
+        "weight": 1.2
+      }
+    ],
+    "read": [
+      {
+        "ref": "proc:animal.read",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.readLean",
+        "weight": 2.5
+      }
+    ],
+    "think": [
+      {
+        "ref": "proc:animal.think",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.thinkSniff",
+        "weight": 1.4
+      },
+      {
+        "ref": "proc:animal.thinkLookUp",
+        "weight": 1.2
+      }
+    ],
+    "runCommand": [
+      {
+        "ref": "proc:animal.runCommand",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.runFocus",
+        "weight": 2
+      }
+    ],
+    "web": [
+      {
+        "ref": "proc:animal.web",
+        "weight": 1
+      }
+    ],
+    "needsApproval": [
+      {
+        "ref": "proc:animal.waveStand",
+        "weight": 3
+      },
+      {
+        "ref": "proc:animal.approvalStand",
+        "weight": 2
+      },
+      {
+        "ref": "proc:animal.raisePaw",
+        "weight": 1
+      },
+      {
+        "ref": "proc:animal.approvalBounce",
+        "weight": 1
+      }
+    ],
+    "celebrate": [
+      {
+        "ref": "proc:animal.archStretch",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.hop",
+        "weight": 1.2
+      }
+    ],
+    "slump": [
+      {
+        "ref": "proc:animal.slump",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.slumpRoll",
+        "weight": 1.5
+      }
+    ],
+    "shrug": [
+      {
+        "ref": "proc:animal.shrug",
+        "weight": 1
+      }
+    ],
+    "subagentSend": [
+      {
+        "ref": "proc:animal.subagent",
+        "weight": 1
+      }
+    ],
+    "pickUp": [
+      {
+        "ref": "proc:animal.pickUp",
+        "weight": 1
+      }
+    ],
+    "carry": [
+      {
+        "ref": "proc:animal.carry",
+        "weight": 1
+      }
+    ],
+    "handOver": [
+      {
+        "ref": "proc:animal.handOver",
+        "weight": 1
+      }
+    ],
+    "receive": [
+      {
+        "ref": "proc:animal.receive",
+        "weight": 1
+      }
+    ],
+    "wave": [
+      {
+        "ref": "proc:animal.wave",
+        "weight": 3
+      },
+      {
+        "ref": "proc:animal.waveStand",
+        "weight": 1
+      }
+    ],
+    "entrance": [
+      {
+        "ref": "proc:animal.trot",
+        "weight": 3
+      }
+    ],
+    "exit": [
+      {
+        "ref": "proc:animal.trot",
+        "weight": 3
+      }
+    ]
+  },
+  "signatures": [
+    {
+      "id": "knockPen",
+      "label": "Knocks the pencil off",
+      "ref": "proc:sig.cat.knockPen",
+      "states": [
+        "idle"
+      ],
+      "weight": 1.4
+    },
+    {
+      "id": "loaf",
+      "label": "Loafs on the keyboard",
+      "ref": "proc:sig.cat.loaf",
+      "states": [
+        "think"
+      ],
+      "weight": 1.4
+    },
+    {
+      "id": "groomPaw",
+      "label": "Washes a paw",
+      "ref": "proc:sig.cat.groomPaw",
+      "states": [
+        "idle"
+      ],
+      "weight": 1
+    }
+  ],
+  "variants": [
+    {
+      "id": "grey",
+      "label": "Grey tabby",
+      "tints": [
+        {
+          "match": "coat",
+          "color": "#8E949E"
+        },
+        {
+          "match": "cream",
+          "color": "#E9E5DE"
+        }
+      ]
+    },
+    {
+      "id": "tuxedo",
+      "label": "Tuxedo cat",
+      "tints": [
+        {
+          "match": "coat",
+          "color": "#2F2C33"
+        },
+        {
+          "match": "cream",
+          "color": "#FFF9EE"
+        }
+      ]
+    }
+  ],
+  "handoff": {
+    "style": "mouth",
+    "hand": "right"
+  },
+  "entrance": "walk",
+  "expressions": {}
+}

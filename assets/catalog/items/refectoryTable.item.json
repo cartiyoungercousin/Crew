@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "refectoryTable",
+  "name": "Refectory Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 480
+  },
+  "comfort": 5,
+  "def": "refectoryTable",
+  "footprint": {
+    "w": 3.25,
+    "d": 1
+  },
+  "height": 0.76,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "#8A5A3B"
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "swatch": "#C9955E"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "#3E3530"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "table",
+    "dining"
+  ],
+  "thumbnail": "ui/catalog/refectoryTable",
+  "license": "Crew-Original",
+  "workSpot": {
+    "seats": 8
+  }
+}

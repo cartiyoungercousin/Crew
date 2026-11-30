@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "cottage/plantPotA",
+  "set": "cottage",
+  "module": "plantPotA",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Potted flowering shrub for the porch deck: terracotta pot, round leafy shrub with coral and butter blooms (origin = foot, 0.95 m tall)",
+  "model": "architecture/cottage/plantPotA",
+  "lods": [
+    "architecture/cottage/plantPotA.lod1",
+    "architecture/cottage/plantPotA.lod2"
+  ],
+  "size": {
+    "d": 0.48,
+    "h": 0.95,
+    "w": 0.5691
+  },
+  "bbox": {
+    "max": [
+      0.2999,
+      0.95,
+      0.24
+    ],
+    "min": [
+      -0.2692,
+      0,
+      -0.24
+    ]
+  },
+  "footprint": {
+    "w": 0.569,
+    "d": 0.48,
+    "dx": 0.015,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porch"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "leaf": "#8CC98A",
+    "leafDark": "#5FA873",
+    "pot": "#E0906A",
+    "potRim": "#C97A56"
+  },
+  "meta": {
+    "place": "on the porch deck either side of the door strip: x = the door centre -+ 1.35, z = -0.62, y = 0 (A on the left, B on the right)"
+  },
+  "tris": 424,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "decor",
+    "plant"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

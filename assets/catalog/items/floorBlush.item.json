@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorBlush",
+  "name": "Blush Carpet",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorBlush",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#F2CFC2",
+      "#EBC3B5"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "environment/kitchenBar/kitchenBar",
+  "scale": [2.3256, 2.0238, 2.381],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 0.5
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.8,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#D9A877",
+    "woodDark": "#A9794F",
+    "metal": "#F6EBD8"
+  },
+  "note": "Coffee counter. The idle social spot is in front of it."
+}

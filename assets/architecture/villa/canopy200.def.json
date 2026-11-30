@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "villa/canopy200",
+  "set": "villa",
+  "module": "canopy200",
+  "kind": "canopy",
+  "class": "facade",
+  "description": "Cantilever entrance canopy 2 m wide, 1.5 m deep (wall frame, origin = door centre): a 0.25 m slab with a charcoal fascia, a timber-lined soffit and four emissive downlights",
+  "model": "architecture/villa/canopy200",
+  "size": {
+    "d": 1.533,
+    "h": 0.294,
+    "w": 2.033
+  },
+  "bbox": {
+    "max": [
+      1.03,
+      2.83,
+      -0.092
+    ],
+    "min": [
+      -1.003,
+      2.536,
+      -1.625
+    ]
+  },
+  "footprint": {
+    "w": 2.033,
+    "d": 1.533,
+    "dx": 0.014,
+    "dz": -0.858
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.55,
+      "z": -0.095
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": 2.5,
+      "yaw": 0,
+      "z": -0.845
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "frame": "#5A4636",
+    "glow": "#FFE3AE",
+    "stucco": "#FAF4EA",
+    "timber": "#D9A877"
+  },
+  "meta": {
+    "cantilever": {
+      "depth": 1.5,
+      "light": "four soffit downlights (material glow)"
+    },
+    "place": "wall frame: over the front door, origin = the door centre on the wall line, y = the level floor (the d100 opening extras ask for it: canopy)"
+  },
+  "tris": 314,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "canopy",
+    "entrance"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallMidnight",
+  "name": "Midnight Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallMidnight",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#617A9E",
+      "#3C5278"
+    ]
+  }
+}

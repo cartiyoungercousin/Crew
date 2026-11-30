@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "tower/glassRail100",
+  "set": "tower",
+  "module": "glassRail100",
+  "kind": "rail",
+  "class": "facade",
+  "description": "Terrace edge 1 m: brick kerb, warm glass, cream posts, cedar cap rail, 1.1 m high",
+  "model": "architecture/tower/glassRail100",
+  "size": {
+    "d": 0.25,
+    "h": 1.1,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      1.1,
+      0.125
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.125
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "rail",
+        "parapet"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "rail",
+        "parapet"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 1.1,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.3
+  },
+  "materials": {
+    "brick": "#D9805F",
+    "cedar": "#D9A877",
+    "glass": "#CFE9F7",
+    "trim": "#FFF9EE"
+  },
+  "tris": 86,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "rail",
+    "terrace"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

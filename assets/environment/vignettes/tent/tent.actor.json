@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "id": "tent",
+  "name": "Circus tent",
+  "kind": "prop",
+  "model": "tent.glb",
+  "manifestId": "environment/vignettes/tent/tent",
+  "scale": 0.3048,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.953,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 2.625,
+    "h": 2.515,
+    "d": 2.625
+  },
+  "worldSize": {
+    "w": 0.8,
+    "h": 0.767,
+    "d": 0.8
+  },
+  "deskRatio": 0.444,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "popup": {
+      "duration": 1.2,
+      "loop": false
+    },
+    "idle": {
+      "duration": 2,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "root": "tent",
+    "flag": "flag",
+    "body": "tent_body"
+  },
+  "nodeNotes": {
+    "door": "lit_door material (warm glow at night)"
+  },
+  "anchors": {
+    "origin": "ground, centred; the door faces +z (three.js)",
+    "popup": "clip `popup` scales the root node 0 -> 1 with squash and overshoot (plays once); the final pose equals the rest pose"
+  },
+  "emissive": {
+    "materials": [
+      "lit_door"
+    ],
+    "nodes": [],
+    "lights": [
+      {
+        "material": "lit_door",
+        "node": "tent_body",
+        "at": [
+          0,
+          0.313,
+          1.228
+        ],
+        "color": "#FFC77A",
+        "size": 0.281
+      },
+      {
+        "material": "lit_door",
+        "node": "tent_body",
+        "at": [
+          0,
+          0.031,
+          1.206
+        ],
+        "color": "#FFC77A",
+        "size": 0.219
+      },
+      {
+        "material": "lit_door",
+        "node": "tent_body",
+        "at": [
+          -0.186,
+          0.313,
+          1.206
+        ],
+        "color": "#FFC77A",
+        "size": 0.281
+      },
+      {
+        "material": "lit_door",
+        "node": "tent_body",
+        "at": [
+          0,
+          0.594,
+          1.206
+        ],
+        "color": "#FFC77A",
+        "size": 0.153
+      },
+      {
+        "material": "lit_door",
+        "node": "tent_body",
+        "at": [
+          0,
+          0.313,
+          1.184
+        ],
+        "color": "#FFC77A",
+        "size": 0.281
+      },
+      {
+        "material": "lit_door",
+        "node": "tent_body",
+        "at": [
+          0.186,
+          0.313,
+          1.206
+        ],
+        "color": "#FFC77A",
+        "size": 0.281
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Red and cream",
+      "materials": {}
+    },
+    {
+      "id": "sky",
+      "name": "Blue",
+      "materials": {
+        "tent_a": "#74B9E8"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "materials": {
+        "tent_a": "#7CC9A2"
+      }
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "materials": {
+        "tent_a": "#C19BE0"
+      }
+    }
+  ],
+  "materials": [
+    "door",
+    "flag",
+    "lit_door",
+    "pole",
+    "tent_a",
+    "tent_b",
+    "trim"
+  ],
+  "budget": {
+    "tris": 200,
+    "limit": 1500
+  },
+  "bytes": 20716,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Striped big top; pops up with an elastic scale-in."
+  ]
+}

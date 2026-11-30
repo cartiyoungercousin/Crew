@@ -1,0 +1,54 @@
+/* The user's avatar floats two small things over the room (inside .label-layer) */
+.owner-tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 5000;
+  padding: 0 var(--sp-2);
+  border: var(--border-bubble) solid color-mix(in srgb, var(--c-line-strong) 80%, transparent);
+  border-radius: var(--radius-pill);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-bubble);
+  color: var(--c-text-2);
+  font: var(--type-micro);
+  pointer-events: none;
+  will-change: transform;
+  animation: cz-fade-in var(--dur-slow) var(--ease-enter) backwards;
+}
+
+/* The speech bubble reuses the caption bubble; it sits just under the status labels in the stack. */
+.owner-bubble {
+  z-index: 4900;
+}
+
+/* The tail points down at the avatar's head */
+.owner-bubble {
+  --tail-x: 0px;
+  --tail-h: 8px;
+}
+.owner-bubble::before,
+.owner-bubble::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: calc(50% + var(--tail-x));
+  width: calc(var(--sp-4) + var(--sp-1));
+  height: max(var(--sp-2), var(--tail-h));
+  transform: translateX(-50%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+.owner-bubble::before {
+  margin-top: calc(var(--border-bubble) * -1);
+  height: calc(max(var(--sp-2), var(--tail-h)) + var(--border-bubble) * 1.6);
+  background: color-mix(in srgb, var(--c-line-strong) 80%, transparent);
+}
+.owner-bubble::after {
+  margin-top: calc(var(--border-bubble) * -2);
+  width: calc(var(--sp-4) + var(--sp-1) - var(--border-bubble) * 3);
+  background: var(--c-panel);
+}
+
+.owner-bubble[data-kind='doze'] {
+  color: var(--c-text-3);
+  letter-spacing: 0.08em;
+}

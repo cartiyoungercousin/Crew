@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "fiddleFig",
+  "name": "Fiddle-leaf Fig",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 2,
+  "def": "fiddleFig",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 1.49,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "cream",
+      "name": "Cream pot",
+      "swatch": "#FFF9EE"
+    },
+    {
+      "id": "sky",
+      "name": "Sky pot",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint pot",
+      "swatch": "#7CC9A2"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "plants",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/fiddleFig",
+  "license": "Crew-Original"
+}

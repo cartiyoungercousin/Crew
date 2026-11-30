@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "street/driveway3",
+  "set": "street",
+  "module": "driveway3",
+  "kind": "driveway",
+  "class": "module",
+  "description": "Driveway panel 3 x 3 m: two concrete panels with a joint, flush with the lot",
+  "model": "architecture/street/driveway3",
+  "size": {
+    "d": 3,
+    "h": 0.2,
+    "w": 3
+  },
+  "bbox": {
+    "max": [
+      1.5,
+      0,
+      1.5
+    ],
+    "min": [
+      -1.5,
+      -0.2,
+      -1.5
+    ]
+  },
+  "footprint": {
+    "w": 3,
+    "d": 3,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk",
+        "driveway"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": -1.5
+    },
+    {
+      "accepts": [
+        "sidewalk",
+        "driveway"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "z+",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": 1.5
+    },
+    {
+      "accepts": [
+        "sidewalk",
+        "driveway",
+        "curb"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "street",
+      "x": -1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "sidewalk",
+        "driveway",
+        "path"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "street",
+      "x": 1.5,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "grout": "#CBBFAE",
+    "paver": "#EADFD0",
+    "paverB": "#E0D5C4"
+  },
+  "tris": 94,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "driveway"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

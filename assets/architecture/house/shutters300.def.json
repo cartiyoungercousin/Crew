@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "house/shutters300",
+  "set": "house",
+  "module": "shutters300",
+  "kind": "shutters",
+  "class": "facade",
+  "description": "Louvred teal shutter pair for a 3.0 m window wall (origin at the sill, outside)",
+  "model": "architecture/house/shutters300",
+  "size": {
+    "d": 0.041,
+    "h": 1.4,
+    "w": 3.96
+  },
+  "bbox": {
+    "max": [
+      1.98,
+      1.35,
+      -0.119
+    ],
+    "min": [
+      -1.98,
+      -0.05,
+      -0.16
+    ]
+  },
+  "footprint": {
+    "w": 3.96,
+    "d": 0.041,
+    "dx": 0,
+    "dz": -0.139
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.123
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "shutter": "#4F7F7A",
+    "shutterDark": "#355E5A"
+  },
+  "tris": 360,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "shutters",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

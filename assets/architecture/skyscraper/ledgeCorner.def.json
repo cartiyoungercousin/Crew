@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "skyscraper/ledgeCorner",
+  "set": "skyscraper",
+  "module": "ledgeCorner",
+  "kind": "ledge",
+  "class": "facade",
+  "description": "Floor-line course outside corner (runs leave along +x and +z)",
+  "model": "architecture/skyscraper/ledgeCorner",
+  "size": {
+    "d": 0.56,
+    "h": 0.41,
+    "w": 0.56
+  },
+  "bbox": {
+    "max": [
+      0,
+      0.41,
+      0
+    ],
+    "min": [
+      -0.56,
+      0,
+      -0.56
+    ]
+  },
+  "footprint": {
+    "w": 0.56,
+    "d": 0.56,
+    "dx": -0.28,
+    "dz": -0.28
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ledge"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "ledge"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "cream": "#F8EBD3",
+    "terra": "#E0906A"
+  },
+  "tris": 88,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ledge",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

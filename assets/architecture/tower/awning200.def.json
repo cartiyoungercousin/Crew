@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "tower/awning200",
+  "set": "tower",
+  "module": "awning200",
+  "kind": "awning",
+  "class": "facade",
+  "description": "Striped door awning 2 m with a scalloped valance (awnA / awnB are recolourable accent stripes)",
+  "model": "architecture/tower/awning200",
+  "size": {
+    "d": 0.9548,
+    "h": 0.61,
+    "w": 1.9
+  },
+  "bbox": {
+    "max": [
+      0.95,
+      2.55,
+      -0.3302
+    ],
+    "min": [
+      -0.95,
+      1.94,
+      -1.285
+    ]
+  },
+  "footprint": {
+    "w": 1.9,
+    "d": 0.955,
+    "dx": 0,
+    "dz": -0.808
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "portal"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.55,
+      "z": -0.335
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": 2,
+      "yaw": 0,
+      "z": -0.835
+    }
+  },
+  "materials": {
+    "awnA": "#F28B82",
+    "awnB": "#FFF9EE",
+    "steel": "#2B2A3A"
+  },
+  "meta": {
+    "attach": {
+      "covers": "over a portal200",
+      "level": 0,
+      "recolor": [
+        "awnA",
+        "awnB"
+      ]
+    }
+  },
+  "tris": 54,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "awning",
+    "entrance",
+    "canopy"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}
