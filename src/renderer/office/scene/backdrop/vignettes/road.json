@@ -1,0 +1,1546 @@
+{
+  "vignettes": [
+    {
+      "id": "car-passes",
+      "rarity": "common",
+      "stage": "road",
+      "weight": 3,
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 26,
+      "mirror": true,
+      "note": "A little car drives by along the road ribbon, either direction (sedan, sports car, hatchback, SUV or taxi).",
+      "actors": [
+        {
+          "id": "car",
+          "model": [
+            "environment/vignettes/cars/sedan",
+            "environment/vignettes/cars/sedan-sports",
+            "environment/vignettes/cars/hatchback-sports",
+            "environment/vignettes/cars/suv",
+            "environment/vignettes/cars/taxi"
+          ],
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "car",
+          "set": {
+            "x": -0.06
+          }
+        },
+        {
+          "at": 0,
+          "actor": "car",
+          "to": {
+            "x": 1.06
+          },
+          "dur": 24
+        },
+        {
+          "at": 0,
+          "actor": "car",
+          "loop": {
+            "bob": [0.006, 0.3]
+          }
+        }
+      ]
+    },
+    {
+      "id": "delivery-van",
+      "rarity": "common",
+      "stage": "road",
+      "weight": 2,
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 32,
+      "mirror": true,
+      "note": "A delivery van or little lorry rumbles by, a bit slower.",
+      "actors": [
+        {
+          "id": "van",
+          "model": [
+            "environment/vignettes/cars/van",
+            "environment/vignettes/cars/delivery",
+            "environment/vignettes/cars/truck"
+          ],
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "van",
+          "set": {
+            "x": -0.06
+          }
+        },
+        {
+          "at": 0,
+          "actor": "van",
+          "to": {
+            "x": 1.06
+          },
+          "dur": 30
+        },
+        {
+          "at": 0,
+          "actor": "van",
+          "loop": {
+            "bob": [0.008, 0.4]
+          }
+        }
+      ]
+    },
+    {
+      "id": "shuttle-stop",
+      "rarity": "uncommon",
+      "stage": "road",
+      "presets": ["morning", "day", "golden"],
+      "duration": 46,
+      "mirror": true,
+      "note": "A yellow shuttle van (a recoloured van) pulls up, waits a moment and drives on with a puff.",
+      "actors": [
+        {
+          "id": "shuttle",
+          "model": "environment/vignettes/cars/van",
+          "tint": "#F2C94C",
+          "size": 1.15,
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "shuttle",
+          "set": {
+            "x": -0.08
+          }
+        },
+        {
+          "at": 0,
+          "actor": "shuttle",
+          "to": {
+            "x": 0.46
+          },
+          "dur": 14,
+          "ease": "out"
+        },
+        {
+          "at": 21,
+          "actor": "shuttle",
+          "to": {
+            "x": 1.08
+          },
+          "dur": 22,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "shuttle",
+          "loop": {
+            "bob": [0.008, 0.5]
+          }
+        },
+        {
+          "at": 21,
+          "spawn": {
+            "sprite": "puff",
+            "n": 5,
+            "dur": 3,
+            "from": {
+              "actor": "shuttle",
+              "dy": -6
+            },
+            "angle": [-120, -60],
+            "speed": [4, 9],
+            "life": [1.6, 2.4],
+            "size": [0.5, 0.8],
+            "grow": 0.4,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.55
+          }
+        }
+      ]
+    },
+    {
+      "id": "ice-cream-truck",
+      "rarity": "uncommon",
+      "stage": "road",
+      "presets": ["day", "golden"],
+      "duration": 48,
+      "mirror": true,
+      "note": "The ice-cream truck (a pink van) rolls by, wobbling, and stops for a few seconds with a shower of sparkles.",
+      "actors": [
+        {
+          "id": "truck",
+          "model": "environment/vignettes/cars/van",
+          "tint": "#F6A5C0",
+          "size": 1.15,
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "truck",
+          "set": {
+            "x": -0.08
+          }
+        },
+        {
+          "at": 0,
+          "actor": "truck",
+          "to": {
+            "x": 0.55
+          },
+          "dur": 16,
+          "ease": "out"
+        },
+        {
+          "at": 24,
+          "actor": "truck",
+          "to": {
+            "x": 1.08
+          },
+          "dur": 22,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "truck",
+          "loop": {
+            "wobble": [2.2, 0.55],
+            "bob": [0.012, 0.55]
+          }
+        },
+        {
+          "at": 17,
+          "spawn": {
+            "sprite": "star4",
+            "n": 7,
+            "dur": 5,
+            "from": {
+              "actor": "truck",
+              "dy": -34,
+              "spreadX": 50
+            },
+            "angle": [-130, -50],
+            "speed": [8, 18],
+            "life": [1.6, 2.4],
+            "size": [0.5, 0.85],
+            "spin": [-40, 40],
+            "tints": ["#FFFDF6", "#F5B5C8", "#F6E3A0"],
+            "alpha": 0.85
+          }
+        }
+      ],
+      "dry": true
+    },
+    {
+      "id": "tractor-slow",
+      "rarity": "common",
+      "stage": "road",
+      "presets": ["morning", "day", "golden"],
+      "duration": 64,
+      "mirror": true,
+      "note": "A tractor putters along, very slowly, puffing.",
+      "actors": [
+        {
+          "id": "tractor",
+          "model": "environment/vignettes/cars/tractor",
+          "size": 1.1
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "tractor",
+          "set": {
+            "x": -0.05
+          }
+        },
+        {
+          "at": 0,
+          "actor": "tractor",
+          "to": {
+            "x": 1.05
+          },
+          "dur": 62
+        },
+        {
+          "at": 0,
+          "actor": "tractor",
+          "loop": {
+            "bob": [0.012, 0.35]
+          }
+        },
+        {
+          "at": 0,
+          "spawn": {
+            "sprite": "puff",
+            "n": 22,
+            "dur": 58,
+            "from": {
+              "actor": "tractor",
+              "dy": -26
+            },
+            "angle": [-110, -70],
+            "speed": [6, 12],
+            "life": [1.8, 2.8],
+            "size": [0.4, 0.7],
+            "grow": 0.4,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "garbage-run",
+      "rarity": "common",
+      "stage": "road",
+      "presets": ["morning"],
+      "duration": 44,
+      "mirror": true,
+      "note": "The morning bin lorry crawls along and stops twice.",
+      "actors": [
+        {
+          "id": "bin",
+          "model": "environment/vignettes/cars/garbage-truck",
+          "size": 1.1,
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "bin",
+          "set": {
+            "x": -0.06
+          }
+        },
+        {
+          "at": 0,
+          "actor": "bin",
+          "to": {
+            "x": 0.3
+          },
+          "dur": 10,
+          "ease": "out"
+        },
+        {
+          "at": 14,
+          "actor": "bin",
+          "to": {
+            "x": 0.6
+          },
+          "dur": 8,
+          "ease": "inOut"
+        },
+        {
+          "at": 26,
+          "actor": "bin",
+          "to": {
+            "x": 1.08
+          },
+          "dur": 16,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "bin",
+          "loop": {
+            "bob": [0.01, 0.45]
+          }
+        }
+      ]
+    },
+    {
+      "id": "police-pursuit",
+      "rarity": "uncommon",
+      "stage": "road",
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 34,
+      "mirror": true,
+      "note": "A sports car zooms past, then a police car, lights flashing, trying to keep up (very politely).",
+      "actors": [
+        {
+          "id": "racer",
+          "model": "environment/vignettes/cars/sedan-sports",
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            }
+          ]
+        },
+        {
+          "id": "cop",
+          "model": "environment/vignettes/cars/police",
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [-0.2, 0.95, 0.1],
+              "color": "#F28B82",
+              "size": 0.1,
+              "blink": 0.5,
+              "always": true
+            },
+            {
+              "at": [0.2, 0.95, 0.1],
+              "color": "#74B9E8",
+              "size": 0.1,
+              "blink": 0.5,
+              "always": true
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "racer",
+          "set": {
+            "x": -0.08
+          }
+        },
+        {
+          "at": 0,
+          "actor": "racer",
+          "to": {
+            "x": 1.08
+          },
+          "dur": 20
+        },
+        {
+          "at": 0,
+          "actor": "cop",
+          "set": {
+            "x": -0.2
+          }
+        },
+        {
+          "at": 0,
+          "actor": "cop",
+          "to": {
+            "x": 1.08
+          },
+          "dur": 26
+        },
+        {
+          "at": 0,
+          "actor": "racer",
+          "loop": {
+            "bob": [0.006, 0.25]
+          }
+        },
+        {
+          "at": 0,
+          "actor": "cop",
+          "loop": {
+            "bob": [0.006, 0.3]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fire-engine-rush",
+      "rarity": "rare",
+      "stage": "road",
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 26,
+      "mirror": true,
+      "note": "A fire engine rushes past with its lights flashing.",
+      "actors": [
+        {
+          "id": "engine",
+          "model": "environment/vignettes/cars/firetruck",
+          "size": 1.1,
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [-0.3, 1.2, 0.2],
+              "color": "#F28B82",
+              "size": 0.1,
+              "blink": 0.45,
+              "always": true
+            },
+            {
+              "at": [0.3, 1.2, 0.2],
+              "color": "#F28B82",
+              "size": 0.1,
+              "blink": 0.45,
+              "always": true
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "engine",
+          "set": {
+            "x": -0.1
+          }
+        },
+        {
+          "at": 0,
+          "actor": "engine",
+          "to": {
+            "x": 1.1
+          },
+          "dur": 22
+        },
+        {
+          "at": 0,
+          "actor": "engine",
+          "loop": {
+            "bob": [0.01, 0.22]
+          }
+        }
+      ],
+      "big": true
+    },
+    {
+      "id": "duck-parade",
+      "rarity": "rare",
+      "stage": "road",
+      "presets": ["morning", "day", "golden"],
+      "duration": 42.5,
+      "mirror": true,
+      "note": "Four ducks come out of the verge one by one and waddle across the road in single file while a car waits for them, a little way back; when the last one is across it drives on. Rare: the only scene in which anything crosses a surface it does not belong on (zones.ts, `crossing`).",
+      "actors": [
+        {
+          "id": "car",
+          "model": [
+            "environment/vignettes/cars/sedan",
+            "environment/vignettes/cars/taxi",
+            "environment/vignettes/cars/suv"
+          ],
+          "lights": [
+            {
+              "at": [-0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [0.48, 0.5, 1.36],
+              "color": "#FFF1C9",
+              "size": 0.12
+            },
+            {
+              "at": [-0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            },
+            {
+              "at": [0.46, 0.5, -1.3],
+              "color": "#F28B82",
+              "size": 0.08
+            }
+          ]
+        },
+        {
+          "id": "duck0",
+          "model": "proc:duck",
+          "size": 0.9
+        },
+        {
+          "id": "duck1",
+          "model": "proc:duck",
+          "size": 0.9
+        },
+        {
+          "id": "duck2",
+          "model": "proc:duck",
+          "size": 0.9
+        },
+        {
+          "id": "duck3",
+          "model": "proc:duck",
+          "size": 0.9
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "car",
+          "set": {
+            "x": -0.08
+          }
+        },
+        {
+          "at": 0,
+          "actor": "car",
+          "to": {
+            "x": 0.5,
+            "along": -1.7
+          },
+          "dur": 10,
+          "ease": "out"
+        },
+        {
+          "at": 0,
+          "actor": "duck0",
+          "set": {
+            "x": 0.5,
+            "along": 0,
+            "lat": -0.85,
+            "yaw": -90,
+            "s": 0.05
+          }
+        },
+        {
+          "at": 11,
+          "actor": "duck0",
+          "to": {
+            "s": 1
+          },
+          "dur": 0.9,
+          "ease": "overshoot"
+        },
+        {
+          "at": 11.9,
+          "actor": "duck0",
+          "clip": {
+            "name": "waddle",
+            "speed": 1
+          }
+        },
+        {
+          "at": 11.9,
+          "actor": "duck0",
+          "loop": {
+            "bob": [0.01, 0.5]
+          }
+        },
+        {
+          "at": 11.9,
+          "actor": "duck0",
+          "to": {
+            "lat": 0.85
+          },
+          "dur": 6.5,
+          "ease": "linear"
+        },
+        {
+          "at": 18.4,
+          "actor": "duck0",
+          "to": {
+            "s": 0.05
+          },
+          "dur": 1.2,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "duck1",
+          "set": {
+            "x": 0.5,
+            "along": 0,
+            "lat": -0.85,
+            "yaw": -90,
+            "s": 0.05
+          }
+        },
+        {
+          "at": 13.7,
+          "actor": "duck1",
+          "to": {
+            "s": 1
+          },
+          "dur": 0.9,
+          "ease": "overshoot"
+        },
+        {
+          "at": 14.6,
+          "actor": "duck1",
+          "clip": {
+            "name": "waddle",
+            "speed": 1.04
+          }
+        },
+        {
+          "at": 14.6,
+          "actor": "duck1",
+          "loop": {
+            "bob": [0.01, 0.5]
+          }
+        },
+        {
+          "at": 14.6,
+          "actor": "duck1",
+          "to": {
+            "lat": 0.85
+          },
+          "dur": 6.5,
+          "ease": "linear"
+        },
+        {
+          "at": 21.1,
+          "actor": "duck1",
+          "to": {
+            "s": 0.05
+          },
+          "dur": 1.2,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "duck2",
+          "set": {
+            "x": 0.5,
+            "along": 0,
+            "lat": -0.85,
+            "yaw": -90,
+            "s": 0.05
+          }
+        },
+        {
+          "at": 16.4,
+          "actor": "duck2",
+          "to": {
+            "s": 1
+          },
+          "dur": 0.9,
+          "ease": "overshoot"
+        },
+        {
+          "at": 17.299999999999997,
+          "actor": "duck2",
+          "clip": {
+            "name": "waddle",
+            "speed": 1.08
+          }
+        },
+        {
+          "at": 17.299999999999997,
+          "actor": "duck2",
+          "loop": {
+            "bob": [0.01, 0.5]
+          }
+        },
+        {
+          "at": 17.299999999999997,
+          "actor": "duck2",
+          "to": {
+            "lat": 0.85
+          },
+          "dur": 6.5,
+          "ease": "linear"
+        },
+        {
+          "at": 23.799999999999997,
+          "actor": "duck2",
+          "to": {
+            "s": 0.05
+          },
+          "dur": 1.2,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "duck3",
+          "set": {
+            "x": 0.5,
+            "along": 0,
+            "lat": -0.85,
+            "yaw": -90,
+            "s": 0.05
+          }
+        },
+        {
+          "at": 19.1,
+          "actor": "duck3",
+          "to": {
+            "s": 1
+          },
+          "dur": 0.9,
+          "ease": "overshoot"
+        },
+        {
+          "at": 20,
+          "actor": "duck3",
+          "clip": {
+            "name": "waddle",
+            "speed": 1.12
+          }
+        },
+        {
+          "at": 20,
+          "actor": "duck3",
+          "loop": {
+            "bob": [0.01, 0.5]
+          }
+        },
+        {
+          "at": 20,
+          "actor": "duck3",
+          "to": {
+            "lat": 0.85
+          },
+          "dur": 6.5,
+          "ease": "linear"
+        },
+        {
+          "at": 26.5,
+          "actor": "duck3",
+          "to": {
+            "s": 0.05
+          },
+          "dur": 1.2,
+          "ease": "in"
+        },
+        {
+          "at": 29,
+          "actor": "car",
+          "to": {
+            "x": 1.08,
+            "along": 0
+          },
+          "dur": 12,
+          "ease": "in"
+        }
+      ],
+      "crossing": {
+        "actors": ["duck0", "duck1", "duck2", "duck3"],
+        "yield": ["car"]
+      }
+    },
+    {
+      "id": "food-truck",
+      "rarity": "uncommon",
+      "stage": "road",
+      "weight": 0.9,
+      "presets": ["day", "golden", "night"],
+      "big": true,
+      "duration": 74,
+      "mirror": true,
+      "note": "A food truck (the box van, steam rising from its roof) parks for a minute; three customers appear one by one and queue behind it, each is served with a little sparkle and wanders off; then it drives on with a puff. One big scene at a time.",
+      "actors": [
+        {
+          "id": "truck",
+          "model": "environment/vignettes/van-delivery/van-delivery"
+        },
+        {
+          "id": "q0",
+          "model": [
+            "environment/vignettes/person/person",
+            "environment/vignettes/jogger/jogger",
+            "environment/vignettes/mail-carrier/mail-carrier"
+          ],
+          "size": 1.5
+        },
+        {
+          "id": "q1",
+          "model": [
+            "environment/vignettes/person/person",
+            "environment/vignettes/jogger/jogger",
+            "environment/vignettes/mail-carrier/mail-carrier"
+          ],
+          "size": 1.5
+        },
+        {
+          "id": "q2",
+          "model": [
+            "environment/vignettes/person/person",
+            "environment/vignettes/jogger/jogger",
+            "environment/vignettes/mail-carrier/mail-carrier"
+          ],
+          "size": 1.5
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "truck",
+          "set": {
+            "x": -0.08
+          }
+        },
+        {
+          "at": 0,
+          "actor": "truck",
+          "clip": {
+            "name": "drive"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "truck",
+          "to": {
+            "x": 0.5
+          },
+          "dur": 12,
+          "ease": "out"
+        },
+        {
+          "at": 12,
+          "actor": "truck",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 56,
+          "actor": "truck",
+          "clip": {
+            "name": "drive"
+          }
+        },
+        {
+          "at": 56,
+          "actor": "truck",
+          "to": {
+            "x": 1.08
+          },
+          "dur": 17,
+          "ease": "in"
+        },
+        {
+          "at": 13,
+          "spawn": {
+            "sprite": "puff",
+            "n": 16,
+            "dur": 38,
+            "from": {
+              "actor": "truck",
+              "dy": -48,
+              "spreadX": 14
+            },
+            "angle": [-110, -70],
+            "speed": [7, 13],
+            "life": [2, 3],
+            "size": [0.45, 0.7],
+            "grow": 0.4,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.5
+          }
+        },
+        {
+          "at": 56,
+          "spawn": {
+            "sprite": "puff",
+            "n": 5,
+            "dur": 3,
+            "from": {
+              "actor": "truck",
+              "dy": -6
+            },
+            "angle": [-120, -60],
+            "speed": [4, 9],
+            "life": [1.6, 2.4],
+            "size": [0.5, 0.8],
+            "grow": 0.4,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.55
+          }
+        },
+        {
+          "at": 0,
+          "actor": "q0",
+          "set": {
+            "x": 0.5,
+            "along": -3.2,
+            "s": 0.002,
+            "lat": 1
+          }
+        },
+        {
+          "at": 11,
+          "actor": "q0",
+          "to": {
+            "s": 1
+          },
+          "dur": 0.8,
+          "ease": "overshoot"
+        },
+        {
+          "at": 11,
+          "actor": "q0",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 11,
+          "actor": "q0",
+          "to": {
+            "along": -0.76
+          },
+          "dur": 8,
+          "ease": "out"
+        },
+        {
+          "at": 19,
+          "actor": "q0",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 25,
+          "actor": "q0",
+          "clip": {
+            "name": "cheer"
+          }
+        },
+        {
+          "at": 25.3,
+          "spawn": {
+            "sprite": "star4",
+            "n": 5,
+            "dur": 1,
+            "from": {
+              "actor": "q0",
+              "dy": -42,
+              "spreadX": 20
+            },
+            "angle": [-130, -50],
+            "speed": [10, 26],
+            "life": [1.2, 1.8],
+            "size": [0.45, 0.75],
+            "spin": [-60, 60],
+            "tints": ["#FFFDF6", "#F6E3A0", "#F5B5C8"],
+            "alpha": 0.85
+          }
+        },
+        {
+          "at": 28,
+          "actor": "q0",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 28,
+          "actor": "q0",
+          "to": {
+            "yaw": 180
+          },
+          "dur": 0.6
+        },
+        {
+          "at": 28,
+          "actor": "q0",
+          "to": {
+            "along": -3.2
+          },
+          "dur": 10
+        },
+        {
+          "at": 37,
+          "actor": "q0",
+          "to": {
+            "s": 0.002
+          },
+          "dur": 1,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "q1",
+          "set": {
+            "x": 0.5,
+            "along": -3.2,
+            "s": 0.002,
+            "lat": 1
+          }
+        },
+        {
+          "at": 14.5,
+          "actor": "q1",
+          "to": {
+            "s": 1
+          },
+          "dur": 0.8,
+          "ease": "overshoot"
+        },
+        {
+          "at": 14.5,
+          "actor": "q1",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 14.5,
+          "actor": "q1",
+          "to": {
+            "along": -1.03
+          },
+          "dur": 8,
+          "ease": "out"
+        },
+        {
+          "at": 22.5,
+          "actor": "q1",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 28,
+          "actor": "q1",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 28,
+          "actor": "q1",
+          "to": {
+            "along": -0.76
+          },
+          "dur": 1.6,
+          "ease": "inOut"
+        },
+        {
+          "at": 29.6,
+          "actor": "q1",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 34,
+          "actor": "q1",
+          "clip": {
+            "name": "cheer"
+          }
+        },
+        {
+          "at": 34.3,
+          "spawn": {
+            "sprite": "star4",
+            "n": 5,
+            "dur": 1,
+            "from": {
+              "actor": "q1",
+              "dy": -42,
+              "spreadX": 20
+            },
+            "angle": [-130, -50],
+            "speed": [10, 26],
+            "life": [1.2, 1.8],
+            "size": [0.45, 0.75],
+            "spin": [-60, 60],
+            "tints": ["#FFFDF6", "#F6E3A0", "#F5B5C8"],
+            "alpha": 0.85
+          }
+        },
+        {
+          "at": 37,
+          "actor": "q1",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 37,
+          "actor": "q1",
+          "to": {
+            "yaw": 180
+          },
+          "dur": 0.6
+        },
+        {
+          "at": 37,
+          "actor": "q1",
+          "to": {
+            "along": -3.2
+          },
+          "dur": 10
+        },
+        {
+          "at": 46,
+          "actor": "q1",
+          "to": {
+            "s": 0.002
+          },
+          "dur": 1,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "q2",
+          "set": {
+            "x": 0.5,
+            "along": -3.2,
+            "s": 0.002,
+            "lat": 1
+          }
+        },
+        {
+          "at": 18,
+          "actor": "q2",
+          "to": {
+            "s": 1
+          },
+          "dur": 0.8,
+          "ease": "overshoot"
+        },
+        {
+          "at": 18,
+          "actor": "q2",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 18,
+          "actor": "q2",
+          "to": {
+            "along": -1.3
+          },
+          "dur": 8,
+          "ease": "out"
+        },
+        {
+          "at": 26,
+          "actor": "q2",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 28,
+          "actor": "q2",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 28,
+          "actor": "q2",
+          "to": {
+            "along": -1.03
+          },
+          "dur": 1.6,
+          "ease": "inOut"
+        },
+        {
+          "at": 29.6,
+          "actor": "q2",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 37,
+          "actor": "q2",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 37,
+          "actor": "q2",
+          "to": {
+            "along": -0.76
+          },
+          "dur": 1.6,
+          "ease": "inOut"
+        },
+        {
+          "at": 38.6,
+          "actor": "q2",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 43,
+          "actor": "q2",
+          "clip": {
+            "name": "cheer"
+          }
+        },
+        {
+          "at": 43.3,
+          "spawn": {
+            "sprite": "star4",
+            "n": 5,
+            "dur": 1,
+            "from": {
+              "actor": "q2",
+              "dy": -42,
+              "spreadX": 20
+            },
+            "angle": [-130, -50],
+            "speed": [10, 26],
+            "life": [1.2, 1.8],
+            "size": [0.45, 0.75],
+            "spin": [-60, 60],
+            "tints": ["#FFFDF6", "#F6E3A0", "#F5B5C8"],
+            "alpha": 0.85
+          }
+        },
+        {
+          "at": 46,
+          "actor": "q2",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 46,
+          "actor": "q2",
+          "to": {
+            "yaw": 180
+          },
+          "dur": 0.6
+        },
+        {
+          "at": 46,
+          "actor": "q2",
+          "to": {
+            "along": -3.2
+          },
+          "dur": 10
+        },
+        {
+          "at": 55,
+          "actor": "q2",
+          "to": {
+            "s": 0.002
+          },
+          "dur": 1,
+          "ease": "in"
+        },
+        {
+          "at": 19.2,
+          "actor": "q0",
+          "to": {
+            "yaw": 90
+          },
+          "dur": 0.5
+        },
+        {
+          "at": 22.7,
+          "actor": "q1",
+          "to": {
+            "yaw": 90
+          },
+          "dur": 0.5
+        },
+        {
+          "at": 27.6,
+          "actor": "q1",
+          "to": {
+            "yaw": 0
+          },
+          "dur": 0.4
+        },
+        {
+          "at": 29.7,
+          "actor": "q1",
+          "to": {
+            "yaw": 90
+          },
+          "dur": 0.5
+        },
+        {
+          "at": 26.2,
+          "actor": "q2",
+          "to": {
+            "yaw": 90
+          },
+          "dur": 0.5
+        },
+        {
+          "at": 27.6,
+          "actor": "q2",
+          "to": {
+            "yaw": 0
+          },
+          "dur": 0.4
+        },
+        {
+          "at": 29.7,
+          "actor": "q2",
+          "to": {
+            "yaw": 90
+          },
+          "dur": 0.5
+        },
+        {
+          "at": 36.6,
+          "actor": "q2",
+          "to": {
+            "yaw": 0
+          },
+          "dur": 0.4
+        },
+        {
+          "at": 38.7,
+          "actor": "q2",
+          "to": {
+            "yaw": 90
+          },
+          "dur": 0.5
+        }
+      ]
+    }
+  ]
+}

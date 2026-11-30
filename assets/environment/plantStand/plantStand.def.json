@@ -1,0 +1,36 @@
+{
+  "model": "environment/plantStand/plantStand",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "leafA": "#5FA873",
+    "leafB": "#8CC98A",
+    "pot": "#F28B82",
+    "soil": "#6E4630",
+    "wood": "#D9A877",
+    "pot_sky": "#74B9E8",
+    "pot_butter": "#E8C547",
+    "pot_lilac": "#C19BE0"
+  },
+  "height": 0.85,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_plant_stand.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_plant_stand.py): a three-legged timber stand with a coral pot and an aloe-like rosette."
+}

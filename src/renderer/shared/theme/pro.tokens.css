@@ -1,0 +1,292 @@
+
+
+:root[data-mode='pro'],
+[data-pro-preview] {
+  --font-ui:
+    Bahnschrift, 'DIN Next', 'Bahnschrift SemiCondensed', 'Arial Narrow', 'Segoe UI', system-ui,
+    sans-serif;
+  /* no 'DIN Alternate': macOS ships it in Bold only, so every regular line came out bold. */
+  --font-mono:
+    'Cascadia Mono', 'Cascadia Code', Consolas, ui-monospace, 'SF Mono', Menlo, 'Liberation Mono',
+    'DejaVu Sans Mono', monospace;
+  --mono-scale: 1em;
+
+  --type-micro: 600 semi-condensed 10px/12px var(--font-ui);
+  --type-small: 400 semi-condensed 11px/15px var(--font-ui);
+  --type-field: 600 semi-condensed 11px/14px var(--font-ui);
+  --type-ui: 500 semi-condensed 12px/16px var(--font-ui);
+  --type-body: 400 semi-condensed 13px/18px var(--font-ui);
+  --type-title: 600 semi-condensed 14px/18px var(--font-ui);
+  --type-modal: 600 semi-condensed 14px/18px var(--font-ui);
+  --type-hero: 600 semi-condensed 16px/20px var(--font-ui);
+  --type-timer: 400 11px/14px var(--font-mono);
+  --type-code: 400 12px/17px var(--font-mono);
+  /* sizes the one-off cells need (a figure in the summary strip, a keycap, a lamp value) */
+  --pro-size-kpi: 20px;
+  --pro-size-lamp: 13px;
+  --pro-size-mono: 12px;
+  --pro-size-caps: 11px;
+  --tracking-micro: 0.09em;
+  --tracking-title: 0.02em;
+  --tracking-modal: 0.02em;
+  --tracking-hero: 0.01em;
+  --pro-caps: uppercase;
+  /* the console's control borders already sit at 3:1 (--c-line-strong, checked in pro.tokens.test.ts) */
+  --c-control-edge: var(--c-line-strong);
+
+  /* square: a 2px corner at most; "pill" is a rectangle here */
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 2px;
+  --radius-bubble: 2px;
+  --radius-pill: 2px;
+
+  /* flat: a hairline ring where something floats, nothing else */
+  --shadow-sm: none;
+  --shadow-md: 0 0 0 1px var(--c-line-strong);
+  --shadow-lg: 0 0 0 1px var(--c-line-strong);
+  --shadow-pressed: none;
+  --shadow-bubble: 0 0 0 1px var(--c-line-strong);
+  --edge-size: 0px;
+
+  /* thin line glyphs */
+  --icon-sm: 14px;
+  --icon-md: 16px;
+  --icon-lg: 22px;
+  --icon-stroke: 1.5;
+
+  /* dense: controls, padding, gaps, hairlines */
+  --h-compact: 22px;
+  --h-control: 28px;
+  --h-primary: 32px;
+  --pad-panel: 12px;
+  --pad-card: 8px;
+  --gap-group: 16px;
+  --gap-label: 4px;
+  --gap-toolbar: 4px;
+  --gap-message: 8px;
+  --measure: 76ch;
+  --border-hair: 1px;
+  --border-bubble: 1px;
+  --border-w: 1px;
+  --leader-w: 1px;
+  --badge-size: 14px;
+  --avatar-size: 28px;
+  --hud-top: 0px;
+  --hud-height: 0px; /* the command bar is above the stage, not over it: panels measure from the stage's own top */
+  --pro-bar-h: 38px;
+  --pro-status-h: 22px;
+  --chat-width: 440px;
+  --panel-width: 520px;
+  --modal-width: 520px;
+
+  /* motion: instant, no overshoot, nothing bounces or lifts */
+  --dur-press: 1ms;
+  --dur-fast: 60ms;
+  --dur-base: 90ms;
+  --dur-slow: 120ms;
+  --dur-character: 1ms;
+  --dur-camera: 1ms;
+  --dur-pulse: 1600ms;
+  --dur-loop: 1200ms;
+  --ease-enter: linear;
+  --ease-exit: linear;
+  --ease-overshoot: linear;
+  --ease-standard: linear;
+  --lift: 0px;
+  --press-scale: 1;
+
+  /* the illustrated palette (wood, paper, plants, curtains) has no place in this mode */
+  --env-wood: var(--c-raised);
+  --env-wood-dark: var(--c-line-strong);
+  --env-floor: var(--c-sunken);
+  --env-wall: var(--c-panel);
+  --env-pot: var(--c-line-strong);
+  --env-leaf: var(--c-line-strong);
+  --env-leaf-dark: var(--c-text-2);
+  --env-rug: var(--c-sunken);
+  --env-chair: var(--c-line-strong);
+  --env-paper: var(--c-raised);
+  --env-sticky: var(--c-raised);
+  --env-curtain: var(--c-sunken);
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* the small picture of Crew mode (Settings > Appearance) keeps Crew's own palette whichever interface is in use */
+[data-crew-preview] {
+  --env-wood: #d9a877;
+  --env-wood-dark: #a9794f;
+  --env-floor: #e3be94;
+  --env-wall: #fbf1e1;
+  --env-pot: #e0906a;
+  --env-leaf: #8cc98a;
+  --env-rug: #9cc7be;
+  --env-chair: #8fa9c4;
+  --env-paper: #fffdf6;
+  --accent-coral: #f28b82;
+  --accent-mint: #7cc9a2;
+  --accent-sky: #74b9e8;
+  --accent-periwinkle: #8e9bea;
+}
+
+:root[data-mode='pro'],
+[data-pro-preview],
+:root[data-mode='pro'][data-theme='dark'],
+:root[data-mode='pro'] [data-scheme],
+:root[data-mode='pro'][data-theme='dark'] [data-scheme] {
+  color-scheme: dark;
+
+  --c-app-bg: #121518;
+  --c-panel: #1a1e22;
+  --c-raised: #22272c;
+  --c-sunken: #0e1114;
+  --c-border: #2d343b;
+  --c-line-strong: #69737e;
+  --c-line-strong-hover: #8a95a0;
+  --c-hairline: #2d343b;
+
+  --c-text: #e4e8ec;
+  --c-text-2: #a8b1ba;
+  --c-text-3: #8a95a0;
+  --c-ink: #101316;
+  --c-white: #ffffff;
+
+  /* the primary button is a steel plate with ordinary text on it */
+  --c-primary: #38424b;
+  --c-primary-hover: #46525c;
+  --c-primary-edge: #69737e;
+  --c-primary-text: #e4e8ec;
+  --c-secondary-edge: #69737e;
+  --c-allow: #5cc68a;
+  --c-allow-hover: #74d19b;
+  --c-allow-edge: #5cc68a;
+  --c-allow-text: #101316;
+  --c-danger: #c8403c;
+  --c-danger-hover: #b5342f;
+  --c-danger-edge: #c8403c;
+  --c-danger-text: #ffffff;
+  --c-focus: #ffd24a;
+  --c-selection: #3d4b57;
+  --pro-signal: #ffb000;
+  --pro-signal-text: #1a1100;
+
+  --st-working: #48a9c9;
+  --st-working-tint: #12303b;
+  --st-working-deep: #8ad4ea;
+  --st-working-ink: #07161c;
+  --st-thinking: #9aa8b6;
+  --st-thinking-tint: #252c33;
+  --st-thinking-deep: #c0cbd6;
+  --st-thinking-ink: #101316;
+  --st-waiting: #ffb000;
+  --st-waiting-tint: #3a2a05;
+  --st-waiting-deep: #ffc94d;
+  --st-waiting-ink: #1a1100;
+  --st-error: #f0524d;
+  --st-error-tint: #3a1514;
+  --st-error-deep: #ff9c96;
+  --st-error-ink: #190605;
+  --st-done: #3fb97a;
+  --st-done-tint: #10301f;
+  --st-done-deep: #7fdfa8;
+  --st-done-ink: #04140b;
+  --st-idle: #7f8a95;
+  --st-idle-tint: #242a30;
+  --st-idle-deep: #aab3bc;
+  --st-idle-ink: #101316;
+
+  --ch-1: #5aa9d6;
+  --ch-2: #e3a21a;
+  --ch-3: #4cb89a;
+  --ch-4: #d9d26a;
+  --ch-5: #d9825b;
+  --ch-other: #7f8a95;
+  --ch-cache: #6d7f90;
+  --ch-ok: #3fb97a;
+  --ch-warn: #e3a21a;
+  --ch-fail: #ef6a55;
+  --ch-stop: #8a95a0;
+  --ch-heat: #5aa9d6;
+
+  --scrim: rgba(6, 8, 10, 0.66);
+}
+
+:root[data-mode='pro'][data-theme='light'],
+:root[data-mode='pro'][data-theme='light'] [data-scheme] {
+  color-scheme: light;
+
+  --c-app-bg: #e3e7ea;
+  --c-panel: #f3f5f7;
+  --c-raised: #ffffff;
+  --c-sunken: #d9dee2;
+  --c-border: #c0c7ce;
+  --c-line-strong: #737e89;
+  --c-line-strong-hover: #4f5964;
+  --c-hairline: #c0c7ce;
+
+  --c-text: #13171b;
+  --c-text-2: #434c55;
+  --c-text-3: #56616b;
+  --c-ink: #13171b;
+  --c-white: #ffffff;
+
+  --c-primary: #cdd5db;
+  --c-primary-hover: #bac4cc;
+  --c-primary-edge: #737e89;
+  --c-primary-text: #13171b;
+  --c-secondary-edge: #737e89;
+  --c-allow: #1d7a46;
+  --c-allow-hover: #17663a;
+  --c-allow-edge: #1d7a46;
+  --c-allow-text: #ffffff;
+  --c-danger: #b3261e;
+  --c-danger-hover: #9a1f18;
+  --c-danger-edge: #b3261e;
+  --c-danger-text: #ffffff;
+  --c-focus: #8a5200;
+  --c-selection: #c7d3dd;
+  --pro-signal: #c77800;
+  --pro-signal-text: #1a1100;
+
+  --st-working: #0b7a9e;
+  --st-working-tint: #d6edf5;
+  --st-working-deep: #075a75;
+  --st-working-ink: #ffffff;
+  --st-thinking: #5d6e7e;
+  --st-thinking-tint: #e3e8ed;
+  --st-thinking-deep: #3e4c59;
+  --st-thinking-ink: #ffffff;
+  --st-waiting: #c77800;
+  --st-waiting-tint: #fff0cc;
+  --st-waiting-deep: #6e4000;
+  --st-waiting-ink: #1a1100;
+  --st-error: #c62828;
+  --st-error-tint: #fbe1e0;
+  --st-error-deep: #8f1a1a;
+  --st-error-ink: #ffffff;
+  --st-done: #1d7a46;
+  --st-done-tint: #d9f0e2;
+  --st-done-deep: #125430;
+  --st-done-ink: #ffffff;
+  --st-idle: #6b7681;
+  --st-idle-tint: #e6eaee;
+  --st-idle-deep: #474f58;
+  --st-idle-ink: #ffffff;
+
+  --ch-1: #1f6f9c;
+  --ch-2: #a8690a;
+  --ch-3: #1d7f68;
+  --ch-4: #7d7400;
+  --ch-5: #a8512e;
+  --ch-other: #6b7681;
+  --ch-cache: #5d7185;
+  --ch-ok: #1d7a46;
+  --ch-warn: #a8690a;
+  --ch-fail: #b8381f;
+  --ch-stop: #6b7681;
+  --ch-heat: #1f6f9c;
+
+  --scrim: rgba(19, 23, 27, 0.5);
+}

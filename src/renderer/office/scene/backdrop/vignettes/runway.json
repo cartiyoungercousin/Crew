@@ -1,0 +1,278 @@
+{
+  "vignettes": [
+    {
+      "id": "runway-marshal",
+      "rarity": "uncommon",
+      "stage": "runway",
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 54,
+      "mirror": true,
+      "note": "A ground marshal waves a toy plane in with two batons; it waits, then takes off and climbs away. Blender models: toy-plane/toy-plane (clips taxi, takeoff, fly; the propeller spins in each), marshal/marshal (clips idle, wave).",
+      "actors": [
+        {
+          "id": "marshal",
+          "model": "environment/vignettes/marshal/marshal"
+        },
+        {
+          "id": "plane",
+          "model": "environment/vignettes/toy-plane/toy-plane"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "marshal",
+          "set": {
+            "x": 0.48,
+            "lat": 1.1,
+            "yaw": -90
+          }
+        },
+        {
+          "at": 0,
+          "actor": "marshal",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "plane",
+          "set": {
+            "x": -0.3
+          }
+        },
+        {
+          "at": 0,
+          "actor": "plane",
+          "to": {
+            "x": 0.45
+          },
+          "dur": 15,
+          "ease": "out"
+        },
+        {
+          "at": 0,
+          "actor": "plane",
+          "clip": {
+            "name": "taxi"
+          }
+        },
+        {
+          "at": 8,
+          "actor": "marshal",
+          "clip": {
+            "name": "wave_batons"
+          }
+        },
+        {
+          "at": 27,
+          "actor": "marshal",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 29,
+          "actor": "plane",
+          "to": {
+            "x": 1
+          },
+          "dur": 12,
+          "ease": "in"
+        },
+        {
+          "at": 29,
+          "spawn": {
+            "sprite": "puff",
+            "n": 9,
+            "dur": 9,
+            "from": {
+              "actor": "plane",
+              "dy": -4
+            },
+            "angle": [-30, 30],
+            "speed": [-8, 6],
+            "life": [1.2, 2],
+            "size": [0.4, 0.7],
+            "grow": 0.5,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.5
+          }
+        },
+        {
+          "at": 35,
+          "actor": "plane",
+          "clip": {
+            "name": "takeoff",
+            "loop": false
+          }
+        },
+        {
+          "at": 36,
+          "actor": "plane",
+          "to": {
+            "y": 2.6,
+            "pitch": 16
+          },
+          "dur": 12,
+          "ease": "out"
+        },
+        {
+          "at": 36.9,
+          "actor": "plane",
+          "clip": {
+            "name": "fly"
+          }
+        },
+        {
+          "at": 41,
+          "actor": "plane",
+          "to": {
+            "x": 1.9
+          },
+          "dur": 10
+        }
+      ]
+    },
+    {
+      "id": "plane-landing",
+      "rarity": "uncommon",
+      "stage": "runway",
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 46,
+      "mirror": true,
+      "note": "A toy plane glides down, lands on the runway, rolls out and waits for the marshal. Blender models: toy-plane/toy-plane (clips fly, landing, taxi), marshal/marshal.",
+      "actors": [
+        {
+          "id": "marshal",
+          "model": "environment/vignettes/marshal/marshal"
+        },
+        {
+          "id": "plane",
+          "model": "environment/vignettes/toy-plane/toy-plane"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "marshal",
+          "set": {
+            "x": 0.52,
+            "lat": 1.1,
+            "yaw": -90
+          }
+        },
+        {
+          "at": 0,
+          "actor": "marshal",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "plane",
+          "set": {
+            "x": -0.1,
+            "y": 3.2,
+            "pitch": -8
+          }
+        },
+        {
+          "at": 0,
+          "actor": "plane",
+          "to": {
+            "x": 0.3
+          },
+          "dur": 12,
+          "ease": "linear"
+        },
+        {
+          "at": 0,
+          "actor": "plane",
+          "to": {
+            "y": 0,
+            "pitch": -6
+          },
+          "dur": 12,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "plane",
+          "clip": {
+            "name": "fly"
+          }
+        },
+        {
+          "at": 10.4,
+          "actor": "plane",
+          "clip": {
+            "name": "landing",
+            "loop": false
+          }
+        },
+        {
+          "at": 11,
+          "actor": "plane",
+          "to": {
+            "pitch": 0
+          },
+          "dur": 2
+        },
+        {
+          "at": 12,
+          "actor": "plane",
+          "to": {
+            "x": 0.62
+          },
+          "dur": 12,
+          "ease": "out"
+        },
+        {
+          "at": 27,
+          "actor": "plane",
+          "to": {
+            "x": 1.2
+          },
+          "dur": 10,
+          "ease": "in"
+        },
+        {
+          "at": 12,
+          "spawn": {
+            "sprite": "puff",
+            "n": 6,
+            "dur": 4,
+            "from": {
+              "actor": "plane",
+              "dy": -2
+            },
+            "angle": [-60, 60],
+            "speed": [-6, 6],
+            "life": [1, 1.6],
+            "size": [0.4, 0.6],
+            "grow": 0.5,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.5
+          }
+        },
+        {
+          "at": 12.4,
+          "actor": "plane",
+          "clip": {
+            "name": "taxi"
+          }
+        },
+        {
+          "at": 20,
+          "actor": "marshal",
+          "clip": {
+            "name": "wave_batons"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "model": "environment/plantSmall1/plantSmall1",
+  "scale": 2,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#E0906A",
+    "plant": "#8CC98A"
+  },
+  "note": "Succulent (personal touch, slot 0)."
+}

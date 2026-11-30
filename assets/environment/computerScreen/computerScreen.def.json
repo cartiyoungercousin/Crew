@@ -1,0 +1,26 @@
+{
+  "model": "environment/computerScreen/computerScreen",
+  "scale": 1.56,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 1.5708,
+  "footprint": null,
+  "anchors": {
+    "screen": {
+      "x": 0.1965,
+      "y": 0.171,
+      "z": -0.034,
+      "w": 0.35,
+      "h": 0.205
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "metalDark": "#7B6E63"
+  },
+  "note": "Monitor. anchors.screen is in model space (Kenney units): the emissive display plane sits on the panel front."
+}
