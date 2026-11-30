@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "skyscraper/sconce",
+  "set": "skyscraper",
+  "module": "sconce",
+  "kind": "light",
+  "class": "facade",
+  "description": "Brass wall sconce with an opal globe (emissive), mounted on the facade at the door",
+  "model": "architecture/skyscraper/sconce",
+  "size": {
+    "d": 0.2504,
+    "h": 0.32,
+    "w": 0.1807
+  },
+  "bbox": {
+    "max": [
+      0.0904,
+      0.16,
+      -0.15
+    ],
+    "min": [
+      -0.0904,
+      -0.16,
+      -0.4004
+    ]
+  },
+  "footprint": {
+    "w": 0.181,
+    "d": 0.25,
+    "dx": 0,
+    "dz": -0.275
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.15
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.31
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "brass": "#D9A441",
+    "glow": "#FFE3AE"
+  },
+  "tris": 202,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "light",
+    "entrance"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

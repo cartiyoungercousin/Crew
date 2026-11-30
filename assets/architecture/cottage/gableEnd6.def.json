@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "id": "cottage/gableEnd6",
+  "set": "cottage",
+  "module": "gableEnd6",
+  "kind": "gable",
+  "class": "large",
+  "description": "Gable end for a 6 m span: siding triangle, rake overhang with barge board and brackets, attic window",
+  "model": "architecture/cottage/gableEnd6",
+  "lods": [
+    "architecture/cottage/gableEnd6.lod1",
+    "architecture/cottage/gableEnd6.lod2"
+  ],
+  "size": {
+    "d": 0.44,
+    "h": 2.3842,
+    "w": 7.088
+  },
+  "bbox": {
+    "max": [
+      3.544,
+      2.058,
+      0
+    ],
+    "min": [
+      -3.544,
+      -0.3262,
+      -0.44
+    ]
+  },
+  "footprint": {
+    "w": 7.088,
+    "d": 0.44,
+    "dx": 0,
+    "dz": -0.22
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "id": "wall-top",
+      "kind": "wall-top",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof"
+      ],
+      "id": "roof",
+      "kind": "roof",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "apex": {
+      "virtual": true,
+      "x": 0,
+      "y": 2.0546,
+      "yaw": 0,
+      "z": -0.105
+    },
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "glass": "#CFE9F7",
+    "roofA": "#E0906A",
+    "roofB": "#D9825F",
+    "siding": "#FEF0DA",
+    "timber": "#D9A877",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "place": "at both ends of the ridge at the wall-top level: yaw 0 at the low-z end, 180 at the other; x = the ridge line, z = the end wall line",
+    "roof": {
+      "rake": 0.32,
+      "ridgeY": 2.055,
+      "span": 6
+    }
+  },
+  "tris": 844,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "gable"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

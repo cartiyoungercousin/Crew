@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "stumpSeat",
+  "name": "Stump Seat",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 50
+  },
+  "comfort": 3,
+  "def": "stumpSeat",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 0.5,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "stool"
+  ],
+  "thumbnail": "ui/catalog/stumpSeat",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

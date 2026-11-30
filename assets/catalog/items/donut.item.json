@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "donut",
+  "name": "Sprinkle Donut",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 20
+  },
+  "comfort": 1,
+  "def": "donut",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.05,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "treats"
+  ],
+  "thumbnail": "ui/catalog/donut",
+  "license": "CC0-1.0"
+}

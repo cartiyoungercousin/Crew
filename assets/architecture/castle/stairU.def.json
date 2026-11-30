@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "id": "castle/stairU",
+  "set": "castle",
+  "module": "stairU",
+  "kind": "stairs",
+  "class": "vertical",
+  "description": "Turret stair: the U stair (8 + 8 risers, footprint 2.75 x 3.0) in worn stone with an oak rail",
+  "model": "architecture/castle/stairU",
+  "lods": [
+    "architecture/castle/stairU.lod1",
+    "architecture/castle/stairU.lod2"
+  ],
+  "size": {
+    "d": 3.091,
+    "h": 4.29,
+    "w": 2.75
+  },
+  "bbox": {
+    "max": [
+      1.375,
+      4.29,
+      1.591
+    ],
+    "min": [
+      -1.375,
+      0,
+      -1.5
+    ]
+  },
+  "footprint": {
+    "w": 2.75,
+    "d": 3.091,
+    "dx": 0,
+    "dz": 0.045
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "floor",
+        "door"
+      ],
+      "clearance": 1,
+      "dx": 0,
+      "dz": 1,
+      "id": "entry_bottom",
+      "kind": "stair-entry",
+      "level": 0,
+      "x": -0.75,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "accepts": [
+        "floor",
+        "door"
+      ],
+      "clearance": 1,
+      "dx": 0,
+      "dz": 1,
+      "id": "entry_top",
+      "kind": "stair-entry",
+      "level": 1,
+      "x": 0.75,
+      "y": 3.2,
+      "z": 2
+    },
+    {
+      "accepts": [
+        "rail"
+      ],
+      "d": 3,
+      "id": "void",
+      "kind": "stair-void",
+      "w": 2.75,
+      "x": 0,
+      "y": 3.2,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "bottom": {
+      "virtual": true,
+      "x": -0.75,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 2
+    },
+    "top": {
+      "virtual": true,
+      "x": 0.75,
+      "y": 3.2,
+      "yaw": 3.1416,
+      "z": 2
+    }
+  },
+  "materials": {
+    "railWood": "#8A5A3B",
+    "soffit": "#BDB2A0",
+    "tread": "#CFC5B3",
+    "white": "#34343C"
+  },
+  "meta": {
+    "connector": {
+      "kind": "stairs",
+      "rise": 3.2,
+      "risers": 16,
+      "turn": "u"
+    }
+  },
+  "lists": {
+    "path": [
+      {
+        "x": -0.75,
+        "y": 0,
+        "z": 1.5
+      },
+      {
+        "x": -0.75,
+        "y": 0.2,
+        "z": 1.25
+      },
+      {
+        "x": -0.75,
+        "y": 0.4,
+        "z": 1
+      },
+      {
+        "x": -0.75,
+        "y": 0.6,
+        "z": 0.75
+      },
+      {
+        "x": -0.75,
+        "y": 0.8,
+        "z": 0.5
+      },
+      {
+        "x": -0.75,
+        "y": 1,
+        "z": 0.25
+      },
+      {
+        "x": -0.75,
+        "y": 1.2,
+        "z": 0
+      },
+      {
+        "x": -0.75,
+        "y": 1.4,
+        "z": -0.25
+      },
+      {
+        "x": -0.75,
+        "y": 1.6,
+        "z": -0.5
+      },
+      {
+        "x": 0.75,
+        "y": 1.8,
+        "z": -0.25
+      },
+      {
+        "x": 0.75,
+        "y": 2,
+        "z": 0
+      },
+      {
+        "x": 0.75,
+        "y": 2.2,
+        "z": 0.25
+      },
+      {
+        "x": 0.75,
+        "y": 2.4,
+        "z": 0.5
+      },
+      {
+        "x": 0.75,
+        "y": 2.6,
+        "z": 0.75
+      },
+      {
+        "x": 0.75,
+        "y": 2.8,
+        "z": 1
+      },
+      {
+        "x": 0.75,
+        "y": 3,
+        "z": 1.25
+      },
+      {
+        "x": 0.75,
+        "y": 3.2,
+        "z": 1.5
+      }
+    ]
+  },
+  "tris": 2728,
+  "budget": {
+    "class": "vertical",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "stairs",
+    "U",
+    "stone"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

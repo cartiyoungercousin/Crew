@@ -1,0 +1,20 @@
+{
+  "model": "environment/books/books",
+  "scale": 2.2,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpetDarker": "#E7A59A",
+    "plant": "#9DCFB0",
+    "metal": "#E8C547"
+  },
+  "note": "Book stack (personal touch, slot 7) and shelf decor."
+}

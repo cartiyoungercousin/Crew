@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "catBed",
+  "name": "Cat and Bed",
+  "category": "pet",
+  "price": {
+    "currency": "beans",
+    "amount": 260
+  },
+  "comfort": 8,
+  "def": "catBed",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 0.35,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "swatch": "#E89A4F"
+    },
+    {
+      "id": "tuxedo",
+      "name": "Tuxedo",
+      "swatch": "#2B2F3A"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "#9AA3AF"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "pet",
+    "cozy",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/catBed",
+  "license": "Crew-Original",
+  "maxPerHome": 3
+}

@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "id": "sailboat",
+  "name": "Sailboat",
+  "kind": "craft",
+  "model": "sailboat.glb",
+  "manifestId": "environment/vignettes/sailboat/sailboat",
+  "scale": 0.261,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.816,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 0.85,
+    "h": 3.065,
+    "d": 2.285
+  },
+  "worldSize": {
+    "w": 0.222,
+    "h": 0.8,
+    "d": 0.596
+  },
+  "deskRatio": 0.444,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "sail": {
+      "duration": 3,
+      "loop": true
+    },
+    "idle": {
+      "duration": 4,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "root": "sailboat",
+    "hull": "hull",
+    "boom": "boom",
+    "mainSail": "sail_main",
+    "jib": "sail_jib",
+    "flag": "flag"
+  },
+  "nodeNotes": {
+    "mast": "(part of hull)"
+  },
+  "anchors": {
+    "origin": "the water line, centred under the mast area; bow is +z in three.js. sail swings about `boom` (pivot at the mast)"
+  },
+  "emissive": {
+    "materials": [
+      "lit_mast",
+      "lit_window"
+    ],
+    "nodes": [],
+    "lights": [
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.256,
+          0.516,
+          -0.306
+        ],
+        "color": "#FFE3AE",
+        "size": 0.044
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.256,
+          0.474,
+          -0.463
+        ],
+        "color": "#FFE3AE",
+        "size": 0.156
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.244,
+          0.518,
+          -0.463
+        ],
+        "color": "#FFE3AE",
+        "size": 0.157
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.256,
+          0.562,
+          -0.462
+        ],
+        "color": "#FFE3AE",
+        "size": 0.156
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.256,
+          0.52,
+          -0.619
+        ],
+        "color": "#FFE3AE",
+        "size": 0.044
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.269,
+          0.518,
+          -0.463
+        ],
+        "color": "#FFE3AE",
+        "size": 0.157
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          -0.256,
+          0.516,
+          -0.306
+        ],
+        "color": "#FFE3AE",
+        "size": 0.044
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          -0.256,
+          0.474,
+          -0.463
+        ],
+        "color": "#FFE3AE",
+        "size": 0.156
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          -0.269,
+          0.518,
+          -0.463
+        ],
+        "color": "#FFE3AE",
+        "size": 0.157
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          -0.256,
+          0.562,
+          -0.462
+        ],
+        "color": "#FFE3AE",
+        "size": 0.156
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          -0.256,
+          0.52,
+          -0.619
+        ],
+        "color": "#FFE3AE",
+        "size": 0.044
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          -0.244,
+          0.518,
+          -0.463
+        ],
+        "color": "#FFE3AE",
+        "size": 0.157
+      },
+      {
+        "material": "lit_mast",
+        "node": "hull",
+        "at": [
+          0,
+          2.946,
+          0.313
+        ],
+        "color": "#FFFFFF",
+        "size": 0.037
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Coral stripe",
+      "materials": {}
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "materials": {
+        "stripe": "#74B9E8",
+        "sail_b": "#D6EBFA",
+        "flag": "#74B9E8"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "materials": {
+        "stripe": "#7CC9A2",
+        "sail_b": "#D8F1E2",
+        "flag": "#7CC9A2"
+      }
+    }
+  ],
+  "materials": [
+    "cabin",
+    "deck",
+    "flag",
+    "hull",
+    "lit_mast",
+    "lit_window",
+    "mast",
+    "sail",
+    "sail_b",
+    "stripe"
+  ],
+  "budget": {
+    "tris": 242,
+    "limit": 1500
+  },
+  "bytes": 33876,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Origin sits on the water line (hull rests at z=0)."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "street/islandFountain",
+  "set": "street",
+  "module": "islandFountain",
+  "kind": "island",
+  "class": "large",
+  "description": "Island fountain, centred on the island centre: a stone basin r 2.2 with a coping, a two-tier pedestal with water in both bowls, falling streams and a spout; stands on the plaza (y = 0.05)",
+  "model": "architecture/street/islandFountain",
+  "lods": [
+    "architecture/street/islandFountain.lod1",
+    "architecture/street/islandFountain.lod2"
+  ],
+  "size": {
+    "d": 4.68,
+    "h": 2.5,
+    "w": 4.68
+  },
+  "bbox": {
+    "max": [
+      2.34,
+      2.55,
+      2.34
+    ],
+    "min": [
+      -2.34,
+      0.05,
+      -2.34
+    ]
+  },
+  "footprint": {
+    "w": 4.68,
+    "d": 4.68,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plaza"
+      ],
+      "id": "center",
+      "kind": "plant",
+      "x": 0,
+      "y": 0.05,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.05,
+      "yaw": 0,
+      "z": 0
+    },
+    "rim": {
+      "virtual": true,
+      "x": 2.5,
+      "y": 0.05,
+      "yaw": 4.7124,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stone": "#E3DACB",
+    "stoneDark": "#CFC3B2",
+    "water": "#6FC6DD",
+    "waterLight": "#BFE8F2"
+  },
+  "meta": {
+    "street": {
+      "onIsland": true,
+      "radius": 2.34,
+      "water": "water"
+    }
+  },
+  "tris": 1328,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "culdesac",
+    "island",
+    "fountain"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

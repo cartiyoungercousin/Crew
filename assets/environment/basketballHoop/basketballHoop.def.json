@@ -1,0 +1,94 @@
+{
+  "model": "environment/basketballHoop/basketballHoop",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.9397,
+      "yaw": 3.1416
+    },
+    "activity": {
+      "kind": "basketball",
+      "slots": [
+        {
+          "x": -0.0127,
+          "z": 2.1103,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "stand",
+          "prop": "ball"
+        },
+        {
+          "x": -1.1128,
+          "z": 1.6103,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "stand",
+          "prop": "ball"
+        },
+        {
+          "x": 1.0872,
+          "z": 1.6103,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "stand",
+          "prop": "ball"
+        }
+      ],
+      "animatedNode": "ball",
+      "points": {
+        "rebound": {
+          "x": 0.0373,
+          "y": 0.1205,
+          "z": 0.5853,
+          "yaw": 0
+        },
+        "shooter": {
+          "x": -0.0127,
+          "y": 1.7505,
+          "z": 1.9603,
+          "yaw": 3.1416
+        }
+      }
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "base": "#A9BFD6",
+    "orange": "#F08A5D",
+    "pad": "#E8C547",
+    "pole": "#DCD6CC",
+    "seam": "#5A4636",
+    "target": "#F28B82",
+    "weight": "#4A4A6A",
+    "wheel": "#2B2A3A",
+    "white": "#FFFDF6",
+    "pad_sky": "#74B9E8",
+    "target_sky": "#74B9E8",
+    "pad_mint": "#7CC9A2",
+    "target_mint": "#7CC9A2"
+  },
+  "height": 2.44,
+  "nodes": [
+    "ball"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/hoop.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/hoop.py): weighted base on little wheels, padded tapered pole, square backboard with a target square, orange rim, a net of thin curved strands and a ball node. Faces +z."
+}

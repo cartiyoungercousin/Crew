@@ -1,0 +1,18 @@
+{
+  "model": "environment/tableCoffee/tableCoffee",
+  "scale": [1.4372, 1.5652, 1.45],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.95,
+    "d": 0.58
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "note": "Low table in front of the sofa (only when the room is not crowded)."
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "house/doorSurround200",
+  "set": "house",
+  "module": "doorSurround200",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Front double-door surround (overlay for a d200 front door): two pilasters flanking the 2 m opening, an entablature over the transom and an emissive wall lantern; origin = door centre on the wall line, facade at -z",
+  "model": "architecture/house/doorSurround200",
+  "size": {
+    "d": 0.181,
+    "h": 2.88,
+    "w": 2.74
+  },
+  "bbox": {
+    "max": [
+      1.56,
+      2.88,
+      -0.119
+    ],
+    "min": [
+      -1.18,
+      0,
+      -0.3
+    ]
+  },
+  "footprint": {
+    "w": 2.74,
+    "d": 0.181,
+    "dx": 0.19,
+    "dz": -0.209
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.123
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "lantern": {
+      "x": 1.5,
+      "y": 1.78,
+      "yaw": 0,
+      "z": -0.24
+    }
+  },
+  "emissive": [
+    "glassLamp"
+  ],
+  "alpha": {
+    "glassLamp": 0.55
+  },
+  "materials": {
+    "brass": "#C79A3E",
+    "glassLamp": "#FFE9B5",
+    "lampRoof": "#4F7F7A",
+    "trim": "#FFF9EE"
+  },
+  "tris": 144,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "surround",
+    "lantern",
+    "double"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

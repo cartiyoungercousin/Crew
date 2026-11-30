@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "cottage/porchLantern",
+  "set": "cottage",
+  "module": "porchLantern",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Pendant lantern for the porch ceiling (origin = the ceiling hook, it hangs 0.62 m below): a brass canopy, a chain, a peaked cap, an emissive warm glass body in four dark posts",
+  "model": "architecture/cottage/porchLantern",
+  "size": {
+    "d": 0.2,
+    "h": 0.605,
+    "w": 0.2
+  },
+  "bbox": {
+    "max": [
+      0.1,
+      0,
+      0.1
+    ],
+    "min": [
+      -0.1,
+      -0.605,
+      -0.1
+    ]
+  },
+  "footprint": {
+    "w": 0.2,
+    "d": 0.2,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lantern"
+      ],
+      "id": "hook",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": -0.4,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glowLamp"
+  ],
+  "materials": {
+    "brass": "#C79A3E",
+    "glowLamp": "#FFE9B5",
+    "soot": "#5A4636"
+  },
+  "meta": {
+    "place": "origin = the hook: the centre of the porch, 1.2 m out from the wall (z = -1.305), at the porch roof underside y = 2.67"
+  },
+  "tris": 164,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "lantern",
+    "light"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 2,
+  "id": "carRaceFuture",
+  "name": "Future Racer",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 10000
+  },
+  "comfort": 5,
+  "def": "carRaceFuture",
+  "footprint": {
+    "w": 1.75,
+    "d": 3.75
+  },
+  "height": 1.17,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "garage"
+  ],
+  "thumbnail": "ui/catalog/carRaceFuture",
+  "license": "CC0-1.0",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

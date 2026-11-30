@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "id": "blimp",
+  "name": "Blimp",
+  "kind": "craft",
+  "model": "blimp.glb",
+  "manifestId": "environment/vignettes/blimp/blimp",
+  "scale": 0.2701,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.844,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 1.437,
+    "h": 1.982,
+    "d": 4
+  },
+  "worldSize": {
+    "w": 0.388,
+    "h": 0.535,
+    "d": 1.08
+  },
+  "deskRatio": 0.6,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "fly": {
+      "duration": 2,
+      "loop": true
+    },
+    "idle": {
+      "duration": 3,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "root": "blimp",
+    "hull": "hull",
+    "propellers": [
+      "propeller_l",
+      "propeller_r"
+    ],
+    "banner": "banner",
+    "bannerSides": [
+      "banner_l",
+      "banner_r"
+    ]
+  },
+  "nodeNotes": {
+    "propellerPivot": "hub; spin about local Y"
+  },
+  "anchors": {
+    "origin": "ground under the gondola (the blimp floats 0.7 m above it); nose is +z in three.js",
+    "banner": "node `banner` holds two blank quads (material `banner`, UVs 0..1, 2.5 x 0.8 m): swap the material's map for ad text. Left quad reads nose-left from its side."
+  },
+  "emissive": {
+    "materials": [
+      "lit_beacon",
+      "lit_nav_l",
+      "lit_nav_r",
+      "lit_window"
+    ],
+    "nodes": [],
+    "lights": [
+      {
+        "material": "lit_nav_l",
+        "node": "hull",
+        "at": [
+          0.68,
+          1.24,
+          -1.773
+        ],
+        "color": "#FF3B3B",
+        "size": 0.037
+      },
+      {
+        "material": "lit_nav_r",
+        "node": "hull",
+        "at": [
+          -0.695,
+          1.24,
+          -1.767
+        ],
+        "color": "#3BFF7A",
+        "size": 0.037
+      },
+      {
+        "material": "lit_beacon",
+        "node": "hull",
+        "at": [
+          -0.007,
+          1.926,
+          -1.668
+        ],
+        "color": "#FFFFFF",
+        "size": 0.037
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.002,
+          0.256,
+          0.597
+        ],
+        "color": "#FFE3AE",
+        "size": 0.303
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.001,
+          0.174,
+          0.127
+        ],
+        "color": "#FFE3AE",
+        "size": 0.47
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          -0.303,
+          0.261,
+          0.129
+        ],
+        "color": "#FFE3AE",
+        "size": 0.47
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.001,
+          0.349,
+          0.129
+        ],
+        "color": "#FFE3AE",
+        "size": 0.47
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          -0.001,
+          0.267,
+          -0.341
+        ],
+        "color": "#FFE3AE",
+        "size": 0.303
+      },
+      {
+        "material": "lit_window",
+        "node": "hull",
+        "at": [
+          0.304,
+          0.261,
+          0.127
+        ],
+        "color": "#FFE3AE",
+        "size": 0.47
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Cream",
+      "materials": {}
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "materials": {
+        "hull": "#CFE9FA",
+        "band": "#4B5C84",
+        "fin": "#4B5C84"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "materials": {
+        "hull": "#DDF3E6",
+        "band": "#5FA873",
+        "fin": "#5FA873"
+      }
+    }
+  ],
+  "materials": [
+    "band",
+    "banner",
+    "blade",
+    "fin",
+    "gondola",
+    "hull",
+    "lit_beacon",
+    "lit_nav_l",
+    "lit_nav_r",
+    "lit_window",
+    "strut"
+  ],
+  "budget": {
+    "tris": 372,
+    "limit": 1500
+  },
+  "bytes": 36152,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Blank banner on both sides; windows light up via lit_window."
+  ]
+}

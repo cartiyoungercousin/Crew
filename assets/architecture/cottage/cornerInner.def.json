@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "cottage/cornerInner",
+  "set": "cottage",
+  "module": "cornerInner",
+  "kind": "corner",
+  "class": "facade",
+  "description": "Inside corner (L-shaped plans): a corner board in the +x +z notch; runs leave along +x and +z",
+  "model": "architecture/cottage/cornerInner",
+  "size": {
+    "d": 0.255,
+    "h": 3,
+    "w": 0.255
+  },
+  "bbox": {
+    "max": [
+      0.18,
+      3,
+      0.18
+    ],
+    "min": [
+      -0.075,
+      0,
+      -0.075
+    ]
+  },
+  "footprint": {
+    "w": 0.255,
+    "d": 0.255,
+    "dx": 0.053,
+    "dz": 0.053
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "timber": "#D9A877",
+    "wallA": "#FBF1E1"
+  },
+  "tris": 88,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "corner",
+    "inside"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

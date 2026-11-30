@@ -1,0 +1,206 @@
+/* The status strip (Professional mode): a small always-on-top list of agents */
+
+html,
+body,
+#root {
+  background: var(--c-panel);
+  overflow: hidden;
+}
+
+.strip {
+  display: flex;
+  flex-direction: column;
+  border: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-panel);
+  color: var(--c-text);
+  font: var(--type-ui);
+}
+
+/* the header is the handle: dragging it moves the window; the buttons inside do not drag */
+.strip-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  height: 30px;
+  padding: 0 var(--sp-2) 0 var(--sp-3);
+  border-bottom: var(--border-hair) solid var(--c-border);
+  background: var(--c-raised);
+  -webkit-app-region: drag;
+  cursor: grab;
+}
+.strip-head button {
+  -webkit-app-region: no-drag;
+}
+.strip-title {
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+  text-transform: var(--pro-caps);
+  color: var(--c-text-2);
+}
+.strip-counts {
+  display: flex;
+  gap: var(--sp-3);
+}
+.strip-count {
+  color: var(--c-text-3);
+  font: var(--type-small);
+  white-space: nowrap;
+}
+.strip-count b {
+  font: var(--type-timer);
+  font-weight: 600;
+}
+.strip-count[data-tone='signal'] {
+  color: var(--st-waiting-deep);
+}
+.strip-count[data-tone='fault'] {
+  color: var(--st-error-deep);
+}
+.strip-spacer {
+  flex: 1;
+}
+.strip-btn {
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-2);
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  font-weight: 500;
+}
+.strip-btn:hover:not(:disabled) {
+  background: var(--c-border);
+  color: var(--c-text);
+}
+.strip-btn:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 1px;
+}
+
+.strip-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.strip-list > li + li {
+  border-top: var(--border-hair) solid var(--c-border);
+}
+.strip-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  grid-template-areas: 'mono name state';
+  align-items: center;
+  column-gap: var(--sp-2);
+  width: 100%;
+  height: 28px;
+  min-height: 28px;
+  padding: 0 var(--sp-3) 0 var(--sp-3);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--c-text);
+  font: var(--type-ui);
+  text-align: left;
+}
+.strip-row:hover:not(:disabled) {
+  background: var(--c-raised);
+}
+.strip-row:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: -2px;
+}
+/* the agent's own colour: a thin bar on the left edge */
+.strip-bar {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--agent);
+}
+.strip-mono {
+  grid-area: mono;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 18px;
+  border: var(--border-hair) solid var(--c-line-strong);
+  color: var(--c-text-2);
+  font: var(--type-micro);
+  letter-spacing: 0;
+}
+.strip-name {
+  grid-area: name;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.strip-state {
+  grid-area: state;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  white-space: nowrap;
+}
+.strip-sq {
+  width: 8px;
+  height: 8px;
+  background: var(--st-idle);
+}
+.strip-wait {
+  font: var(--type-timer);
+  color: var(--st-waiting-deep);
+}
+.strip-row[data-status='working'] .strip-sq,
+.strip-row[data-status='thinking'] .strip-sq {
+  background: var(--st-working);
+}
+.strip-row[data-status='done'] .strip-sq {
+  background: var(--st-done);
+}
+.strip-row[data-status='waiting'] {
+  background: var(--st-waiting-tint);
+}
+.strip-row[data-status='waiting'] .strip-sq {
+  background: var(--st-waiting);
+}
+.strip-row[data-status='waiting'] .strip-state {
+  color: var(--st-waiting-deep);
+  font-weight: 600;
+}
+.strip-row[data-status='error'] .strip-sq,
+.strip-row[data-status='blocked'] .strip-sq {
+  background: var(--st-error);
+}
+.strip-row[data-status='error'] .strip-state {
+  color: var(--st-error-deep);
+}
+/* an agent that looks off track */
+.strip-off {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin-left: 6px;
+  border-radius: 50%;
+  background: var(--st-waiting);
+}
+.strip-empty {
+  padding: var(--sp-3);
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+.strip-more {
+  min-height: var(--h-control);
+  border: 0;
+  border-top: var(--border-hair) solid var(--c-border);
+  border-radius: 0;
+  background: transparent;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.strip-more:hover:not(:disabled) {
+  background: var(--c-raised);
+  color: var(--c-text);
+}

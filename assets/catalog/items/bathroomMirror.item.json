@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "bathroomMirror",
+  "name": "Wall Mirror",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 70
+  },
+  "comfort": 2,
+  "def": "bathroomMirror",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25,
+    "dz": 0.15
+  },
+  "height": 0.9,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall art"
+  ],
+  "thumbnail": "ui/catalog/bathroomMirror",
+  "license": "CC0-1.0"
+}

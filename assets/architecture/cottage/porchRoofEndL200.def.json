@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "id": "cottage/porchRoofEndL200",
+  "set": "cottage",
+  "module": "porchRoofEndL200",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Porch roof bay, left end piece (the -x side of the porch): as porchRoof200 plus a barge board and a 7 cm overhang",
+  "model": "architecture/cottage/porchRoofEndL200",
+  "size": {
+    "d": 2.3088,
+    "h": 0.74,
+    "w": 2.085
+  },
+  "bbox": {
+    "max": [
+      1,
+      3.12,
+      -0.0902
+    ],
+    "min": [
+      -1.085,
+      2.38,
+      -2.399
+    ]
+  },
+  "footprint": {
+    "w": 2.085,
+    "d": 2.309,
+    "dx": -0.042,
+    "dz": -1.245
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porchPost"
+      ],
+      "id": "post-",
+      "kind": "attach",
+      "x": -1.075,
+      "y": 2.62,
+      "z": -2.305
+    },
+    {
+      "accepts": [
+        "porchPost"
+      ],
+      "id": "post+",
+      "kind": "attach",
+      "x": 1,
+      "y": 2.62,
+      "z": -2.305
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.95,
+      "z": -0.105
+    },
+    {
+      "accepts": [
+        "lantern"
+      ],
+      "id": "lantern",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.67,
+      "z": -1.305
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "roofA": "#E0906A",
+    "roofB": "#D9825F",
+    "roofC": "#EDA683",
+    "timber": "#D9A877",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "place": "one per 2 m of porch, origin (bay centre x, the level floor, 0): the left end bay uses porchRoofEndL200, the right end bay porchRoofEnd200, the others porchRoof200"
+  },
+  "tris": 332,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "roof",
+    "end"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

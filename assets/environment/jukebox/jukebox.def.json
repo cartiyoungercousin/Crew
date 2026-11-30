@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 0.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 1.6,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "jukebox"
+  },
+  "note": "Jukebox: built in code (house/world/catalog), 1 x 0.75 x 1.6 m (w x d x h), front is +z. A glowing arch of chrome and colour. Press E to change the music."
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "gameNook",
+  "name": "Game Nook",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 750
+  },
+  "comfort": 15,
+  "def": "gameNook",
+  "footprint": {
+    "w": 2.5,
+    "d": 2.5
+  },
+  "height": 1.45,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky sofa",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint sofa",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac sofa",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "games",
+    "lounge",
+    "tv"
+  ],
+  "thumbnail": "ui/catalog/gameNook",
+  "license": "CC0-1.0",
+  "activity": "console",
+  "maxPerHome": 1
+}

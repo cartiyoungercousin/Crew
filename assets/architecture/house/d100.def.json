@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "id": "house/d100",
+  "set": "house",
+  "module": "d100",
+  "kind": "door",
+  "class": "facade",
+  "description": "Family House door wall 1 m, 0.9 m clear x 2.1 m, casing, transom over the door",
+  "model": "architecture/house/d100",
+  "lods": [
+    "architecture/house/d100.lod1",
+    "architecture/house/d100.lod2"
+  ],
+  "size": {
+    "d": 0.345,
+    "h": 3,
+    "w": 1.04
+  },
+  "bbox": {
+    "max": [
+      0.52,
+      3,
+      0.125
+    ],
+    "min": [
+      -0.52,
+      0,
+      -0.22
+    ]
+  },
+  "footprint": {
+    "w": 1.04,
+    "d": 0.345,
+    "dx": 0,
+    "dz": -0.047
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "leaf"
+      ],
+      "hinge": "left",
+      "id": "leaf",
+      "kind": "leaf",
+      "x": -0.43,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "porch",
+        "steps"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "step",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.21
+    },
+    {
+      "accepts": [
+        "doorSurround"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "surround",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.123
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.71
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "glass": "#CFE9F7",
+    "siding": "#A9C4A4",
+    "sidingDark": "#86A683",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 2.1,
+      "sill": 0,
+      "w": 0.9
+    }
+  },
+  "tris": 660,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "opening"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

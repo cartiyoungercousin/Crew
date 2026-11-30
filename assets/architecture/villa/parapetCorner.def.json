@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "villa/parapetCorner",
+  "set": "villa",
+  "module": "parapetCorner",
+  "kind": "parapet",
+  "class": "facade",
+  "description": "Parapet outside corner (runs leave along +x and +z)",
+  "model": "architecture/villa/parapetCorner",
+  "size": {
+    "d": 0.4,
+    "h": 0.86,
+    "w": 0.4
+  },
+  "bbox": {
+    "max": [
+      0.17,
+      0.86,
+      0.17
+    ],
+    "min": [
+      -0.23,
+      0,
+      -0.23
+    ]
+  },
+  "footprint": {
+    "w": 0.4,
+    "d": 0.4,
+    "dx": -0.03,
+    "dz": -0.03
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "parapet"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "parapet"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "roofIn": "#EFE6D6",
+    "stoneCap": "#9C8F80",
+    "stucco": "#FAF4EA"
+  },
+  "tris": 52,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "parapet",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

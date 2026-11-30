@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "house/porchSteps200",
+  "set": "house",
+  "module": "porchSteps200",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Porch steps 2 m wide, three 0.1 m risers from the terrain to the deck: honey treads, white risers, brick cheeks; origin = deck front edge centre, treads toward -z",
+  "model": "architecture/house/porchSteps200",
+  "size": {
+    "d": 0.645,
+    "h": 0.3,
+    "w": 2.02
+  },
+  "bbox": {
+    "max": [
+      1.01,
+      0,
+      -0.035
+    ],
+    "min": [
+      -1.01,
+      -0.3,
+      -0.68
+    ]
+  },
+  "footprint": {
+    "w": 2.02,
+    "d": 0.645,
+    "dx": 0,
+    "dz": -0.358
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porch"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "bottom": {
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": -0.9
+    }
+  },
+  "materials": {
+    "brickB": "#C9715A",
+    "brickCap": "#E8B99A",
+    "timber": "#D9A877",
+    "trim": "#FFF9EE"
+  },
+  "tris": 130,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "steps"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

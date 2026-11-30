@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "dogBed",
+  "name": "Dog and Bed",
+  "category": "pet",
+  "price": {
+    "currency": "beans",
+    "amount": 300
+  },
+  "comfort": 8,
+  "def": "dogBed",
+  "footprint": {
+    "w": 1,
+    "d": 0.75
+  },
+  "height": 0.4,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "golden",
+      "name": "Golden",
+      "swatch": "#E3B46A"
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "swatch": "#6B4A33"
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "#F2E6D2"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "pet",
+    "cozy",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/dogBed",
+  "license": "Crew-Original",
+  "maxPerHome": 3
+}

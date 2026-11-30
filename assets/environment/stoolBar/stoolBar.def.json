@@ -1,0 +1,22 @@
+{
+  "model": "environment/stoolBar/stoolBar",
+  "scale": 1.5,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.4,
+    "d": 0.4
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#D9A877",
+    "carpet": "#F6C9B8"
+  },
+  "note": "Stool at the coffee corner."
+}

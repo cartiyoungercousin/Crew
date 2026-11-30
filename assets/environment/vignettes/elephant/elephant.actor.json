@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "elephant",
+  "name": "Elephant",
+  "kind": "animal",
+  "model": "elephant.glb",
+  "manifestId": "environment/vignettes/elephant/elephant",
+  "scale": 0.3424,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 1.07,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 1.57,
+    "h": 1.521,
+    "d": 2.336
+  },
+  "worldSize": {
+    "w": 0.538,
+    "h": 0.521,
+    "d": 0.8
+  },
+  "deskRatio": 0.444,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "walk": {
+      "duration": 2,
+      "loop": true
+    },
+    "idle": {
+      "duration": 3,
+      "loop": true
+    },
+    "trumpet": {
+      "duration": 2,
+      "loop": false
+    }
+  },
+  "nodes": {
+    "armature": "rig",
+    "mesh": "body",
+    "trunk": [
+      "trunk1",
+      "trunk2",
+      "trunk3"
+    ],
+    "ears": [
+      "ear_l",
+      "ear_r"
+    ]
+  },
+  "anchors": {
+    "origin": "between the feet on the ground; faces +z"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Blue-grey",
+      "materials": {}
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "materials": {
+        "skin": "#F2C4D0",
+        "skin_dark": "#D79AAE"
+      }
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "materials": {
+        "skin": "#D3C2EC",
+        "skin_dark": "#AE98D2"
+      }
+    }
+  ],
+  "materials": [
+    "ear_in",
+    "eye",
+    "skin",
+    "skin_dark",
+    "tusk"
+  ],
+  "budget": {
+    "tris": 796,
+    "limit": 1500
+  },
+  "bytes": 75440,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Procedural Blender build; the trunk is a 3-bone chain (trunk1..3), ears are bones (ear_l / ear_r)."
+  ]
+}

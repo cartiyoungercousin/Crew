@@ -1,0 +1,51 @@
+{
+  "schema": 2,
+  "id": "tableCloth",
+  "name": "Table with Cloth",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 210
+  },
+  "comfort": 3,
+  "def": "tableCloth",
+  "footprint": {
+    "w": 1.75,
+    "d": 1
+  },
+  "height": 0.66,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "#EE8FB8"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "table",
+    "dining"
+  ],
+  "thumbnail": "ui/catalog/tableCloth",
+  "license": "CC0-1.0",
+  "workSpot": {
+    "seats": 4
+  }
+}

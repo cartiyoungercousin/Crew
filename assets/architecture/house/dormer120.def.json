@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "house/dormer120",
+  "set": "house",
+  "module": "dormer120",
+  "kind": "attach",
+  "class": "large",
+  "description": "Gabled dormer 1.2 m wide: sage lap-siding front and cheeks, a lit double-hung window, corner boards, a slate gable roof with rake boards; origin = the front wall's core plane on the roof surface, facade at -z, ridge runs toward +z",
+  "model": "architecture/house/dormer120",
+  "lods": [
+    "architecture/house/dormer120.lod1",
+    "architecture/house/dormer120.lod2"
+  ],
+  "size": {
+    "d": 3.625,
+    "h": 1.9041,
+    "w": 1.4584
+  },
+  "bbox": {
+    "max": [
+      0.7292,
+      1.7541,
+      3.4
+    ],
+    "min": [
+      -0.7292,
+      -0.15,
+      -0.225
+    ]
+  },
+  "footprint": {
+    "w": 1.458,
+    "d": 3.625,
+    "dx": 0,
+    "dz": 1.588
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "roof",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "window": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.65,
+      "yaw": 3.1416,
+      "z": -0.123
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "glass": "#CFE9F7",
+    "ridge": "#95A4BB",
+    "roofA": "#6F7F96",
+    "roofB": "#64748D",
+    "siding": "#A9C4A4",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "dormer": {
+      "bury": 0.15,
+      "eaveY": 1.25,
+      "ridgeY": 1.704,
+      "roofPitchDeg": 30,
+      "w": 1.2
+    }
+  },
+  "tris": 562,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "dormer",
+    "roof"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

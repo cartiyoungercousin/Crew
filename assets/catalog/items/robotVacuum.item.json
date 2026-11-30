@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "robotVacuum",
+  "name": "Robot Vacuum",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 220
+  },
+  "comfort": 2,
+  "def": "robotVacuum",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.75
+  },
+  "height": 0.13,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "useful",
+    "tech"
+  ],
+  "thumbnail": "ui/catalog/robotVacuum",
+  "license": "Crew-Original",
+  "maxPerHome": 2
+}

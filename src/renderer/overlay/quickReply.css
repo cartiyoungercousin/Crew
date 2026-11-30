@@ -1,0 +1,78 @@
+/* The reply to a message sent from the quick-chat bar */
+.qr-toast {
+  --accent: var(--accent-fallback);
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-3);
+  border: var(--border-w) solid var(--accent);
+  border-radius: var(--radius-xl);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-bubble), var(--shadow-lg);
+  color: var(--c-text);
+  font: var(--type-ui);
+  pointer-events: auto;
+  user-select: text;
+  /* it follows a walking buddy: eased, not stepped at the 100 ms the position is read */
+  transition:
+    left var(--dur-base) linear,
+    top var(--dur-base) linear;
+  animation: cz-pop-in var(--dur-slow) var(--ease-overshoot) backwards;
+}
+.qr-toast::after {
+  content: '';
+  position: absolute;
+  bottom: calc(var(--tail-size) / -2 - var(--border-w) / 2);
+  left: calc(var(--tail-x, 40px) - var(--tail-size) / 2);
+  width: var(--tail-size);
+  height: var(--tail-size);
+  border-right: var(--border-w) solid var(--accent);
+  border-bottom: var(--border-w) solid var(--accent);
+  border-radius: 0 0 var(--radius-sm) 0;
+  background: var(--c-panel);
+  transform: rotate(45deg);
+}
+.qr-toast[data-side='below']::after {
+  bottom: auto;
+  top: calc(var(--tail-size) / -2 - var(--border-w) / 2);
+  border-right: 0;
+  border-bottom: 0;
+  border-left: var(--border-w) solid var(--accent);
+  border-top: var(--border-w) solid var(--accent);
+  border-radius: var(--radius-sm) 0 0 0;
+}
+.qr-toast[data-kind='needs_you'] {
+  --accent: var(--st-waiting);
+}
+.qr-toast[data-kind='error'] {
+  --accent: var(--st-error);
+}
+.qr-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+.qr-title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--c-text-2);
+}
+.qr-title strong {
+  color: var(--c-text);
+}
+.qr-text {
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font: var(--type-body);
+}
+.qr-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: var(--sp-1);
+}

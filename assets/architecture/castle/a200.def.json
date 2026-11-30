@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "castle/a200",
+  "set": "castle",
+  "module": "a200",
+  "kind": "door",
+  "class": "facade",
+  "description": "Castle gate arch 2 m, 2.6 m high, under voussoirs (the portcullis drops in front of it)",
+  "model": "architecture/castle/a200",
+  "size": {
+    "d": 0.29,
+    "h": 3.21,
+    "w": 2.6794
+  },
+  "bbox": {
+    "max": [
+      1.3397,
+      3.2,
+      0.075
+    ],
+    "min": [
+      -1.3397,
+      -0.01,
+      -0.215
+    ]
+  },
+  "footprint": {
+    "w": 2.679,
+    "d": 0.29,
+    "dx": 0,
+    "dz": -0.07
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.685
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "joint": "#A69B88",
+    "stoneA": "#CFC5B3",
+    "stoneB": "#BDB2A0",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 2.6,
+      "sill": 0,
+      "w": 2
+    }
+  },
+  "tris": 168,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "opening",
+    "arch",
+    "gate"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

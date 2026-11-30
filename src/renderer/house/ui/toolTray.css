@@ -1,0 +1,306 @@
+
+
+.ht-tray {
+  position: absolute;
+  left: 50%;
+  bottom: var(--sp-4);
+  translate: -50% 0;
+  z-index: 4;
+  display: grid;
+  justify-items: center;
+  gap: var(--sp-2);
+  pointer-events: none;
+  font-family: var(--font-ui);
+}
+.ht-slots {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-ink) 70%, transparent);
+  pointer-events: auto;
+}
+.ht-sep {
+  width: 1px;
+  height: 32px;
+  background: color-mix(in srgb, var(--c-white) 30%, transparent);
+}
+.ht-slot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 2px solid transparent;
+  border-radius: var(--radius-bubble);
+  background: color-mix(in srgb, var(--c-white) 10%, transparent);
+  color: var(--c-white);
+  cursor: pointer;
+  overflow: hidden;
+}
+.ht-slot:hover {
+  background: color-mix(in srgb, var(--c-white) 20%, transparent);
+}
+.ht-slot[data-on='true'] {
+  border-color: var(--c-primary);
+  background: color-mix(in srgb, var(--c-primary) 34%, transparent);
+}
+.ht-slot {
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard),
+    scale var(--dur-fast) var(--ease-overshoot);
+}
+.ht-slot[data-on='true'] > .icon {
+  animation: cz-pop-in var(--dur-base) var(--ease-overshoot) backwards;
+}
+.ht-slot kbd {
+  position: absolute;
+  top: 2px;
+  left: 6px;
+  font: var(--type-micro);
+  opacity: 0.8;
+}
+.ht-out,
+.ht-count {
+  position: absolute;
+  right: 4px;
+  bottom: 5px;
+  font: var(--type-micro);
+  opacity: 0.85;
+}
+.ht-ready {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 4px;
+  background: var(--c-primary);
+  transition: width var(--dur-press) linear;
+}
+/* the ball's wind-up: a taller, brighter bar that fills as you hold */
+.ht-ready[data-charging='true'] {
+  height: 6px;
+  background: var(--c-allow);
+  transition: none;
+}
+.ht-album {
+  margin-left: var(--sp-1);
+}
+.ht-hint {
+  padding: 3px 12px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-ink) 70%, transparent);
+  color: var(--c-white);
+  font: var(--type-ui);
+  white-space: nowrap;
+}
+.ht-spray {
+  display: grid;
+  gap: var(--sp-2);
+  justify-items: center;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-bubble);
+  background: color-mix(in srgb, var(--c-ink) 70%, transparent);
+  pointer-events: auto;
+}
+.ht-stencils,
+.ht-colors {
+  display: flex;
+  gap: 6px;
+}
+.ht-stencil {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--c-white) 12%, transparent);
+  cursor: pointer;
+}
+.ht-stencil[data-on='true'] {
+  border-color: var(--c-white);
+}
+.ht-swatch {
+  width: 22px;
+  height: 22px;
+  border: 2px solid color-mix(in srgb, var(--c-white) 40%, transparent);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.ht-swatch[data-on='true'] {
+  border-color: var(--c-white);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--c-ink) 80%, transparent);
+  scale: 1.18;
+}
+
+/* the camera: four soft corner brackets and the zoom */
+.ht-finder {
+  position: absolute;
+  inset: 12% 16%;
+  z-index: 3;
+  pointer-events: none;
+}
+.ht-corner {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border: 0 solid color-mix(in srgb, var(--c-white) 85%, transparent);
+  filter: drop-shadow(0 0 2px color-mix(in srgb, var(--c-ink) 50%, transparent));
+}
+.ht-corner[data-c='tl'] {
+  top: 0;
+  left: 0;
+  border-top-width: 3px;
+  border-left-width: 3px;
+  border-top-left-radius: var(--radius-md);
+}
+.ht-corner[data-c='tr'] {
+  top: 0;
+  right: 0;
+  border-top-width: 3px;
+  border-right-width: 3px;
+  border-top-right-radius: var(--radius-md);
+}
+.ht-corner[data-c='bl'] {
+  bottom: 0;
+  left: 0;
+  border-bottom-width: 3px;
+  border-left-width: 3px;
+  border-bottom-left-radius: var(--radius-md);
+}
+.ht-corner[data-c='br'] {
+  bottom: 0;
+  right: 0;
+  border-bottom-width: 3px;
+  border-right-width: 3px;
+  border-bottom-right-radius: var(--radius-md);
+}
+.ht-zoom {
+  position: absolute;
+  top: 6px;
+  right: 46px;
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-ink) 60%, transparent);
+  color: var(--c-white);
+  font: var(--type-micro);
+}
+.ht-flash {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  background: var(--c-white);
+  pointer-events: none;
+}
+/* photo mode: the rule-of-thirds lines and a short line of keys */
+.ht-third {
+  position: absolute;
+  background: color-mix(in srgb, var(--c-white) 45%, transparent);
+}
+.ht-third[data-l='v1'],
+.ht-third[data-l='v2'] {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+.ht-third[data-l='v1'] {
+  left: 33.333%;
+}
+.ht-third[data-l='v2'] {
+  left: 66.666%;
+}
+.ht-third[data-l='h1'],
+.ht-third[data-l='h2'] {
+  left: 0;
+  right: 0;
+  height: 1px;
+}
+.ht-third[data-l='h1'] {
+  top: 33.333%;
+}
+.ht-third[data-l='h2'] {
+  top: 66.666%;
+}
+.ht-photomode {
+  position: absolute;
+  left: 50%;
+  bottom: -34px;
+  translate: -50% 0;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-ink) 60%, transparent);
+  color: var(--c-white);
+  font: var(--type-micro);
+  white-space: nowrap;
+}
+/* the new photo: a polaroid that slides in, and opens the album when clicked */
+.ht-polaroid {
+  position: absolute;
+  right: var(--sp-5);
+  bottom: 176px; /* above the house menu and the tray */
+  z-index: 6;
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  width: 220px;
+  padding: 10px 10px 8px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--c-panel);
+  box-shadow: 0 10px 28px color-mix(in srgb, var(--c-ink) 35%, transparent);
+  color: var(--c-ink);
+  rotate: -3deg;
+  animation: ht-slide var(--dur-slow) cubic-bezier(0.2, 0.9, 0.3, 1.2);
+  cursor: pointer;
+  pointer-events: auto;
+  transition:
+    rotate var(--dur-fast) var(--ease-enter),
+    scale var(--dur-fast) var(--ease-enter);
+}
+.ht-polaroid:hover,
+.ht-polaroid:focus-visible {
+  rotate: 0deg;
+  scale: 1.04;
+}
+.ht-polaroid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+.ht-polaroid-cap {
+  font: var(--type-micro);
+  text-align: center;
+}
+.ht-polaroid-open {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  color: var(--c-text-2);
+  font: var(--type-micro);
+}
+.ht-polaroid-open kbd {
+  padding: 0 5px;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-sm);
+  font: var(--type-micro);
+}
+@keyframes ht-slide {
+  from {
+    translate: 40px 30px;
+    opacity: 0;
+    rotate: 6deg;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ht-polaroid {
+    animation: none;
+  }
+  .ht-ready {
+    transition: none;
+  }
+}

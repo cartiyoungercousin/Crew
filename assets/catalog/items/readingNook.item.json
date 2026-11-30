@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "readingNook",
+  "name": "Reading Nook",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 320
+  },
+  "comfort": 12,
+  "def": "readingNook",
+  "footprint": {
+    "w": 2.25,
+    "d": 2.25
+  },
+  "height": 1.71,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky chair",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "rose",
+      "name": "Rose chair",
+      "swatch": "#EE8FB8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint chair",
+      "swatch": "#7CC9A2"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "reading",
+    "lounge",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/readingNook",
+  "license": "Crew-Original",
+  "activity": "reading",
+  "maxPerHome": 2
+}

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "castle/g300",
+  "set": "castle",
+  "module": "g300",
+  "kind": "door",
+  "class": "facade",
+  "description": "Carriage house doors 3 m: two oak leaves with iron straps under a segmental stone arch (closed)",
+  "model": "architecture/castle/g300",
+  "lods": [
+    "architecture/castle/g300.lod1",
+    "architecture/castle/g300.lod2"
+  ],
+  "size": {
+    "d": 0.255,
+    "h": 3.2,
+    "w": 3.4792
+  },
+  "bbox": {
+    "max": [
+      1.7396,
+      3.2,
+      0.09
+    ],
+    "min": [
+      -1.7396,
+      0,
+      -0.165
+    ]
+  },
+  "footprint": {
+    "w": 3.479,
+    "d": 0.255,
+    "dx": 0,
+    "dz": -0.038
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "joint": "#A69B88",
+    "oak": "#8A5A3B",
+    "stoneA": "#CFC5B3",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 2.7,
+      "sill": 0,
+      "w": 2.8
+    }
+  },
+  "tris": 920,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "garage",
+    "carriage"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

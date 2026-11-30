@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "memoBoard",
+  "name": "Memo Board",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 40
+  },
+  "comfort": 1,
+  "def": "memoBoard",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25,
+    "dz": 0.028
+  },
+  "height": 0.6,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint frame",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter frame",
+      "swatch": "#E8C547"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "office",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/memoBoard",
+  "license": "Crew-Original",
+  "rooms": [
+    "kitchen",
+    "office",
+    "work",
+    "hall",
+    "living"
+  ]
+}

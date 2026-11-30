@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "castle/id100",
+  "set": "castle",
+  "module": "id100",
+  "kind": "door",
+  "class": "module",
+  "description": "Castle partition with a doorway, 1 m module, 0.9 x 2.1 clear, oak lintel",
+  "model": "architecture/castle/id100",
+  "size": {
+    "d": 0.21,
+    "h": 3,
+    "w": 1.18
+  },
+  "bbox": {
+    "max": [
+      0.59,
+      3,
+      0.105
+    ],
+    "min": [
+      -0.59,
+      0,
+      -0.105
+    ]
+  },
+  "footprint": {
+    "w": 1.18,
+    "d": 0.21,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "leaf"
+      ],
+      "hinge": "left",
+      "id": "leaf",
+      "kind": "leaf",
+      "x": -0.43,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "arch"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "arch"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.55
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "oak": "#8A5A3B",
+    "stoneA": "#CFC5B3",
+    "stoneB": "#BDB2A0",
+    "wallA": "#F3EBDD",
+    "wallB": "#F3EBDD"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]",
+    "wallB": "wall.colors[0]"
+  },
+  "meta": {
+    "opening": {
+      "h": 2.1,
+      "w": 0.9
+    }
+  },
+  "tris": 118,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "interior"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

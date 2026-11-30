@@ -1,0 +1,321 @@
+/* Base styles shared by both windows */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  background: var(--c-app-bg);
+  color: var(--c-text);
+  font: var(--type-body);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  cursor: default;
+  /* Chrome (labels, buttons, headings) is not text to copy; real content opts back in below */
+  user-select: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+/* Headings break into even lines and short paragraphs never end on a lone word ("give it a / desk.") */
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+strong,
+b {
+  font-weight: 600;
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: var(--font-mono);
+  font-size: var(--mono-scale);
+}
+
+.selectable,
+input,
+textarea,
+code,
+pre,
+.msg-text {
+  user-select: text;
+}
+
+::selection {
+  background: var(--c-selection);
+  color: var(--c-text);
+}
+
+:focus-visible {
+  outline: var(--border-w) solid var(--c-focus);
+  outline-offset: 2px;
+}
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  min-height: 32px;
+  border: 3px solid transparent;
+  border-radius: var(--radius-pill);
+  background: var(--c-line-strong);
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--c-line-strong-hover);
+  background-clip: content-box;
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.muted {
+  color: var(--c-text-2);
+}
+.faint {
+  color: var(--c-text-3);
+}
+.small {
+  font: var(--type-small);
+}
+.ok {
+  color: var(--st-done-deep);
+}
+.bad {
+  color: var(--st-error-deep);
+}
+.field-label {
+  display: block;
+  color: var(--c-text-2);
+  font: var(--type-field);
+}
+.icon {
+  flex: none;
+  display: block;
+}
+/* Figures that change or line up (counts, timers, clocks, totals, step numbers) use tabular digits */
+time,
+[class*='-count'],
+[class*='-timer'],
+[class*='-clock'],
+[class*='-elapsed'],
+[class*='-time'],
+[class*='-totals'],
+[class*='-counter'],
+[class*='-step-num'],
+[class*='-lamp-value'] {
+  font-variant-numeric: tabular-nums;
+}
+
+.tooltip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: var(--z-tooltip);
+  max-width: 280px;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-sm);
+  background: var(--c-ink);
+  color: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  font: var(--type-small);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    opacity var(--dur-fast) var(--ease-enter),
+    translate var(--dur-fast) var(--ease-enter);
+  translate: 0 var(--sp-1);
+}
+/* it drifts in from its target's side, a few px, and settles */
+.tooltip[data-side='bottom'] {
+  translate: 0 calc(var(--sp-1) * -1);
+}
+.tooltip[data-side='left'] {
+  translate: var(--sp-1) 0;
+}
+.tooltip[data-side='right'] {
+  translate: calc(var(--sp-1) * -1) 0;
+}
+.tooltip[data-open='true'] {
+  opacity: 1;
+  translate: 0 0;
+}
+.tooltip::after {
+  content: '';
+  position: absolute;
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: calc(var(--radius-sm) / 3);
+  background: inherit;
+  rotate: 45deg;
+}
+.tooltip[data-side='top']::after,
+.tooltip:not([data-side])::after {
+  top: 100%;
+  left: var(--tip-arrow, 50%);
+  translate: -50% -50%;
+}
+.tooltip[data-side='bottom']::after {
+  bottom: 100%;
+  left: var(--tip-arrow, 50%);
+  translate: -50% 50%;
+}
+.tooltip[data-side='left']::after {
+  left: 100%;
+  top: var(--tip-arrow, 50%);
+  translate: -50% -50%;
+}
+.tooltip[data-side='right']::after {
+  right: 100%;
+  top: var(--tip-arrow, 50%);
+  translate: 50% -50%;
+}
+.tooltip kbd {
+  white-space: nowrap;
+  background: transparent;
+  border-color: var(--c-text-2);
+  color: inherit;
+  box-shadow: none;
+}
+.tip {
+  display: inline-flex;
+  min-width: 0;
+}
+.tip > :disabled {
+  pointer-events: none;
+}
+
+.skeleton {
+  display: block;
+  height: var(--sp-4);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(90deg, var(--c-sunken) 0%, var(--c-border) 50%, var(--c-sunken) 100%);
+  background-size: 200% 100%;
+  animation: cz-shimmer var(--dur-pulse) linear infinite;
+}
+
+@keyframes cz-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+@keyframes cz-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes cz-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes cz-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--sp-2));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes cz-pop-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+@keyframes cz-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes cz-hop {
+  0%,
+  70%,
+  100% {
+    transform: translateY(0);
+  }
+  80% {
+    transform: translateY(calc(var(--sp-1) * -1));
+  }
+  90% {
+    transform: translateY(0);
+  }
+}
+@keyframes cz-shake {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  25% {
+    transform: rotate(-3deg);
+  }
+  75% {
+    transform: rotate(3deg);
+  }
+}
+@keyframes cz-bob {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(calc(var(--sp-1) * -1));
+  }
+}
+@keyframes cz-pulse {
+  50% {
+    opacity: 0.55;
+  }
+}

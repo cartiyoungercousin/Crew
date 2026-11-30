@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "house/bay300",
+  "set": "house",
+  "module": "bay300",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Bay window shell for a w300 wall: three 45-degree facets (1.8 m front, two 0.85 m flanks), lap siding, double-hung windows, frieze, corner boards, a window seat; origin = wall line centre, facade at -z, 0.6 m deep",
+  "model": "architecture/house/bay300",
+  "lods": [
+    "architecture/house/bay300.lod1",
+    "architecture/house/bay300.lod2"
+  ],
+  "size": {
+    "d": 0.8031,
+    "h": 2.34,
+    "w": 3.11
+  },
+  "bbox": {
+    "max": [
+      1.555,
+      2.34,
+      -0.0219
+    ],
+    "min": [
+      -1.555,
+      0,
+      -0.825
+    ]
+  },
+  "footprint": {
+    "w": 3.11,
+    "d": 0.803,
+    "dx": 0,
+    "dz": -0.423
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.123
+    },
+    {
+      "accepts": [
+        "bayRoof"
+      ],
+      "id": "roof",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.34,
+      "z": -0.423
+    },
+    {
+      "accepts": [
+        "bayBase"
+      ],
+      "id": "base",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.423
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "seat": {
+      "x": 0,
+      "y": 0.51,
+      "yaw": 0,
+      "z": -0.36
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "cushion": "#B9C4F2",
+    "glass": "#CFE9F7",
+    "siding": "#A9C4A4",
+    "sidingDark": "#86A683",
+    "trim": "#FFF9EE",
+    "wallA": "#FBF1E1"
+  },
+  "meta": {
+    "bay": {
+      "d": 0.6,
+      "facets": 3,
+      "seat": {
+        "facing": "+z",
+        "x": 0,
+        "y": 0.51,
+        "z": -0.36
+      },
+      "w": 3
+    }
+  },
+  "tris": 1160,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "bay",
+    "window"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

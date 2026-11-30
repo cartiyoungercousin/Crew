@@ -1,0 +1,456 @@
+/* Controls: flat buttons, hairline inputs, selects, checkboxes, radios, switches, sliders, keycaps. */
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: var(--h-control);
+  padding: 0 var(--sp-4);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--c-primary);
+  color: var(--c-primary-text);
+  font: var(--type-ui);
+  font-weight: 650;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard),
+    box-shadow var(--dur-fast) var(--ease-standard),
+    scale var(--dur-fast) var(--ease-overshoot);
+}
+button:hover:not(:disabled) {
+  background: var(--c-primary-hover);
+}
+button:active:not(:disabled) {
+  box-shadow: inset 0 1px 2px color-mix(in srgb, var(--c-ink) 30%, transparent);
+  transition-duration: var(--dur-press);
+}
+button:active:not(:disabled):not(
+    [class*='card'],
+    [class*='tile'],
+    [class*='row'],
+    [class*='item'],
+    [class*='option'],
+    [class*='swatch'],
+    [role='tab'],
+    [role='option'],
+    [role='menuitem'],
+    [role='menuitemradio'],
+    [role='menuitemcheckbox'],
+    [role='menu'] *,
+    [role='listbox'] *,
+    .popover.menu *
+  ) {
+  scale: var(--press-scale);
+}
+
+/* the quiet one: text, and a soft fill on hover */
+button.secondary,
+button.ghost {
+  background: transparent;
+  color: var(--c-text-2);
+  font-weight: 600;
+}
+button.secondary:hover:not(:disabled),
+button.ghost:hover:not(:disabled) {
+  background: var(--c-sunken);
+  color: var(--c-text);
+}
+button.secondary:active:not(:disabled),
+button.ghost:active:not(:disabled) {
+  background: var(--c-border);
+  box-shadow: none;
+}
+
+/* "Allow" is the primary; "Deny" is a quiet button with red text */
+button.allow {
+  background: var(--c-primary);
+}
+button.danger {
+  background: transparent;
+  color: var(--st-error-deep);
+  font-weight: 600;
+}
+button.danger:hover:not(:disabled) {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+button.danger:active:not(:disabled) {
+  background: var(--st-error-tint);
+  box-shadow: none;
+}
+
+/* a text link that happens to be a button (secondary choices under a primary pair) */
+button.link {
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-1);
+  background: transparent;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+}
+button.link:hover:not(:disabled) {
+  background: transparent;
+  color: var(--c-text);
+  text-decoration-color: currentColor;
+}
+button.link:active:not(:disabled) {
+  box-shadow: none;
+}
+button.link:disabled {
+  background: transparent;
+  text-decoration: none;
+}
+
+button.compact {
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-3);
+  font: var(--type-ui);
+  font-weight: 600;
+}
+button.compact:not(.secondary):not(.ghost):not(.danger) {
+  font-weight: 650;
+}
+
+/* the big one: a modal's main action */
+button.large {
+  min-height: var(--h-primary);
+  padding: 0 var(--sp-5);
+}
+
+button.icon-button {
+  width: var(--h-control);
+  min-width: var(--h-control);
+  height: var(--h-control);
+  min-height: var(--h-control);
+  padding: 0;
+}
+button.icon-button.compact {
+  width: var(--h-compact);
+  min-width: var(--h-compact);
+  height: var(--h-compact);
+  min-height: var(--h-compact);
+}
+
+button:disabled {
+  background: transparent;
+  color: var(--c-text-3);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+button:disabled:not(.secondary):not(.ghost):not(.danger) {
+  background: var(--c-sunken);
+}
+
+input[type='text'],
+input[type='search'],
+input[type='number'],
+textarea,
+.select select {
+  width: 100%;
+  min-width: 0;
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-hair) solid var(--c-control-edge);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text);
+  font: var(--type-body);
+  transition:
+    border-color var(--dur-fast) var(--ease-standard),
+    background-color var(--dur-fast) var(--ease-standard),
+    box-shadow var(--dur-fast) var(--ease-standard);
+}
+input[type='text']:hover:not(:disabled),
+input[type='search']:hover:not(:disabled),
+textarea:hover:not(:disabled),
+.select select:hover:not(:disabled) {
+  border-color: var(--c-text-2);
+}
+input[type='text']:focus,
+input[type='search']:focus,
+textarea:focus,
+.select select:focus {
+  background: var(--c-raised);
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--c-text-3);
+}
+input:disabled,
+textarea:disabled,
+select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+input[type='text'],
+input[type='search'],
+input[type='number'],
+.select select {
+  min-height: var(--h-control);
+  padding-block: var(--sp-1);
+}
+.modal input[type='text'],
+.modal input[type='search'],
+.modal input[type='number'],
+.modal .select select {
+  min-height: var(--h-primary);
+}
+textarea {
+  resize: none;
+}
+
+.select {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+.select select {
+  appearance: none;
+  padding-right: calc(var(--sp-5) + var(--sp-3));
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.select > .icon {
+  position: absolute;
+  top: 50%;
+  right: var(--sp-3);
+  translate: 0 -50%;
+  color: var(--c-text-2);
+  pointer-events: none;
+  transition: transform var(--dur-fast) var(--ease-enter);
+}
+.select:focus-within > .icon {
+  color: var(--c-focus);
+}
+select option {
+  background: var(--c-raised);
+  color: var(--c-text);
+}
+
+input[type='checkbox'],
+input[type='radio'] {
+  appearance: none;
+  flex: none;
+  display: inline-grid;
+  place-content: center;
+  width: var(--icon-md);
+  height: var(--icon-md);
+  margin: 0;
+  border: var(--border-w) solid var(--c-control-edge);
+  background: var(--c-raised);
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard),
+    transform var(--dur-press) var(--ease-enter);
+}
+input[type='checkbox'] {
+  border-radius: var(--radius-sm);
+}
+input[type='radio'] {
+  border-radius: 50%;
+}
+input[type='checkbox']:hover:not(:disabled),
+input[type='radio']:hover:not(:disabled) {
+  border-color: var(--c-primary);
+}
+input[type='checkbox']:active:not(:disabled),
+input[type='radio']:active:not(:disabled) {
+  transform: scale(var(--press-scale));
+}
+input[type='checkbox']:checked,
+input[type='radio']:checked {
+  background: var(--c-primary);
+  border-color: var(--c-primary-edge);
+}
+input[type='checkbox']::after {
+  content: '';
+  width: 5px;
+  height: 10px;
+  margin-top: -2px;
+  border: solid var(--c-white);
+  border-width: 0 3px 3px 0;
+  border-radius: calc(var(--border-w) / 2);
+  transform: rotate(45deg) scale(0);
+  transition: transform var(--dur-base) var(--ease-overshoot);
+}
+input[type='checkbox']:checked::after {
+  transform: rotate(45deg) scale(1);
+}
+input[type='radio']::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c-white);
+  transform: scale(0);
+  transition: transform var(--dur-base) var(--ease-overshoot);
+}
+input[type='radio']:checked::after {
+  transform: scale(1);
+}
+
+/* a checkbox with class .switch is a toggle */
+input[type='checkbox'].switch {
+  position: relative;
+  display: block;
+  width: calc(var(--sp-6) + var(--sp-2));
+  height: calc(var(--sp-4) + var(--sp-2));
+  border-radius: var(--radius-pill);
+  background: var(--c-border);
+  border-color: var(--c-control-edge);
+}
+input[type='checkbox'].switch::after {
+  position: absolute;
+  top: 50%;
+  left: 2px;
+  width: calc(var(--sp-4) + var(--sp-1));
+  height: calc(var(--sp-4) + var(--sp-1));
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--c-raised);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-50%);
+  transition:
+    left var(--dur-base) var(--ease-overshoot),
+    width var(--dur-fast) var(--ease-standard);
+}
+input[type='checkbox'].switch:checked {
+  background: var(--c-primary);
+  border-color: var(--c-primary-edge);
+}
+input[type='checkbox'].switch:checked::after {
+  left: calc(100% - var(--sp-4) - var(--sp-1) - 2px);
+  transform: translateY(-50%);
+}
+/* the switch does not shrink when pressed (the knob would wobble) */
+input[type='checkbox'].switch:active:not(:disabled) {
+  transform: none;
+}
+input[type='checkbox'].switch:active:not(:disabled)::after {
+  width: calc(var(--sp-4) + var(--sp-1) + var(--sp-1));
+}
+input[type='checkbox'].switch:checked:active:not(:disabled)::after {
+  left: calc(100% - var(--sp-4) - var(--sp-1) - var(--sp-1) - 2px);
+}
+
+input[type='range'] {
+  appearance: none;
+  width: 100%;
+  height: var(--sp-5);
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+input[type='range']::-webkit-slider-runnable-track {
+  height: var(--sp-2);
+  border: var(--border-w) solid var(--c-border);
+  border-radius: var(--radius-pill);
+  background: var(--c-sunken);
+}
+input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: var(--sp-5);
+  height: var(--sp-5);
+  margin-top: calc((var(--sp-2) - var(--sp-5)) / 2 - var(--border-w));
+  border: var(--border-w) solid var(--c-white);
+  border-radius: 50%;
+  background: var(--c-primary);
+  box-shadow: var(--edge-primary);
+  transition: transform var(--dur-fast) var(--ease-overshoot);
+}
+input[type='range']::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+input[type='range']:active::-webkit-slider-thumb {
+  transform: scale(var(--press-scale));
+}
+
+.segmented {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+}
+.segmented label {
+  position: relative;
+  cursor: pointer;
+}
+.segmented input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.segmented span {
+  display: block;
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--radius-sm);
+  color: var(--c-text-2);
+  font: var(--type-ui);
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard),
+    box-shadow var(--dur-fast) var(--ease-standard);
+}
+.segmented label:hover span {
+  color: var(--c-text);
+}
+.segmented input:checked + span {
+  background: var(--c-raised);
+  color: var(--c-text);
+  box-shadow: var(--shadow-sm);
+}
+.segmented input:focus-visible + span {
+  outline: var(--border-w) solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+kbd {
+  padding: 1px var(--sp-2);
+  /* a keycap: a fine edge all round and a slightly thicker one underneath, not a boxed chip */
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-bottom-width: var(--border-w);
+  border-radius: var(--radius-sm);
+  background: var(--c-raised);
+  font: var(--type-code);
+  font-size: var(--mono-scale);
+  color: var(--c-text);
+}
+code {
+  padding: 1px var(--sp-1);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  font-weight: 500;
+}
+
+summary {
+  cursor: pointer;
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+
+fieldset {
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+legend {
+  padding: 0;
+  font: var(--type-field);
+  color: var(--c-text-2);
+}

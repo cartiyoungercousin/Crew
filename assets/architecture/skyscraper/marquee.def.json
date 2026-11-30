@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "skyscraper/marquee",
+  "set": "skyscraper",
+  "module": "marquee",
+  "kind": "roofprop",
+  "class": "large",
+  "description": "Rooftop CREW marquee, 5.2 x 1.9 m on two cream legs: glowing pixel letters (emissive) on a terracotta board ringed with bulbs; faces -z (the street). Origin = bottom centre on the deck",
+  "model": "architecture/skyscraper/marquee",
+  "lods": [
+    "architecture/skyscraper/marquee.lod1",
+    "architecture/skyscraper/marquee.lod2"
+  ],
+  "size": {
+    "d": 0.2812,
+    "h": 3.3,
+    "w": 5.36
+  },
+  "bbox": {
+    "max": [
+      2.68,
+      3.3,
+      0.12
+    ],
+    "min": [
+      -2.68,
+      0,
+      -0.1612
+    ]
+  },
+  "footprint": {
+    "w": 5.36,
+    "d": 0.281,
+    "dx": 0,
+    "dz": -0.021
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "text": {
+      "virtual": true,
+      "x": 0,
+      "y": 2.25,
+      "yaw": 0,
+      "z": -0.2
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "board": "#B86A4B",
+    "cream": "#F8EBD3",
+    "glow": "#FFE3AE"
+  },
+  "tris": 1338,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "sign",
+    "marquee"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

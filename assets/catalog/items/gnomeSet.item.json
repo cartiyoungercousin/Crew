@@ -1,0 +1,32 @@
+{
+  "schema": 2,
+  "id": "gnomeSet",
+  "name": "Garden Gnome Trio",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 70
+  },
+  "comfort": 3,
+  "def": "gnomeSet",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "height": 0.65,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "yard",
+    "garden"
+  ],
+  "thumbnail": "ui/catalog/gnomeSet",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}

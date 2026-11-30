@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "skyscraper/planterBox100",
+  "set": "skyscraper",
+  "module": "planterBox100",
+  "kind": "planter",
+  "class": "facade",
+  "description": "Terracotta planter box 1 m with leafy tufts and coral blooms (stands on the ground at the podium base)",
+  "model": "architecture/skyscraper/planterBox100",
+  "size": {
+    "d": 0.48,
+    "h": 0.57,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      0.57,
+      0.24
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.24
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.48,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "planter"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "planter"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloom": "#F28B82",
+    "leafA": "#8CC98A",
+    "leafB": "#5FA873",
+    "soil": "#8A5A3B",
+    "terra": "#E0906A"
+  },
+  "tris": 214,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "planter",
+    "shopfront"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

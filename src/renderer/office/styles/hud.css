@@ -1,0 +1,273 @@
+/* The toolbar: one rounded bar (actions left, calm status right), popovers, workflow pills and the debug panel */
+
+.hud {
+  position: absolute;
+  top: var(--hud-top);
+  left: var(--sp-3);
+  right: var(--sp-3);
+  z-index: var(--z-hud);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  align-items: stretch;
+  pointer-events: none;
+}
+.hud > * {
+  pointer-events: auto;
+}
+
+.hud-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-toolbar);
+  height: var(--hud-height);
+  padding: 0 var(--sp-2);
+  overflow: hidden;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--c-panel) 96%, transparent);
+  box-shadow: var(--shadow-md);
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.hud-group {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sp-1);
+}
+.hud-spacer {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.hud-sep {
+  flex: none;
+  width: var(--border-hair);
+  height: var(--sp-5);
+  background: var(--c-border);
+}
+
+/* the one text button */
+.hud-new {
+  min-height: var(--h-control);
+  padding: 0 var(--sp-3) 0 var(--sp-2);
+}
+
+/* "Visit your house": icon + words (words drop when the bar is tight) */
+.hud-visit {
+  min-height: var(--h-control);
+  padding: 0 var(--sp-3) 0 var(--sp-2);
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+}
+.hud-visit[aria-pressed='true'] {
+  background: var(--c-sunken);
+  color: var(--c-text);
+}
+
+/* quiet 32 px icon buttons; the pressed ones (panel open, buddies on) get a sunken fill */
+.hud-icon {
+  position: relative;
+  color: var(--c-text-2);
+}
+.hud-icon[aria-pressed='true'],
+.hud-icon[aria-expanded='true'] {
+  background: var(--c-sunken);
+  color: var(--c-text);
+}
+.hud-dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--c-line-strong);
+  transition: background-color var(--dur-base) var(--ease-standard);
+}
+.hud-dot[data-on='true'] {
+  background: var(--st-done);
+}
+
+.hud-status {
+  gap: var(--sp-2);
+  min-width: var(--h-control);
+  min-height: var(--h-control);
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-md);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.hud-status[data-text='false'] {
+  width: var(--h-control);
+  padding: 0;
+}
+.hud-status[aria-expanded='true'] {
+  background: var(--c-sunken);
+}
+.hud-status-dot {
+  flex: none;
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--st-idle);
+}
+.hud-status[data-tone='ok'] .hud-status-dot {
+  background: var(--st-done);
+}
+.hud-status[data-tone='warn'] .hud-status-dot {
+  background: var(--st-waiting);
+}
+.hud-status[data-tone='bad'] .hud-status-dot {
+  background: var(--st-error);
+}
+.hud-status[data-tone='warn'],
+.hud-status[data-tone='bad'] {
+  color: var(--c-text);
+}
+
+.fps {
+  flex: none;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-timer);
+  font-variant-numeric: tabular-nums;
+  line-height: var(--h-compact);
+  white-space: nowrap;
+}
+
+.popover {
+  position: absolute;
+  top: calc(var(--hud-height) + var(--sp-2));
+  right: 0;
+  z-index: var(--z-menu);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  min-width: 264px;
+  padding: var(--pad-card);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-lg);
+  transform-origin: top right;
+  animation: cz-pop-in var(--dur-base) var(--ease-overshoot) backwards;
+}
+.presence[data-closing] > .popover {
+  animation: cz-pop-out var(--dur-fast) var(--ease-exit) forwards;
+}
+.popover h3 {
+  margin-bottom: var(--sp-1);
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+}
+.pop-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--sp-1) 0;
+  font: var(--type-ui);
+  font-weight: 500;
+}
+.pop-row + .pop-row {
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.popover.menu {
+  min-width: 200px;
+  padding: var(--sp-2);
+}
+.popover.menu button {
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.wf-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.wf-pill {
+  --accent: var(--accent-fallback);
+  gap: var(--sp-2);
+  max-width: 100%;
+  border-radius: var(--radius-pill);
+  box-shadow:
+    inset 0 0 0 var(--border-w) var(--accent),
+    var(--edge-secondary);
+  animation: cz-pop-in var(--dur-base) var(--ease-overshoot) backwards;
+}
+.wf-pill:hover:not(:disabled) {
+  box-shadow:
+    inset 0 0 0 var(--border-w) var(--accent),
+    var(--edge-secondary),
+    var(--shadow-md);
+}
+.wf-pill .dot {
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--accent);
+}
+.wf-pill-route {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.wf-pill-step {
+  color: var(--c-text-2);
+  font-variant-numeric: tabular-nums;
+}
+.wf-pill-state {
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-pill);
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+}
+.wf-pill[data-attention='true'] .wf-pill-state {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+
+.preview-panel {
+  position: absolute;
+  left: var(--sp-3);
+  bottom: var(--sp-3);
+  z-index: var(--z-hud);
+  max-width: 340px;
+  overflow: hidden;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.preview-toggle {
+  width: 100%;
+  justify-content: flex-start;
+  border-radius: 0;
+}
+.preview-toggle .chevron {
+  margin-left: auto;
+  transition: transform var(--dur-base) var(--ease-enter);
+}
+.preview-panel[data-open='true'] .chevron {
+  transform: rotate(180deg);
+}
+.preview-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-1) var(--sp-3) var(--sp-3);
+}
+.preview-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.preview-buttons button {
+  padding-left: var(--sp-2);
+}

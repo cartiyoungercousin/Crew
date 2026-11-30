@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "id": "villa/d200",
+  "set": "villa",
+  "module": "d200",
+  "kind": "door",
+  "class": "facade",
+  "description": "Villa double-door wall 2 m, 1.9 m clear x 2.1 m",
+  "model": "architecture/villa/d200",
+  "lods": [
+    "architecture/villa/d200.lod1",
+    "architecture/villa/d200.lod2"
+  ],
+  "size": {
+    "d": 0.32,
+    "h": 3.01,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      3,
+      0.125
+    ],
+    "min": [
+      -1,
+      -0.01,
+      -0.195
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.32,
+    "dx": 0,
+    "dz": -0.035
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "leaf"
+      ],
+      "hinge": "left",
+      "id": "leaf",
+      "kind": "leaf",
+      "x": -0.93,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "canopy"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "canopy",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.6,
+      "z": -0.095
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.645
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "frame": "#5A4636",
+    "stucco": "#FAF4EA",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 2.1,
+      "sill": 0,
+      "w": 1.9
+    }
+  },
+  "tris": 572,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "opening",
+    "double"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

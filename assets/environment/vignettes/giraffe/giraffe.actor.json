@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "giraffe",
+  "name": "Giraffe",
+  "kind": "animal",
+  "model": "giraffe.glb",
+  "manifestId": "environment/vignettes/giraffe/giraffe",
+  "scale": 0.2893,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.904,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 0.738,
+    "h": 3.456,
+    "d": 2.294
+  },
+  "worldSize": {
+    "w": 0.214,
+    "h": 1,
+    "d": 0.664
+  },
+  "deskRatio": 0.556,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "walk": {
+      "duration": 1.6,
+      "loop": true
+    },
+    "run": {
+      "duration": 0.8,
+      "loop": true
+    },
+    "idle": {
+      "duration": 3,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "armature": "rig",
+    "mesh": "body"
+  },
+  "anchors": {
+    "origin": "between the feet on the ground; faces +z",
+    "head": "bone head (ossicones are part of the mesh)"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Classic",
+      "materials": {}
+    },
+    {
+      "id": "pastel",
+      "name": "Rose",
+      "materials": {
+        "fur": "#F7C4D0",
+        "spot": "#D88AA0",
+        "belly": "#FFE6EC"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "materials": {
+        "fur": "#B5E0C4",
+        "spot": "#6FB48C",
+        "belly": "#EAF8EE"
+      }
+    }
+  ],
+  "materials": [
+    "belly",
+    "dark",
+    "fur",
+    "horn",
+    "spot"
+  ],
+  "budget": {
+    "tris": 1220,
+    "limit": 1500
+  },
+  "bytes": 82908,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Procedural Blender build: long neck, ossicones, spots as per-face material patches."
+  ]
+}
