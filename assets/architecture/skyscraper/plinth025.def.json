@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "skyscraper/plinth025",
+  "set": "skyscraper",
+  "module": "plinth025",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "Podium base course 0.25 m: dark terracotta tile, cream cap (terrain -0.3 to +0.7)",
+  "model": "architecture/skyscraper/plinth025",
+  "size": {
+    "d": 0.27,
+    "h": 1,
+    "w": 0.25
+  },
+  "bbox": {
+    "max": [
+      0.125,
+      0.7,
+      -0.075
+    ],
+    "min": [
+      -0.125,
+      -0.3,
+      -0.345
+    ]
+  },
+  "footprint": {
+    "w": 0.25,
+    "d": 0.27,
+    "dx": 0,
+    "dz": -0.21
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.125,
+      "y": 0,
+      "z": -0.3
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.125,
+      "y": 0,
+      "z": -0.3
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "baseA": "#C97A56",
+    "cream": "#F8EBD3"
+  },
+  "tris": 42,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

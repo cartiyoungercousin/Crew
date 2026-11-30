@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "rockLarge",
+  "name": "Garden Rock",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 55
+  },
+  "comfort": 2,
+  "def": "rockLarge",
+  "footprint": {
+    "w": 1.25,
+    "d": 1.5
+  },
+  "height": 0.4,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "rocks"
+  ],
+  "thumbnail": "ui/catalog/rockLarge",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

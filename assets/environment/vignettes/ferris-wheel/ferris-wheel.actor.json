@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "id": "ferris-wheel",
+  "name": "Ferris wheel",
+  "kind": "prop",
+  "model": "ferris-wheel.glb",
+  "manifestId": "environment/vignettes/ferris-wheel/ferris-wheel",
+  "scale": 0.2747,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.858,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 3.589,
+    "h": 3.64,
+    "d": 0.894
+  },
+  "worldSize": {
+    "w": 0.986,
+    "h": 1,
+    "d": 0.246
+  },
+  "deskRatio": 0.556,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "spin": {
+      "duration": 8,
+      "loop": true
+    },
+    "idle": {
+      "duration": 2,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "root": "ferris_wheel",
+    "wheel": "wheel",
+    "gondolas": [
+      "gondola_0",
+      "gondola_1",
+      "gondola_2",
+      "gondola_3",
+      "gondola_4",
+      "gondola_5",
+      "gondola_6",
+      "gondola_7"
+    ]
+  },
+  "nodeNotes": {
+    "bulbs": "bulbs (material lit_bulb)",
+    "spin": "clip `spin` is one full turn in 8 s; the gondolas counter-rotate to stay upright (loop it, scale timeScale for speed)"
+  },
+  "anchors": {
+    "origin": "ground, centred; the wheel faces +z (three.js), axle height 3.2 m"
+  },
+  "emissive": {
+    "materials": [
+      "lit_bulb"
+    ],
+    "nodes": [
+      "bulbs"
+    ],
+    "lights": [
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          1.509,
+          2.404,
+          -0.254
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          1.105,
+          3.105,
+          0.246
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          0.404,
+          3.509,
+          -0.254
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          -0.404,
+          3.509,
+          0.246
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          -1.105,
+          3.105,
+          -0.254
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          -1.509,
+          2.404,
+          0.246
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          -1.509,
+          1.596,
+          -0.254
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          -1.105,
+          0.895,
+          0.246
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          -0.404,
+          0.491,
+          -0.254
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          0.404,
+          0.491,
+          0.246
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          1.105,
+          0.895,
+          -0.254
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "bulbs",
+        "at": [
+          1.509,
+          1.596,
+          0.246
+        ],
+        "color": "#FFD36A",
+        "size": 0.047
+      },
+      {
+        "material": "lit_bulb",
+        "node": "wheel_body",
+        "at": [
+          0,
+          2,
+          0.362
+        ],
+        "color": "#FFD36A",
+        "size": 0.125
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Sunny",
+      "materials": {}
+    },
+    {
+      "id": "pastel",
+      "name": "Pastel",
+      "materials": {
+        "cabin_a": "#C19BE0",
+        "cabin_b": "#7CC9A2",
+        "cabin_c": "#EE8FB8",
+        "frame": "#74B9E8"
+      }
+    }
+  ],
+  "materials": [
+    "cabin_a",
+    "cabin_b",
+    "cabin_c",
+    "cabin_roof",
+    "frame",
+    "frame_dark",
+    "lit_bulb",
+    "rim"
+  ],
+  "budget": {
+    "tris": 1348,
+    "limit": 1500
+  },
+  "bytes": 61516,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Rotating wheel with 8 gondolas and warm bulbs (lit_bulb)."
+  ]
+}

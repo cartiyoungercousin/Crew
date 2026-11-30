@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "poolLights",
+  "name": "Pool Lights",
+  "category": "light",
+  "price": {
+    "currency": "beans",
+    "amount": 130
+  },
+  "comfort": 4,
+  "def": "poolLights",
+  "footprint": {
+    "w": 2,
+    "d": 0.25
+  },
+  "height": 1.33,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "lamps",
+    "pool",
+    "yard"
+  ],
+  "thumbnail": "ui/catalog/poolLights",
+  "license": "Crew-Original",
+  "rooms": [
+    "pool",
+    "yard"
+  ],
+  "maxPerHome": 6
+}

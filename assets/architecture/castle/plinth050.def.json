@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "castle/plinth050",
+  "set": "castle",
+  "module": "plinth050",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "Battered mossy stone base 0.50 m",
+  "model": "architecture/castle/plinth050",
+  "size": {
+    "d": 0.204,
+    "h": 0.88,
+    "w": 0.5
+  },
+  "bbox": {
+    "max": [
+      0.25,
+      0.58,
+      -0.115
+    ],
+    "min": [
+      -0.25,
+      -0.3,
+      -0.319
+    ]
+  },
+  "footprint": {
+    "w": 0.5,
+    "d": 0.204,
+    "dx": 0,
+    "dz": -0.217
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.25,
+      "y": 0,
+      "z": -0.135
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.25,
+      "y": 0,
+      "z": -0.135
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "mossD": "#6F8650",
+    "stoneA": "#CFC5B3",
+    "stoneB": "#A89D8B"
+  },
+  "tris": 6,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth",
+    "moss"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

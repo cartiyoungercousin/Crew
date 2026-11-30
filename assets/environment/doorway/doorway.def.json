@@ -1,0 +1,25 @@
+{
+  "model": "environment/doorway/doorway",
+  "scale": 1.9,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.9,
+      "yaw": 0
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#E7C9A0",
+    "metal": "#DCD6CC"
+  },
+  "note": "Door in the z = 0 wall. The wall has a matching gap. The guard-post spot is in front of it."
+}

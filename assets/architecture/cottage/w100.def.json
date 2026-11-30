@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "cottage/w100",
+  "set": "cottage",
+  "module": "w100",
+  "kind": "window",
+  "class": "facade",
+  "description": "Cottage window wall 1.0 m, 0.8 m clear, sill 0.9, head 2.2",
+  "model": "architecture/cottage/w100",
+  "lods": [
+    "architecture/cottage/w100.lod1",
+    "architecture/cottage/w100.lod2"
+  ],
+  "size": {
+    "d": 0.31,
+    "h": 3,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      3,
+      0.125
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.185
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.31,
+    "dx": 0,
+    "dz": -0.03
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "shutters"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "shutters",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.9,
+      "z": -0.125
+    },
+    {
+      "accepts": [
+        "flowerBox"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "flowerBox",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.85,
+      "z": -0.155
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.655
+    },
+    "sill": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.9,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "glass": "#CFE9F7",
+    "siding": "#FEF0DA",
+    "timber": "#D9A877",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 1.3000000000000003,
+      "sill": 0.9,
+      "w": 0.8
+    }
+  },
+  "tris": 960,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "window",
+    "opening"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

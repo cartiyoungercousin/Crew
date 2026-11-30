@@ -1,0 +1,40 @@
+{
+  "model": "environment/corkBoard/corkBoard",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dz": 0.023
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "coral": "#F28B82",
+    "cork": "#D2A36B",
+    "frame": "#A9794F",
+    "mint": "#7CC9A2",
+    "paper": "#FFFDF6",
+    "sky": "#74B9E8",
+    "speck": "#B68652",
+    "sticky": "#FFE7A3",
+    "frame_white": "#FFF9EE",
+    "frame_sage": "#8EAE8A"
+  },
+  "height": 0.7,
+  "mountY": 1.3,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_cork_board.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_cork_board.py): a timber-framed cork board with sticky notes in butter, coral and mint, a pinned sheet and push pins."
+}

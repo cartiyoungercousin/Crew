@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "tower/doorFront",
+  "set": "tower",
+  "module": "doorFront",
+  "kind": "leaf",
+  "class": "facade",
+  "description": "Front door leaf (node leaf, hinge left): deep copper-green panels, two lit lights, brass kick plate, pull and knocker",
+  "model": "architecture/tower/doorFront",
+  "lods": [
+    "architecture/tower/doorFront.lod1",
+    "architecture/tower/doorFront.lod2"
+  ],
+  "size": {
+    "d": 0.166,
+    "h": 2.06,
+    "w": 0.86
+  },
+  "bbox": {
+    "max": [
+      0.43,
+      2.06,
+      0.083
+    ],
+    "min": [
+      -0.43,
+      0,
+      -0.083
+    ]
+  },
+  "footprint": {
+    "w": 0.86,
+    "d": 0.166,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "id": "hinge",
+      "kind": "hinge",
+      "x": -0.43,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "leaf"
+  ],
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.35
+  },
+  "materials": {
+    "brass": "#E8B64C",
+    "door": "#4F9378",
+    "doorDark": "#3E7A62",
+    "glass": "#CFE9F7",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "swing": {
+      "axis": "y",
+      "nodes": [
+        "leaf"
+      ],
+      "open_deg": 100
+    }
+  },
+  "tris": 484,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "leaf"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

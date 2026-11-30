@@ -1,0 +1,24 @@
+{
+  "schema": 2,
+  "id": "books",
+  "name": "Books",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 20
+  },
+  "comfort": 3,
+  "def": "books",
+  "footprint": null,
+  "height": 0.23,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "books"
+  ],
+  "thumbnail": "ui/catalog/books",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "adirondackPair",
+  "name": "Adirondack Chairs",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 220
+  },
+  "comfort": 6,
+  "def": "adirondackPair",
+  "footprint": {
+    "w": 1.75,
+    "d": 1
+  },
+  "height": 0.95,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "#FBF8F2"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#8CC6EC"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C3A0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "yard",
+    "chair"
+  ],
+  "thumbnail": "ui/catalog/adirondackPair",
+  "license": "Crew-Original",
+  "rest": "sofa",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}

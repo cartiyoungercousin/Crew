@@ -1,0 +1,101 @@
+
+
+.speaker-toggle[data-muted='true'] {
+  color: var(--c-text-3);
+}
+
+.mic-button {
+  user-select: none;
+  touch-action: none;
+}
+.mic-button[data-recording='true'] {
+  background: var(--c-danger);
+  box-shadow:
+    var(--edge-danger),
+    0 0 0 var(--border-w) color-mix(in srgb, var(--c-danger) 40%, transparent);
+  color: var(--c-danger-text);
+  animation: cz-pulse var(--dur-pulse) var(--ease-standard) infinite;
+}
+
+.voice-bar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+  font: var(--type-ui);
+  animation: cz-pop-in var(--dur-base) var(--ease-overshoot) backwards;
+}
+.voice-bar[data-phase='recording'] {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--sp-2);
+  border-color: var(--st-error);
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+.rec-dot {
+  display: inline-block;
+  flex: none;
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--st-error);
+  animation: cz-pulse var(--dur-loop) var(--ease-standard) infinite;
+}
+.voice-error {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  border-color: var(--st-error);
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+.voice-preview {
+  border-color: var(--c-focus);
+}
+.voice-preview-text {
+  max-height: 96px;
+  overflow-y: auto;
+  font-style: italic;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.voice-preview-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.voice-countdown {
+  flex: 1;
+  min-width: 8ch;
+  color: var(--st-waiting-deep);
+  font-weight: 650;
+}
+
+/* The caption over a head: a speech bubble in the agent's accent, above the status label. */
+.caption-bubble {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: max-content;
+  max-width: var(--bubble-max-width);
+  padding: var(--sp-1) var(--sp-3);
+  border: var(--border-bubble) solid color-mix(in srgb, var(--c-line-strong) 80%, transparent);
+  border-radius: var(--radius-bubble);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-bubble);
+  color: var(--c-text);
+  font: var(--type-ui);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.narration-toggle[data-narration='off'] {
+  color: var(--c-text-3);
+}

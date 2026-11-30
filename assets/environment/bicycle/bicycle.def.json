@@ -1,0 +1,37 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 1.75
+  },
+  "anchors": {
+    "door": {
+      "x": -0.7,
+      "y": 0,
+      "z": 0.088,
+      "yaw": 1.571
+    },
+    "interact": {
+      "x": -0.7,
+      "z": 0.088,
+      "yaw": 1.571
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 1.05,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "bicycle"
+  },
+  "note": "City Bicycle: built in code (house/world/catalog), 0.5 x 1.75 x 1.05 m (w x d x h), front is +z. A step-through bike with a front basket. Press E to hop on and ring the bell."
+}

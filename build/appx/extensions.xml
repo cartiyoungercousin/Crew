@@ -1,0 +1,5 @@
+<uap:Extension Category="windows.protocol">
+  <uap:Protocol Name="crew">
+    <uap:DisplayName>Crew</uap:DisplayName>
+  </uap:Protocol>
+</uap:Extension>

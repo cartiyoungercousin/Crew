@@ -1,0 +1,55 @@
+{
+  "model": "environment/carLuxurySuv/carLuxurySuv",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.25,
+    "d": 4
+  },
+  "anchors": {
+    "interact": {
+      "x": -1.6,
+      "z": 0.1,
+      "yaw": 1.5708
+    },
+    "seat": {
+      "node": "seat",
+      "nominalSeatY": 0.637,
+      "x": -0.4725,
+      "y": 0.637,
+      "z": 0.2,
+      "yaw": 0
+    },
+    "door": {
+      "x": -1.6,
+      "y": 0,
+      "z": 0.1,
+      "yaw": 1.5708
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "lods": [
+    "environment/carLuxurySuv/carLuxurySuv.lod1",
+    "environment/carLuxurySuv/carLuxurySuv.lod2"
+  ],
+  "height": 1.82,
+  "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+  ],
+  "textured": true,
+  "source": {
+    "pack": "Kenney Car Kit",
+    "license": "CC0-1.0",
+    "model": "suv-luxury"
+  },
+  "note": "Luxury SUV: Kenney Car Kit model, scaled to 2.1 x 3.99 x 1.82 m (w x d x h), front is +z."
+}

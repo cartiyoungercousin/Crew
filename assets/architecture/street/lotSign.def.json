@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "street/lotSign",
+  "set": "street",
+  "module": "lotSign",
+  "kind": "sign",
+  "class": "module",
+  "description": "Lot sign: a timber post with a board showing a little house and a plus (\"Lot available\", later \"Invite a friend\")",
+  "model": "architecture/street/lotSign",
+  "size": {
+    "d": 0.09,
+    "h": 1.5,
+    "w": 1.24
+  },
+  "bbox": {
+    "max": [
+      0.62,
+      1.5,
+      0.045
+    ],
+    "min": [
+      -0.62,
+      0,
+      -0.045
+    ]
+  },
+  "footprint": {
+    "w": 1.24,
+    "d": 0.09,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.7
+    }
+  },
+  "nodes": [
+    "board"
+  ],
+  "materials": {
+    "board": "#FFF9EE",
+    "edge": "#9DCBB0",
+    "house": "#E8C547",
+    "plus": "#F28B82",
+    "post": "#D9A877",
+    "roof": "#E0906A"
+  },
+  "meta": {
+    "states": [
+      "available",
+      "invite"
+    ]
+  },
+  "tris": 244,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "sign",
+    "lot"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

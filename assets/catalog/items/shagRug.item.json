@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "shagRug",
+  "name": "Round Shag Rug",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 140
+  },
+  "comfort": 5,
+  "def": "shagRug",
+  "footprint": {
+    "w": 1.75,
+    "d": 1.75
+  },
+  "height": 0.04,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [
+    {
+      "id": "oat",
+      "name": "Oat",
+      "swatch": "#E8DCC6"
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "swatch": "#F3C2B8"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#8CC6EC"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "rugs",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/shagRug",
+  "license": "Crew-Original"
+}

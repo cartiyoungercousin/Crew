@@ -1,0 +1,66 @@
+{
+  "model": "environment/poolLounger/poolLounger",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 2
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 1.4594,
+      "yaw": 3.1416
+    },
+    "lie": [
+      {
+        "x": -0.18,
+        "y": 0.5,
+        "z": -0.2206,
+        "yaw": 0
+      }
+    ],
+    "activity": {
+      "kind": "sunbathe",
+      "slots": [
+        {
+          "x": -0.18,
+          "z": -0.1206,
+          "yaw": 0,
+          "role": "player",
+          "pose": "sit"
+        }
+      ]
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "frame": "#FFFDF6",
+    "glass": "#CFE9F7",
+    "ice": "#7CC9A2",
+    "pad": "#F28B82",
+    "pillow": "#E8C547",
+    "slat": "#D9A877",
+    "stripe": "#FFFDF6",
+    "towel": "#74B9E8",
+    "pad_mint": "#7CC9A2",
+    "pad_sky": "#74B9E8",
+    "pad_butter": "#E8C547",
+    "pillow_butter": "#F28B82"
+  },
+  "height": 0.95,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/pool_lounger.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/pool_lounger.py): white frame, slatted base, striped cushions, a raised back with a pillow, a rolled towel and a side stool with a drink. Sunbathe slot plus a lie anchor."
+}

@@ -1,0 +1,24 @@
+{
+  "model": "environment/mushrooms/mushrooms",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.41,
+  "source": {
+    "pack": "Quaternius Stylized Nature MegaKit",
+    "license": "CC0-1.0",
+    "model": "Mushroom_Common"
+  },
+  "note": "Mushroom Ring: Quaternius Stylized Nature MegaKit model, scaled to 0.5 x 0.691 x 0.411 m (w x d x h), front is +z."
+}

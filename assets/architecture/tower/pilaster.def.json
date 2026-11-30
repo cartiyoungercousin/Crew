@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "tower/pilaster",
+  "set": "tower",
+  "module": "pilaster",
+  "kind": "pier",
+  "class": "facade",
+  "description": "Brick pilaster 0.4 m wide, 2.84 m tall: a cream base block and capital; it stands on the wall between two paired windows (the continuation of the cafe's central pier)",
+  "model": "architecture/tower/pilaster",
+  "size": {
+    "d": 0.14,
+    "h": 2.84,
+    "w": 0.56
+  },
+  "bbox": {
+    "max": [
+      0.28,
+      2.84,
+      -0.115
+    ],
+    "min": [
+      -0.28,
+      0,
+      -0.255
+    ]
+  },
+  "footprint": {
+    "w": 0.56,
+    "d": 0.14,
+    "dx": 0,
+    "dz": -0.185
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.115
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brick": "#C46B4E",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "the 0.5 m wall between two windows 2 m apart",
+      "level": "1..top",
+      "proud": 0.09
+    }
+  },
+  "tris": 164,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "pilaster",
+    "pier",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

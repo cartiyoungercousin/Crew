@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "commandDesk",
+  "name": "Command Desk",
+  "category": "desk",
+  "price": {
+    "currency": "beans",
+    "amount": 650
+  },
+  "comfort": 5,
+  "def": "commandDesk",
+  "footprint": {
+    "w": 1.75,
+    "d": 1.25
+  },
+  "height": 0.76,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "desk",
+    "office",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/commandDesk",
+  "license": "Crew-Original",
+  "workSpot": {
+    "seats": 1
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "model": "environment/shoeRack/shoeRack",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.6,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "butter": "#E8C547",
+    "coral": "#F28B82",
+    "side": "#A9794F",
+    "sky": "#74B9E8",
+    "sole": "#FFF9EE",
+    "walnut": "#8A5A3B",
+    "wood": "#D9A877",
+    "wood_white": "#FFF9EE",
+    "side_white": "#EAD3B5",
+    "wood_sage": "#A9C4A4",
+    "side_sage": "#8EAE8A"
+  },
+  "height": 0.55,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_shoe_rack.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_shoe_rack.py): a low two-shelf timber rack with boots and sneakers, toes to the front."
+}

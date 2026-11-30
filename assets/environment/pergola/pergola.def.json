@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 3,
+    "d": 3
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 2.6,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "pergola"
+  },
+  "note": "Pergola Lounge: built in code (house/world/catalog), 3 x 3 x 2.6 m (w x d x h), front is +z. A timber pergola strung with lights over an outdoor sofa."
+}

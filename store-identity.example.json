@@ -1,0 +1,7 @@
+{
+  "_readme": "Copy this file to store-identity.json (git ignores that one) and fill in the values from Partner Center > your app > Product management > Product identity. See docs/store/SUBMIT.md. The values below are examples, not real.",
+  "identityName": "12345Publisher.Crew",
+  "publisher": "CN=00000000-0000-0000-0000-000000000000",
+  "publisherDisplayName": "Your Publisher Display Name",
+  "applicationId": "Crew"
+}

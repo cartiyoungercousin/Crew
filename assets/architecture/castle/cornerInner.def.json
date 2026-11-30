@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "castle/cornerInner",
+  "set": "castle",
+  "module": "cornerInner",
+  "kind": "corner",
+  "class": "facade",
+  "description": "Inside corner: a stone column filling the +x +z notch; runs leave along +x and +z",
+  "model": "architecture/castle/cornerInner",
+  "size": {
+    "d": 0.21,
+    "h": 3.2,
+    "w": 0.21
+  },
+  "bbox": {
+    "max": [
+      0.135,
+      3.2,
+      0.135
+    ],
+    "min": [
+      -0.075,
+      0,
+      -0.075
+    ]
+  },
+  "footprint": {
+    "w": 0.21,
+    "d": 0.21,
+    "dx": 0.03,
+    "dz": 0.03
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stoneB": "#BDB2A0",
+    "wallA": "#FBF1E1"
+  },
+  "tris": 12,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "corner",
+    "inside"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

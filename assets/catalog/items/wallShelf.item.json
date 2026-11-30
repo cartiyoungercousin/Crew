@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "wallShelf",
+  "name": "Wall Shelf",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 60
+  },
+  "comfort": 2,
+  "def": "wallShelf",
+  "footprint": {
+    "w": 1.25,
+    "d": 0.25,
+    "dz": 0.13
+  },
+  "height": 0.45,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "#FFF9EE"
+    },
+    {
+      "id": "dark",
+      "name": "Dark wood",
+      "swatch": "#A9794F"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall art",
+    "shelves",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/wallShelf",
+  "license": "Crew-Original"
+}

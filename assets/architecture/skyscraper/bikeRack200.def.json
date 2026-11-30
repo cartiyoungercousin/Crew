@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "skyscraper/bikeRack200",
+  "set": "skyscraper",
+  "module": "bikeRack200",
+  "kind": "rack",
+  "class": "facade",
+  "description": "Bike rack 2 m: three steel hoops and two pastel bikes (stands on the ground at the podium)",
+  "model": "architecture/skyscraper/bikeRack200",
+  "lods": [
+    "architecture/skyscraper/bikeRack200.lod1",
+    "architecture/skyscraper/bikeRack200.lod2"
+  ],
+  "size": {
+    "d": 1.49,
+    "h": 0.915,
+    "w": 1.54
+  },
+  "bbox": {
+    "max": [
+      0.77,
+      0.89,
+      0.745
+    ],
+    "min": [
+      -0.77,
+      -0.025,
+      -0.745
+    ]
+  },
+  "footprint": {
+    "w": 1.54,
+    "d": 1.49,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ground"
+      ],
+      "id": "ground",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "coral": "#F28B82",
+    "mint": "#7CC9A2",
+    "paper": "#FFF9EE",
+    "steel": "#9C9489",
+    "tyre": "#3B3A4A"
+  },
+  "tris": 956,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "rack",
+    "podium"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

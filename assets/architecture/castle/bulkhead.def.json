@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "castle/bulkhead",
+  "set": "castle",
+  "module": "bulkhead",
+  "kind": "roofGear",
+  "class": "large",
+  "description": "Stair turret 3.05 x 3.3 over a tower-top stairwell: ashlar walls, an oak door on the +z side (centre x = +0.755), an arrow slit, a slate cone",
+  "model": "architecture/castle/bulkhead",
+  "lods": [
+    "architecture/castle/bulkhead.lod1",
+    "architecture/castle/bulkhead.lod2"
+  ],
+  "size": {
+    "d": 4.76,
+    "h": 6.4,
+    "w": 4.76
+  },
+  "bbox": {
+    "max": [
+      2.38,
+      6.4,
+      2.38
+    ],
+    "min": [
+      -2.38,
+      0,
+      -2.38
+    ]
+  },
+  "footprint": {
+    "w": 4.76,
+    "d": 4.76,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "stairU"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "stair",
+      "kind": "attach",
+      "x": 0.755,
+      "y": 0,
+      "z": 1.65
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "roof-plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "door": {
+      "virtual": true,
+      "x": 0.755,
+      "y": 0,
+      "yaw": 0,
+      "z": 1.9
+    }
+  },
+  "materials": {
+    "joint": "#A69B88",
+    "oak": "#8A5A3B",
+    "slate": "#5E6478",
+    "slateD": "#4A4F61",
+    "stoneA": "#CFC5B3",
+    "stoneB": "#BDB2A0"
+  },
+  "meta": {
+    "attach": {
+      "covers": "the stairwell opening of a tower top",
+      "door": "+z",
+      "level": "roof"
+    }
+  },
+  "tris": 1462,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "bulkhead",
+    "stairs",
+    "turret"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

@@ -1,0 +1,40 @@
+.shortcuts-modal {
+  --modal-width: 520px;
+}
+.shortcuts-block + .shortcuts-block {
+  margin-top: var(--sp-4);
+}
+.shortcuts-title {
+  margin-bottom: var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-field);
+}
+.shortcuts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.shortcuts-table td {
+  padding: var(--sp-1) 0;
+  border-bottom: var(--border-hair) solid var(--c-border);
+  font: var(--type-ui);
+  vertical-align: middle;
+}
+.shortcuts-table tr:last-child td {
+  border-bottom: 0;
+}
+.shortcuts-keys {
+  width: 1%;
+  text-align: right;
+  white-space: nowrap;
+}
+.shortcuts-keys .key-chip {
+  display: inline-block;
+  min-width: 0;
+  text-align: center;
+  font: var(--type-small);
+}
+.shortcuts-note {
+  margin-left: var(--sp-2);
+  color: var(--st-error-deep);
+  font: var(--type-small);
+}

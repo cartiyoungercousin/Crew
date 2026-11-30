@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "cottage/houseNumber",
+  "set": "cottage",
+  "module": "houseNumber",
+  "kind": "attach",
+  "class": "facade",
+  "description": "House-number plaque (wall frame): a honey board with a white rim and coral block digits (12), 0.34 x 0.22 m, centred at y = 1.5 on the wall beside the door",
+  "model": "architecture/cottage/houseNumber",
+  "size": {
+    "d": 0.049,
+    "h": 0.22,
+    "w": 0.34
+  },
+  "bbox": {
+    "max": [
+      0.17,
+      1.61,
+      -0.105
+    ],
+    "min": [
+      -0.17,
+      1.39,
+      -0.154
+    ]
+  },
+  "footprint": {
+    "w": 0.34,
+    "d": 0.049,
+    "dx": 0,
+    "dz": -0.129
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 1.5,
+      "z": -0.105
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "coral": "#F28B82",
+    "timber": "#D9A877",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "place": "wall frame: on the front wall beside the door under the porch roof, x = the door centre + 0.95, y = 0 (the plaque carries its own 1.5 m height), yaw 0"
+  },
+  "tris": 204,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "decor",
+    "sign"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

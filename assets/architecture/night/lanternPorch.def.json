@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": "night/lanternPorch",
+  "set": "night",
+  "module": "lanternPorch",
+  "kind": "light",
+  "class": "module",
+  "description": "Hanging porch lantern: a scroll bracket on the wall plate, a short chain, a four-pane glass lantern with a glowing core and a pitched cap",
+  "model": "architecture/night/lanternPorch",
+  "size": {
+    "d": 0.5468,
+    "h": 0.8505,
+    "w": 0.2835
+  },
+  "bbox": {
+    "max": [
+      0.1417,
+      0.0945,
+      0.5468
+    ],
+    "min": [
+      -0.1417,
+      -0.756,
+      0
+    ]
+  },
+  "footprint": {
+    "w": 0.283,
+    "d": 0.547,
+    "dx": 0,
+    "dz": 0.273
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "porch",
+        "soffit"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "mount",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": -0.5063,
+      "yaw": 0,
+      "z": 0.405
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "alpha": {
+    "glassWarm": 0.42
+  },
+  "materials": {
+    "glassWarm": "#FFE0A8",
+    "glow": "#FFE3AE",
+    "iron": "#5A4636"
+  },
+  "meta": {
+    "attach": {
+      "frame": "origin on the wall plane at the arm height; +z points away from the wall (yaw to fit)",
+      "to": "wall"
+    },
+    "light": {
+      "anchor": "light",
+      "color": "#FFE3AE",
+      "intensity": "night",
+      "pool": "night/lightPool"
+    }
+  },
+  "tris": 250,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "night",
+    "light",
+    "porch",
+    "emissive",
+    "hanging"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/night.py"
+  }
+}

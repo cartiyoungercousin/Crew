@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "street/treeGrate",
+  "set": "street",
+  "module": "treeGrate",
+  "kind": "plant",
+  "class": "module",
+  "description": "Tree grate planter 1.2 x 1.2 m: a cast-iron grate frame flush with the sidewalk round a sapling (2.4 m)",
+  "model": "architecture/street/treeGrate",
+  "size": {
+    "d": 1.2,
+    "h": 2.31,
+    "w": 1.2
+  },
+  "bbox": {
+    "max": [
+      0.6,
+      2.31,
+      0.6
+    ],
+    "min": [
+      -0.6,
+      0,
+      -0.6
+    ]
+  },
+  "footprint": {
+    "w": 1.2,
+    "d": 1.2,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk",
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "iron": "#5E5868",
+    "ironLight": "#7C7688",
+    "leafA": "#8CC98A",
+    "leafB": "#5FA873",
+    "soil": "#8A5A3B",
+    "trunk": "#A9794F"
+  },
+  "meta": {
+    "tree": {
+      "height": 2.4,
+      "kind": "sapling"
+    }
+  },
+  "tris": 562,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "tree",
+    "street",
+    "grate"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

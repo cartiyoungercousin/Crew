@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "street/lawn8b",
+  "set": "street",
+  "module": "lawn8b",
+  "kind": "ground",
+  "class": "module",
+  "description": "Painted-noise lawn tile 8 x 8 m, variant b (#A9D49A, +-5 % value blotches, dark tufts, clover, small flowers); tile the lot with the three variants",
+  "model": "architecture/street/lawn8b",
+  "size": {
+    "d": 10.8129,
+    "h": 0.16,
+    "w": 11.3117
+  },
+  "bbox": {
+    "max": [
+      6.2794,
+      0.16,
+      5.5149
+    ],
+    "min": [
+      -5.0323,
+      0,
+      -5.298
+    ]
+  },
+  "footprint": {
+    "d": 8,
+    "dx": 0,
+    "dz": 0,
+    "w": 8
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lawn",
+        "edge",
+        "sidewalk"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "ground",
+      "x": -4,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "lawn",
+        "edge",
+        "sidewalk"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "ground",
+      "x": 4,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "lawn",
+        "edge",
+        "sidewalk"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "ground",
+      "x": 0,
+      "y": 0,
+      "z": -4
+    },
+    {
+      "accepts": [
+        "lawn",
+        "edge",
+        "sidewalk"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "z+",
+      "kind": "ground",
+      "x": 0,
+      "y": 0,
+      "z": 4
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloom_coral": "#F28B82",
+    "bloom_white": "#FFF9EE",
+    "lawn": "#A9D49A",
+    "lawnDark": "#A2D095",
+    "lawnLight": "#B1D9A0",
+    "tuft": "#84AA76"
+  },
+  "meta": {
+    "ground": {
+      "lawn": "#A9D49A",
+      "overflow": 1.2,
+      "tile": 8,
+      "tones": [
+        "#A9D49A",
+        "#B1D9A0",
+        "#A2D095",
+        "#84AA76"
+      ]
+    }
+  },
+  "tris": 787,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ground",
+    "lawn",
+    "tile"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

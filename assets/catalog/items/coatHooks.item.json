@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "coatHooks",
+  "name": "Coat Hooks",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 55
+  },
+  "comfort": 1,
+  "def": "coatHooks",
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dx": -0.021,
+    "dz": 0.073
+  },
+  "height": 0.62,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky coat",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint coat",
+      "swatch": "#7CC9A2"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "hall",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/coatHooks",
+  "license": "Crew-Original",
+  "rooms": [
+    "hall",
+    "lobby",
+    "living",
+    "lounge"
+  ]
+}

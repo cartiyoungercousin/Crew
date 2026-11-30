@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "street/pathSlab100",
+  "set": "street",
+  "module": "pathSlab100",
+  "kind": "path",
+  "class": "module",
+  "description": "Front-path flagstone 1 x 1 m with a rounded edge, 1 cm proud of the lot",
+  "model": "architecture/street/pathSlab100",
+  "size": {
+    "d": 0.96,
+    "h": 0.022,
+    "w": 0.96
+  },
+  "bbox": {
+    "max": [
+      0.48,
+      0.012,
+      0.48
+    ],
+    "min": [
+      -0.48,
+      -0.01,
+      -0.48
+    ]
+  },
+  "footprint": {
+    "w": 0.96,
+    "d": 0.96,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "path",
+        "driveway",
+        "sidewalk"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": -0.5
+    },
+    {
+      "accepts": [
+        "path",
+        "porch"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "z+",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": 0.5
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "flag": "#D9CFBF",
+    "flagB": "#CFC3B2"
+  },
+  "tris": 126,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "path"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

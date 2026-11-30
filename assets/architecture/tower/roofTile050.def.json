@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "tower/roofTile050",
+  "set": "tower",
+  "module": "roofTile050",
+  "kind": "roof",
+  "class": "facade",
+  "description": "Flat roof panel 0.50 m",
+  "model": "architecture/tower/roofTile050",
+  "size": {
+    "d": 0.5,
+    "h": 0.2,
+    "w": 0.5
+  },
+  "bbox": {
+    "max": [
+      0.25,
+      0.2,
+      0.25
+    ],
+    "min": [
+      -0.25,
+      0,
+      -0.25
+    ]
+  },
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e+x",
+      "kind": "edge",
+      "x": 0.25,
+      "y": 0.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "e-x",
+      "kind": "edge",
+      "x": -0.25,
+      "y": 0.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "e+z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0.2,
+      "z": 0.25
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "e-z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0.2,
+      "z": -0.25
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "surface": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.2,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "ceil": "#FFF9EE",
+    "membrane": "#E4DCCF"
+  },
+  "tris": 4,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "flat"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

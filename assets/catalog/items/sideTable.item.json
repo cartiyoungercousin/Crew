@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "id": "sideTable",
+  "name": "Side Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 2,
+  "def": "sideTable",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25
+  },
+  "height": 0.5,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "#E0906A"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "darkWood",
+      "name": "DarkWood",
+      "swatch": "#A9794F"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "table",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/sideTable",
+  "license": "CC0-1.0"
+}

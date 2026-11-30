@@ -1,0 +1,1920 @@
+{
+ "environment/vignettes/balloon/balloon": {
+  "engineSize": 0.762,
+  "scale": 0.244,
+  "clips": {
+   "float": {
+    "duration": 4,
+    "loop": true
+   },
+   "burn": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "balloon",
+   "basket",
+   "envelope",
+   "flame"
+  ],
+  "lit": [
+   "lit_burner"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Coral",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "stripe_a": "#74B9E8"
+    }
+   },
+   {
+    "id": "butter",
+    "name": "Butter",
+    "materials": {
+     "stripe_a": "#E8C547"
+    }
+   },
+   {
+    "id": "lilac",
+    "name": "Lilac",
+    "materials": {
+     "stripe_a": "#C19BE0"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/balloon-kid/balloon-kid": {
+  "engineSize": 1.163,
+  "scale": 0.3722,
+  "clips": {
+   "idle": {
+    "duration": 2.5,
+    "loop": true
+   },
+   "walk": {
+    "duration": 1.3333,
+    "loop": true,
+    "stride": 0.529
+   },
+   "run": {
+    "duration": 0.9333,
+    "loop": true,
+    "stride": 2.89
+   },
+   "wave": {
+    "duration": 2,
+    "loop": true
+   },
+   "cheer": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "balloon",
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Pink balloon",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky balloon",
+    "materials": {
+     "balloon": "#74B9E8",
+     "balloon_hi": "#D0ECFF",
+     "shirt": "#F28B82",
+     "pants": "#4B5C84"
+    }
+   },
+   {
+    "id": "sun",
+    "name": "Sunny balloon",
+    "materials": {
+     "balloon": "#E8C547",
+     "balloon_hi": "#FFF1B8",
+     "shirt": "#7CC9A2",
+     "pants": "#8E9BEA"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/blimp/blimp": {
+  "engineSize": 0.844,
+  "scale": 0.2701,
+  "clips": {
+   "fly": {
+    "duration": 2,
+    "loop": true
+   },
+   "idle": {
+    "duration": 3,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "banner",
+   "banner_l",
+   "banner_r",
+   "blimp",
+   "hull",
+   "propeller_l",
+   "propeller_r"
+  ],
+  "lit": [
+   "lit_beacon",
+   "lit_nav_l",
+   "lit_nav_r",
+   "lit_window"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Cream",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "hull": "#CFE9FA",
+     "band": "#4B5C84",
+     "fin": "#4B5C84"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "hull": "#DDF3E6",
+     "band": "#5FA873",
+     "fin": "#5FA873"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/bridge/bridge": {
+  "engineSize": 0.729,
+  "scale": 0.2334,
+  "clips": {},
+  "nodes": [
+   "bridge",
+   "bridge_body"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Stone",
+    "materials": {}
+   },
+   {
+    "id": "warm",
+    "name": "Warm stone",
+    "materials": {
+     "stone": "#E3CDA8",
+     "stone_dark": "#C9B28C"
+    }
+   },
+   {
+    "id": "mossy",
+    "name": "Mossy",
+    "materials": {
+     "stone": "#B7C9A8",
+     "stone_dark": "#97AE86"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/bus/bus": {
+  "engineSize": 0.708,
+  "scale": 0.2267,
+  "clips": {
+   "drive": {
+    "duration": 1,
+    "loop": true
+   },
+   "idle": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ],
+  "lit": [
+   "lit_headlight",
+   "lit_taillight",
+   "lit_window"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "School yellow",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "paint": "#74B9E8",
+     "stripe": "#FFF9EE"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "paint": "#7CC9A2",
+     "stripe": "#FFF9EE"
+    }
+   },
+   {
+    "id": "coral",
+    "name": "Coral",
+    "materials": {
+     "paint": "#F28B82",
+     "stripe": "#FFF9EE"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.3558,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/car-sedan/car-sedan": {
+  "engineSize": 1.102,
+  "scale": 0.3526,
+  "clips": {
+   "drive": {
+    "duration": 1,
+    "loop": true
+   },
+   "idle": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ],
+  "lit": [
+   "lit_headlight",
+   "lit_taillight"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Coral",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "paint": "#74B9E8"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "paint": "#7CC9A2"
+    }
+   },
+   {
+    "id": "butter",
+    "name": "Butter",
+    "materials": {
+     "paint": "#E8C547"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.3,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/car-sports/car-sports": {
+  "engineSize": 1.042,
+  "scale": 0.3333,
+  "clips": {
+   "drive": {
+    "duration": 1,
+    "loop": true
+   },
+   "idle": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ],
+  "lit": [
+   "lit_headlight",
+   "lit_taillight"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Sky",
+    "materials": {}
+   },
+   {
+    "id": "coral",
+    "name": "Coral",
+    "materials": {
+     "paint": "#F28B82"
+    }
+   },
+   {
+    "id": "lilac",
+    "name": "Lilac",
+    "materials": {
+     "paint": "#C19BE0"
+    }
+   },
+   {
+    "id": "butter",
+    "name": "Butter",
+    "materials": {
+     "paint": "#E8C547"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.3,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/car-suv/car-suv": {
+  "engineSize": 1.098,
+  "scale": 0.3515,
+  "clips": {
+   "drive": {
+    "duration": 1,
+    "loop": true
+   },
+   "idle": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ],
+  "lit": [
+   "lit_headlight",
+   "lit_taillight"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Mint",
+    "materials": {}
+   },
+   {
+    "id": "periwinkle",
+    "name": "Periwinkle",
+    "materials": {
+     "paint": "#8E9BEA"
+    }
+   },
+   {
+    "id": "apricot",
+    "name": "Apricot",
+    "materials": {
+     "paint": "#F6B26B"
+    }
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "materials": {
+     "paint": "#EE8FB8"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.3,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/car-taxi/car-taxi": {
+  "engineSize": 1.079,
+  "scale": 0.3453,
+  "clips": {
+   "drive": {
+    "duration": 1,
+    "loop": true
+   },
+   "idle": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ],
+  "lit": [
+   "lit_headlight",
+   "lit_taillight"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Taxi yellow",
+    "materials": {}
+   },
+   {
+    "id": "cream",
+    "name": "Cream",
+    "materials": {
+     "paint": "#FFF1C9"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "paint": "#7CC9A2"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.3,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/cow/cow": {
+  "engineSize": 1.752,
+  "scale": 0.5608,
+  "clips": {
+   "idle": {
+    "duration": 6.2667,
+    "loop": true
+   },
+   "walk": {
+    "duration": 3.3333,
+    "loop": true,
+    "stride": 0.323,
+    "approx": true
+   },
+   "run": {
+    "duration": 1.4,
+    "loop": true,
+    "stride": 0.599,
+    "approx": true
+   },
+   "jump": {
+    "duration": 1.7,
+    "loop": false
+   },
+   "abducted": {
+    "duration": 2,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Holstein",
+    "materials": {}
+   },
+   {
+    "id": "brown",
+    "name": "Brown",
+    "materials": {
+     "patch": "#9A6A4F",
+     "hide": "#FFF1DC"
+    }
+   },
+   {
+    "id": "pink",
+    "name": "Strawberry",
+    "materials": {
+     "patch": "#F4A6B8"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/dog-walker/dog-walker": {
+  "engineSize": 1.571,
+  "scale": 0.5027,
+  "clips": {
+   "idle": {
+    "duration": 2.5,
+    "loop": true
+   },
+   "walk": {
+    "duration": 1.3333,
+    "loop": true,
+    "stride": 0.493
+   },
+   "run": {
+    "duration": 0.9333,
+    "loop": true,
+    "stride": 1.457,
+    "approx": true
+   },
+   "wave": {
+    "duration": 2,
+    "loop": true
+   },
+   "cheer": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "leash",
+   "pug_body",
+   "pug_rig",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Lilac",
+    "materials": {}
+   },
+   {
+    "id": "coral",
+    "name": "Coral",
+    "materials": {
+     "shirt": "#F28B82",
+     "beanie": "#74B9E8",
+     "pants": "#4B5C84"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "shirt": "#7CC9A2",
+     "beanie": "#E8C547",
+     "pants": "#8A6F5A",
+     "fur": "#E8D2B4"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/ducks/ducks": {
+  "engineSize": 1.089,
+  "scale": 0.3486,
+  "clips": {
+   "waddle": {
+    "duration": 1.3333,
+    "loop": true
+   },
+   "idle": {
+    "duration": 2,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "duck_mother",
+   "duckling_0",
+   "duckling_1",
+   "duckling_2",
+   "ducks"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Cream mother",
+    "materials": {}
+   },
+   {
+    "id": "mallard",
+    "name": "Mallard",
+    "materials": {
+     "duck_mother": "#C7A57A"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/elephant/elephant": {
+  "engineSize": 1.07,
+  "scale": 0.3424,
+  "clips": {
+   "walk": {
+    "duration": 2,
+    "loop": true,
+    "stride": 0.576
+   },
+   "idle": {
+    "duration": 3,
+    "loop": true
+   },
+   "trumpet": {
+    "duration": 2,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "body",
+   "ear_l",
+   "ear_r",
+   "rig",
+   "trunk1",
+   "trunk2",
+   "trunk3"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Blue-grey",
+    "materials": {}
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "materials": {
+     "skin": "#F2C4D0",
+     "skin_dark": "#D79AAE"
+    }
+   },
+   {
+    "id": "lilac",
+    "name": "Lilac",
+    "materials": {
+     "skin": "#D3C2EC",
+     "skin_dark": "#AE98D2"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/ferris-wheel/ferris-wheel": {
+  "engineSize": 0.858,
+  "scale": 0.2747,
+  "clips": {
+   "spin": {
+    "duration": 8,
+    "loop": true
+   },
+   "idle": {
+    "duration": 2,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "ferris_wheel",
+   "gondola_0",
+   "gondola_1",
+   "gondola_2",
+   "gondola_3",
+   "gondola_4",
+   "gondola_5",
+   "gondola_6",
+   "gondola_7",
+   "wheel"
+  ],
+  "lit": [
+   "lit_bulb"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Sunny",
+    "materials": {}
+   },
+   {
+    "id": "pastel",
+    "name": "Pastel",
+    "materials": {
+     "cabin_a": "#C19BE0",
+     "cabin_b": "#7CC9A2",
+     "cabin_c": "#EE8FB8",
+     "frame": "#74B9E8"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/giraffe/giraffe": {
+  "engineSize": 0.904,
+  "scale": 0.2893,
+  "clips": {
+   "walk": {
+    "duration": 1.6,
+    "loop": true,
+    "stride": 2.373
+   },
+   "run": {
+    "duration": 0.8,
+    "loop": true,
+    "stride": 7.633
+   },
+   "idle": {
+    "duration": 3,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Classic",
+    "materials": {}
+   },
+   {
+    "id": "pastel",
+    "name": "Rose",
+    "materials": {
+     "fur": "#F7C4D0",
+     "spot": "#D88AA0",
+     "belly": "#FFE6EC"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "fur": "#B5E0C4",
+     "spot": "#6FB48C",
+     "belly": "#EAF8EE"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/horse/horse": {
+  "engineSize": 2.086,
+  "scale": 0.6675,
+  "clips": {
+   "idle": {
+    "duration": 6.2667,
+    "loop": true
+   },
+   "walk": {
+    "duration": 2.6667,
+    "loop": true,
+    "stride": 0.201,
+    "approx": true
+   },
+   "run": {
+    "duration": 0.8333,
+    "loop": true,
+    "stride": 0.566,
+    "approx": true
+   },
+   "jump": {
+    "duration": 1.5,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Chestnut",
+    "materials": {}
+   },
+   {
+    "id": "black",
+    "name": "Black",
+    "materials": {
+     "coat": "#4A4547",
+     "mane": "#2E2A2C"
+    }
+   },
+   {
+    "id": "palomino",
+    "name": "Palomino",
+    "materials": {
+     "coat": "#E8C58A",
+     "mane": "#FFF4DC"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/jogger/jogger": {
+  "engineSize": 1.528,
+  "scale": 0.4891,
+  "clips": {
+   "idle": {
+    "duration": 2.5,
+    "loop": true
+   },
+   "walk": {
+    "duration": 1.3333,
+    "loop": true,
+    "stride": 0.493
+   },
+   "run": {
+    "duration": 0.9333,
+    "loop": true,
+    "stride": 2.961
+   },
+   "wave": {
+    "duration": 2,
+    "loop": true
+   },
+   "cheer": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Mint",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "shirt": "#74B9E8",
+     "pants": "#8E9BEA",
+     "band": "#E8C547"
+    }
+   },
+   {
+    "id": "sunny",
+    "name": "Sunny",
+    "materials": {
+     "shirt": "#E8C547",
+     "pants": "#4B5C84",
+     "band": "#EE8FB8",
+     "hair": "#8A4F2E"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/juggler/juggler": {
+  "engineSize": 1.454,
+  "scale": 0.4653,
+  "clips": {
+   "idle": {
+    "duration": 2.5,
+    "loop": true
+   },
+   "walk": {
+    "duration": 1.3333,
+    "loop": true,
+    "stride": 0.492
+   },
+   "run": {
+    "duration": 0.9333,
+    "loop": true,
+    "stride": 2.947
+   },
+   "wave": {
+    "duration": 2,
+    "loop": true
+   },
+   "cheer": {
+    "duration": 1,
+    "loop": true
+   },
+   "juggle": {
+    "duration": 1.2,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "ball_0",
+   "ball_1",
+   "ball_2",
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Rose",
+    "materials": {}
+   },
+   {
+    "id": "circus",
+    "name": "Circus",
+    "materials": {
+     "shirt": "#E5484D",
+     "pants": "#FFFDF6",
+     "hat": "#74B9E8",
+     "shoes": "#5A4636"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "shirt": "#7CC9A2",
+     "pants": "#E8C547",
+     "hat": "#C19BE0",
+     "hat_pom": "#FFFDF6"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/llama/llama": {
+  "engineSize": 1.713,
+  "scale": 0.5483,
+  "clips": {
+   "idle": {
+    "duration": 6.2667,
+    "loop": true
+   },
+   "walk": {
+    "duration": 2.6667,
+    "loop": true,
+    "stride": 0.842,
+    "approx": true
+   },
+   "run": {
+    "duration": 0.8333,
+    "loop": true,
+    "stride": 1.623,
+    "approx": true
+   },
+   "jump": {
+    "duration": 1.1333,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Cream",
+    "materials": {}
+   },
+   {
+    "id": "brown",
+    "name": "Brown",
+    "materials": {
+     "wool": "#C79A72",
+     "shade": "#8A6A52"
+    }
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "materials": {
+     "wool": "#F6D0DC"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/mail-carrier/mail-carrier": {
+  "engineSize": 1.537,
+  "scale": 0.4918,
+  "clips": {
+   "idle": {
+    "duration": 2.5,
+    "loop": true
+   },
+   "walk": {
+    "duration": 1.3333,
+    "loop": true,
+    "stride": 0.513
+   },
+   "run": {
+    "duration": 0.9333,
+    "loop": true,
+    "stride": 3.047
+   },
+   "wave": {
+    "duration": 2,
+    "loop": true
+   },
+   "cheer": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Postal blue",
+    "materials": {}
+   },
+   {
+    "id": "red",
+    "name": "Postal red",
+    "materials": {
+     "shirt": "#F28B82",
+     "cap": "#E5484D",
+     "cap_brim": "#C23A40",
+     "bag": "#E0906A"
+    }
+   },
+   {
+    "id": "green",
+    "name": "Park green",
+    "materials": {
+     "shirt": "#8CC98A",
+     "cap": "#5FA873",
+     "cap_brim": "#4A8C5C",
+     "pants": "#6B6F5A"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/marshal/marshal": {
+  "engineSize": 1.52,
+  "scale": 0.4864,
+  "clips": {
+   "idle": {
+    "duration": 2.5,
+    "loop": true
+   },
+   "walk": {
+    "duration": 1.3333,
+    "loop": true,
+    "stride": 0.512
+   },
+   "run": {
+    "duration": 0.9333,
+    "loop": true,
+    "stride": 3.045
+   },
+   "wave": {
+    "duration": 2,
+    "loop": true
+   },
+   "cheer": {
+    "duration": 1,
+    "loop": true
+   },
+   "wave_batons": {
+    "duration": 1.6,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "baton_l",
+   "baton_r",
+   "body",
+   "rig"
+  ],
+  "lit": [
+   "lit_baton"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Hi-vis yellow",
+    "materials": {}
+   },
+   {
+    "id": "orange",
+    "name": "Hi-vis orange",
+    "materials": {
+     "vest": "#F5894A",
+     "defender": "#EDF25E",
+     "pants": "#3E4A66"
+    }
+   },
+   {
+    "id": "navy",
+    "name": "Night shift",
+    "materials": {
+     "vest": "#8FF0B5",
+     "shirt": "#8E9BEA",
+     "pants": "#4A4547"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/person/person": {
+  "engineSize": 1.478,
+  "scale": 0.473,
+  "clips": {
+   "idle": {
+    "duration": 2.5,
+    "loop": true
+   },
+   "walk": {
+    "duration": 1.3333,
+    "loop": true,
+    "stride": 0.513
+   },
+   "run": {
+    "duration": 0.9333,
+    "loop": true,
+    "stride": 3.048
+   },
+   "wave": {
+    "duration": 2,
+    "loop": true
+   },
+   "cheer": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Sky shirt",
+    "materials": {}
+   },
+   {
+    "id": "coral",
+    "name": "Coral",
+    "materials": {
+     "shirt": "#F28B82",
+     "pants": "#6F8FB8",
+     "hair": "#8A4F2E"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "shirt": "#7CC9A2",
+     "pants": "#4A4D5A",
+     "hair": "#2E221B"
+    }
+   },
+   {
+    "id": "butter",
+    "name": "Butter",
+    "materials": {
+     "shirt": "#E8C547",
+     "pants": "#8E9BEA",
+     "hair": "#C58B62",
+     "skin": "#C58B62"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/pig/pig": {
+  "engineSize": 2.165,
+  "scale": 0.6928,
+  "clips": {
+   "idle": {
+    "duration": 6.2667,
+    "loop": true
+   },
+   "walk": {
+    "duration": 2.6667,
+    "loop": true,
+    "stride": 0.205,
+    "approx": true
+   },
+   "run": {
+    "duration": 0.9333,
+    "loop": true
+   },
+   "jump": {
+    "duration": 1.5,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Pink",
+    "materials": {}
+   },
+   {
+    "id": "spotted",
+    "name": "Spotted",
+    "materials": {
+     "skin": "#EFD2C0"
+    }
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "materials": {
+     "skin": "#F28BA8"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/pug/pug": {
+  "engineSize": 3.133,
+  "scale": 1.0026,
+  "clips": {
+   "idle": {
+    "duration": 6.2667,
+    "loop": true
+   },
+   "walk": {
+    "duration": 2.6667,
+    "loop": true,
+    "stride": 0.191,
+    "approx": true
+   },
+   "run": {
+    "duration": 0.8333,
+    "loop": true
+   },
+   "jump": {
+    "duration": 1.5,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Fawn",
+    "materials": {}
+   },
+   {
+    "id": "black",
+    "name": "Black",
+    "materials": {
+     "fur": "#4A4547",
+     "face": "#2E2A2C"
+    }
+   },
+   {
+    "id": "cream",
+    "name": "Cream",
+    "materials": {
+     "fur": "#F7E6C8"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/runway-light/runway-light": {
+  "engineSize": 1.126,
+  "scale": 0.3603,
+  "clips": {
+   "blink": {
+    "duration": 1,
+    "loop": true
+   },
+   "glow": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "lamp"
+  ],
+  "lit": [
+   "lit_runway"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Blue",
+    "materials": {}
+   },
+   {
+    "id": "amber",
+    "name": "Amber",
+    "materials": {
+     "lit_runway": "#FFE3A8"
+    }
+   },
+   {
+    "id": "green",
+    "name": "Green",
+    "materials": {
+     "lit_runway": "#BFF5D0"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/sailboat/sailboat": {
+  "engineSize": 0.816,
+  "scale": 0.261,
+  "clips": {
+   "sail": {
+    "duration": 3,
+    "loop": true
+   },
+   "idle": {
+    "duration": 4,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "boom",
+   "flag",
+   "hull",
+   "sail_jib",
+   "sail_main",
+   "sailboat"
+  ],
+  "lit": [
+   "lit_mast",
+   "lit_window"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Coral stripe",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "stripe": "#74B9E8",
+     "sail_b": "#D6EBFA",
+     "flag": "#74B9E8"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "stripe": "#7CC9A2",
+     "sail_b": "#D8F1E2",
+     "flag": "#7CC9A2"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/sheep/sheep": {
+  "engineSize": 2.044,
+  "scale": 0.6542,
+  "clips": {
+   "idle": {
+    "duration": 6.2667,
+    "loop": true
+   },
+   "walk": {
+    "duration": 2.6667,
+    "loop": true,
+    "stride": 0.35,
+    "approx": true
+   },
+   "run": {
+    "duration": 0.8333,
+    "loop": true,
+    "stride": 0.559,
+    "approx": true
+   },
+   "jump": {
+    "duration": 1.1333,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Woolly",
+    "materials": {}
+   },
+   {
+    "id": "cream",
+    "name": "Cream",
+    "materials": {
+     "wool": "#F6E7C9"
+    }
+   },
+   {
+    "id": "lilac",
+    "name": "Lilac",
+    "materials": {
+     "wool": "#DCCAF2"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/tent/tent": {
+  "engineSize": 0.953,
+  "scale": 0.3048,
+  "clips": {
+   "popup": {
+    "duration": 1.2,
+    "loop": false
+   },
+   "idle": {
+    "duration": 2,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "flag",
+   "tent",
+   "tent_body"
+  ],
+  "lit": [
+   "lit_door"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Red and cream",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Blue",
+    "materials": {
+     "tent_a": "#74B9E8"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "tent_a": "#7CC9A2"
+    }
+   },
+   {
+    "id": "lilac",
+    "name": "Lilac",
+    "materials": {
+     "tent_a": "#C19BE0"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/toy-plane/toy-plane": {
+  "engineSize": 0.897,
+  "scale": 0.287,
+  "clips": {
+   "prop": {
+    "duration": 0.2,
+    "loop": true
+   },
+   "taxi": {
+    "duration": 1.2,
+    "loop": true
+   },
+   "takeoff": {
+    "duration": 1.8,
+    "loop": false
+   },
+   "fly": {
+    "duration": 2,
+    "loop": true
+   },
+   "landing": {
+    "duration": 1.8,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "airframe",
+   "fuselage",
+   "prop",
+   "wheel_l",
+   "wheel_r",
+   "wheel_tail"
+  ],
+  "lit": [
+   "lit_beacon",
+   "lit_wingtip_l",
+   "lit_wingtip_r"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Coral",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "fuselage": "#74B9E8",
+     "trim": "#F6B26B"
+    }
+   },
+   {
+    "id": "butter",
+    "name": "Butter",
+    "materials": {
+     "fuselage": "#E8C547",
+     "trim": "#F28B82"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "fuselage": "#7CC9A2",
+     "trim": "#FFF9EE"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.2125,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/train/train": {
+  "engineSize": 0.472,
+  "scale": 0.151,
+  "clips": {
+   "chug": {
+    "duration": 1.3333,
+    "loop": true
+   },
+   "idle": {
+    "duration": 2,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "car_1",
+   "car_2",
+   "engine",
+   "puff_0",
+   "puff_1",
+   "puff_2",
+   "smoke",
+   "train",
+   "wheel_c1_0",
+   "wheel_c1_1",
+   "wheel_c1_2",
+   "wheel_c1_3",
+   "wheel_c2_0",
+   "wheel_c2_1",
+   "wheel_c2_2",
+   "wheel_c2_3",
+   "wheel_e0",
+   "wheel_e1",
+   "wheel_e2",
+   "wheel_e3"
+  ],
+  "lit": [
+   "lit_headlight",
+   "lit_window"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Coral",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "loco": "#74B9E8",
+     "car_a": "#F28B82",
+     "car_b": "#E8C547"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "loco": "#7CC9A2",
+     "car_a": "#F6B26B",
+     "car_b": "#C19BE0"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.2375,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/ufo/ufo": {
+  "engineSize": 0.951,
+  "scale": 0.3042,
+  "clips": {
+   "hover": {
+    "duration": 3,
+    "loop": true
+   },
+   "beam": {
+    "duration": 3,
+    "loop": true
+   },
+   "beam_on": {
+    "duration": 0.6,
+    "loop": false
+   },
+   "beam_off": {
+    "duration": 0.4,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "beam",
+   "beam_cone",
+   "lights",
+   "saucer",
+   "ufo"
+  ],
+  "lit": [
+   "lit_beam",
+   "lit_ufo"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Mint saucer",
+    "materials": {}
+   },
+   {
+    "id": "lilac",
+    "name": "Lilac",
+    "materials": {
+     "saucer": "#D6C8EE",
+     "dome": "#E0C8F7",
+     "lit_beam": "#F1E1FF"
+    }
+   },
+   {
+    "id": "peach",
+    "name": "Peach",
+    "materials": {
+     "saucer": "#F2D3C0",
+     "dome": "#FFE0A8"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/van-delivery/van-delivery": {
+  "engineSize": 0.962,
+  "scale": 0.3077,
+  "clips": {
+   "drive": {
+    "duration": 1,
+    "loop": true
+   },
+   "idle": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ],
+  "lit": [
+   "lit_headlight",
+   "lit_taillight"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Apricot",
+    "materials": {}
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "materials": {
+     "paint": "#74B9E8"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "paint": "#7CC9A2"
+    }
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "materials": {
+     "paint": "#EE8FB8"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.3,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/van-icecream/van-icecream": {
+  "engineSize": 1.079,
+  "scale": 0.3453,
+  "clips": {
+   "drive": {
+    "duration": 1,
+    "loop": true
+   },
+   "idle": {
+    "duration": 1,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ],
+  "lit": [
+   "lit_headlight",
+   "lit_taillight"
+  ],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Mint",
+    "materials": {}
+   },
+   {
+    "id": "pink",
+    "name": "Strawberry",
+    "materials": {
+     "paint": "#FFB3CB"
+    }
+   },
+   {
+    "id": "butter",
+    "name": "Lemon",
+    "materials": {
+     "paint": "#FFE08A"
+    }
+   },
+   {
+    "id": "sky",
+    "name": "Blueberry",
+    "materials": {
+     "paint": "#A9D3F7"
+    }
+   }
+  ],
+  "wheel": {
+   "radius": 0.3,
+   "sign": -1
+  }
+ },
+ "environment/vignettes/whale/whale": {
+  "engineSize": 0.861,
+  "scale": 0.2755,
+  "clips": {
+   "swim": {
+    "duration": 2.4,
+    "loop": true
+   },
+   "breach": {
+    "duration": 2.4,
+    "loop": false
+   },
+   "idle": {
+    "duration": 3,
+    "loop": true
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Blue",
+    "materials": {}
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "materials": {
+     "whale": "#E9A4BC",
+     "whale_belly": "#FFEAF0"
+    }
+   },
+   {
+    "id": "mint",
+    "name": "Mint",
+    "materials": {
+     "whale": "#8FD0B4",
+     "whale_belly": "#EDFBF3"
+    }
+   }
+  ]
+ },
+ "environment/vignettes/zebra/zebra": {
+  "engineSize": 2.299,
+  "scale": 0.7358,
+  "clips": {
+   "idle": {
+    "duration": 6.2667,
+    "loop": true
+   },
+   "walk": {
+    "duration": 2.6667,
+    "loop": true,
+    "stride": 0.147,
+    "approx": true
+   },
+   "run": {
+    "duration": 0.8333,
+    "loop": true,
+    "stride": 0.676
+   },
+   "jump": {
+    "duration": 1.5,
+    "loop": false
+   }
+  },
+  "nodes": [
+   "body",
+   "rig"
+  ],
+  "lit": [],
+  "variants": [
+   {
+    "id": "default",
+    "name": "Classic",
+    "materials": {}
+   },
+   {
+    "id": "pastel",
+    "name": "Pastel",
+    "materials": {
+     "stripe": "#8E9BEA"
+    }
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "materials": {
+     "stripe": "#C75A7A"
+    }
+   }
+  ]
+ }
+}

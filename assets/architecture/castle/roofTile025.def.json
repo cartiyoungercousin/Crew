@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "castle/roofTile025",
+  "set": "castle",
+  "module": "roofTile025",
+  "kind": "roof",
+  "class": "facade",
+  "description": "Lead roof panel 0.25 m",
+  "model": "architecture/castle/roofTile025",
+  "size": {
+    "d": 0.25,
+    "h": 0.2,
+    "w": 0.25
+  },
+  "bbox": {
+    "max": [
+      0.125,
+      0.2,
+      0.125
+    ],
+    "min": [
+      -0.125,
+      0,
+      -0.125
+    ]
+  },
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e+x",
+      "kind": "edge",
+      "x": 0.125,
+      "y": 0.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "e-x",
+      "kind": "edge",
+      "x": -0.125,
+      "y": 0.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "e+z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0.2,
+      "z": 0.125
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "e-z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0.2,
+      "z": -0.125
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "surface": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.2,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "ceil": "#FFF9EE",
+    "lead": "#5C6270"
+  },
+  "tris": 4,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "flat",
+    "lead"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

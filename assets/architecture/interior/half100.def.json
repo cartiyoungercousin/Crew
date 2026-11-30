@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "interior/half100",
+  "set": "interior",
+  "module": "half100",
+  "kind": "half",
+  "class": "module",
+  "description": "Half wall 1 m, 1.0 m high",
+  "model": "architecture/interior/half100",
+  "size": {
+    "d": 0.256,
+    "h": 1,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      1,
+      0.128
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.128
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.256,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "half",
+        "rail"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "half",
+        "rail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 1,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "capWood": "#D9A877",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wainB": "#EAD3B5"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wainB": "wall.colors[1]"
+  },
+  "meta": {},
+  "tris": 108,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "half",
+    "divider"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

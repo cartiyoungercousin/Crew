@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "castle/glassRail200",
+  "set": "castle",
+  "module": "glassRail200",
+  "kind": "rail",
+  "class": "facade",
+  "description": "Wall-walk battlement 2 m: breast wall and merlons, 1.8 m",
+  "model": "architecture/castle/glassRail200",
+  "size": {
+    "d": 0.5,
+    "h": 1.81,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      1.81,
+      0.25
+    ],
+    "min": [
+      -1,
+      0,
+      -0.25
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.5,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "rail",
+        "parapet"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "rail",
+        "parapet"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 1.1,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "joint": "#A69B88",
+    "stoneA": "#CFC5B3",
+    "stoneB": "#BDB2A0"
+  },
+  "tris": 160,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "rail",
+    "terrace",
+    "battlement"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

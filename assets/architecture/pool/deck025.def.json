@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "pool/deck025",
+  "set": "pool",
+  "module": "deck025",
+  "kind": "deck",
+  "class": "pool",
+  "description": "Deck panel 0.25 x 0.25 m",
+  "model": "architecture/pool/deck025",
+  "size": {
+    "d": 0.242,
+    "h": 0.2,
+    "w": 0.25
+  },
+  "bbox": {
+    "max": [
+      0.125,
+      0,
+      0.121
+    ],
+    "min": [
+      -0.125,
+      -0.2,
+      -0.121
+    ]
+  },
+  "footprint": {
+    "w": 0.25,
+    "d": 0.242,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "deck",
+        "basin"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e",
+      "kind": "deck",
+      "x": 0.125,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "deck",
+        "basin"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "w",
+      "kind": "deck",
+      "x": -0.125,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "deck",
+        "basin"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "n",
+      "kind": "deck",
+      "x": 0,
+      "y": 0,
+      "z": -0.125
+    },
+    {
+      "accepts": [
+        "deck",
+        "basin"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "s",
+      "kind": "deck",
+      "x": 0,
+      "y": 0,
+      "z": 0.125
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "stand": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "deckA": "#D9A877",
+    "deckB": "#E3B98C",
+    "joist": "#A9794F"
+  },
+  "tris": 22,
+  "budget": {
+    "class": "pool",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "pool",
+    "deck"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/pool.py"
+  }
+}

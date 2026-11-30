@@ -1,0 +1,389 @@
+{
+  "vignettes": [
+    {
+      "id": "pond-ducks",
+      "rarity": "common",
+      "stage": "pond",
+      "presets": ["morning", "day", "golden"],
+      "duration": 52,
+      "mirror": true,
+      "note": "Three ducks paddle across the pond.",
+      "actors": [
+        {
+          "id": "d0",
+          "model": "proc:duck",
+          "size": 0.8
+        },
+        {
+          "id": "d1",
+          "model": "proc:duck",
+          "size": 0.8
+        },
+        {
+          "id": "d2",
+          "model": "proc:duck",
+          "size": 0.8
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "d0",
+          "set": {
+            "x": -0.25,
+            "lat": -0.5,
+            "s": 0.05
+          }
+        },
+        {
+          "at": 0.2,
+          "actor": "d0",
+          "to": {
+            "s": 1
+          },
+          "dur": 1.5,
+          "ease": "overshoot"
+        },
+        {
+          "at": 1,
+          "actor": "d0",
+          "to": {
+            "x": 1.22
+          },
+          "dur": 46
+        },
+        {
+          "at": 1,
+          "actor": "d0",
+          "clip": {
+            "name": "waddle",
+            "speed": 0.5
+          }
+        },
+        {
+          "at": 1,
+          "actor": "d0",
+          "loop": {
+            "bob": [0.012, 2.6]
+          }
+        },
+        {
+          "at": 46,
+          "actor": "d0",
+          "to": {
+            "s": 0.05
+          },
+          "dur": 3,
+          "ease": "in"
+        },
+        {
+          "at": 1,
+          "spawn": {
+            "sprite": "ripple",
+            "n": 6,
+            "dur": 40,
+            "from": {
+              "actor": "d0"
+            },
+            "angle": [0, 0],
+            "speed": [0, 0],
+            "life": [2.6, 3.4],
+            "size": [0.4, 0.6],
+            "grow": 0.5,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.45,
+            "rot": [0, 0]
+          }
+        },
+        {
+          "at": 0,
+          "actor": "d1",
+          "set": {
+            "x": -0.3,
+            "lat": 0,
+            "s": 0.05
+          }
+        },
+        {
+          "at": 0.2,
+          "actor": "d1",
+          "to": {
+            "s": 1
+          },
+          "dur": 1.5,
+          "ease": "overshoot"
+        },
+        {
+          "at": 1,
+          "actor": "d1",
+          "to": {
+            "x": 1.17
+          },
+          "dur": 46
+        },
+        {
+          "at": 1,
+          "actor": "d1",
+          "clip": {
+            "name": "waddle",
+            "speed": 0.5
+          }
+        },
+        {
+          "at": 1,
+          "actor": "d1",
+          "loop": {
+            "bob": [0.012, 2.9]
+          }
+        },
+        {
+          "at": 46,
+          "actor": "d1",
+          "to": {
+            "s": 0.05
+          },
+          "dur": 3,
+          "ease": "in"
+        },
+        {
+          "at": 1,
+          "spawn": {
+            "sprite": "ripple",
+            "n": 6,
+            "dur": 40,
+            "from": {
+              "actor": "d1"
+            },
+            "angle": [0, 0],
+            "speed": [0, 0],
+            "life": [2.6, 3.4],
+            "size": [0.4, 0.6],
+            "grow": 0.5,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.45,
+            "rot": [0, 0]
+          }
+        },
+        {
+          "at": 0,
+          "actor": "d2",
+          "set": {
+            "x": -0.35,
+            "lat": 0.5,
+            "s": 0.05
+          }
+        },
+        {
+          "at": 0.2,
+          "actor": "d2",
+          "to": {
+            "s": 1
+          },
+          "dur": 1.5,
+          "ease": "overshoot"
+        },
+        {
+          "at": 1,
+          "actor": "d2",
+          "to": {
+            "x": 1.12
+          },
+          "dur": 46
+        },
+        {
+          "at": 1,
+          "actor": "d2",
+          "clip": {
+            "name": "waddle",
+            "speed": 0.5
+          }
+        },
+        {
+          "at": 1,
+          "actor": "d2",
+          "loop": {
+            "bob": [0.012, 3.2]
+          }
+        },
+        {
+          "at": 46,
+          "actor": "d2",
+          "to": {
+            "s": 0.05
+          },
+          "dur": 3,
+          "ease": "in"
+        },
+        {
+          "at": 1,
+          "spawn": {
+            "sprite": "ripple",
+            "n": 6,
+            "dur": 40,
+            "from": {
+              "actor": "d2"
+            },
+            "angle": [0, 0],
+            "speed": [0, 0],
+            "life": [2.6, 3.4],
+            "size": [0.4, 0.6],
+            "grow": 0.5,
+            "tints": ["#FFFFFF"],
+            "alpha": 0.45,
+            "rot": [0, 0]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sailboat",
+      "rarity": "common",
+      "stage": "pond",
+      "presets": ["morning", "day", "golden"],
+      "duration": 64,
+      "mirror": true,
+      "note": "A sailboat glides across the pond. Blender models: environment/vignettes/sailboat/sailboat.",
+      "actors": [
+        {
+          "id": "boat",
+          "model": "environment/vignettes/sailboat/sailboat"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "boat",
+          "set": {
+            "x": -0.34
+          }
+        },
+        {
+          "at": 0,
+          "actor": "boat",
+          "to": {
+            "x": 1.34
+          },
+          "dur": 62
+        },
+        {
+          "at": 0,
+          "actor": "boat",
+          "loop": {
+            "bob": [0.02, 3],
+            "wobble": [3, 4.2]
+          }
+        },
+        {
+          "at": 0,
+          "actor": "boat",
+          "clip": {
+            "name": "sail"
+          }
+        }
+      ]
+    },
+    {
+      "id": "whale-breach",
+      "rarity": "rare",
+      "stage": "pond",
+      "presets": ["morning", "day", "golden"],
+      "duration": 22,
+      "mirror": true,
+      "note": "A whale breaches in the pond, with a splash. Blender models: environment/vignettes/whale/whale (it may carry a clip \"breach\"; without one the beats arc it).",
+      "actors": [
+        {
+          "id": "whale",
+          "model": "environment/vignettes/whale/whale"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "whale",
+          "set": {
+            "x": 0.5,
+            "s": 0
+          }
+        },
+        {
+          "at": 1.8,
+          "actor": "whale",
+          "set": {
+            "y": 0
+          }
+        },
+        {
+          "at": 1.8,
+          "actor": "whale",
+          "to": {
+            "s": 1
+          },
+          "dur": 0.8,
+          "ease": "inOut"
+        },
+        {
+          "at": 1.8,
+          "actor": "whale",
+          "clip": {
+            "name": "breach",
+            "loop": false
+          }
+        },
+        {
+          "at": 1.8,
+          "spawn": {
+            "sprite": "drop",
+            "n": 14,
+            "from": {
+              "actor": "whale",
+              "dy": 20
+            },
+            "angle": [-130, -50],
+            "speed": [40, 80],
+            "life": [0.8, 1.3],
+            "gravity": 170,
+            "size": [0.7, 1.1],
+            "tints": ["#FFFFFF"],
+            "alpha": 0.9
+          }
+        },
+        {
+          "at": 4.3,
+          "actor": "whale",
+          "clip": {
+            "name": "swim"
+          }
+        },
+        {
+          "at": 4.3,
+          "actor": "whale",
+          "to": {
+            "y": -0.3,
+            "s": 0
+          },
+          "dur": 0.7,
+          "ease": "in"
+        },
+        {
+          "at": 4.1,
+          "spawn": {
+            "sprite": "drop",
+            "n": 18,
+            "from": {
+              "actor": "whale",
+              "dy": 20
+            },
+            "angle": [-130, -50],
+            "speed": [40, 95],
+            "life": [0.8, 1.4],
+            "gravity": 170,
+            "size": [0.7, 1.2],
+            "tints": ["#FFFFFF"],
+            "alpha": 0.9
+          }
+        }
+      ],
+      "big": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 2,
+  "id": "loungeDesignSofaCorner",
+  "name": "Corner Design Sofa",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 640
+  },
+  "comfort": 13,
+  "def": "loungeDesignSofaCorner",
+  "footprint": {
+    "w": 2.25,
+    "d": 2.25
+  },
+  "height": 0.68,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "#F28B82"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "sofa",
+    "lounge",
+    "modern"
+  ],
+  "thumbnail": "ui/catalog/loungeDesignSofaCorner",
+  "license": "CC0-1.0",
+  "rest": "sofa"
+}

@@ -1,0 +1,102 @@
+{
+  "model": "environment/gameNook/gameNook",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.5,
+    "d": 2.5
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 1.6161,
+      "yaw": 3.1416
+    },
+    "screen": {
+      "x": -0.06,
+      "y": 1,
+      "z": -0.9082,
+      "w": 0.92,
+      "h": 0.52
+    },
+    "activity": {
+      "kind": "console",
+      "slots": [
+        {
+          "x": -0.51,
+          "z": 0.6883,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "sit",
+          "prop": "controller"
+        },
+        {
+          "x": 0.04,
+          "z": 0.6883,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "sit",
+          "prop": "controller"
+        },
+        {
+          "x": 0.59,
+          "z": 0.6883,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "sit",
+          "prop": "controller"
+        }
+      ],
+      "animatedNode": "screen",
+      "points": {
+        "controller": {
+          "x": 0.22,
+          "y": 0.43,
+          "z": 0.6483,
+          "yaw": 0.4189
+        }
+      }
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "butter": "#E8C547",
+    "coral": "#F28B82",
+    "glass": "#CFE9F7",
+    "lampGlow": "#FFE3AE",
+    "metal": "#C7BFB2",
+    "night": "#2B2A3A",
+    "periwinkle": "#8E9BEA",
+    "rug": "#9CC7BE",
+    "screen": "#A5C8FF",
+    "sofa": "#EE8FB8",
+    "white": "#FFFDF6",
+    "wood": "#D9A877",
+    "sofa_sky": "#74B9E8",
+    "sofa_mint": "#7CC9A2",
+    "sofa_lilac": "#C19BE0"
+  },
+  "emissive": [
+    "screen",
+    "lampGlow"
+  ],
+  "height": 1.45,
+  "nodes": [
+    "screen"
+  ],
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "kitbash": [
+      "tools/blender/stations/game_nook.py",
+      "Kenney Furniture Kit parts"
+    ]
+  },
+  "note": "Hand-arranged in Blender (tools/blender/stations/game_nook.py): CC0 Furniture Kit parts (TV cabinet, sofa, glass coffee table, repainted) with original rug, glowing TV (node screen), console, cushions, throw blanket, game controllers, mug and a warm floor lamp. The sofa faces -z; the nook's front (+z) is behind the sofa. The arrangement is Crew-original."
+}

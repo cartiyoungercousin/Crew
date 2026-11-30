@@ -1,0 +1,52 @@
+{
+  "model": "environment/bedSingle/bedSingle",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 2
+  },
+  "anchors": {
+    "seat": {
+      "node": "seat",
+      "nominalSeatY": 0.333,
+      "x": 0,
+      "y": 0.333,
+      "z": 0,
+      "yaw": 0
+    },
+    "lie": [
+      {
+        "x": 0,
+        "y": 0.4,
+        "z": 0,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpet": "#74B9E8",
+    "carpetWhite": "#FFFDF6",
+    "metal": "#DCD6CC",
+    "wood": "#D9A877",
+    "carpet_sky": "#74B9E8",
+    "carpet_mint": "#7CC9A2",
+    "carpet_butter": "#E8C547",
+    "carpet_rose": "#EE8FB8",
+    "carpet_lilac": "#C19BE0"
+  },
+  "height": 0.67,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "bedSingle"
+  },
+  "note": "Single Bed: Kenney Furniture Kit model, scaled to 1.015 x 2 x 0.667 m (w x d x h), front is +z."
+}

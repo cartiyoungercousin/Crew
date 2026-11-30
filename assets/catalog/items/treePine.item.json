@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "treePine",
+  "name": "Tall Pine",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 170
+  },
+  "comfort": 7,
+  "def": "treePine",
+  "footprint": {
+    "w": 1,
+    "d": 1.25
+  },
+  "height": 3.6,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "trees"
+  ],
+  "thumbnail": "ui/catalog/treePine",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "street/edgeStrip100",
+  "set": "street",
+  "module": "edgeStrip100",
+  "kind": "ground",
+  "class": "module",
+  "description": "Lawn edge strip 1 m",
+  "model": "architecture/street/edgeStrip100",
+  "size": {
+    "d": 0.1548,
+    "h": 0.0787,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      0.0857,
+      0.1548
+    ],
+    "min": [
+      -0.5,
+      0.007,
+      0
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.155,
+    "dx": 0,
+    "dz": 0.077
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "edge"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "edge",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "edge"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "edge",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "edge": "#8DB27F"
+  },
+  "meta": {
+    "edge": {
+      "lawnSide": "+z",
+      "length": 1,
+      "wallSide": "-z",
+      "width": 0.1
+    }
+  },
+  "tris": 14,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ground",
+    "edge"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

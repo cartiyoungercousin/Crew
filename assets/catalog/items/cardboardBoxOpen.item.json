@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "cardboardBoxOpen",
+  "name": "Open Box",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 20
+  },
+  "comfort": 1,
+  "def": "cardboardBoxOpen",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "height": 0.45,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "storage",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/cardboardBoxOpen",
+  "license": "CC0-1.0"
+}

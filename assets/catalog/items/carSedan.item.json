@@ -1,0 +1,32 @@
+{
+  "schema": 2,
+  "id": "carSedan",
+  "name": "Family Sedan",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 1500
+  },
+  "comfort": 1,
+  "def": "carSedan",
+  "footprint": {
+    "w": 2.25,
+    "d": 3.75
+  },
+  "height": 1.82,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "garage"
+  ],
+  "thumbnail": "ui/catalog/carSedan",
+  "license": "CC0-1.0",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

@@ -1,0 +1,113 @@
+/* A room's Sessions list: the folder's sessions on the left, a read-only preview of the picked one on the right */
+.sessions {
+  --modal-width: 860px;
+}
+.ss-intro {
+  margin: 0 0 var(--sp-3);
+}
+.ss-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: var(--sp-4);
+  min-height: 320px;
+}
+.ss-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 420px;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  list-style: none;
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-md);
+}
+.ss-row {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  min-width: 0;
+  gap: 2px;
+  width: 100%;
+  padding: var(--sp-2) var(--sp-3);
+  border: 0;
+  border-top: var(--border-hair) solid var(--c-hairline);
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+.ss-list li:first-child .ss-row {
+  border-top: 0;
+}
+.ss-row[data-on='true'] {
+  background: var(--c-sunken);
+}
+.ss-line {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.ss-title {
+  overflow: hidden;
+  font: var(--type-ui);
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ss-engine {
+  flex: none;
+  margin-left: auto;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.ss-meta {
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+.ss-exchange {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ss-more {
+  margin: var(--sp-2) var(--sp-3);
+}
+.ss-preview {
+  max-height: 420px;
+  padding: var(--sp-3);
+  overflow-y: auto;
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+}
+.ss-msgs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.ss-msgs .msg-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.ss-warn {
+  margin-top: var(--sp-3);
+  padding: var(--sp-3);
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: var(--radius-md);
+}
+.ss-warn p {
+  margin: 0 0 var(--sp-2);
+}
+.ss-warn-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+}

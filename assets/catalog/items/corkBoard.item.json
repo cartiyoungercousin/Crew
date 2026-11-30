@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "corkBoard",
+  "name": "Cork Board",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 45
+  },
+  "comfort": 1,
+  "def": "corkBoard",
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dz": 0.023
+  },
+  "height": 0.7,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "white",
+      "name": "White frame",
+      "swatch": "#FFF9EE"
+    },
+    {
+      "id": "sage",
+      "name": "Sage frame",
+      "swatch": "#8EAE8A"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall art",
+    "office",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/corkBoard",
+  "license": "Crew-Original",
+  "rooms": [
+    "office",
+    "work",
+    "nook",
+    "meeting",
+    "lounge"
+  ]
+}

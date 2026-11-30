@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "aquarium",
+  "name": "Reef Aquarium",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 950
+  },
+  "comfort": 12,
+  "def": "aquarium",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.5
+  },
+  "height": 1.4,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "statement",
+    "calm",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/aquarium",
+  "license": "Crew-Original"
+}

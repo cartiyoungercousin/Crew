@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "kettleGrill",
+  "name": "Kettle Grill",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 340
+  },
+  "comfort": 5,
+  "def": "kettleGrill",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 1.25,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "yard",
+    "kitchen",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/kettleGrill",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}
