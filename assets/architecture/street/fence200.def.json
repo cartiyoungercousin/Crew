@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "street/fence200",
+  "set": "street",
+  "module": "fence200",
+  "kind": "fence",
+  "class": "module",
+  "description": "Picket fence 2 m (1.0 m high)",
+  "model": "architecture/street/fence200",
+  "size": {
+    "d": 0.066,
+    "h": 0.875,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.985,
+      0.052
+    ],
+    "min": [
+      -1,
+      0.11,
+      -0.014
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.066,
+    "dx": 0,
+    "dz": 0.019
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "fence",
+        "fencePost",
+        "gate"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "fence",
+        "fencePost",
+        "gate"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "picket": "#FFF9EE",
+    "rail": "#E8D9C4"
+  },
+  "tris": 848,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "fence",
+    "lot"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "pool/basinSteps",
+  "set": "pool",
+  "module": "basinSteps",
+  "kind": "basin",
+  "class": "pool",
+  "description": "Pool steps cell, 2 m wide: three treads into the water. Outside toward -z",
+  "model": "architecture/pool/basinSteps",
+  "size": {
+    "d": 1.25,
+    "h": 1.45,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0,
+      0.5
+    ],
+    "min": [
+      -1,
+      -1.45,
+      -0.75
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 1.25,
+    "dx": 0,
+    "dz": -0.125
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "n",
+      "kind": "pool-cell",
+      "x": 0,
+      "y": 0,
+      "z": -0.5
+    },
+    {
+      "accepts": [
+        "pool"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "s",
+      "kind": "pool-cell",
+      "x": 0,
+      "y": 0,
+      "z": 0.5
+    },
+    {
+      "accepts": [
+        "water"
+      ],
+      "id": "water",
+      "kind": "water",
+      "x": 0,
+      "y": -0.15,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e",
+      "kind": "pool-cell",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "pool",
+        "deck"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "w",
+      "kind": "pool-cell",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "perch": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.62
+    },
+    "swim": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.15,
+      "yaw": 0,
+      "z": 0
+    },
+    "wade_a": {
+      "x": -0.5,
+      "y": -0.35,
+      "yaw": 0,
+      "z": -0.17
+    },
+    "wade_b": {
+      "x": 0.5,
+      "y": -0.35,
+      "yaw": 0,
+      "z": -0.17
+    }
+  },
+  "materials": {
+    "coping": "#F5E7D2",
+    "poolTile": "#BFE6EE",
+    "poolTileDark": "#8FCEDD",
+    "poolTileLight": "#CDEFF4"
+  },
+  "meta": {
+    "footprint2": {
+      "d": 1,
+      "w": 2
+    },
+    "pool": {
+      "cell": 1,
+      "coping": 0.25,
+      "depth": 1.4,
+      "waterY": -0.15
+    }
+  },
+  "tris": 206,
+  "budget": {
+    "class": "pool",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "pool",
+    "steps"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/pool.py"
+  }
+}

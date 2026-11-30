@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "id": "lampRoundTable",
+  "name": "Round Table Lamp",
+  "category": "light",
+  "price": {
+    "currency": "beans",
+    "amount": 50
+  },
+  "comfort": 2,
+  "def": "lampRoundTable",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.45,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "lamps"
+  ],
+  "thumbnail": "ui/catalog/lampRoundTable",
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "interior/lampPool",
+  "set": "interior",
+  "module": "lampPool",
+  "kind": "dressing",
+  "class": "module",
+  "description": "Warm light pool decal for the floor under a lamp: three concentric alpha rings (0.18 / 0.12 / 0.07) of #FFC98A, radius 0.9 m",
+  "model": "architecture/interior/lampPool",
+  "size": {
+    "d": 1.8,
+    "h": 0,
+    "w": 1.8
+  },
+  "bbox": {
+    "max": [
+      0.9,
+      0.005,
+      0.9
+    ],
+    "min": [
+      -0.9,
+      0.005,
+      -0.9
+    ]
+  },
+  "footprint": {
+    "w": 1.8,
+    "d": 1.8,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "floor"
+      ],
+      "id": "floor",
+      "kind": "decal",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "centre": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.005,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "pool",
+    "pool2",
+    "pool3"
+  ],
+  "alpha": {
+    "pool": 0.18,
+    "pool2": 0.12,
+    "pool3": 0.07
+  },
+  "materials": {
+    "pool": "#FFC98A",
+    "pool2": "#FFC98A",
+    "pool3": "#FFC98A"
+  },
+  "meta": {
+    "attach": {
+      "frame": "origin on the floor under a lamp; lift y by the rug's height when the lamp stands on a rug",
+      "to": "floor"
+    },
+    "toggle": {
+      "by_day": "hide or fade to alpha 0",
+      "emissive": [
+        "pool",
+        "pool2",
+        "pool3"
+      ]
+    }
+  },
+  "tris": 98,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "dressing",
+    "lamp",
+    "decal",
+    "emissive"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

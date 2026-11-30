@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 2.1,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "holidayTree"
+  },
+  "note": "Holiday Tree: built in code (house/world/catalog), 1 x 1 x 2.1 m (w x d x h), front is +z. A trimmed fir with baubles, a star and warm lights."
+}

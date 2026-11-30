@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "house/bayBase300",
+  "set": "house",
+  "module": "bayBase300",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Bay window base: three brick facets from the terrain to +0.155, a stone-pale cap and the bay floor (top at y = 0); origin = wall line centre",
+  "model": "architecture/house/bayBase300",
+  "lods": [
+    "architecture/house/bayBase300.lod1",
+    "architecture/house/bayBase300.lod2"
+  ],
+  "size": {
+    "d": 0.8128,
+    "h": 0.455,
+    "w": 3.1089
+  },
+  "bbox": {
+    "max": [
+      1.5544,
+      0.155,
+      0
+    ],
+    "min": [
+      -1.5544,
+      -0.3,
+      -0.8128
+    ]
+  },
+  "footprint": {
+    "w": 3.109,
+    "d": 0.813,
+    "dx": 0,
+    "dz": -0.406
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "bay"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.123
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brickA": "#D9805F",
+    "brickB": "#C9715A",
+    "brickC": "#E39577",
+    "brickCap": "#E8B99A",
+    "floorBay": "#E3BE94",
+    "mortar": "#F0DFC8"
+  },
+  "tris": 460,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "bay",
+    "plinth"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

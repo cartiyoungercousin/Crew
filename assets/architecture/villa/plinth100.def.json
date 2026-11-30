@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "villa/plinth100",
+  "set": "villa",
+  "module": "plinth100",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "Stone base band 1.00 m (terrain -0.3 to +0.2)",
+  "model": "architecture/villa/plinth100",
+  "size": {
+    "d": 0.042,
+    "h": 0.525,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      0.225,
+      -0.095
+    ],
+    "min": [
+      -0.5,
+      -0.3,
+      -0.137
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.042,
+    "dx": 0,
+    "dz": -0.116
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": -0.095
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": -0.095
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "baseStone": "#B9B4B0",
+    "baseStoneB": "#CBC6C0",
+    "frame": "#5A4636"
+  },
+  "tris": 24,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

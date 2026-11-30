@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "house/porchRoofEndL200",
+  "set": "house",
+  "module": "porchRoofEndL200",
+  "kind": "porch",
+  "class": "large",
+  "description": "Porch shed roof bay 2 m with a rake board on its -x side",
+  "model": "architecture/house/porchRoofEndL200",
+  "size": {
+    "d": 2.285,
+    "h": 0.6267,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      2.7267,
+      -0.05
+    ],
+    "min": [
+      -1,
+      2.1,
+      -2.335
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 2.285,
+    "dx": 0,
+    "dz": -1.192
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porchPost"
+      ],
+      "id": "post-",
+      "kind": "attach",
+      "x": -1,
+      "y": 2.1,
+      "z": -2.1
+    },
+    {
+      "accepts": [
+        "porchPost"
+      ],
+      "id": "post+",
+      "kind": "attach",
+      "x": 1,
+      "y": 2.1,
+      "z": -2.1
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.5967,
+      "z": -0.05
+    },
+    {
+      "accepts": [
+        "porchSwing"
+      ],
+      "id": "swing",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.354,
+      "z": -1.2
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "swing": {
+      "x": 0,
+      "y": 2.354,
+      "yaw": 3.1416,
+      "z": -1.2
+    }
+  },
+  "materials": {
+    "bead": "#FFF9EE",
+    "beadB": "#EFE2CC",
+    "roofA": "#6F7F96",
+    "roofB": "#64748D",
+    "roofC": "#7B8BA2",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "porchRoof": {
+      "depth": 2.3,
+      "edgeY": 2.3,
+      "end": "-x",
+      "postZ": -2.1,
+      "wallY": 2.697
+    }
+  },
+  "tris": 184,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "roof",
+    "end"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

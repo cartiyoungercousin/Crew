@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "interior/dl200",
+  "set": "interior",
+  "module": "dl200",
+  "kind": "leaf",
+  "class": "module",
+  "description": "Interior double door leaves (nodes leaf_l, leaf_r), fits d200",
+  "model": "architecture/interior/dl200",
+  "size": {
+    "d": 0.16,
+    "h": 2.04,
+    "w": 1.9
+  },
+  "bbox": {
+    "max": [
+      0.95,
+      2.04,
+      0.08
+    ],
+    "min": [
+      -0.95,
+      0,
+      -0.08
+    ]
+  },
+  "footprint": {
+    "w": 1.9,
+    "d": 0.16,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "id": "hinge_l",
+      "kind": "hinge",
+      "x": -0.95,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "door"
+      ],
+      "id": "hinge_r",
+      "kind": "hinge",
+      "x": 0.95,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "leaf_l",
+    "leaf_r"
+  ],
+  "materials": {
+    "brass": "#E8C547",
+    "door": "#D9A877",
+    "doorField": "#E2B98A",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "swing": {
+      "axis": "y",
+      "nodes": [
+        "leaf_l",
+        "leaf_r"
+      ],
+      "open_deg": 100
+    }
+  },
+  "tris": 832,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "leaf",
+    "double"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

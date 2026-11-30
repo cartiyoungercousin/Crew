@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "hangingPans",
+  "name": "Hanging Pans",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 70
+  },
+  "comfort": 2,
+  "def": "hangingPans",
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dx": -0.006,
+    "dz": 0.067
+  },
+  "height": 0.53,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky enamel",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "coral",
+      "name": "Coral enamel",
+      "swatch": "#F28B82"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/hangingPans",
+  "license": "Crew-Original",
+  "rooms": [
+    "kitchen"
+  ]
+}

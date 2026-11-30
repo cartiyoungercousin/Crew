@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "clawMachine",
+  "name": "Claw Machine",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 580
+  },
+  "comfort": 6,
+  "def": "clawMachine",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 1.9,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "game",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/clawMachine",
+  "license": "Crew-Original"
+}

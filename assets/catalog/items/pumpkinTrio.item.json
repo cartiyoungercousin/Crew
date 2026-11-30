@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "pumpkinTrio",
+  "name": "Pumpkin Trio",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 45
+  },
+  "comfort": 2,
+  "def": "pumpkinTrio",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "height": 0.3,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "seasonal",
+    "autumn",
+    "yard"
+  ],
+  "thumbnail": "ui/catalog/pumpkinTrio",
+  "license": "Crew-Original"
+}

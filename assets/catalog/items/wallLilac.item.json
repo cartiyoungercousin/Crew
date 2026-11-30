@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallLilac",
+  "name": "Lilac Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 80
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallLilac",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#E9DEF5",
+      "#C9B6E0"
+    ]
+  }
+}

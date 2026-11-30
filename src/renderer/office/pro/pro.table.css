@@ -1,0 +1,94 @@
+/* Professional mode: the agent table, tightened. */
+
+:root[data-mode='pro'] .dash-row {
+  min-height: 0;
+  padding-top: 0;
+  padding-bottom: 2px;
+}
+:root[data-mode='pro'] .dash-toggle {
+  min-height: 28px;
+}
+:root[data-mode='pro'] .dash-time {
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+  white-space: nowrap;
+}
+:root[data-mode='pro'] .dash-task {
+  font: var(--type-small);
+  color: var(--c-text);
+}
+:root[data-mode='pro'] .dash-meta {
+  margin-top: 0;
+  font: var(--type-small);
+  line-height: 15px;
+}
+
+/* the status: the badge shape and the word, no tinted pill around them */
+:root[data-mode='pro'] .dash-status[data-status] {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--c-text);
+  font-weight: 500;
+}
+:root[data-mode='pro'] .dash-status[data-status='waiting'] {
+  color: var(--st-waiting-deep);
+  font-weight: 600;
+}
+:root[data-mode='pro'] .dash-status[data-status='error'],
+:root[data-mode='pro'] .dash-status[data-status='blocked'] {
+  color: var(--st-error-deep);
+  font-weight: 600;
+}
+
+/* the row's actions are words, not icons: Chat, Run, Review, Stop */
+:root[data-mode='pro'] .dash-actions {
+  flex-wrap: nowrap;
+  gap: var(--sp-1);
+}
+:root[data-mode='pro'] .dash-actions > button:not(.dash-stop) {
+  width: auto;
+  min-width: 0;
+  height: var(--h-compact);
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-2);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+:root[data-mode='pro'] .dash-actions > button:not(.dash-stop) .icon {
+  display: none;
+}
+:root[data-mode='pro'] .dash-actions > button:not(.dash-stop):hover:not(:disabled) {
+  border-color: var(--c-line-strong-hover);
+  background: var(--c-raised);
+  color: var(--c-text);
+}
+:root[data-mode='pro'] .dash-actions > button:nth-child(1)::before {
+  content: 'Chat';
+}
+:root[data-mode='pro']
+  .dash-actions
+  > button:nth-child(2):not(.dash-reviews):not(.dash-stop)::before {
+  content: 'Run';
+}
+:root[data-mode='pro'] .dash-actions > button.dash-reviews::before {
+  content: 'Review';
+}
+:root[data-mode='pro'] .dash-actions .dash-stop {
+  gap: 0;
+  height: var(--h-compact);
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-2);
+  font: var(--type-small);
+}
+:root[data-mode='pro'] .dash-actions .dash-stop .icon {
+  display: none;
+}
+:root[data-mode='pro'] .dash-badge {
+  margin-left: var(--sp-1);
+}

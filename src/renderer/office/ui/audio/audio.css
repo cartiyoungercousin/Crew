@@ -1,0 +1,30 @@
+
+
+.mute-button[data-muted='true'] {
+  color: var(--c-text-3);
+}
+
+.au-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.au-row output {
+  color: var(--c-text-2);
+  font: var(--type-small);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* Sound style and the preview buttons: a wider label column than the sliders (the label is longer). */
+.au-style,
+.au-preview {
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: var(--sp-3);
+}
+.au-preview-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}

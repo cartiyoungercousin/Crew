@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "tower/ledge200",
+  "set": "tower",
+  "module": "ledge200",
+  "kind": "ledge",
+  "class": "facade",
+  "description": "Setback ledge 2.00 m (a corbelled cream string course)",
+  "model": "architecture/tower/ledge200",
+  "size": {
+    "d": 0.3,
+    "h": 0.4,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.35,
+      -0.115
+    ],
+    "min": [
+      -1,
+      -0.05,
+      -0.415
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.3,
+    "dx": 0,
+    "dz": -0.265
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ledge"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "ledge"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "ledgePlanter"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "planter",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.35,
+      "z": -0.265
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stoneA": "#DDD0BA",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "a floor line at about 2/3 of the height; y = 0 at the wall top of the storey below",
+      "level": "setback"
+    }
+  },
+  "tris": 26,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ledge",
+    "setback"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

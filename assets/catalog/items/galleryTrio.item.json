@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "galleryTrio",
+  "name": "Gallery Trio",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 220
+  },
+  "comfort": 5,
+  "def": "galleryTrio",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.25
+  },
+  "height": 0.6,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall art",
+    "art"
+  ],
+  "thumbnail": "ui/catalog/galleryTrio",
+  "license": "Crew-Original"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "holidayTree",
+  "name": "Holiday Tree",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 240
+  },
+  "comfort": 9,
+  "def": "holidayTree",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 2.1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "plants",
+    "seasonal",
+    "winter",
+    "lights"
+  ],
+  "thumbnail": "ui/catalog/holidayTree",
+  "license": "Crew-Original"
+}

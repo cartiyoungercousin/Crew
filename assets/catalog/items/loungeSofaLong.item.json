@@ -1,0 +1,54 @@
+{
+  "schema": 2,
+  "id": "loungeSofaLong",
+  "name": "Chaise Sofa",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 520
+  },
+  "comfort": 12,
+  "def": "loungeSofaLong",
+  "footprint": {
+    "w": 2,
+    "d": 1.75
+  },
+  "height": 0.89,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "#EE8FB8"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "sofa",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/loungeSofaLong",
+  "license": "CC0-1.0",
+  "rest": "sofa"
+}

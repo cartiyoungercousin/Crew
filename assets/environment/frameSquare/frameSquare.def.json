@@ -1,0 +1,52 @@
+{
+  "model": "environment/frameSquare/frameSquare",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.25,
+    "dz": 0.027
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "cloud": "#FFFDF6",
+    "frame": "#A9794F",
+    "hillA": "#8CC98A",
+    "hillB": "#5FA873",
+    "mount": "#FFF9EE",
+    "sky": "#BFE3F5",
+    "sun": "#E8C547",
+    "sky_dusk": "#CDB6EA",
+    "sun_dusk": "#EE8FB8",
+    "hillA_dusk": "#8E9BEA",
+    "hillB_dusk": "#6F7CD0",
+    "frame_dusk": "#8A5A3B",
+    "sky_peach": "#F6C9B8",
+    "sun_peach": "#F28B82",
+    "hillA_peach": "#F6B26B",
+    "hillB_peach": "#E0906A",
+    "frame_peach": "#FFF9EE",
+    "sky_mist": "#D5DEF0",
+    "sun_mist": "#FFFDF6",
+    "hillA_mist": "#9FB3D6",
+    "hillB_mist": "#7A93BE",
+    "frame_mist": "#DCD6CC"
+  },
+  "height": 0.55,
+  "mountY": 1.45,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_frame_square.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_frame_square.py): a timber frame round a cream mount, a sun-over-hills print with a cloud. Three colourways."
+}

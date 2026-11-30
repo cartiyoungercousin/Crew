@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "id": "computerKeyboard",
+  "name": "Keyboard",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 40
+  },
+  "comfort": 0,
+  "def": "computerKeyboard",
+  "footprint": null,
+  "height": 0.04,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "desk",
+    "tech"
+  ],
+  "thumbnail": "ui/catalog/computerKeyboard",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

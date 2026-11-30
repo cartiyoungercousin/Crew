@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "villa/screen100",
+  "set": "villa",
+  "module": "screen100",
+  "kind": "screen",
+  "class": "facade",
+  "description": "Timber slat screen 1 m, full height",
+  "model": "architecture/villa/screen100",
+  "size": {
+    "d": 0.08,
+    "h": 3,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      3,
+      -0.305
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.385
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.08,
+    "dx": 0,
+    "dz": -0.345
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "screen"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": -0.345
+    },
+    {
+      "accepts": [
+        "screen"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": -0.345
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.095
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "frame": "#5A4636",
+    "slat": "#D9A877",
+    "slatDark": "#C99863"
+  },
+  "tris": 286,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "screen",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

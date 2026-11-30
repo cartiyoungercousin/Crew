@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "pathStones",
+  "name": "Stone Path",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 80
+  },
+  "comfort": 2,
+  "def": "pathStones",
+  "footprint": {
+    "w": 0.75,
+    "d": 2
+  },
+  "height": 0.05,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "paths"
+  ],
+  "thumbnail": "ui/catalog/pathStones",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

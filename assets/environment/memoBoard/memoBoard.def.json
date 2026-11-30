@@ -1,0 +1,38 @@
+{
+  "model": "environment/memoBoard/memoBoard",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25,
+    "dz": 0.028
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "board": "#FFFDF6",
+    "butter": "#E8C547",
+    "coral": "#F28B82",
+    "frame": "#DCD6CC",
+    "mint": "#7CC9A2",
+    "sky": "#74B9E8",
+    "frame_mint": "#7CC9A2",
+    "frame_butter": "#E8C547"
+  },
+  "height": 0.6,
+  "mountY": 1.2,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_memo_board.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_memo_board.py): the fridge whiteboard, with a to-do list, a heart, a marker tray and three magnets holding slips of paper."
+}

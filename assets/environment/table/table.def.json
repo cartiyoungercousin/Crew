@@ -1,0 +1,52 @@
+{
+  "model": "environment/table/table",
+  "scale": [1.4269, 1.682, 1.6779],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.2,
+    "d": 0.75
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": -1.2,
+      "yaw": 0
+    },
+    "tray": {
+      "x": -0.25,
+      "y": 0.55,
+      "z": 0
+    },
+    "seats": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0.775,
+        "yaw": -3.141
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": -0.775,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "paint": {
+    "texture": "textures/wood_table_001",
+    "tint": "#D9A877",
+    "metersPerRepeat": 1.8,
+    "materials": ["wood"],
+    "saturation": 0.15,
+    "contrast": 0.4,
+    "luminance": 0.96
+  },
+  "note": "Inbox table and review desk (same model, different sign)."
+}

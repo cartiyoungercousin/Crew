@@ -1,0 +1,709 @@
+/* The chat's composer and its panel chrome */
+
+.chat-input {
+  gap: var(--sp-2);
+}
+.composer-box {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+  transition:
+    border-color var(--dur-fast) var(--ease-standard),
+    background-color var(--dur-fast) var(--ease-standard),
+    box-shadow var(--dur-fast) var(--ease-standard);
+}
+.composer-box:hover {
+  border-color: var(--c-line-strong);
+}
+.composer-box:focus-within {
+  border-color: var(--c-line-strong-hover);
+  background: var(--c-raised);
+  box-shadow: 0 0 0 var(--border-w) color-mix(in srgb, var(--c-focus) 28%, transparent);
+}
+.composer-box[data-over='true'] {
+  border-color: var(--c-focus);
+  background: color-mix(in srgb, var(--c-focus) 8%, var(--c-raised));
+}
+/* a message went: one soft ring in the "done" colour that fades out (chat/useSentPulse.ts) */
+.composer-box[data-sent='true'] {
+  animation: cz-sent-ring var(--dur-camera) var(--ease-standard) backwards;
+}
+@keyframes cz-sent-ring {
+  from {
+    border-color: var(--st-done);
+    box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--st-done) 38%, transparent);
+  }
+}
+/* Reduced motion collapses the fade to 1ms */
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-reduced-motion='off']) .composer-box[data-sent='true'] {
+    border-color: var(--st-done);
+    box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--st-done) 38%, transparent);
+  }
+}
+:root[data-reduced-motion='on'] .composer-box[data-sent='true'] {
+  border-color: var(--st-done);
+  box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--st-done) 38%, transparent);
+}
+/* the text box has no frame of its own: the surface around it has one */
+.composer-box > textarea,
+.composer-box > textarea:hover:not(:disabled),
+.composer-box > textarea:focus {
+  min-height: 44px;
+  padding: var(--sp-3) var(--sp-3) var(--sp-1);
+  border: 0;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  background: transparent;
+  box-shadow: none;
+  outline: none;
+  overflow-y: hidden;
+}
+.composer-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+  padding: var(--sp-1) var(--sp-2) var(--sp-2);
+}
+.composer-bar .chat-input-spacer {
+  flex: 1;
+  min-width: 0;
+}
+.composer-bar > button {
+  flex: none;
+}
+.composer-send {
+  min-width: 64px;
+}
+/* model, effort and permission mode */
+.composer-bar > .pickers {
+  display: flex;
+  flex: 0 1 auto;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+.pick-chip {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  max-width: 150px;
+  padding: 0 var(--sp-1);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.pick-chip .icon {
+  flex: none;
+  color: var(--c-text-3);
+}
+.pick-chip .pick-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pick-chip .pick-caret {
+  opacity: 0.7;
+}
+.pick-chip:hover:not(:disabled),
+.pick-chip[aria-expanded='true'] {
+  color: var(--c-text);
+}
+.pick-chip[aria-expanded='true'] {
+  background: color-mix(in srgb, var(--c-text) 7%, transparent);
+}
+.pick-chip:disabled {
+  opacity: 0.55;
+}
+/* an effort the user picked, and the modes that do more without asking, are marked so they are never forgotten */
+.pick-chip[data-set='true'] .icon,
+.pick-chip[data-profile='plan'] .icon {
+  color: var(--st-working-deep);
+}
+.pick-chip[data-profile='accept_edits'] .icon,
+.pick-chip[data-profile='auto'] .icon,
+.pick-chip[data-profile='auto'] .pick-text {
+  color: var(--st-waiting-deep);
+}
+/* Stop: a square and its word; the word goes when the bar is narrow */
+.composer-stop {
+  gap: var(--sp-1);
+  padding: 0 var(--sp-2);
+}
+/* the toolbar adapts to the room it has (a narrow panel, a small tile) instead of overlapping. */
+.composer-bar {
+  container: composer / inline-size;
+}
+@container composer (max-width: 560px) {
+  .pick-chip .pick-caret {
+    display: none;
+  }
+}
+@container composer (max-width: 470px) {
+  .pick-chip .icon {
+    display: none;
+  }
+  .pickers > button.pick-chip {
+    /* button.compact sets 12 px sides; 6 px here lets "Sonnet 5.5" show whole in a 380 px panel */
+    padding: 0 6px;
+  }
+  .pick-chip[data-profile='plan'] .pick-text,
+  .pick-chip[data-set='true'] .pick-text {
+    color: var(--st-working-deep);
+  }
+  .pick-chip[data-profile='accept_edits'] .pick-text {
+    color: var(--st-waiting-deep);
+  }
+  /* in a narrow bar the effort is its gauge (tinted when a level is set */
+  .pick-chip[data-picker='effort'] .icon:not(.pick-caret) {
+    display: inline-block;
+  }
+  .pick-chip[data-picker='effort'] .pick-text {
+    display: none;
+  }
+  /* the mode is what the agent may do: it never shrinks to an ellipsis */
+  .pick-chip[data-picker='mode'] {
+    flex-shrink: 0;
+  }
+}
+/* stop and send: an arrow and its words; the words go before anything else in a busy bar (the tooltip names it) */
+.composer-stopsend {
+  gap: var(--sp-1);
+  padding: 0 var(--sp-2);
+}
+/* while busy the bar holds Stop, Stop and send and Queue */
+.composer-bar[data-busy='true'] > .pickers {
+  flex-shrink: 0;
+}
+@container composer (max-width: 520px) {
+  .composer-stopsend-label {
+    display: none;
+  }
+}
+@container composer (max-width: 360px) {
+  .composer-bar[data-busy='true'] .mic-button {
+    display: none;
+  }
+}
+/* the narrowest busy bar: the mode is its tinted shield (the tooltip names it) */
+@container composer (max-width: 300px) {
+  .composer-bar[data-busy='true'] .pick-chip[data-picker='mode'] .pick-text {
+    display: none;
+  }
+  .composer-bar[data-busy='true'] .pick-chip[data-picker='mode'] .icon:not(.pick-caret) {
+    display: inline-block;
+  }
+}
+@container composer (max-width: 420px) {
+  .composer-stop-label {
+    display: none;
+  }
+  .composer-bar[data-busy='true'] .pick-chip[data-picker='model'],
+  .composer-bar[data-busy='true'] .pick-chip[data-picker='effort'] {
+    display: none;
+  }
+}
+@container composer (max-width: 280px) {
+  .pick-chip[data-picker='effort'] {
+    display: none;
+  }
+}
+@container composer (max-width: 240px) {
+  .pick-chip[data-picker='model'] {
+    display: none;
+  }
+}
+@container composer (max-width: 200px) {
+  .composer-bar > .pickers {
+    display: none;
+  }
+}
+
+/* the menu a chip opens: floats over the chat above the composer, nothing under it moves */
+.composer-box {
+  position: relative;
+}
+.pick-menu,
+.slash-menu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + var(--sp-1));
+  left: 0;
+  z-index: var(--z-menu);
+  display: flex;
+  flex-direction: column;
+  max-height: min(420px, 62vh);
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: var(--sp-1);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.pick-menu-title {
+  padding: var(--sp-1) var(--sp-2) 2px;
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+}
+.pick-menu-body {
+  display: flex;
+  flex-direction: column;
+}
+.pick-option {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  column-gap: var(--sp-2);
+  row-gap: 1px;
+  align-items: baseline;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 5px var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--c-text);
+  font: var(--type-ui);
+  text-align: left;
+  white-space: normal;
+}
+.pick-option:hover:not(:disabled),
+.pick-option:focus-visible {
+  background: color-mix(in srgb, var(--c-focus) 10%, transparent);
+  outline: none;
+}
+.pick-option[aria-checked='true'] .pick-option-name {
+  font-weight: 600;
+}
+.pick-check {
+  display: grid;
+  grid-row: 1 / span 2;
+  place-items: center;
+  align-self: center;
+  color: var(--c-focus);
+}
+.pick-option-name {
+  grid-column: 2;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pick-option-note {
+  grid-column: 2;
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+/* the model menu: families as small headings, each version with the id the CLI receives on the same line */
+.pick-group {
+  display: flex;
+  flex-direction: column;
+}
+.pick-group-title {
+  padding: var(--sp-1) var(--sp-2) 0 calc(var(--sp-2) * 2 + 18px);
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+}
+.pick-option[data-id-note='true'] {
+  grid-template-columns: 18px minmax(0, 1fr) auto;
+}
+.pick-option[data-id-note='true'] .pick-check {
+  grid-row: 1;
+}
+.pick-option-id {
+  grid-column: 3;
+  grid-row: 1;
+  padding: 0;
+  background: none;
+  color: var(--c-text-3);
+  font: var(--type-code);
+}
+/* in a tight bar the effort gives way before the model (the model's version is what the user reads here) */
+.pick-chip[data-picker='model'] {
+  max-width: 220px;
+  flex-shrink: 1;
+}
+.pick-chip[data-picker='effort'] {
+  flex-shrink: 4;
+  min-width: 28px;
+}
+/* The permission mode is never cut to an ellipsis: model and effort give way first */
+.pick-chip[data-picker='mode'] {
+  flex-shrink: 0;
+  max-width: none;
+}
+.composer-bar[data-busy='true'] .pick-prefix {
+  display: none;
+}
+@container composer (max-width: 560px) {
+  .pick-prefix {
+    display: none;
+  }
+}
+.pick-used {
+  color: var(--c-text-3);
+}
+@container composer (max-width: 560px) {
+  .pick-used {
+    display: none;
+  }
+}
+.pick-option-other .pick-option-name {
+  color: var(--c-text-2);
+}
+.pick-other {
+  display: flex;
+  gap: var(--sp-1);
+  padding: var(--sp-1) var(--sp-2);
+}
+.pick-other input {
+  flex: 1;
+  min-width: 0;
+}
+.pick-menu-foot {
+  margin: var(--sp-1) 0 0;
+  padding: var(--sp-1) var(--sp-2) 2px;
+  border-top: var(--border-hair) solid var(--c-border);
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+}
+.pick-warning {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-2);
+  border-radius: var(--radius-sm);
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+  font: var(--type-small);
+}
+.pick-warning p {
+  margin: 0;
+}
+.pick-warning-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+}
+
+/* the slash-command list: one row per command, the name in mono */
+.slash-item {
+  display: grid;
+  grid-template-columns: minmax(120px, auto) minmax(0, 1fr) auto;
+  column-gap: var(--sp-3);
+  align-items: baseline;
+  padding: 6px var(--sp-2);
+  border-radius: var(--radius-sm);
+  color: var(--c-text);
+  font: var(--type-small);
+  cursor: pointer;
+}
+.slash-item[aria-selected='true'] {
+  background: color-mix(in srgb, var(--c-focus) 12%, transparent);
+}
+.slash-name {
+  font-family: var(--font-mono);
+  font-size: var(--mono-scale);
+  white-space: nowrap;
+}
+.slash-args {
+  color: var(--c-text-3);
+}
+.slash-summary {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--c-text-2);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.slash-tag {
+  padding: 0 var(--sp-1);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-sm);
+  color: var(--c-text-3);
+  font: var(--type-micro);
+}
+.slash-foot {
+  padding: var(--sp-1) var(--sp-2) 2px;
+  color: var(--c-text-3);
+  font: var(--type-micro);
+}
+
+/* a calm line under the box: the keys. Always there (so nothing moves), shown while the box has focus. */
+.composer-hint {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1) var(--sp-3);
+  min-height: 16px;
+  margin: 0;
+  padding: 0 var(--sp-1);
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+  opacity: 0;
+  transition: opacity var(--dur-base) var(--ease-standard);
+}
+.chat-input:focus-within .composer-hint {
+  opacity: 1;
+}
+.composer-hint kbd {
+  padding: 0 var(--sp-1);
+  font-size: var(--mono-scale);
+}
+
+.composer-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: var(--sp-1) var(--sp-1) var(--sp-1) var(--sp-3);
+  border-radius: var(--radius-sm);
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+  font: var(--type-small);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+
+.attach-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+  max-height: 124px;
+  margin: 0;
+  padding: var(--sp-2) var(--sp-2) 0;
+  overflow-y: auto;
+  list-style: none;
+  white-space: normal;
+}
+/* under the box: two chips to a row, each with its name over its size, so ten files stay a short stack */
+.composer-box .attach-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+}
+.composer-box .attach-chip {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) auto;
+  column-gap: var(--sp-2);
+  width: auto;
+}
+.composer-box .attach-thumb {
+  grid-row: 1 / span 2;
+}
+.composer-box .attach-name {
+  grid-column: 2;
+  max-width: none;
+  align-self: end;
+}
+.composer-box .attach-size {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  font: var(--type-micro);
+}
+.composer-box .attach-chip > .attach-remove {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+}
+.attach-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  max-width: 100%;
+  min-height: 36px;
+  padding: 2px var(--sp-1) 2px 2px;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-sm);
+  background: var(--c-panel);
+  color: var(--c-text);
+  font: var(--type-small);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.attach-thumb {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+}
+.attach-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.attach-name {
+  min-width: 0;
+  max-width: 190px;
+  overflow: hidden;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.attach-size {
+  flex: none;
+  color: var(--c-text-3);
+  font-variant-numeric: tabular-nums;
+}
+.attach-chip > .attach-remove {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 22px;
+  min-width: 22px;
+  height: 22px;
+  min-height: 22px;
+  padding: 0;
+  background: transparent;
+  color: var(--c-text-2);
+}
+.attach-chip > .attach-remove:hover:not(:disabled) {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+/* files a sent message carried: quiet, under the words */
+.attach-chips-sent {
+  max-height: none;
+  padding: var(--sp-2) 0 0;
+}
+.attach-chips-sent .attach-chip {
+  min-height: 28px;
+  padding-right: var(--sp-2);
+  background: color-mix(in srgb, var(--c-panel) 70%, transparent);
+}
+.attach-chips-sent .attach-thumb {
+  width: 24px;
+  height: 24px;
+}
+.msg-user .attach-chips-sent .attach-name {
+  max-width: 160px;
+}
+
+.chat-drop {
+  position: absolute;
+  inset: var(--sp-2);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  border: var(--border-w) dashed var(--c-focus);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--c-panel) 90%, transparent);
+  color: var(--c-text);
+  font: var(--type-ui);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-fast) var(--ease-standard);
+}
+.chat[data-dragging='true'] .chat-drop {
+  opacity: 1;
+}
+
+.chat {
+  transition: width var(--dur-slow) var(--ease-enter);
+}
+.chat[data-resizing='true'] {
+  transition: none;
+  user-select: none;
+}
+.chat[data-size='large'] {
+  --chat-width: min(72vw, 1040px);
+}
+.chat[data-size='full'] {
+  --chat-width: calc(100vw - var(--sp-3) * 2);
+  margin-left: var(--sp-3);
+}
+/* Pro: the panel is a split pane with no margin, so the whole window is the whole width */
+:root[data-mode='pro'] .chat[data-size='full'] {
+  --chat-width: 100vw;
+  margin-left: 0;
+}
+/* a wide panel keeps the words in a readable column and the composer under it */
+.chat[data-size='large'] .chat-list,
+.chat[data-size='full'] .chat-list,
+.chat[data-size='large'] .chat-input,
+.chat[data-size='full'] .chat-input {
+  padding-inline: max(var(--pad-panel), calc((100% - 880px) / 2));
+}
+.chat[data-size='large'] .chat-header,
+.chat[data-size='full'] .chat-header,
+.chat[data-size='large'] .chat-status,
+.chat[data-size='full'] .chat-status {
+  padding-inline: max(var(--pad-panel), calc((100% - 880px) / 2));
+}
+
+.chat-resizer {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 3;
+  width: var(--sp-2);
+  cursor: col-resize;
+  touch-action: none;
+}
+.chat-resizer::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--border-w);
+  background: transparent;
+  transition: background-color var(--dur-fast) var(--ease-standard);
+}
+.chat-resizer:hover::after,
+.chat-resizer:focus-visible::after,
+.chat[data-resizing='true'] .chat-resizer::after {
+  background: var(--c-focus);
+}
+.chat-resizer:focus-visible {
+  outline: none;
+}
+
+/* a header with four buttons has less room for the meta line */
+.chat-role {
+  overflow: hidden;
+}
+.chat-role > span:last-child:not(.inline-edit) {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* the engine and model chip keeps its words while the role shortens (chat.css) */
+.chat-role > span.engine-chip:last-child {
+  flex: 0 0 auto;
+  min-width: 4ch;
+  max-width: 72%;
+}
+
+/* the expand control in a panel header (the shared panel chrome) */
+.panel-expand[aria-pressed='true'] {
+  color: var(--c-text);
+}
+/* Pro: the console's header buttons are words (pro.surfaces.css), so this one says its next step in a word too */
+:root[data-mode='pro'] .chat-header > button.icon-button[data-word]::before {
+  content: attr(data-word);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .attach-chip,
+  .composer-notice,
+  .pick-menu,
+  .slash-menu {
+    animation: none;
+  }
+}

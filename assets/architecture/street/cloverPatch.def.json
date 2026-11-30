@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "street/cloverPatch",
+  "set": "street",
+  "module": "cloverPatch",
+  "kind": "ground",
+  "class": "module",
+  "description": "Clover patch decal 1.6 m: trefoils and white blossoms on a darker green blot",
+  "model": "architecture/street/cloverPatch",
+  "size": {
+    "d": 1.6079,
+    "h": 0.005,
+    "w": 1.2081
+  },
+  "bbox": {
+    "max": [
+      0.571,
+      0.01,
+      0.7777
+    ],
+    "min": [
+      -0.6371,
+      0.005,
+      -0.8302
+    ]
+  },
+  "footprint": {
+    "w": 1.208,
+    "d": 1.608,
+    "dx": -0.033,
+    "dz": -0.026
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lawn"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "leaf": "#84AA76",
+    "patch": "#9BC48C"
+  },
+  "meta": {
+    "decal": {
+      "kind": "clover",
+      "size": 1.6
+    }
+  },
+  "tris": 327,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ground",
+    "decal",
+    "clover"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

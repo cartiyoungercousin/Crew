@@ -1,0 +1,54 @@
+{
+  "model": "environment/carSportsSedan/carSportsSedan",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2,
+    "d": 3.75
+  },
+  "anchors": {
+    "interact": {
+      "x": -1.46,
+      "z": 0.1,
+      "yaw": 1.5708
+    },
+    "seat": {
+      "node": "seat",
+      "nominalSeatY": 0.539,
+      "x": -0.4095,
+      "y": 0.539,
+      "z": 0.2,
+      "yaw": 0
+    },
+    "door": {
+      "x": -1.46,
+      "y": 0,
+      "z": 0.1,
+      "yaw": 1.5708
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "lods": [
+    "environment/carSportsSedan/carSportsSedan.lod1",
+    "environment/carSportsSedan/carSportsSedan.lod2"
+  ],
+  "height": 1.54,
+  "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+  ],
+  "source": {
+    "pack": "Kenney Car Kit",
+    "license": "CC0-1.0",
+    "model": "sedan-sports"
+  },
+  "note": "Sports Sedan: Kenney Car Kit model, scaled to 1.82 x 3.57 x 1.54 m (w x d x h), front is +z."
+}

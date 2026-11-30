@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "cottage/plantPotB",
+  "set": "cottage",
+  "module": "plantPotB",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Potted topiary for the porch deck: terracotta pot, a slim trunk and three stacked leafy balls (origin = foot, 1.6 m tall)",
+  "model": "architecture/cottage/plantPotB",
+  "size": {
+    "d": 0.409,
+    "h": 1.57,
+    "w": 0.43
+  },
+  "bbox": {
+    "max": [
+      0.215,
+      1.57,
+      0.2045
+    ],
+    "min": [
+      -0.215,
+      0,
+      -0.2045
+    ]
+  },
+  "footprint": {
+    "w": 0.43,
+    "d": 0.409,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porch"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "leaf": "#8CC98A",
+    "leafDark": "#5FA873",
+    "pot": "#E0906A",
+    "potRim": "#C97A56",
+    "trunk": "#A9794F"
+  },
+  "meta": {
+    "place": "on the porch deck either side of the door strip: x = the door centre -+ 1.35, z = -0.62, y = 0 (A on the left, B on the right)"
+  },
+  "tris": 334,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "decor",
+    "plant"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "id": "castle/iwall05",
+  "set": "castle",
+  "module": "iwall05",
+  "kind": "wall",
+  "class": "module",
+  "description": "Castle partition 0.50 m: limewash over stone, a stone base course",
+  "model": "architecture/castle/iwall05",
+  "size": {
+    "d": 0.18,
+    "h": 3,
+    "w": 0.5
+  },
+  "bbox": {
+    "max": [
+      0.25,
+      3,
+      0.09
+    ],
+    "min": [
+      -0.25,
+      0,
+      -0.09
+    ]
+  },
+  "footprint": {
+    "w": 0.5,
+    "d": 0.18,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "arch"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "arch"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stoneA": "#CFC5B3",
+    "wallA": "#F3EBDD",
+    "wallB": "#F3EBDD"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]",
+    "wallB": "wall.colors[0]"
+  },
+  "meta": {},
+  "tris": 32,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "wall",
+    "interior",
+    "limewash"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

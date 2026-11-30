@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "id": "cactusTall",
+  "name": "Tall Cactus",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 45
+  },
+  "comfort": 5,
+  "def": "cactusTall",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.8,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "plants"
+  ],
+  "thumbnail": "ui/catalog/cactusTall",
+  "license": "CC0-1.0"
+}

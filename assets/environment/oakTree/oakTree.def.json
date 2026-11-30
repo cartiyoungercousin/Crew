@@ -1,0 +1,28 @@
+{
+  "model": "environment/oakTree/oakTree",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.25,
+    "d": 2.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "lods": [
+    "environment/oakTree/oakTree.lod1",
+    "environment/oakTree/oakTree.lod2"
+  ],
+  "height": 4.4,
+  "source": {
+    "pack": "Quaternius Stylized Nature MegaKit",
+    "license": "CC0-1.0",
+    "model": "CommonTree_5"
+  },
+  "note": "Storybook Oak: Quaternius Stylized Nature MegaKit model, scaled to 2.306 x 2.65 x 4.4 m (w x d x h), front is +z."
+}

@@ -1,0 +1,37 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2,
+    "d": 4.5
+  },
+  "anchors": {
+    "door": {
+      "x": -1.45,
+      "y": 0,
+      "z": 0.225,
+      "yaw": 1.571
+    },
+    "interact": {
+      "x": -1.45,
+      "z": 0.225,
+      "yaw": 1.571
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 1.4,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "carClassic"
+  },
+  "note": "Classic Coupe: built in code (house/world/catalog), 2 x 4.5 x 1.4 m (w x d x h), front is +z. Long bonnet, chrome bumpers, whitewall tyres. Press E to get in."
+}

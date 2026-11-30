@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "id": "sheep",
+  "name": "Sheep",
+  "kind": "animal",
+  "model": "sheep.glb",
+  "manifestId": "environment/vignettes/sheep/sheep",
+  "scale": 0.6542,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 2.044,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 0.27,
+    "h": 0.586,
+    "d": 0.764
+  },
+  "worldSize": {
+    "w": 0.177,
+    "h": 0.383,
+    "d": 0.5
+  },
+  "deskRatio": 0.278,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "idle": {
+      "duration": 6.2667,
+      "loop": true
+    },
+    "walk": {
+      "duration": 2.6667,
+      "loop": true
+    },
+    "run": {
+      "duration": 0.8333,
+      "loop": true
+    },
+    "jump": {
+      "duration": 1.1333,
+      "loop": false
+    }
+  },
+  "nodes": {
+    "armature": "rig",
+    "mesh": "body"
+  },
+  "anchors": {
+    "origin": "between the feet on the ground; faces +z"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Woolly",
+      "materials": {}
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "materials": {
+        "wool": "#F6E7C9"
+      }
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "materials": {
+        "wool": "#DCCAF2"
+      }
+    }
+  ],
+  "materials": [
+    "face",
+    "wool"
+  ],
+  "budget": {
+    "tris": 612,
+    "limit": 1500
+  },
+  "bytes": 161944,
+  "license": "CC0-1.0",
+  "sources": [
+    "Quaternius Farm Animals"
+  ],
+  "notes": [
+    "Derived work: Quaternius Farm Animals (CC0) re-scaled, recoloured to the toon palette, grounded and re-timed to 30 fps. The pack ships without a License file; CC0 is stated on https://quaternius.com/packs/farmanimal.html (checked 2026-11-18)."
+  ]
+}

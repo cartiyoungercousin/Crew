@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "driveway",
+  "name": "Driveway Pad",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 1,
+  "def": "driveway",
+  "footprint": {
+    "w": 3,
+    "d": 2.75
+  },
+  "height": 0.04,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "paths"
+  ],
+  "thumbnail": "ui/catalog/driveway",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard",
+    "garage"
+  ]
+}

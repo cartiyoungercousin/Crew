@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "id": "tower/waterTower",
+  "set": "tower",
+  "module": "waterTower",
+  "kind": "roofGear",
+  "class": "facade",
+  "description": "Cedar water tower on braced steel legs (4.3 m tall): staves, steel bands, a copper cone roof, a railed catwalk round the tank's base and a ladder up to it",
+  "model": "architecture/tower/waterTower",
+  "lods": [
+    "architecture/tower/waterTower.lod1",
+    "architecture/tower/waterTower.lod2"
+  ],
+  "size": {
+    "d": 3,
+    "h": 4.25,
+    "w": 3
+  },
+  "bbox": {
+    "max": [
+      1.5,
+      4.25,
+      1.5
+    ],
+    "min": [
+      -1.5,
+      0,
+      -1.5
+    ]
+  },
+  "footprint": {
+    "w": 3,
+    "d": 3,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "roof-plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "ladder_bottom": {
+      "virtual": true,
+      "x": 1.83,
+      "y": 0,
+      "yaw": 1.5708,
+      "z": 0
+    },
+    "ladder_top": {
+      "virtual": true,
+      "x": 1.22,
+      "y": 2,
+      "yaw": 4.7124,
+      "z": 0
+    }
+  },
+  "materials": {
+    "cedar": "#D9A877",
+    "cedarD": "#B98450",
+    "copper": "#7FB596",
+    "copperL": "#9DCBB0",
+    "steel": "#2B2A3A",
+    "steelL": "#4E4C63"
+  },
+  "meta": {
+    "attach": {
+      "covers": "a 3.1 x 3.0 m patch of the terrace (the catwalk and the ladder)",
+      "level": "roof"
+    },
+    "ladder": {
+      "axis": "y",
+      "bottom": {
+        "x": 1.48,
+        "y": 0,
+        "z": 0
+      },
+      "face": "+x",
+      "platform": {
+        "kind": "ring",
+        "r0": 0.97,
+        "r1": 1.5,
+        "rail": 1,
+        "y": 2
+      },
+      "standBottom": {
+        "x": 1.83,
+        "y": 0,
+        "z": 0
+      },
+      "standTop": {
+        "x": 1.22,
+        "y": 2,
+        "z": 0
+      },
+      "top": {
+        "x": 1.48,
+        "y": 2,
+        "z": 0
+      },
+      "width": 0.4
+    }
+  },
+  "tris": 1386,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "waterTower",
+    "cedar",
+    "ladder"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

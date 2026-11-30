@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "table",
+  "name": "Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 160
+  },
+  "comfort": 2,
+  "def": "table",
+  "footprint": {
+    "w": 1.2,
+    "d": 0.75
+  },
+  "height": 0.55,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "table"
+  ],
+  "thumbnail": "ui/catalog/table",
+  "license": "CC0-1.0",
+  "workSpot": {
+    "seats": 2
+  },
+  "ownedByDefault": true
+}

@@ -1,0 +1,24 @@
+{
+  "model": "environment/planter/planter",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.25,
+    "d": 1
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.49,
+  "source": {
+    "pack": "Kenney City Kit (Suburban)",
+    "license": "CC0-1.0",
+    "model": "planter"
+  },
+  "note": "Hedge Planter: Kenney City Kit (Suburban) model, scaled to 1.1 x 0.825 x 0.487 m (w x d x h), front is +z."
+}

@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "skyscraper/stoop300",
+  "set": "skyscraper",
+  "module": "stoop300",
+  "kind": "stoop",
+  "class": "facade",
+  "description": "Entrance stoop 3 m: a landing and one step in cream stone over a terracotta base, brass handrails (terrain -0.3 up to the door sill)",
+  "model": "architecture/skyscraper/stoop300",
+  "size": {
+    "d": 1.45,
+    "h": 1.2216,
+    "w": 3
+  },
+  "bbox": {
+    "max": [
+      1.5,
+      0.9216,
+      -0.1
+    ],
+    "min": [
+      -1.5,
+      -0.3,
+      -1.55
+    ]
+  },
+  "footprint": {
+    "w": 3,
+    "d": 1.45,
+    "dx": 0,
+    "dz": -0.825
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "door",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.1
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brass": "#D9A441",
+    "cream": "#F8EBD3",
+    "terraD": "#C97A56"
+  },
+  "tris": 168,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "stoop",
+    "entrance"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

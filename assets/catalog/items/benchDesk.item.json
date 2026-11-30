@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "benchDesk",
+  "name": "Bench Desk",
+  "category": "desk",
+  "price": {
+    "currency": "beans",
+    "amount": 280
+  },
+  "comfort": 3,
+  "def": "benchDesk",
+  "footprint": {
+    "w": 2.25,
+    "d": 1.25
+  },
+  "height": 1.15,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "desk",
+    "office"
+  ],
+  "thumbnail": "ui/catalog/benchDesk",
+  "license": "CC0-1.0",
+  "workSpot": {
+    "seats": 2
+  }
+}

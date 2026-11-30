@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "gardenSign",
+  "name": "Garden Sign",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 30
+  },
+  "comfort": 1,
+  "def": "gardenSign",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25
+  },
+  "height": 0.9,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard"
+  ],
+  "thumbnail": "ui/catalog/gardenSign",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model": "environment/rugRounded/rugRounded",
+  "scale": [2.55, 1.6, 2],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": false,
+  "outline": false,
+  "materials": {
+    "carpetDarker": "#F6EBD8"
+  },
+  "paint": {
+    "texture": "textures/quatrefoil_jacquard_fabric",
+    "tint": "#9CC7BE",
+    "metersPerRepeat": 1.2,
+    "materials": ["carpet"],
+    "saturation": 0,
+    "contrast": 0.6,
+    "luminance": 0.95
+  },
+  "note": "Long rug under the inbox and review desks (about 4 x 1.8). Painted teal body with a thin cream stripe."
+}

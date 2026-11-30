@@ -1,0 +1,24 @@
+{
+  "model": "environment/cake/cake",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.14,
+  "source": {
+    "pack": "Kenney Food Kit",
+    "license": "CC0-1.0",
+    "model": "cake"
+  },
+  "note": "Cake: Kenney Food Kit model, scaled to 0.32 x 0.32 x 0.137 m (w x d x h), front is +z."
+}

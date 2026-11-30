@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "id": "slippers",
+  "name": "Slippers",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 20
+  },
+  "comfort": 1,
+  "def": "slippers",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.11,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "cozy",
+    "bedroom"
+  ],
+  "thumbnail": "ui/catalog/slippers",
+  "license": "Crew-Original"
+}

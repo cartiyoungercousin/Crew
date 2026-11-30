@@ -1,0 +1,18 @@
+{
+  // Spikes (Home H0): typechecked on their own, never part of the app build.
+  // npx tsc --noEmit -p spikes/tsconfig.json
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "types": ["node", "vite/client"],
+    "paths": { "@shared/*": ["../src/shared/*"] }
+  },
+  "include": ["./**/*.ts"]
+}

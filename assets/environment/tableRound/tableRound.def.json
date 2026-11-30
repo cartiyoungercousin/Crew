@@ -1,0 +1,58 @@
+{
+  "model": "environment/tableRound/tableRound",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 1.75
+  },
+  "anchors": {
+    "seats": [
+      {
+        "x": 1.109,
+        "y": 0,
+        "z": -0.294,
+        "yaw": -1.571
+      },
+      {
+        "x": 1.109,
+        "y": 0,
+        "z": 0.294,
+        "yaw": -1.571
+      },
+      {
+        "x": -1.108,
+        "y": 0,
+        "z": -0.294,
+        "yaw": 1.571
+      },
+      {
+        "x": -1.108,
+        "y": 0,
+        "z": 0.294,
+        "yaw": 1.571
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#D9A877",
+    "wood_terracotta": "#E0906A",
+    "wood_sky": "#74B9E8",
+    "wood_mint": "#7CC9A2",
+    "wood_darkWood": "#A9794F"
+  },
+  "height": 0.75,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "tableRound"
+  },
+  "note": "Round Table: Kenney Furniture Kit model, scaled to 1.417 x 1.636 x 0.75 m (w x d x h), front is +z."
+}

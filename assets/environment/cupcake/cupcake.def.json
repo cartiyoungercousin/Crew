@@ -1,0 +1,24 @@
+{
+  "model": "environment/cupcake/cupcake",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.1,
+  "source": {
+    "pack": "Kenney Food Kit",
+    "license": "CC0-1.0",
+    "model": "cupcake"
+  },
+  "note": "Cupcake: Kenney Food Kit model, scaled to 0.084 x 0.073 x 0.1 m (w x d x h), front is +z."
+}

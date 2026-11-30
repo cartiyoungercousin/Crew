@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "id": "skyscraper/f300",
+  "set": "skyscraper",
+  "module": "f300",
+  "kind": "window",
+  "class": "facade",
+  "description": "Skyscraper floor-to-ceiling bay 3.0 m, 2.8 m clear x 2.6 m (glass over a 0.6 m terracotta kick)",
+  "model": "architecture/skyscraper/f300",
+  "lods": [
+    "architecture/skyscraper/f300.lod1",
+    "architecture/skyscraper/f300.lod2"
+  ],
+  "size": {
+    "d": 0.395,
+    "h": 3,
+    "w": 3
+  },
+  "bbox": {
+    "max": [
+      1.5,
+      3,
+      0.135
+    ],
+    "min": [
+      -1.5,
+      0,
+      -0.26
+    ]
+  },
+  "footprint": {
+    "w": 3,
+    "d": 0.395,
+    "dx": 0,
+    "dz": -0.062
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "balcony"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "balcony",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.26
+    },
+    {
+      "accepts": [
+        "awning"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "awning",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.62,
+      "z": -0.21
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.66
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.3
+  },
+  "materials": {
+    "cream": "#F8EBD3",
+    "glass": "#CFE9F7",
+    "terra": "#E0906A",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 2.6,
+      "sill": 0,
+      "w": 2.8
+    },
+    "style": "warm mid-century: cream piers, terracotta spandrels"
+  },
+  "tris": 532,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "window",
+    "opening",
+    "floor-to-ceiling"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

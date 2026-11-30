@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "fenceCorner",
+  "name": "Corner Fence",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 70
+  },
+  "comfort": 1,
+  "def": "fenceCorner",
+  "footprint": {
+    "w": 1.75,
+    "d": 0.5
+  },
+  "height": 0.34,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "fences"
+  ],
+  "thumbnail": "ui/catalog/fenceCorner",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "castle/d100",
+  "set": "castle",
+  "module": "d100",
+  "kind": "door",
+  "class": "facade",
+  "description": "Castle doorway 1 m, 0.9 x 2.1 clear, under a round arch of voussoirs",
+  "model": "architecture/castle/d100",
+  "size": {
+    "d": 0.305,
+    "h": 3.21,
+    "w": 1.5797
+  },
+  "bbox": {
+    "max": [
+      0.7898,
+      3.2,
+      0.09
+    ],
+    "min": [
+      -0.7898,
+      -0.01,
+      -0.215
+    ]
+  },
+  "footprint": {
+    "w": 1.58,
+    "d": 0.305,
+    "dx": 0,
+    "dz": -0.062
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "leaf"
+      ],
+      "hinge": "left",
+      "id": "leaf",
+      "kind": "leaf",
+      "x": -0.43,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.685
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "joint": "#A69B88",
+    "stoneA": "#CFC5B3",
+    "stoneB": "#BDB2A0",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 2.1,
+      "sill": 0,
+      "w": 0.9
+    }
+  },
+  "tris": 354,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "opening",
+    "arch"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}
