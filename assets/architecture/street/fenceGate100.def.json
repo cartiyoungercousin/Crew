@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "street/fenceGate100",
+  "set": "street",
+  "module": "fenceGate100",
+  "kind": "gate",
+  "class": "module",
+  "description": "Picket gate 1 m with an arched top: node `gate` swings about its hinge on the left",
+  "model": "architecture/street/fenceGate100",
+  "size": {
+    "d": 0.079,
+    "h": 0.87,
+    "w": 0.92
+  },
+  "bbox": {
+    "max": [
+      0.46,
+      0.97,
+      0.065
+    ],
+    "min": [
+      -0.46,
+      0.1,
+      -0.014
+    ]
+  },
+  "footprint": {
+    "w": 0.92,
+    "d": 0.079,
+    "dx": 0,
+    "dz": 0.026
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "fencePost"
+      ],
+      "id": "hinge",
+      "kind": "hinge",
+      "x": -0.46,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "fencePost"
+      ],
+      "id": "latch",
+      "kind": "hinge",
+      "x": 0.46,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.6
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.6
+    }
+  },
+  "nodes": [
+    "gate"
+  ],
+  "materials": {
+    "brass": "#E8C547",
+    "picket": "#FFF9EE",
+    "rail": "#E8D9C4"
+  },
+  "meta": {
+    "swing": {
+      "axis": "y",
+      "nodes": [
+        "gate"
+      ],
+      "open_deg": 100
+    }
+  },
+  "tris": 450,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "fence",
+    "lot",
+    "gate"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "cake",
+  "name": "Cake",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 55
+  },
+  "comfort": 2,
+  "def": "cake",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.14,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "treats"
+  ],
+  "thumbnail": "ui/catalog/cake",
+  "license": "CC0-1.0"
+}

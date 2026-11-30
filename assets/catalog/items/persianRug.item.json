@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "persianRug",
+  "name": "Medallion Rug",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 260
+  },
+  "comfort": 7,
+  "def": "persianRug",
+  "footprint": {
+    "w": 2.5,
+    "d": 1.75
+  },
+  "height": 0.02,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C3A0"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "rugs",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/persianRug",
+  "license": "Crew-Original"
+}

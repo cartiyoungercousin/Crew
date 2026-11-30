@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "street/islandDisc",
+  "set": "street",
+  "module": "islandDisc",
+  "kind": "island",
+  "class": "large",
+  "description": "Turnaround island: a painted lawn disc r 14 inside a stone curb, a paved plaza r 4.7 for the fountain and its ring bench, a flower ring with 90 blooms; the trees stand on the lawn",
+  "model": "architecture/street/islandDisc",
+  "lods": [
+    "architecture/street/islandDisc.lod1",
+    "architecture/street/islandDisc.lod2"
+  ],
+  "size": {
+    "d": 28,
+    "h": 0.546,
+    "w": 28
+  },
+  "bbox": {
+    "max": [
+      14,
+      0.246,
+      14
+    ],
+    "min": [
+      -14,
+      -0.3,
+      -14
+    ]
+  },
+  "footprint": {
+    "w": 28,
+    "d": 28,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "fountain",
+        "plaza"
+      ],
+      "id": "center",
+      "kind": "plant",
+      "x": 0,
+      "y": 0.05,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "curb": "#E3DACB",
+    "grass": "#A9D49A",
+    "grassD": "#A2D095",
+    "grassL": "#B1D9A0"
+  },
+  "meta": {
+    "street": {
+      "flowerRing": [
+        11.85,
+        12.95
+      ],
+      "plazaRadius": 4.7,
+      "radius": 14,
+      "reuse": [
+        "treeOak",
+        "oakTree",
+        "pineTree",
+        "bushLarge",
+        "bushFlowers"
+      ]
+    }
+  },
+  "tris": 2076,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "culdesac",
+    "island"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

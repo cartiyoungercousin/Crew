@@ -1,0 +1,28 @@
+{
+  "model": "environment/flowerRed/flowerRed",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "colorRed": "#F28B82",
+    "grass": "#8CC98A"
+  },
+  "height": 0.5,
+  "source": {
+    "pack": "Kenney Nature Kit",
+    "license": "CC0-1.0",
+    "model": "flower_redA"
+  },
+  "note": "Red Tulip: Kenney Nature Kit model, scaled to 0.272 x 0.31 x 0.5 m (w x d x h), front is +z."
+}

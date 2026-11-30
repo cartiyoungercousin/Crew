@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "villa/acUnit",
+  "set": "villa",
+  "module": "acUnit",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Rooftop AC condenser 0.9 x 0.7 m on a concrete pad (origin = pad centre on the membrane): warm-grey casing, a fan grille on top, side louvres, a copper line-set into the roof",
+  "model": "architecture/villa/acUnit",
+  "size": {
+    "d": 1.0174,
+    "h": 0.73,
+    "w": 1.35
+  },
+  "bbox": {
+    "max": [
+      0.55,
+      0.73,
+      0.6174
+    ],
+    "min": [
+      -0.8,
+      0,
+      -0.4
+    ]
+  },
+  "footprint": {
+    "w": 1.35,
+    "d": 1.017,
+    "dx": -0.125,
+    "dz": 0.109
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof"
+      ],
+      "id": "surface",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "acBody": "#E4DED2",
+    "acDark": "#5A4636",
+    "copper": "#C97A56",
+    "pad": "#CFC8BC"
+  },
+  "meta": {
+    "place": "on the roof membrane near the back parapet, 1.5 m or more from it; the louvre face is -z"
+  },
+  "tris": 270,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "mechanical",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

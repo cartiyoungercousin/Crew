@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "tower/shopfront400",
+  "set": "tower",
+  "module": "shopfront400",
+  "kind": "shopfront",
+  "class": "facade",
+  "description": "Cafe shopfront bay 4 m: sage timber pilasters, bulkheads and fascia with a CAFE sign, stone base, striped awning; frames two w150 windows 2 m apart",
+  "model": "architecture/tower/shopfront400",
+  "lods": [
+    "architecture/tower/shopfront400.lod1",
+    "architecture/tower/shopfront400.lod2"
+  ],
+  "size": {
+    "d": 1,
+    "h": 3.6,
+    "w": 4.08
+  },
+  "bbox": {
+    "max": [
+      2.04,
+      3.3,
+      -0.115
+    ],
+    "min": [
+      -2.04,
+      -0.3,
+      -1.115
+    ]
+  },
+  "footprint": {
+    "w": 4.08,
+    "d": 1,
+    "dx": 0,
+    "dz": -0.615
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "podium"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -2,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "podium"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 2,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "wall",
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "cafeTerrace"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "terrace",
+      "kind": "attach",
+      "x": 0,
+      "y": -0.3,
+      "z": -0.285
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    },
+    "sign": {
+      "virtual": true,
+      "x": 0,
+      "y": 2.6,
+      "yaw": 3.1416,
+      "z": -0.305
+    }
+  },
+  "materials": {
+    "awnA": "#E8C547",
+    "awnB": "#FFF9EE",
+    "copper": "#7FB596",
+    "copperD": "#5F9C7F",
+    "stoneB": "#CDBFA5",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "[wall025, w150, wall05, w150, wall025] of one run (4 m, centred between two w150 windows 2 m apart)",
+      "level": 0,
+      "proud": 0.2,
+      "recolor": [
+        "awnA",
+        "awnB"
+      ]
+    }
+  },
+  "tris": 718,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "shopfront",
+    "cafe",
+    "podium"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "id": "tower/greenhouse",
+  "set": "tower",
+  "module": "greenhouse",
+  "kind": "roofGear",
+  "class": "facade",
+  "description": "Small greenhouse 2.4 x 1.8 m (2.1 m tall): a stone base, warm glass in cream mullions, a gable roof, pots and a lemon tree inside; door on the -z side",
+  "model": "architecture/tower/greenhouse",
+  "lods": [
+    "architecture/tower/greenhouse.lod1",
+    "architecture/tower/greenhouse.lod2"
+  ],
+  "size": {
+    "d": 1.88,
+    "h": 2.13,
+    "w": 2.48
+  },
+  "bbox": {
+    "max": [
+      1.24,
+      2.13,
+      0.94
+    ],
+    "min": [
+      -1.24,
+      0,
+      -0.94
+    ]
+  },
+  "footprint": {
+    "w": 2.48,
+    "d": 1.88,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "roof-plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "door": {
+      "virtual": true,
+      "x": -0.32,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": -1.4
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "glass": "#CFE9F7",
+    "leaf": "#8CC98A",
+    "leafD": "#5FA873",
+    "pot": "#E0906A",
+    "stoneB": "#CDBFA5",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "a 2.5 x 2 m patch of the terrace (door toward -z)",
+      "level": "roof"
+    }
+  },
+  "tris": 688,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "greenhouse",
+    "glass"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

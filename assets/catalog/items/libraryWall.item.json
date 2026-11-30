@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "libraryWall",
+  "name": "Library Bookcase",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 640
+  },
+  "comfort": 9,
+  "def": "libraryWall",
+  "footprint": {
+    "w": 3,
+    "d": 0.5
+  },
+  "height": 2.4,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "books",
+    "storage",
+    "reading",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/libraryWall",
+  "license": "Crew-Original"
+}

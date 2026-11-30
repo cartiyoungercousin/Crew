@@ -1,0 +1,52 @@
+{
+  "schema": 2,
+  "id": "pillowLong",
+  "name": "Long Pillow",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 35
+  },
+  "comfort": 2,
+  "def": "pillowLong",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25
+  },
+  "height": 0.4,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "#EE8FB8"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/pillowLong",
+  "license": "CC0-1.0"
+}

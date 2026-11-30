@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "gardenBed",
+  "name": "Garden Bed",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 350
+  },
+  "comfort": 10,
+  "def": "gardenBed",
+  "footprint": {
+    "w": 2.25,
+    "d": 1.25
+  },
+  "height": 0.59,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "yard",
+    "garden",
+    "plants"
+  ],
+  "thumbnail": "ui/catalog/gardenBed",
+  "license": "CC0-1.0",
+  "activity": "garden",
+  "rooms": [
+    "yard"
+  ],
+  "maxPerHome": 2
+}

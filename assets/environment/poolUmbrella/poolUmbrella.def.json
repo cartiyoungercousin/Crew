@@ -1,0 +1,35 @@
+{
+  "model": "environment/poolUmbrella/poolUmbrella",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2,
+    "d": 2
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "base": "#A9BFD6",
+    "brass": "#E8C547",
+    "coral": "#F28B82",
+    "paper": "#FFFDF6",
+    "pole": "#D9A877",
+    "coral_mint": "#7CC9A2",
+    "coral_sky": "#74B9E8"
+  },
+  "height": 2.37,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/pool_umbrella.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/pool_umbrella.py): a weighted base, a timber pole and an eight-wedge scalloped canopy."
+}

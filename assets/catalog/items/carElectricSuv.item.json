@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "carElectricSuv",
+  "name": "Electric SUV",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 5800
+  },
+  "comfort": 3,
+  "def": "carElectricSuv",
+  "footprint": {
+    "w": 2.25,
+    "d": 4.5
+  },
+  "height": 1.75,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#8CC6EC"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "swatch": "#EEEBE6"
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "swatch": "#5B6372"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "vehicle",
+    "garage"
+  ],
+  "thumbnail": "ui/catalog/carElectricSuv",
+  "license": "Crew-Original",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

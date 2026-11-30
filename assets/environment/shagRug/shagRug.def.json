@@ -1,0 +1,26 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "cover": {
+    "w": 1.75,
+    "d": 1.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.04,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "shagRug"
+  },
+  "note": "Round Shag Rug: built in code (house/world/catalog), 1.75 x 1.75 x 0.04 m (w x d x h), front is +z. Deep and soft underfoot."
+}

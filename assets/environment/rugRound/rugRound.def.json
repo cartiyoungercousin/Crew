@@ -1,0 +1,27 @@
+{
+  "model": "environment/rugRound/rugRound",
+  "scale": [3.7, 1.6, 3.7],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": false,
+  "outline": false,
+  "materials": {
+    "carpetDarker": "#F6EBD8"
+  },
+  "paint": {
+    "texture": "textures/quatrefoil_jacquard_fabric",
+    "tint": "#9CC7BE",
+    "metersPerRepeat": 1.2,
+    "materials": ["carpet"],
+    "saturation": 0,
+    "contrast": 0.6,
+    "luminance": 0.95
+  },
+  "note": "Round rug, radius 1.7. Teal painted jacquard disc (#9CC7BE) with a thin cream (#F6EBD8) stripe near the edge."
+}

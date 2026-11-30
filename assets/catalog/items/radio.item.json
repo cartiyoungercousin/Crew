@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "id": "radio",
+  "name": "Radio",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 50
+  },
+  "comfort": 3,
+  "def": "radio",
+  "footprint": null,
+  "height": 0.37,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "tech",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/radio",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

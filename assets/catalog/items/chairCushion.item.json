@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "id": "chairCushion",
+  "name": "Cushion Chair",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 110
+  },
+  "comfort": 4,
+  "def": "chairCushion",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.9,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "#EE8FB8"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "chair",
+    "dining"
+  ],
+  "thumbnail": "ui/catalog/chairCushion",
+  "license": "CC0-1.0"
+}

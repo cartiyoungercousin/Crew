@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "street/curbArc15",
+  "set": "street",
+  "module": "curbArc15",
+  "kind": "curb",
+  "class": "module",
+  "description": "Curb along the turnaround's outer edge (r 22), 15 degrees, centred on the island centre",
+  "model": "architecture/street/curbArc15",
+  "size": {
+    "d": 5.7823,
+    "h": 0.33,
+    "w": 0.3382
+  },
+  "bbox": {
+    "max": [
+      22.15,
+      0.03,
+      2.8912
+    ],
+    "min": [
+      21.8118,
+      -0.3,
+      -2.8912
+    ]
+  },
+  "footprint": {
+    "w": 0.338,
+    "d": 5.782,
+    "dx": 21.981,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "curb"
+      ],
+      "id": "a-",
+      "kind": "street",
+      "x": 21.8812,
+      "y": 0,
+      "z": -2.8807
+    },
+    {
+      "accepts": [
+        "curb"
+      ],
+      "id": "a+",
+      "kind": "street",
+      "x": 21.8812,
+      "y": 0,
+      "z": 2.8807
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "curb": "#E3DACB"
+  },
+  "tris": 12,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "curb",
+    "culdesac"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "poolTable",
+  "name": "Pool Table",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 650
+  },
+  "comfort": 14,
+  "def": "poolTable",
+  "footprint": {
+    "w": 2.5,
+    "d": 1.25
+  },
+  "height": 1.1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Blue felt",
+      "swatch": "#5E8FC4"
+    },
+    {
+      "id": "berry",
+      "name": "Berry felt",
+      "swatch": "#C2607A"
+    },
+    {
+      "id": "candy",
+      "name": "Candy balls",
+      "swatch": "#7CC9A2"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "games",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/poolTable",
+  "license": "Crew-Original",
+  "activity": "pool",
+  "maxPerHome": 1
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "lampRoundFloor",
+  "name": "Round Floor Lamp",
+  "category": "light",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 4,
+  "def": "lampRoundFloor",
+  "footprint": {
+    "w": 0.3,
+    "d": 0.3
+  },
+  "height": 1.2,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "lamps"
+  ],
+  "thumbnail": "ui/catalog/lampRoundFloor",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

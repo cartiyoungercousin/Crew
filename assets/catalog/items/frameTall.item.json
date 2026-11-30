@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "frameTall",
+  "name": "Leaf Poster",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 40
+  },
+  "comfort": 1,
+  "def": "frameTall",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.25,
+    "dz": 0.028
+  },
+  "height": 0.75,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#F2DC9B"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#CDEBD9"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#CFE6F5"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall art",
+    "plants",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/frameTall",
+  "license": "Crew-Original"
+}

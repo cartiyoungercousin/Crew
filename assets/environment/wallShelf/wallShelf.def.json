@@ -1,0 +1,42 @@
+{
+  "model": "environment/wallShelf/wallShelf",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.25,
+    "d": 0.25,
+    "dz": 0.13
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "bracket": "#A9794F",
+    "coral": "#F28B82",
+    "leaf": "#8CC98A",
+    "mint": "#7CC9A2",
+    "pot": "#E0906A",
+    "sky": "#74B9E8",
+    "trim": "#FFF9EE",
+    "wood": "#D9A877",
+    "wood_white": "#FFF9EE",
+    "wood_dark": "#A9794F",
+    "bracket_dark": "#6E4630",
+    "wood_mint": "#7CC9A2"
+  },
+  "height": 0.45,
+  "mountY": 1.45,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_wall_shelf.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_wall_shelf.py): a timber shelf on gusset brackets with a row of books, a stack with a mug and a small potted plant."
+}

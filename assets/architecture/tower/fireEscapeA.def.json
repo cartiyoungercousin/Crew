@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "id": "tower/fireEscapeA",
+  "set": "tower",
+  "module": "fireEscapeA",
+  "kind": "fireEscape",
+  "class": "facade",
+  "description": "Fire escape storey A: landing at -x, steep flight down toward +x (3.2 m wide)",
+  "model": "architecture/tower/fireEscapeA",
+  "size": {
+    "d": 0.95,
+    "h": 4.34,
+    "w": 3.2387
+  },
+  "bbox": {
+    "max": [
+      1.6187,
+      1.3,
+      -0.115
+    ],
+    "min": [
+      -1.62,
+      -3.04,
+      -1.065
+    ]
+  },
+  "footprint": {
+    "w": 3.239,
+    "d": 0.95,
+    "dx": -0.001,
+    "dz": -0.59
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "fireEscapeA",
+        "fireEscapeB"
+      ],
+      "id": "below",
+      "kind": "stack",
+      "x": 1,
+      "y": -3.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "fireEscapeA",
+        "fireEscapeB"
+      ],
+      "id": "above",
+      "kind": "stack",
+      "x": -1,
+      "y": 3.2,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "landing": {
+      "virtual": true,
+      "x": -1,
+      "y": 0.3,
+      "yaw": 3.1416,
+      "z": -0.615
+    }
+  },
+  "materials": {
+    "steel": "#2B2A3A",
+    "steelL": "#4E4C63"
+  },
+  "meta": {
+    "attach": {
+      "covers": "two windows 2 m apart (landings in front of them, alternating A / B per storey)",
+      "level": "any",
+      "stack": 3.2
+    }
+  },
+  "tris": 382,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "fireEscape",
+    "stairs",
+    "steel"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

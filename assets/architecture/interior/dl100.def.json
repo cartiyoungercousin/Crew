@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "interior/dl100",
+  "set": "interior",
+  "module": "dl100",
+  "kind": "leaf",
+  "class": "module",
+  "description": "Interior door leaf (node leaf, hinge on the left), fits d100",
+  "model": "architecture/interior/dl100",
+  "size": {
+    "d": 0.16,
+    "h": 2.04,
+    "w": 0.86
+  },
+  "bbox": {
+    "max": [
+      0.43,
+      2.04,
+      0.08
+    ],
+    "min": [
+      -0.43,
+      0,
+      -0.08
+    ]
+  },
+  "footprint": {
+    "w": 0.86,
+    "d": 0.16,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "id": "hinge",
+      "kind": "hinge",
+      "x": -0.43,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "leaf"
+  ],
+  "materials": {
+    "brass": "#E8C547",
+    "door": "#D9A877",
+    "doorField": "#E2B98A",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "swing": {
+      "axis": "y",
+      "nodes": [
+        "leaf"
+      ],
+      "open_deg": 100
+    }
+  },
+  "tris": 416,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "leaf"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

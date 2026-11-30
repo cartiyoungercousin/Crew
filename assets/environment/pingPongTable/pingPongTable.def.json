@@ -1,0 +1,102 @@
+{
+  "model": "environment/pingPongTable/pingPongTable",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.5,
+    "d": 1.5
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 1.185,
+      "yaw": 3.1416
+    },
+    "activity": {
+      "kind": "pingpong",
+      "slots": [
+        {
+          "x": -1.55,
+          "z": 0,
+          "yaw": 1.5708,
+          "role": "player",
+          "pose": "stand",
+          "prop": "paddle"
+        },
+        {
+          "x": 1.55,
+          "z": 0,
+          "yaw": -1.5708,
+          "role": "player",
+          "pose": "stand",
+          "prop": "paddle"
+        },
+        {
+          "x": 0,
+          "z": 1.2,
+          "yaw": 3.1416,
+          "role": "watcher",
+          "pose": "watch"
+        }
+      ],
+      "animatedNode": "ball",
+      "points": {
+        "player_0": {
+          "x": -1.32,
+          "y": 0.95,
+          "z": 0,
+          "yaw": 1.5708
+        },
+        "player_1": {
+          "x": 1.32,
+          "y": 0.95,
+          "z": 0,
+          "yaw": -1.5708
+        },
+        "serve": {
+          "x": -0.55,
+          "y": 0.78,
+          "z": -0.2,
+          "yaw": 0
+        }
+      }
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "ball": "#F6B26B",
+    "line": "#FFFDF6",
+    "padBlue": "#74B9E8",
+    "padRed": "#F28B82",
+    "rubber": "#2B2A3A",
+    "steel": "#DCD6CC",
+    "strand": "#C7BFB2",
+    "top": "#4C7BB7",
+    "topDark": "#3D6396",
+    "wood": "#D9A877",
+    "top_mint": "#4FB08E",
+    "topDark_mint": "#3E9275",
+    "top_coral": "#E27D75",
+    "topDark_coral": "#C4655F"
+  },
+  "height": 0.99,
+  "nodes": [
+    "ball",
+    "paddle_0",
+    "paddle_1"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/ping_pong.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/ping_pong.py): bevelled blue top with white lines, folding steel frame, clamp posts and a strand net, plus paddle_0 / paddle_1 and ball nodes."
+}

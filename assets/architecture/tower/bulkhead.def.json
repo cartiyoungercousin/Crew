@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "id": "tower/bulkhead",
+  "set": "tower",
+  "module": "bulkhead",
+  "kind": "roofGear",
+  "class": "facade",
+  "description": "Stair bulkhead 3.05 x 3.3 x 2.6 (+ roof): a brick head-house around the stair exit with a copper shed roof, a lit window and a door on the +z side (door centre x = +0.755)",
+  "model": "architecture/tower/bulkhead",
+  "lods": [
+    "architecture/tower/bulkhead.lod1",
+    "architecture/tower/bulkhead.lod2"
+  ],
+  "size": {
+    "d": 3.9034,
+    "h": 3.0349,
+    "w": 3.65
+  },
+  "bbox": {
+    "max": [
+      1.825,
+      3.0349,
+      1.9517
+    ],
+    "min": [
+      -1.825,
+      0,
+      -1.9517
+    ]
+  },
+  "footprint": {
+    "w": 3.65,
+    "d": 3.903,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "stairU"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "stair",
+      "kind": "attach",
+      "x": 0.755,
+      "y": 0,
+      "z": 1.65
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "roof-plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "door": {
+      "virtual": true,
+      "x": 0.755,
+      "y": 0,
+      "yaw": 0,
+      "z": 1.9
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "brick": "#D9805F",
+    "copper": "#7FB596",
+    "copperD": "#5F9C7F",
+    "door": "#4F9378",
+    "glow": "#FFE3AE",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "the stairwell opening of the roof deck",
+      "door": "+z",
+      "level": "roof"
+    }
+  },
+  "tris": 582,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "bulkhead",
+    "stairs"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

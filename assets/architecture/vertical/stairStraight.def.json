@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "id": "vertical/stairStraight",
+  "set": "vertical",
+  "module": "stairStraight",
+  "kind": "stairs",
+  "class": "vertical",
+  "description": "Straight stair, 16 risers, footprint 1.25 x 4.25, rails both sides",
+  "model": "architecture/vertical/stairStraight",
+  "lods": [
+    "architecture/vertical/stairStraight.lod1",
+    "architecture/vertical/stairStraight.lod2"
+  ],
+  "size": {
+    "d": 4.435,
+    "h": 4.29,
+    "w": 1.25
+  },
+  "bbox": {
+    "max": [
+      0.625,
+      4.29,
+      2.205
+    ],
+    "min": [
+      -0.625,
+      0,
+      -2.23
+    ]
+  },
+  "footprint": {
+    "w": 1.25,
+    "d": 4.435,
+    "dx": 0,
+    "dz": -0.012
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "floor",
+        "door"
+      ],
+      "clearance": 1,
+      "dx": 0,
+      "dz": 1,
+      "id": "entry_bottom",
+      "kind": "stair-entry",
+      "level": 0,
+      "x": 0,
+      "y": 0,
+      "z": 2.625
+    },
+    {
+      "accepts": [
+        "floor",
+        "door"
+      ],
+      "clearance": 1,
+      "dx": 0,
+      "dz": -1,
+      "id": "entry_top",
+      "kind": "stair-entry",
+      "level": 1,
+      "x": 0,
+      "y": 3.2,
+      "z": -2.625
+    },
+    {
+      "accepts": [
+        "rail"
+      ],
+      "d": 4.25,
+      "id": "void",
+      "kind": "stair-void",
+      "w": 1.25,
+      "x": 0,
+      "y": 3.2,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "bottom": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 2.625
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3.2,
+      "yaw": 0,
+      "z": -2.625
+    }
+  },
+  "materials": {
+    "railWood": "#D9A877",
+    "tread": "#D9A877",
+    "white": "#FFF9EE"
+  },
+  "meta": {
+    "connector": {
+      "kind": "stairs",
+      "rise": 3.2,
+      "risers": 16,
+      "yawStep": 90
+    },
+    "ramp": [
+      {
+        "from": {
+          "x": 0,
+          "y": 0,
+          "z": 2.125
+        },
+        "to": {
+          "x": 0,
+          "y": 3.2,
+          "z": -2.125
+        },
+        "w": 1.25
+      }
+    ]
+  },
+  "lists": {
+    "path": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 2.125
+      },
+      {
+        "x": 0,
+        "y": 0.2,
+        "z": 1.8594
+      },
+      {
+        "x": 0,
+        "y": 0.4,
+        "z": 1.5938
+      },
+      {
+        "x": 0,
+        "y": 0.6,
+        "z": 1.3281
+      },
+      {
+        "x": 0,
+        "y": 0.8,
+        "z": 1.0625
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 0.7969
+      },
+      {
+        "x": 0,
+        "y": 1.2,
+        "z": 0.5312
+      },
+      {
+        "x": 0,
+        "y": 1.4,
+        "z": 0.2656
+      },
+      {
+        "x": 0,
+        "y": 1.6,
+        "z": 0
+      },
+      {
+        "x": 0,
+        "y": 1.8,
+        "z": -0.2656
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "z": -0.5312
+      },
+      {
+        "x": 0,
+        "y": 2.2,
+        "z": -0.7969
+      },
+      {
+        "x": 0,
+        "y": 2.4,
+        "z": -1.0625
+      },
+      {
+        "x": 0,
+        "y": 2.6,
+        "z": -1.3281
+      },
+      {
+        "x": 0,
+        "y": 2.8,
+        "z": -1.5938
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "z": -1.8594
+      },
+      {
+        "x": 0,
+        "y": 3.2,
+        "z": -2.125
+      }
+    ]
+  },
+  "tris": 2638,
+  "budget": {
+    "class": "vertical",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "stairs",
+    "straight"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/vertical.py"
+  }
+}

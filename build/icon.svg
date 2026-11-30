@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Crew app icon: the mug</title>
+  <desc>The flat straight-on mug on a transparent background: cream body with a terracotta band and a darker side, a C-shaped handle, three amber steam curves, and one dark espresso outline (36 units across) round the mug and the handle so it reads on a light background too. Variant A of the flat mugs, scaled up to fill the canvas with a 7 percent margin. The master art for the 1024 px icon (and 48 px and up); icon-small.svg is the whole-pixel drawing for 16, 24 and 32 px. Original work.</desc>
+  <g transform="translate(512 512) scale(1.3803) translate(-510 -499)">
+    <!-- the outline: one weight (36 units across), under everything, so the cream shows on a light background too -->
+    <path d="M428 490H372a80 80 0 0 0 0 160H428" fill="none" stroke="#3B2B26" stroke-width="92"/>
+    <path d="M416 436a16 16 0 0 1 16-16H740a16 16 0 0 1 16 16V712a88 88 0 0 1-88 88H504a88 88 0 0 1-88-88Z" fill="#3B2B26" stroke="#3B2B26" stroke-width="36" stroke-linejoin="round"/>
+    <!-- steam: one weight, round ends, even curves -->
+    <g fill="none" stroke="#F5B04F" stroke-width="32" stroke-linecap="round">
+      <path d="M494 376q-34-30 0-60t0-60"/>
+      <path d="M586 376q-34-30 0-60t0-60t0-60"/>
+      <path d="M678 376q-34-30 0-60t0-60"/>
+    </g>
+    <!-- the handle (a C), behind the body -->
+    <path d="M428 490H372a80 80 0 0 0 0 160H428" fill="none" stroke="#FFF1DC" stroke-width="56"/>
+    <!-- the body, then the band, then the darker side away from the light -->
+    <clipPath id="body"><path d="M416 436a16 16 0 0 1 16-16H740a16 16 0 0 1 16 16V712a88 88 0 0 1-88 88H504a88 88 0 0 1-88-88Z"/></clipPath>
+    <path d="M416 436a16 16 0 0 1 16-16H740a16 16 0 0 1 16 16V712a88 88 0 0 1-88 88H504a88 88 0 0 1-88-88Z" fill="#FFF1DC"/>
+    <g clip-path="url(#body)">
+      <rect x="416" y="556" width="340" height="72" fill="#E5805C"/>
+      <rect x="668" y="420" width="88" height="380" fill="#EACBA2"/>
+      <rect x="668" y="556" width="88" height="72" fill="#C96A4D"/>
+    </g>
+  </g>
+</svg>

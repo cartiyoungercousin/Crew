@@ -1,0 +1,24 @@
+{
+  "model": "environment/lampSquareTable/lampSquareTable",
+  "scale": 1.6,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {
+    "bulb": {
+      "x": 0.06,
+      "y": 0.2,
+      "z": -0.06
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "emissive": [
+    "lamp"
+  ],
+  "note": "Desk lamp. The \"lamp\" material is the shade and glows when desk lamps are on."
+}

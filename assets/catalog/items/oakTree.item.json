@@ -1,0 +1,32 @@
+{
+  "schema": 2,
+  "id": "oakTree",
+  "name": "Storybook Oak",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 420
+  },
+  "comfort": 14,
+  "def": "oakTree",
+  "footprint": {
+    "w": 2.25,
+    "d": 2.75
+  },
+  "height": 4.4,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "trees",
+    "showpiece"
+  ],
+  "thumbnail": "ui/catalog/oakTree",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ],
+  "maxPerHome": 2
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "clawfootTub",
+  "name": "Clawfoot Tub",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 640
+  },
+  "comfort": 10,
+  "def": "clawfootTub",
+  "footprint": {
+    "w": 1.75,
+    "d": 1
+  },
+  "height": 0.95,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "bathroom",
+    "calm",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/clawfootTub",
+  "license": "Crew-Original"
+}

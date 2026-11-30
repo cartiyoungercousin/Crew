@@ -1,0 +1,78 @@
+{
+  "model": "environment/readingNook/readingNook",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.25,
+    "d": 2.25
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 1.5925,
+      "yaw": 3.1416
+    },
+    "activity": {
+      "kind": "reading",
+      "slots": [
+        {
+          "x": -0.0571,
+          "z": 0.3208,
+          "yaw": 0.2618,
+          "role": "player",
+          "pose": "sit",
+          "prop": "book"
+        }
+      ],
+      "points": {
+        "mug": {
+          "x": 0.79,
+          "y": 0.52,
+          "z": 0.4325,
+          "yaw": 0
+        },
+        "reader": {
+          "x": -0.0389,
+          "y": 0.5,
+          "z": 0.3884,
+          "yaw": 0.2618
+        }
+      }
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "butter": "#E8C547",
+    "chair": "#F6B26B",
+    "coral": "#F28B82",
+    "lampGlow": "#FFE3AE",
+    "leaf": "#8CC98A",
+    "lilac": "#C19BE0",
+    "mint": "#7CC9A2",
+    "rug": "#F6C9B8",
+    "rugEdge": "#F6EBD8",
+    "sky": "#74B9E8",
+    "wood": "#D9A877",
+    "chair_sky": "#74B9E8",
+    "chair_rose": "#EE8FB8",
+    "chair_mint": "#7CC9A2"
+  },
+  "emissive": [
+    "lampGlow"
+  ],
+  "height": 1.71,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/reading_nook.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/reading_nook.py): round rug, bookshelf with rows of books and a plant, a puffy armchair with a cushion and a throw blanket, a warm-glowing floor lamp, and a side table with a mug and books."
+}

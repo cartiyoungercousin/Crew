@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "tower/corniceCorner",
+  "set": "tower",
+  "module": "corniceCorner",
+  "kind": "cornice",
+  "class": "facade",
+  "description": "Green-copper cornice outside corner: mitred cap, frieze and a stepped corner corbel; runs leave along +x and +z",
+  "model": "architecture/tower/corniceCorner",
+  "size": {
+    "d": 0.47,
+    "h": 1.39,
+    "w": 0.47
+  },
+  "bbox": {
+    "max": [
+      0,
+      0.82,
+      0
+    ],
+    "min": [
+      -0.47,
+      -0.57,
+      -0.47
+    ]
+  },
+  "footprint": {
+    "w": 0.47,
+    "d": 0.47,
+    "dx": -0.235,
+    "dz": -0.235
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "cornice"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "cornice"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "copper": "#7FB596",
+    "copperD": "#5F9C7F",
+    "copperL": "#9DCBB0"
+  },
+  "tris": 176,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "cornice",
+    "crown",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

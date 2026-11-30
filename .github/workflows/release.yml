@@ -1,0 +1,182 @@
+# Builds installers when a v* tag is pushed, or by hand from the Actions tab.
+# Nothing is signed yet. The signing steps below switch themselves on when their secrets exist.
+# The release is created as a draft so you can look at it before it goes public.
+
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag to make a draft release for. Leave empty to only build and keep the files as workflow artifacts.
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    env:
+      SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # electron-builder.yml packages the Electron that sits in node_modules, so make sure it is downloaded
+      - run: node node_modules/electron/install.js
+
+      - run: npx electron-vite build
+
+      - run: npx electron-builder --win nsis --publish never
+
+      # Start the packaged app with a throwaway profile (never the runner's own settings) and check the welcome, the database,
+      # every asset, the overlay and the hook scripts. The agent it uses is a practice one: nothing here asks an AI anything.
+      - name: Smoke test the packaged app
+        run: node scripts/e2e/packaged-smoke.mjs --exe release/win-unpacked/Crew.exe
+
+      # SignPath (free for open source projects with an OSI licence). Needs the SIGNPATH_API_TOKEN secret and the
+      # SIGNPATH_ORGANIZATION_ID, SIGNPATH_PROJECT_SLUG and SIGNPATH_SIGNING_POLICY_SLUG variables.
+      # I have not run this part yet, so check the action's docs when you turn it on.
+      - name: Upload the unsigned installer for SignPath
+        if: env.SIGNPATH_API_TOKEN != ''
+        id: unsigned
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-unsigned
+          path: release/Crew-Setup-*.exe
+
+      - name: Sign with SignPath
+        if: env.SIGNPATH_API_TOKEN != ''
+        uses: signpath/github-action-submit-signing-request@v1
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ vars.SIGNPATH_SIGNING_POLICY_SLUG }}
+          github-artifact-id: ${{ steps.unsigned.outputs.artifact-id }}
+          wait-for-completion: true
+          output-artifact-directory: signed
+
+      - name: Use the signed installer
+        if: env.SIGNPATH_API_TOKEN != ''
+        run: Copy-Item signed/*.exe release/ -Force
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: release/Crew-Setup-*.exe
+          if-no-files-found: error
+
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [arm64, x64]
+    env:
+      CSC_LINK: ${{ secrets.CSC_LINK }}
+      CSC_KEY_PASSWORD: ${{ secrets.CSC_KEY_PASSWORD }}
+      APPLE_ID: ${{ secrets.APPLE_ID }}
+      APPLE_APP_SPECIFIC_PASSWORD: ${{ secrets.APPLE_APP_SPECIFIC_PASSWORD }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # The runner is Apple silicon, so the Intel build is cross-built: swap in the Electron for the target architecture.
+      # (macos-13 would give a real Intel machine, but GitHub has retired it.)
+      - name: Fetch Electron for ${{ matrix.arch }}
+        run: |
+          rm -rf node_modules/electron/dist node_modules/electron/path.txt
+          ELECTRON_INSTALL_ARCH=${{ matrix.arch }} node node_modules/electron/install.js
+          file node_modules/electron/dist/Electron.app/Contents/MacOS/Electron
+
+      - run: npx electron-vite build
+
+      # No Apple certificate: sign ad hoc. Apple silicon will not start an app with no signature at all, and ad hoc
+      # signing does not work with the hardened runtime, so the runtime is off for this build.
+      # A missing secret still sets CSC_LINK to an empty string, which electron-builder reads as a path, so unset it.
+      - name: Package, ad hoc signed
+        if: env.CSC_LINK == ''
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          unset CSC_LINK CSC_KEY_PASSWORD APPLE_ID APPLE_APP_SPECIFIC_PASSWORD APPLE_TEAM_ID
+          npx electron-builder --mac dmg zip --${{ matrix.arch }} --publish never -c.mac.identity=- -c.mac.hardenedRuntime=false
+
+      # With a Developer ID certificate in CSC_LINK / CSC_KEY_PASSWORD
+      - name: Package, signed
+        if: env.CSC_LINK != '' && env.APPLE_ID == ''
+        run: npx electron-builder --mac dmg zip --${{ matrix.arch }} --publish never
+
+      # And with the Apple ID secrets as well, notarized
+      - name: Package, signed and notarized
+        if: env.CSC_LINK != '' && env.APPLE_ID != ''
+        run: npx electron-builder --mac dmg zip --${{ matrix.arch }} --publish never -c.mac.notarize=true
+
+      - name: Check the signature
+        run: |
+          app=$(ls -d release/mac*/Crew.app | head -1)
+          codesign --verify --deep --strict --verbose=2 "$app"
+
+      # The app keeps everything in SQLite. A build without the native binary starts, but with no database.
+      - name: Check the SQLite binary is in the app
+        run: |
+          app="$PWD/$(ls -d release/mac*/Crew.app | head -1)"
+          sqlite="$app/Contents/Resources/app.asar.unpacked/node_modules/better-sqlite3/prebuilds/darwin-${{ matrix.arch }}.node"
+          test -f "$sqlite" || { echo "missing $sqlite"; exit 1; }
+          if [ "${{ matrix.arch }}" = "arm64" ]; then
+            ELECTRON_RUN_AS_NODE=1 "$app/Contents/MacOS/Crew" -e "const D = require(process.argv[1]); new D(':memory:').prepare('select 1').get(); console.log('sqlite opens')" "$app/Contents/Resources/app.asar/node_modules/better-sqlite3"
+          fi
+
+      # Same smoke test as on Windows. The runner is Apple silicon, so the Intel app runs under Rosetta and only warns.
+      - name: Smoke test the packaged app
+        continue-on-error: ${{ matrix.arch == 'x64' }}
+        run: |
+          if [ "${{ matrix.arch }}" = "x64" ]; then
+            /usr/sbin/softwareupdate --install-rosetta --agree-to-license || true
+          fi
+          node scripts/e2e/packaged-smoke.mjs --exe "$PWD/$(ls -d release/mac*/Crew.app | head -1)/Contents/MacOS/Crew"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac-${{ matrix.arch }}
+          path: |
+            release/*.dmg
+            release/*.zip
+          if-no-files-found: error
+
+  release:
+    needs: [windows, mac]
+    if: startsWith(github.ref, 'refs/tags/v') || inputs.tag != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: files
+          merge-multiple: true
+
+      - name: Make the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: gh release create "$TAG" files/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$TAG" --generate-notes --draft

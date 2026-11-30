@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "castle/doorFront",
+  "set": "castle",
+  "module": "doorFront",
+  "kind": "leaf",
+  "class": "facade",
+  "description": "Oak door leaf (node leaf, hinge left): vertical planks, iron strap hinges, studs and a ring pull",
+  "model": "architecture/castle/doorFront",
+  "lods": [
+    "architecture/castle/doorFront.lod1",
+    "architecture/castle/doorFront.lod2"
+  ],
+  "size": {
+    "d": 0.14,
+    "h": 2.06,
+    "w": 0.86
+  },
+  "bbox": {
+    "max": [
+      0.43,
+      2.06,
+      0.07
+    ],
+    "min": [
+      -0.43,
+      0,
+      -0.07
+    ]
+  },
+  "footprint": {
+    "w": 0.86,
+    "d": 0.14,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "id": "hinge",
+      "kind": "hinge",
+      "x": -0.43,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "leaf"
+  ],
+  "materials": {
+    "iron": "#34343C",
+    "oak": "#8A5A3B",
+    "oakD": "#6B432B"
+  },
+  "meta": {
+    "swing": {
+      "axis": "y",
+      "nodes": [
+        "leaf"
+      ],
+      "open_deg": 100
+    }
+  },
+  "tris": 660,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "leaf",
+    "oak"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

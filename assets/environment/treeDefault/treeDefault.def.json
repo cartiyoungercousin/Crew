@@ -1,0 +1,28 @@
+{
+  "model": "environment/treeDefault/treeDefault",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 1.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "leafsGreen": "#8CC98A",
+    "woodBark": "#A9794F"
+  },
+  "height": 3,
+  "source": {
+    "pack": "Kenney Nature Kit",
+    "license": "CC0-1.0",
+    "model": "tree_default"
+  },
+  "note": "Round Tree: Kenney Nature Kit model, scaled to 1.326 x 1.149 x 3 m (w x d x h), front is +z."
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "house/plinthCorner",
+  "set": "house",
+  "module": "plinthCorner",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "Brick plinth outside corner: wraps the L-notch the straight pieces leave (same yaw as cornerOuter)",
+  "model": "architecture/house/plinthCorner",
+  "size": {
+    "d": 0.2,
+    "h": 0.455,
+    "w": 0.2
+  },
+  "bbox": {
+    "max": [
+      0,
+      0.155,
+      0
+    ],
+    "min": [
+      -0.2,
+      -0.3,
+      -0.2
+    ]
+  },
+  "footprint": {
+    "w": 0.2,
+    "d": 0.2,
+    "dx": -0.1,
+    "dz": -0.1
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brickA": "#D9805F",
+    "brickB": "#C9715A",
+    "brickC": "#E39577",
+    "brickCap": "#E8B99A",
+    "mortar": "#F0DFC8"
+  },
+  "tris": 106,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

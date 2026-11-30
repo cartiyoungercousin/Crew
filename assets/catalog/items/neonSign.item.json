@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "id": "neonSign",
+  "name": "Neon Wave Sign",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 180
+  },
+  "comfort": 3,
+  "def": "neonSign",
+  "footprint": {
+    "w": 1,
+    "d": 0.25
+  },
+  "height": 0.5,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "pink",
+      "name": "Pink",
+      "swatch": "#F49CC0"
+    },
+    {
+      "id": "aqua",
+      "name": "Aqua",
+      "swatch": "#6FC2DE"
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "swatch": "#B8E06A"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "wall art",
+    "lights",
+    "game"
+  ],
+  "thumbnail": "ui/catalog/neonSign",
+  "license": "Crew-Original"
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "tower/ghostSign",
+  "set": "tower",
+  "module": "ghostSign",
+  "kind": "decor",
+  "class": "facade",
+  "description": "Painted 'ghost sign' for a blank brick wall 4 m wide: faded cream lettering CREW HOUSE over WORK PLAY REST in a thin painted frame (flat, 6 mm off the brick)",
+  "model": "architecture/tower/ghostSign",
+  "lods": [
+    "architecture/tower/ghostSign.lod1",
+    "architecture/tower/ghostSign.lod2"
+  ],
+  "size": {
+    "d": 0,
+    "h": 1.35,
+    "w": 4.2143
+  },
+  "bbox": {
+    "max": [
+      2.1071,
+      2.55,
+      -0.121
+    ],
+    "min": [
+      -2.1071,
+      1.2,
+      -0.121
+    ]
+  },
+  "footprint": {
+    "w": 4.214,
+    "d": 0,
+    "dx": 0,
+    "dz": -0.121
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 1.2,
+      "z": -0.115
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "paint": "#EDC3A8"
+  },
+  "meta": {
+    "attach": {
+      "covers": "a blank 4 m stretch of wall between two window bays",
+      "level": "any",
+      "recolor": [
+        "paint"
+      ]
+    }
+  },
+  "tris": 448,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "sign",
+    "decor",
+    "ghost"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

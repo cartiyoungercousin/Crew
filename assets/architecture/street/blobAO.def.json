@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "id": "street/blobAO",
+  "set": "street",
+  "module": "blobAO",
+  "kind": "ground",
+  "class": "module",
+  "description": "Soft blob shadow decal: three concentric alpha rounded-rectangle bands (ink, alpha 0.17 / 0.10 / 0.05) around a 6 x 6 m footprint; scalable, put it under a building, a tree or a bus shelter",
+  "model": "architecture/street/blobAO",
+  "size": {
+    "d": 8.9,
+    "h": 0.0012,
+    "w": 8.9
+  },
+  "bbox": {
+    "max": [
+      4.45,
+      0.0092,
+      4.45
+    ],
+    "min": [
+      -4.45,
+      0.008,
+      -4.45
+    ]
+  },
+  "footprint": {
+    "w": 8.9,
+    "d": 8.9,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "building",
+        "tree",
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "alpha": {
+    "blob0": 0.17,
+    "blob1": 0.1,
+    "blob2": 0.05
+  },
+  "materials": {
+    "blob0": "#5A4636",
+    "blob1": "#5A4636",
+    "blob2": "#5A4636"
+  },
+  "meta": {
+    "decal": {
+      "alpha": [
+        0.17,
+        0.1,
+        0.05
+      ],
+      "colour": "#5A4636",
+      "halfSize": [
+        3,
+        3
+      ],
+      "kind": "blobAO",
+      "spread": [
+        0.45,
+        0.9,
+        1.45
+      ]
+    }
+  },
+  "tris": 120,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ground",
+    "decal",
+    "shadow"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

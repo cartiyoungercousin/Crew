@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallSky",
+  "name": "Sky Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 60
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallSky",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#D6E8F6",
+      "#AACBE6"
+    ]
+  }
+}

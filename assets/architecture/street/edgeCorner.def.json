@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "street/edgeCorner",
+  "set": "street",
+  "module": "edgeCorner",
+  "kind": "ground",
+  "class": "module",
+  "description": "Lawn edge strip, convex corner: two 0.5 m arms round a building or slab standing in the (-x, -z) quadrant",
+  "model": "architecture/street/edgeCorner",
+  "size": {
+    "d": 0.6675,
+    "h": 0.0652,
+    "w": 0.6846
+  },
+  "bbox": {
+    "max": [
+      0.1846,
+      0.0722,
+      0.1675
+    ],
+    "min": [
+      -0.5,
+      0.007,
+      -0.5
+    ]
+  },
+  "footprint": {
+    "w": 0.685,
+    "d": 0.668,
+    "dx": -0.158,
+    "dz": -0.166
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "edge"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "edge",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "edge"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "edge",
+      "x": 0,
+      "y": 0,
+      "z": -0.5
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "edge": "#8DB27F"
+  },
+  "meta": {
+    "edge": {
+      "corner": "convex",
+      "occupiedQuadrant": "-x -z"
+    }
+  },
+  "tris": 13,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ground",
+    "edge",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

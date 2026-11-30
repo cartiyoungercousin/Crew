@@ -1,0 +1,78 @@
+{
+  "model": "environment/poolFloat/poolFloat",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.75,
+    "d": 1.75
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 1.2895,
+      "yaw": 3.1416
+    },
+    "activity": {
+      "kind": "swim",
+      "slots": [
+        {
+          "x": 0.898,
+          "z": 0.898,
+          "yaw": -2.3562,
+          "role": "player",
+          "pose": "stand"
+        },
+        {
+          "x": -0.898,
+          "z": 0.898,
+          "yaw": 2.3562,
+          "role": "player",
+          "pose": "stand"
+        },
+        {
+          "x": -0.898,
+          "z": -0.898,
+          "yaw": 0.7854,
+          "role": "player",
+          "pose": "stand"
+        },
+        {
+          "x": 0.898,
+          "z": -0.898,
+          "yaw": -0.7854,
+          "role": "player",
+          "pose": "stand"
+        }
+      ]
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "beak": "#F08A5D",
+    "cup": "#74B9E8",
+    "eye": "#2B2A3A",
+    "shell": "#F28B82",
+    "stripe": "#FFFDF6",
+    "stripeB": "#E8C547",
+    "top": "#F8A39B",
+    "shell_mint": "#7CC9A2",
+    "top_mint": "#A9DDC3",
+    "shell_sky": "#74B9E8",
+    "top_sky": "#A8D3F0"
+  },
+  "height": 0.74,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/pool_float.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/pool_float.py): a striped inflatable island with a flamingo head and a cup holder. Four swim slots around it (anchors.activity.kind swim)."
+}

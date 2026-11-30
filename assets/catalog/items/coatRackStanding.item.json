@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "coatRackStanding",
+  "name": "Coat Rack",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 60
+  },
+  "comfort": 1,
+  "def": "coatRackStanding",
+  "footprint": {
+    "w": 0.4,
+    "d": 0.4
+  },
+  "height": 1.31,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "hall"
+  ],
+  "thumbnail": "ui/catalog/coatRackStanding",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

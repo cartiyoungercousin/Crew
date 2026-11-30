@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "house/porchRail200",
+  "set": "house",
+  "module": "porchRail200",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Porch balustrade 2 m",
+  "model": "architecture/house/porchRail200",
+  "size": {
+    "d": 0.1,
+    "h": 0.78,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.88,
+      0.05
+    ],
+    "min": [
+      -1,
+      0.1,
+      -0.05
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.1,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porchPost",
+        "porchRail"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "porchPost",
+        "porchRail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "timber": "#D9A877",
+    "trim": "#FFF9EE"
+  },
+  "tris": 168,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "rail"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "poolFloat",
+  "name": "Pool Float",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 180
+  },
+  "comfort": 6,
+  "def": "poolFloat",
+  "footprint": {
+    "w": 1.75,
+    "d": 1.75
+  },
+  "height": 0.74,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "pool",
+    "toys"
+  ],
+  "thumbnail": "ui/catalog/poolFloat",
+  "license": "Crew-Original",
+  "activity": "swim",
+  "rooms": [
+    "pool"
+  ],
+  "maxPerHome": 1
+}

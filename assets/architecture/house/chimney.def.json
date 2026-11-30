@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "house/chimney",
+  "set": "house",
+  "module": "chimney",
+  "kind": "chimney",
+  "class": "facade",
+  "description": "Brick chimney stack with a corbelled stone cap and two clay pots (origin = base, 0.9 m of it sinks into the roof)",
+  "model": "architecture/house/chimney",
+  "lods": [
+    "architecture/house/chimney.lod1",
+    "architecture/house/chimney.lod2"
+  ],
+  "size": {
+    "d": 0.9,
+    "h": 2.906,
+    "w": 1.1
+  },
+  "bbox": {
+    "max": [
+      0.55,
+      2.91,
+      0.45
+    ],
+    "min": [
+      -0.55,
+      0.004,
+      -0.45
+    ]
+  },
+  "footprint": {
+    "w": 1.1,
+    "d": 0.9,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof"
+      ],
+      "id": "base",
+      "kind": "roof-plant",
+      "sink": 0.9,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "smoke": {
+      "x": 0,
+      "y": 2.98,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brickA": "#D9805F",
+    "brickB": "#C9715A",
+    "brickC": "#E39577",
+    "pot": "#E0906A",
+    "soot": "#5A4636",
+    "stoneCap": "#E8DFD0"
+  },
+  "meta": {
+    "plant": {
+      "at": "lowest corner of the footprint; the footprint is 0.92 x 0.72",
+      "exposed": 2.01,
+      "sink": 0.9
+    }
+  },
+  "tris": 710,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "chimney"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}
