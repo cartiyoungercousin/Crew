@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "id": "street/roadArc15",
+  "set": "street",
+  "module": "roadArc15",
+  "kind": "road",
+  "class": "large",
+  "description": "Turnaround ring segment, 15 degrees, r 14..22, centred on the island centre",
+  "model": "architecture/street/roadArc15",
+  "size": {
+    "d": 5.7432,
+    "h": 0.003,
+    "w": 8.1198
+  },
+  "bbox": {
+    "max": [
+      22,
+      -0.117,
+      2.8716
+    ],
+    "min": [
+      13.8802,
+      -0.12,
+      -2.8716
+    ]
+  },
+  "footprint": {
+    "w": 8.12,
+    "d": 5.743,
+    "dx": 17.94,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "road"
+      ],
+      "dx": -0.1305,
+      "dz": -0.9914,
+      "id": "a-",
+      "kind": "street",
+      "x": 17.846,
+      "y": -0.12,
+      "z": -2.3495
+    },
+    {
+      "accepts": [
+        "road"
+      ],
+      "dx": -0.1305,
+      "dz": 0.9914,
+      "id": "a+",
+      "kind": "street",
+      "x": 17.846,
+      "y": -0.12,
+      "z": 2.3495
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "asphalt": "#8B8791",
+    "line": "#F6EBD8",
+    "lineY": "#F0D27A"
+  },
+  "meta": {
+    "street": {
+      "innerRadius": 14,
+      "outerRadius": 22,
+      "segmentDeg": 15,
+      "segments": 24
+    }
+  },
+  "tris": 28,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "road",
+    "culdesac"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

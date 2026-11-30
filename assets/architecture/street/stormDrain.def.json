@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "street/stormDrain",
+  "set": "street",
+  "module": "stormDrain",
+  "kind": "road",
+  "class": "module",
+  "description": "Storm drain at the curb, 1 m: an iron grate with seven dark slots set against the curb on the road side (-x)",
+  "model": "architecture/street/stormDrain",
+  "size": {
+    "d": 1.04,
+    "h": 0.007,
+    "w": 0.44
+  },
+  "bbox": {
+    "max": [
+      -0.08,
+      -0.113,
+      0.52
+    ],
+    "min": [
+      -0.52,
+      -0.12,
+      -0.52
+    ]
+  },
+  "footprint": {
+    "w": 0.44,
+    "d": 1.04,
+    "dx": -0.3,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "road",
+        "curb"
+      ],
+      "id": "base",
+      "kind": "street",
+      "x": -0.3,
+      "y": -0.12,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": -0.3,
+      "y": -0.12,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "iron": "#6D6776",
+    "slot": "#3F3B49"
+  },
+  "tris": 56,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "road",
+    "decal",
+    "drain",
+    "curb"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

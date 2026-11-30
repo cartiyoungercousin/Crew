@@ -1,0 +1,34 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 3,
+    "d": 1.25
+  },
+  "anchors": {
+    "lie": [
+      {
+        "x": 0,
+        "y": 0.62,
+        "z": 0,
+        "yaw": 1.571
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 1.4,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "hammock"
+  },
+  "note": "Garden Hammock: built in code (house/world/catalog), 3 x 1.25 x 1.4 m (w x d x h), front is +z. A striped hammock on a wooden stand."
+}

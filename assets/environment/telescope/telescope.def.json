@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 1.7,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "telescope"
+  },
+  "note": "Brass Telescope: built in code (house/world/catalog), 1 x 1 x 1.7 m (w x d x h), front is +z. A brass refractor on a tripod. Press E to look at the sky."
+}

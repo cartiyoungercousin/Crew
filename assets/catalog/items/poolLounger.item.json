@@ -1,0 +1,51 @@
+{
+  "schema": 2,
+  "id": "poolLounger",
+  "name": "Pool Lounger",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 240
+  },
+  "comfort": 8,
+  "def": "poolLounger",
+  "footprint": {
+    "w": 1.5,
+    "d": 2
+  },
+  "height": 0.95,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint pad",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "sky",
+      "name": "Sky pad",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "butter",
+      "name": "Butter pad",
+      "swatch": "#E8C547"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "pool",
+    "yard",
+    "lounge",
+    "sunbathe"
+  ],
+  "thumbnail": "ui/catalog/poolLounger",
+  "license": "Crew-Original",
+  "activity": "sunbathe",
+  "rooms": [
+    "pool",
+    "yard"
+  ],
+  "maxPerHome": 4
+}

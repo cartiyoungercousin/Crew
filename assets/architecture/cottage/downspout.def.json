@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "cottage/downspout",
+  "set": "cottage",
+  "module": "downspout",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Downspout (wall frame): drops from the gutter outlet at the eave, jogs back under the soffit and runs down the siding to a kick-out shoe; place one per eave end",
+  "model": "architecture/cottage/downspout",
+  "size": {
+    "d": 0.415,
+    "h": 2.6967,
+    "w": 0.1
+  },
+  "bbox": {
+    "max": [
+      0.05,
+      2.7738,
+      -0.105
+    ],
+    "min": [
+      -0.05,
+      0.0771,
+      -0.52
+    ]
+  },
+  "footprint": {
+    "w": 0.1,
+    "d": 0.415,
+    "dx": 0,
+    "dz": -0.312
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "outlet",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.7738,
+      "z": -0.48
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.105
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "strap": "#C9B89E",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "place": "wall frame, on the eave walls (the long walls under the gutters): one at each end of each eave wall, 0.5 m from the gable corner, yaw -90 on the +x wall and 90 on the -x wall (module -z = outward), y = the level floor"
+  },
+  "tris": 188,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "gutter",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

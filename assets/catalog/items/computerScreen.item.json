@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "id": "computerScreen",
+  "name": "Monitor",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 140
+  },
+  "comfort": 0,
+  "def": "computerScreen",
+  "footprint": null,
+  "height": 0.46,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "desk",
+    "tech"
+  ],
+  "thumbnail": "ui/catalog/computerScreen",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

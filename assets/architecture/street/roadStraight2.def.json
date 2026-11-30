@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "id": "street/roadStraight2",
+  "set": "street",
+  "module": "roadStraight2",
+  "kind": "road",
+  "class": "large",
+  "description": "Road piece 8 x 2 m with a 1 m centre dash",
+  "model": "architecture/street/roadStraight2",
+  "size": {
+    "d": 2,
+    "h": 0.183,
+    "w": 8
+  },
+  "bbox": {
+    "max": [
+      4,
+      -0.117,
+      1
+    ],
+    "min": [
+      -4,
+      -0.3,
+      -1
+    ]
+  },
+  "footprint": {
+    "w": 8,
+    "d": 2,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "road",
+        "curb",
+        "sidewalk"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "street",
+      "x": 0,
+      "y": -0.12,
+      "z": -1
+    },
+    {
+      "accepts": [
+        "road",
+        "curb",
+        "sidewalk"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "z+",
+      "kind": "street",
+      "x": 0,
+      "y": -0.12,
+      "z": 1
+    },
+    {
+      "accepts": [
+        "road",
+        "curb",
+        "sidewalk"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "street",
+      "x": -4,
+      "y": -0.12,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "road",
+        "curb",
+        "sidewalk"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "street",
+      "x": 4,
+      "y": -0.12,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "asphalt": "#8B8791",
+    "asphaltB": "#948F9B",
+    "asphaltW": "#85818D",
+    "line": "#F6EBD8",
+    "lineY": "#F0D27A"
+  },
+  "meta": {
+    "street": {
+      "dashM": 1,
+      "length": 2,
+      "surfaceY": -0.12,
+      "width": 8
+    }
+  },
+  "tris": 34,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "road"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

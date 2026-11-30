@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "street/hydrant",
+  "set": "street",
+  "module": "hydrant",
+  "kind": "furniture",
+  "class": "module",
+  "description": "Fire hydrant 0.7 m: a coral-red barrel with butter caps, two side nozzles and a front port",
+  "model": "architecture/street/hydrant",
+  "size": {
+    "d": 0.3577,
+    "h": 0.695,
+    "w": 0.445
+  },
+  "bbox": {
+    "max": [
+      0.2225,
+      0.715,
+      0.215
+    ],
+    "min": [
+      -0.2225,
+      0.02,
+      -0.1427
+    ]
+  },
+  "footprint": {
+    "w": 0.445,
+    "d": 0.358,
+    "dx": 0,
+    "dz": 0.036
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk",
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "base": "#9B8F84",
+    "body": "#E0605A",
+    "cap": "#E8C547"
+  },
+  "tris": 476,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "street",
+    "hydrant"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

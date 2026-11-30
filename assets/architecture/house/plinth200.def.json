@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "house/plinth200",
+  "set": "house",
+  "module": "plinth200",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "Brick plinth 2.00 m (terrain -0.3 to +0.155)",
+  "model": "architecture/house/plinth200",
+  "size": {
+    "d": 0.11,
+    "h": 0.455,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.155,
+      -0.09
+    ],
+    "min": [
+      -1,
+      -0.3,
+      -0.2
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.11,
+    "dx": 0,
+    "dz": -0.145
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": -0.19
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": -0.19
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brickA": "#D9805F",
+    "brickB": "#C9715A",
+    "brickC": "#E39577",
+    "brickCap": "#E8B99A",
+    "mortar": "#F0DFC8"
+  },
+  "tris": 250,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "eggChair",
+  "name": "Egg Chair",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 420
+  },
+  "comfort": 9,
+  "def": "eggChair",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 1.25,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "#F2E6D2"
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "swatch": "#D9A33A"
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "swatch": "#3C8C8C"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "chair",
+    "cozy",
+    "reading"
+  ],
+  "thumbnail": "ui/catalog/eggChair",
+  "license": "Crew-Original",
+  "rest": "sofa"
+}

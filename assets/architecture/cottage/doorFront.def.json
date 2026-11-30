@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "cottage/doorFront",
+  "set": "cottage",
+  "module": "doorFront",
+  "kind": "leaf",
+  "class": "facade",
+  "description": "Front door leaf (node leaf, hinge left): coral panels, three glass lights, brass knob and a wreath",
+  "model": "architecture/cottage/doorFront",
+  "lods": [
+    "architecture/cottage/doorFront.lod1",
+    "architecture/cottage/doorFront.lod2"
+  ],
+  "size": {
+    "d": 0.157,
+    "h": 2.06,
+    "w": 0.86
+  },
+  "bbox": {
+    "max": [
+      0.43,
+      2.06,
+      0.0785
+    ],
+    "min": [
+      -0.43,
+      0,
+      -0.0785
+    ]
+  },
+  "footprint": {
+    "w": 0.86,
+    "d": 0.157,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "id": "hinge",
+      "kind": "hinge",
+      "x": -0.43,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "leaf"
+  ],
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.35
+  },
+  "materials": {
+    "brass": "#E8C547",
+    "door": "#F28B82",
+    "doorDark": "#DD7068",
+    "glass": "#CFE9F7",
+    "leafGreen": "#8CC98A",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "swing": {
+      "axis": "y",
+      "nodes": [
+        "leaf"
+      ],
+      "open_deg": 100
+    }
+  },
+  "tris": 548,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "door",
+    "leaf"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

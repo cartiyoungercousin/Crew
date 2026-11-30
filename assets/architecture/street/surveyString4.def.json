@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "street/surveyString4",
+  "set": "street",
+  "module": "surveyString4",
+  "kind": "lot",
+  "class": "module",
+  "description": "Survey string 4 m between two stakes: a cream cord sagging 4 cm at 0.42 m with coral and butter bunting flags; runs along x",
+  "model": "architecture/street/surveyString4",
+  "size": {
+    "d": 0.024,
+    "h": 0.192,
+    "w": 4.0008
+  },
+  "bbox": {
+    "max": [
+      2.0004,
+      0.432,
+      0.012
+    ],
+    "min": [
+      -2.0004,
+      0.24,
+      -0.012
+    ]
+  },
+  "footprint": {
+    "w": 4.001,
+    "d": 0.024,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "surveyStake"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -2,
+      "y": 0.42,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "surveyStake"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 2,
+      "y": 0.42,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "cord": "#FFF9EE",
+    "flagA": "#F28B82",
+    "flagB": "#E8C547"
+  },
+  "tris": 83,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "lot",
+    "survey",
+    "string"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

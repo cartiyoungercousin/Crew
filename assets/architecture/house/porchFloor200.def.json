@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "house/porchFloor200",
+  "set": "house",
+  "module": "porchFloor200",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Porch deck 2 x 2 m: honey boards, a white fascia and a brick skirt down to the terrain; top at y = 0 (flush with the floor); sockets on every side so porches can wrap",
+  "model": "architecture/house/porchFloor200",
+  "lods": [
+    "architecture/house/porchFloor200.lod1",
+    "architecture/house/porchFloor200.lod2"
+  ],
+  "size": {
+    "d": 2.035,
+    "h": 0.3,
+    "w": 2.07
+  },
+  "bbox": {
+    "max": [
+      1.035,
+      0,
+      1
+    ],
+    "min": [
+      -1.035,
+      -0.3,
+      -1.035
+    ]
+  },
+  "footprint": {
+    "w": 2.07,
+    "d": 2.035,
+    "dx": 0,
+    "dz": -0.017
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porch"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "side-1",
+      "kind": "deck",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "porch"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "side1",
+      "kind": "deck",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "deck",
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "accepts": [
+        "porch",
+        "steps"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "front",
+      "kind": "deck",
+      "x": 0,
+      "y": 0,
+      "z": -1
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "sit": {
+      "x": 0.5,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.3
+    }
+  },
+  "materials": {
+    "brickA": "#D9805F",
+    "brickB": "#C9715A",
+    "mortar": "#F0DFC8",
+    "timber": "#D9A877",
+    "timberB": "#E3B98C",
+    "trim": "#FFF9EE"
+  },
+  "tris": 480,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

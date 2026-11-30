@@ -1,0 +1,21 @@
+{
+  "model": "environment/coatRackStanding/coatRackStanding",
+  "scale": 1.7,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.4,
+    "d": 0.4
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#A9794F"
+  },
+  "note": "Coat rack by the door."
+}

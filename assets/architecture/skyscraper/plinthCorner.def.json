@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "skyscraper/plinthCorner",
+  "set": "skyscraper",
+  "module": "plinthCorner",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "Podium base outside corner (runs leave along +x and +z); the fitter places it at the four building corners of level 0",
+  "model": "architecture/skyscraper/plinthCorner",
+  "size": {
+    "d": 0.445,
+    "h": 1,
+    "w": 0.445
+  },
+  "bbox": {
+    "max": [
+      0.1,
+      0.7,
+      0.1
+    ],
+    "min": [
+      -0.345,
+      -0.3,
+      -0.345
+    ]
+  },
+  "footprint": {
+    "w": 0.445,
+    "d": 0.445,
+    "dx": -0.122,
+    "dz": -0.122
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "baseA": "#C97A56",
+    "baseB": "#B86A4B",
+    "cream": "#F8EBD3"
+  },
+  "tris": 50,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

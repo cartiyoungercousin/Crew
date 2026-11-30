@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "bonsai",
+  "name": "Bonsai Stand",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 140
+  },
+  "comfort": 5,
+  "def": "bonsai",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.95,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "plants",
+    "calm"
+  ],
+  "thumbnail": "ui/catalog/bonsai",
+  "license": "Crew-Original"
+}

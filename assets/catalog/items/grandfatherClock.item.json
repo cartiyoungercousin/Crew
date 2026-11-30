@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "grandfatherClock",
+  "name": "Grandfather Clock",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 380
+  },
+  "comfort": 6,
+  "def": "grandfatherClock",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 2.1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "clock",
+    "living",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/grandfatherClock",
+  "license": "Crew-Original"
+}

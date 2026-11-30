@@ -1,0 +1,14 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": { "x": 0, "y": 0, "z": 0 },
+  "yaw": 0,
+  "footprint": { "w": 2.3, "d": 0.14, "dz": 0.04 },
+  "anchors": {
+    "interact": { "x": 0, "z": 0.97, "yaw": 3.1416 },
+    "board": { "x": 0, "y": 1.5, "z": 0.022, "w": 2.14, "h": 1.04 }
+  },
+  "castShadow": false,
+  "outline": true,
+  "note": "No model: a procedural wall-mounted board (frame, tray, canvas face). anchors.board is where the canvas plane goes; the utility pass draws the todo columns on it."
+}

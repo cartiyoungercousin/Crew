@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "moped",
+  "name": "Moped",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 950
+  },
+  "comfort": 2,
+  "def": "moped",
+  "footprint": {
+    "w": 0.75,
+    "d": 1.75
+  },
+  "height": 1.1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#9ED6B8"
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "#F2E6D2"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "swatch": "#D9534A"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "bike",
+    "vehicle",
+    "garage"
+  ],
+  "thumbnail": "ui/catalog/moped",
+  "license": "Crew-Original",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 2
+}

@@ -1,0 +1,647 @@
+{
+  "schema": 1,
+  "id": "bus",
+  "name": "Bus",
+  "kind": "vehicle",
+  "model": "bus.glb",
+  "manifestId": "environment/vignettes/bus/bus",
+  "scale": 0.2267,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.708,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 1.864,
+    "h": 1.705,
+    "d": 4.762
+  },
+  "worldSize": {
+    "w": 0.423,
+    "h": 0.387,
+    "d": 1.08
+  },
+  "deskRatio": 0.6,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "drive": {
+      "duration": 1,
+      "loop": true
+    },
+    "idle": {
+      "duration": 1,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "body": "body",
+    "wheels": [
+      "wheel_fl",
+      "wheel_fr",
+      "wheel_rl",
+      "wheel_rr"
+    ]
+  },
+  "nodeNotes": {
+    "wheelPivot": "each wheel node's origin is the wheel centre; spin about local X (negative rotation.x = rolling forward)"
+  },
+  "metrics": {
+    "wheelRadius": 0.3558,
+    "wheelCircumference": 2.2353
+  },
+  "anchors": {
+    "origin": "ground, centred under the body; front is +z",
+    "paintMaterial": "paint"
+  },
+  "emissive": {
+    "materials": [
+      "lit_headlight",
+      "lit_taillight",
+      "lit_window"
+    ],
+    "nodes": [],
+    "lights": [
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0.719,
+          1.157,
+          1.512
+        ],
+        "color": "#FFE3AE",
+        "size": 0.244
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0.719,
+          0.931,
+          -0.209
+        ],
+        "color": "#FFE3AE",
+        "size": 1.719
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0.706,
+          1.175,
+          -0.207
+        ],
+        "color": "#FFE3AE",
+        "size": 1.721
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0.719,
+          1.418,
+          -0.204
+        ],
+        "color": "#FFE3AE",
+        "size": 1.719
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0.719,
+          1.192,
+          -1.925
+        ],
+        "color": "#FFE3AE",
+        "size": 0.244
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0.731,
+          1.175,
+          -0.207
+        ],
+        "color": "#FFE3AE",
+        "size": 1.721
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          -0.719,
+          1.157,
+          1.512
+        ],
+        "color": "#FFE3AE",
+        "size": 0.244
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          -0.719,
+          0.931,
+          -0.209
+        ],
+        "color": "#FFE3AE",
+        "size": 1.719
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          -0.731,
+          1.175,
+          -0.207
+        ],
+        "color": "#FFE3AE",
+        "size": 1.721
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          -0.719,
+          1.418,
+          -0.204
+        ],
+        "color": "#FFE3AE",
+        "size": 1.719
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          -0.719,
+          1.192,
+          -1.925
+        ],
+        "color": "#FFE3AE",
+        "size": 0.244
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          -0.706,
+          1.175,
+          -0.207
+        ],
+        "color": "#FFE3AE",
+        "size": 1.721
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0,
+          1.148,
+          2.343
+        ],
+        "color": "#FFE3AE",
+        "size": 0.562
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0,
+          0.883,
+          2.325
+        ],
+        "color": "#FFE3AE",
+        "size": 0.562
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          -0.562,
+          1.149,
+          2.328
+        ],
+        "color": "#FFE3AE",
+        "size": 0.266
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0,
+          1.414,
+          2.33
+        ],
+        "color": "#FFE3AE",
+        "size": 0.562
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0,
+          1.149,
+          2.312
+        ],
+        "color": "#FFE3AE",
+        "size": 0.562
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0.562,
+          1.149,
+          2.328
+        ],
+        "color": "#FFE3AE",
+        "size": 0.266
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0,
+          1.196,
+          -2.288
+        ],
+        "color": "#FFE3AE",
+        "size": 0.437
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0,
+          1.009,
+          -2.305
+        ],
+        "color": "#FFE3AE",
+        "size": 0.437
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          -0.437,
+          1.196,
+          -2.303
+        ],
+        "color": "#FFE3AE",
+        "size": 0.188
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0,
+          1.384,
+          -2.302
+        ],
+        "color": "#FFE3AE",
+        "size": 0.437
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0,
+          1.196,
+          -2.319
+        ],
+        "color": "#FFE3AE",
+        "size": 0.437
+      },
+      {
+        "material": "lit_window",
+        "node": "body",
+        "at": [
+          0.437,
+          1.196,
+          -2.303
+        ],
+        "color": "#FFE3AE",
+        "size": 0.188
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.437,
+          0.519,
+          2.38
+        ],
+        "color": "#FFE9A8",
+        "size": 0.094
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.437,
+          0.451,
+          2.33
+        ],
+        "color": "#FFE9A8",
+        "size": 0.094
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.344,
+          0.52,
+          2.33
+        ],
+        "color": "#FFE9A8",
+        "size": 0.069
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.437,
+          0.589,
+          2.331
+        ],
+        "color": "#FFE9A8",
+        "size": 0.094
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.437,
+          0.52,
+          2.28
+        ],
+        "color": "#FFE9A8",
+        "size": 0.094
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.531,
+          0.52,
+          2.33
+        ],
+        "color": "#FFE9A8",
+        "size": 0.069
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.437,
+          0.519,
+          2.38
+        ],
+        "color": "#FFE9A8",
+        "size": 0.094
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.437,
+          0.451,
+          2.33
+        ],
+        "color": "#FFE9A8",
+        "size": 0.094
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.531,
+          0.52,
+          2.33
+        ],
+        "color": "#FFE9A8",
+        "size": 0.069
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.437,
+          0.589,
+          2.331
+        ],
+        "color": "#FFE9A8",
+        "size": 0.094
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.437,
+          0.52,
+          2.28
+        ],
+        "color": "#FFE9A8",
+        "size": 0.094
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.344,
+          0.52,
+          2.33
+        ],
+        "color": "#FFE9A8",
+        "size": 0.069
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.437,
+          0.567,
+          -2.282
+        ],
+        "color": "#FF4B4B",
+        "size": 0.094
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.437,
+          0.505,
+          -2.32
+        ],
+        "color": "#FF4B4B",
+        "size": 0.094
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.344,
+          0.568,
+          -2.319
+        ],
+        "color": "#FF4B4B",
+        "size": 0.063
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.437,
+          0.63,
+          -2.319
+        ],
+        "color": "#FF4B4B",
+        "size": 0.094
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.437,
+          0.568,
+          -2.357
+        ],
+        "color": "#FF4B4B",
+        "size": 0.094
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.531,
+          0.568,
+          -2.319
+        ],
+        "color": "#FF4B4B",
+        "size": 0.063
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.437,
+          0.567,
+          -2.282
+        ],
+        "color": "#FF4B4B",
+        "size": 0.094
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.437,
+          0.505,
+          -2.32
+        ],
+        "color": "#FF4B4B",
+        "size": 0.094
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.531,
+          0.568,
+          -2.319
+        ],
+        "color": "#FF4B4B",
+        "size": 0.063
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.437,
+          0.63,
+          -2.319
+        ],
+        "color": "#FF4B4B",
+        "size": 0.094
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.437,
+          0.568,
+          -2.357
+        ],
+        "color": "#FF4B4B",
+        "size": 0.094
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.344,
+          0.568,
+          -2.319
+        ],
+        "color": "#FF4B4B",
+        "size": 0.063
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "School yellow",
+      "materials": {}
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "materials": {
+        "paint": "#74B9E8",
+        "stripe": "#FFF9EE"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "materials": {
+        "paint": "#7CC9A2",
+        "stripe": "#FFF9EE"
+      }
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "materials": {
+        "paint": "#F28B82",
+        "stripe": "#FFF9EE"
+      }
+    }
+  ],
+  "materials": [
+    "door",
+    "lit_headlight",
+    "lit_taillight",
+    "lit_window",
+    "paint",
+    "rim",
+    "roof",
+    "stripe",
+    "tire",
+    "trim"
+  ],
+  "budget": {
+    "tris": 580,
+    "limit": 2500
+  },
+  "bytes": 44832,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Body built in Blender (Crew-Original); the four wheels are the Kenney Car Kit wheel (CC0, https://kenney.nl/assets/car-kit), recoloured and decimated."
+  ]
+}

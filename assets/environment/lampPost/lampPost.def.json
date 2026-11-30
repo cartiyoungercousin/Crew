@@ -1,0 +1,43 @@
+{
+  "model": "environment/lampPost/lampPost",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "anchors": {
+    "light": {
+      "x": 0.21,
+      "y": 2.97,
+      "z": 0,
+      "yaw": 0
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "base": "#8E8579",
+    "cap": "#A9794F",
+    "glow": "#FFE3AE",
+    "post": "#4A4A6A",
+    "trim": "#6B6B8A"
+  },
+  "emissive": [
+    "glow"
+  ],
+  "height": 3.28,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/lamp_post.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/lamp_post.py): slate post, curved arm, glowing lantern. The street kit uses the same recipe."
+}

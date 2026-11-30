@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "id": "night/lightPool",
+  "set": "night",
+  "module": "lightPool",
+  "kind": "decal",
+  "class": "module",
+  "description": "Warm ground decal under a lamp or lantern: three concentric alpha rings (0.18 / 0.12 / 0.07) of #FFC98A, radius 2.5 m",
+  "model": "architecture/night/lightPool",
+  "size": {
+    "d": 5,
+    "h": 0,
+    "w": 5
+  },
+  "bbox": {
+    "max": [
+      2.5,
+      0.005,
+      2.5
+    ],
+    "min": [
+      -2.5,
+      0.005,
+      -2.5
+    ]
+  },
+  "footprint": {
+    "w": 5,
+    "d": 5,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ground",
+        "floor"
+      ],
+      "id": "ground",
+      "kind": "decal",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "centre": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.005,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "pool",
+    "pool2",
+    "pool3"
+  ],
+  "alpha": {
+    "pool": 0.18,
+    "pool2": 0.12,
+    "pool3": 0.07
+  },
+  "materials": {
+    "pool": "#FFC98A",
+    "pool2": "#FFC98A",
+    "pool3": "#FFC98A"
+  },
+  "meta": {
+    "attach": {
+      "frame": "origin on the ground under a lantern or lamp post; lift y by the surface's height on a deck or step",
+      "to": "ground"
+    },
+    "toggle": {
+      "by_day": "hide or fade to alpha 0",
+      "emissive": [
+        "pool",
+        "pool2",
+        "pool3"
+      ]
+    }
+  },
+  "tris": 138,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "night",
+    "light",
+    "decal",
+    "emissive"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/night.py"
+  }
+}

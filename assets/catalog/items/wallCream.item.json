@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "wallCream",
+  "name": "Cream Wall",
+  "category": "wall",
+  "price": null,
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallCream",
+  "license": "Crew-Original",
+  "ownedByDefault": true,
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#FBF1E1",
+      "#EAD3B5"
+    ]
+  }
+}

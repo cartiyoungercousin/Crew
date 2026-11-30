@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "id": "house/w300",
+  "set": "house",
+  "module": "w300",
+  "kind": "window",
+  "class": "facade",
+  "description": "Family House window wall 3.0 m, 2.8 m clear, sill 0.9, head 2.2: double-hung 3 unit(s), casing, sill, drip cap",
+  "model": "architecture/house/w300",
+  "lods": [
+    "architecture/house/w300.lod1",
+    "architecture/house/w300.lod2"
+  ],
+  "size": {
+    "d": 0.35,
+    "h": 3,
+    "w": 3.04
+  },
+  "bbox": {
+    "max": [
+      1.52,
+      3,
+      0.125
+    ],
+    "min": [
+      -1.52,
+      0,
+      -0.225
+    ]
+  },
+  "footprint": {
+    "w": 3.04,
+    "d": 0.35,
+    "dx": 0,
+    "dz": -0.05
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "shutters"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "shutters",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.9,
+      "z": -0.16
+    },
+    {
+      "accepts": [
+        "flowerBox"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "flowerBox",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.83,
+      "z": -0.22
+    },
+    {
+      "accepts": [
+        "bay"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "bay",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.123
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "pass_a": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.55
+    },
+    "pass_b": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": -0.71
+    },
+    "sill": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.9,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.32
+  },
+  "materials": {
+    "glass": "#CFE9F7",
+    "siding": "#A9C4A4",
+    "sidingDark": "#86A683",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z",
+    "opening": {
+      "h": 1.3000000000000003,
+      "sill": 0.9,
+      "w": 2.8
+    }
+  },
+  "tris": 930,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "window",
+    "opening"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

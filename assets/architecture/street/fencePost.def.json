@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "street/fencePost",
+  "set": "street",
+  "module": "fencePost",
+  "kind": "fence",
+  "class": "module",
+  "description": "Fence post with a cap, 1.1 m",
+  "model": "architecture/street/fencePost",
+  "size": {
+    "d": 0.14,
+    "h": 1.11,
+    "w": 0.14
+  },
+  "bbox": {
+    "max": [
+      0.07,
+      1.11,
+      0.07
+    ],
+    "min": [
+      -0.07,
+      0,
+      -0.07
+    ]
+  },
+  "footprint": {
+    "w": 0.14,
+    "d": 0.14,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "fence",
+        "gate"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run-x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "cap": "#D9A877",
+    "picket": "#FFF9EE"
+  },
+  "tris": 96,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "fence",
+    "lot",
+    "post"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

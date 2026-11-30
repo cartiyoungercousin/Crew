@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "arcadeCabinet",
+  "name": "Arcade Cabinet",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 600
+  },
+  "comfort": 9,
+  "def": "arcadeCabinet",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 1.82,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "#F28B82"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "games",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/arcadeCabinet",
+  "license": "Crew-Original",
+  "activity": "arcade",
+  "maxPerHome": 2
+}

@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "street/sidewalk100",
+  "set": "street",
+  "module": "sidewalk100",
+  "kind": "sidewalk",
+  "class": "module",
+  "description": "Sidewalk 1 x 1 m",
+  "model": "architecture/street/sidewalk100",
+  "size": {
+    "d": 1,
+    "h": 0.2,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      0,
+      0.5
+    ],
+    "min": [
+      -0.5,
+      -0.2,
+      -0.5
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 1,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk",
+        "driveway"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": -0.5
+    },
+    {
+      "accepts": [
+        "sidewalk",
+        "driveway"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "z+",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": 0.5
+    },
+    {
+      "accepts": [
+        "sidewalk",
+        "driveway",
+        "curb"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "street",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "sidewalk",
+        "driveway",
+        "path"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "street",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "grout": "#CBBFAE",
+    "paver": "#EADFD0"
+  },
+  "tris": 52,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "sidewalk"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

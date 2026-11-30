@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "id": "interior/curtain200",
+  "set": "interior",
+  "module": "curtain200",
+  "kind": "dressing",
+  "class": "module",
+  "description": "Tie-back curtain pair for the w200 window (1.8 m clear): rod, finials, hangs 2.45 to 0.75",
+  "model": "architecture/interior/curtain200",
+  "size": {
+    "d": 0.1445,
+    "h": 1.722,
+    "w": 2.2105
+  },
+  "bbox": {
+    "max": [
+      1.1071,
+      2.472,
+      0.2195
+    ],
+    "min": [
+      -1.1034,
+      0.75,
+      0.075
+    ]
+  },
+  "footprint": {
+    "w": 2.21,
+    "d": 0.145,
+    "dx": 0.002,
+    "dz": 0.147
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.45,
+      "z": 0.075
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "rod": {
+      "virtual": true,
+      "x": 0,
+      "y": 2.45,
+      "yaw": 0,
+      "z": 0.1695
+    }
+  },
+  "materials": {
+    "brass": "#E7C98A",
+    "curtain": "#F6C9B8",
+    "curtainFold": "#EBA997",
+    "rod": "#D9A877"
+  },
+  "paint": {
+    "curtain": "item.curtain",
+    "curtainFold": "item.curtain (darker fold step)"
+  },
+  "meta": {
+    "attach": {
+      "clear": 1.8,
+      "frame": "the window wall's: same origin, yaw and x along the wall, +z = the room side",
+      "to": "window"
+    }
+  },
+  "tris": 204,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "dressing",
+    "curtain",
+    "window"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

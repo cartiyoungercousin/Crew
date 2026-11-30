@@ -1,0 +1,122 @@
+/* GitHub in the inbox, the review desk and Settings. Flat, hairlines, tokens only. */
+
+.gh-slot-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.gh-slot-head > .ib-group-head {
+  flex: 1;
+  min-width: 0;
+}
+.gh-slot-note {
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+
+.gh-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.gh-label {
+  padding: 0 var(--sp-2);
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-sm);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  overflow-wrap: anywhere;
+}
+.gh-closed {
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+.gh-untrusted {
+  margin-top: var(--sp-1);
+  border-left: 2px solid var(--c-line-strong);
+  padding-left: var(--sp-3);
+}
+.gh-untrusted > summary {
+  min-height: var(--h-compact);
+  color: var(--c-text-2);
+  font: var(--type-field);
+  cursor: pointer;
+}
+.gh-untrusted-text {
+  max-height: 14em;
+  margin: var(--sp-1) 0 0;
+  overflow: auto;
+  color: var(--c-text);
+  font: var(--type-small);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.pr-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+.pr-target {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-field);
+  overflow-wrap: anywhere;
+}
+.pr-commands {
+  margin: 0;
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text);
+  font: var(--type-code);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.pr-stderr {
+  max-height: 10em;
+  margin: 0;
+  overflow: auto;
+  color: var(--c-text-2);
+  font: var(--type-code);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.pr-done {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.pr-url {
+  margin: 0;
+  font: var(--type-code);
+  overflow-wrap: anywhere;
+}
+
+.gh-status-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  color: var(--c-text-2);
+  font: var(--type-field);
+}
+.gh-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-text);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.gh-project-sub {
+  color: var(--c-text-3);
+  font: var(--type-small);
+  overflow-wrap: anywhere;
+}

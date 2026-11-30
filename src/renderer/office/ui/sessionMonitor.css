@@ -1,0 +1,153 @@
+
+.session-monitor {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+  max-height: 46%;
+  padding: var(--sp-3) var(--pad-panel);
+  overflow-x: hidden;
+  overflow-y: auto;
+  border-bottom: var(--border-hair) solid var(--c-hairline);
+  color: var(--c-text);
+  font: var(--type-small);
+}
+.session-monitor[data-compact='true'] {
+  padding: var(--sp-2) var(--sp-1);
+  font: var(--type-micro);
+}
+
+.sm-limit {
+  color: var(--st-waiting-deep);
+  font: var(--type-field);
+}
+.sm-limit[data-status='rejected'] {
+  color: var(--st-error-deep);
+}
+
+.sm-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-4);
+  color: var(--c-text-2);
+}
+.sm-model {
+  color: var(--c-text);
+  text-transform: capitalize;
+}
+.sm-context {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.sm-meter {
+  display: inline-block;
+  width: var(--sp-6);
+  height: var(--sp-1);
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--c-border);
+}
+.sm-meter-fill {
+  display: block;
+  height: 100%;
+  background: var(--c-text-3);
+}
+.sm-meter-fill[data-level='warn'] {
+  background: var(--st-waiting);
+}
+.sm-meter-fill[data-level='high'] {
+  background: var(--st-error);
+}
+.sm-compaction[data-active='true'] {
+  color: var(--st-waiting-deep);
+}
+.sm-test {
+  max-width: 100%;
+  overflow: hidden;
+  font: var(--type-code);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sm-test[data-passed='true'] {
+  color: var(--st-done-deep);
+}
+.sm-test[data-passed='false'] {
+  color: var(--st-error-deep);
+}
+
+.session-monitor summary {
+  cursor: pointer;
+  color: var(--c-text-2);
+  font: var(--type-field);
+}
+.session-monitor summary:hover {
+  color: var(--c-text);
+}
+.sm-todos ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: var(--sp-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.sm-todos li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  overflow-wrap: anywhere;
+}
+.sm-todos li[data-status='completed'] span {
+  color: var(--c-text-3);
+  text-decoration: line-through;
+}
+.sm-todos li[data-status='in_progress'] span {
+  font-weight: 600;
+}
+
+/* the read-only box is a state glyph: empty, a working dash, or a done tick */
+.session-monitor input.sm-box {
+  flex: none;
+  width: var(--sp-3);
+  height: var(--sp-3);
+  margin: var(--sp-1) 0 0;
+  opacity: 1;
+  cursor: default;
+}
+.session-monitor input.sm-box:checked {
+  border-color: var(--st-done);
+  background: var(--st-done);
+}
+.session-monitor input.sm-box:indeterminate {
+  border-color: var(--st-working);
+  background: var(--st-working);
+}
+.session-monitor input.sm-box:indeterminate::after {
+  width: var(--sp-2);
+  height: 0;
+  margin: 0;
+  border-width: 0 0 var(--sp-1) 0;
+  transform: none;
+}
+
+.sm-output pre {
+  max-height: 9em;
+  margin: var(--sp-2) 0 0;
+  padding: var(--sp-2) var(--sp-3);
+  overflow: auto;
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  font: var(--type-code);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.session-monitor[data-compact='true'] .sm-output pre {
+  max-height: 6em;
+}
+.sm-output pre[data-error='true'] {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}

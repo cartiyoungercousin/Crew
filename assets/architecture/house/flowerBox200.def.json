@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "house/flowerBox200",
+  "set": "house",
+  "module": "flowerBox200",
+  "kind": "flowerBox",
+  "class": "facade",
+  "description": "Flower box for a 2.0 m window wall (origin at the sill, outside)",
+  "model": "architecture/house/flowerBox200",
+  "lods": [
+    "architecture/house/flowerBox200.lod1",
+    "architecture/house/flowerBox200.lod2"
+  ],
+  "size": {
+    "d": 0.26,
+    "h": 0.595,
+    "w": 1.93
+  },
+  "bbox": {
+    "max": [
+      0.965,
+      0.115,
+      -0.165
+    ],
+    "min": [
+      -0.965,
+      -0.48,
+      -0.425
+    ]
+  },
+  "footprint": {
+    "w": 1.93,
+    "d": 0.26,
+    "dx": 0,
+    "dz": -0.295
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.16
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "leaf": "#8CC98A",
+    "leafDark": "#5FA873",
+    "shutter": "#4F7F7A",
+    "trim": "#FFF9EE"
+  },
+  "tris": 552,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "flowers",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

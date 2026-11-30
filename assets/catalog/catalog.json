@@ -1,0 +1,7410 @@
+{
+  "schema": 2,
+  "version": "21b1ccf7dacb",
+  "items": [
+    {
+      "schema": 2,
+      "id": "abstractCanvas",
+      "name": "Abstract Canvas",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 160
+      },
+      "comfort": 4,
+      "def": "abstractCanvas",
+      "footprint": {
+        "w": 1.25,
+        "d": 0.25
+      },
+      "height": 0.9,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sunset",
+          "name": "Sunset",
+          "swatch": "#F08A6E"
+        },
+        {
+          "id": "ocean",
+          "name": "Ocean",
+          "swatch": "#3C8C8C"
+        },
+        {
+          "id": "meadow",
+          "name": "Meadow",
+          "swatch": "#A9C3A0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "wall art",
+        "art"
+      ],
+      "thumbnail": "ui/catalog/abstractCanvas",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "adirondackPair",
+      "name": "Adirondack Chairs",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 220
+      },
+      "comfort": 6,
+      "def": "adirondackPair",
+      "footprint": {
+        "w": 1.75,
+        "d": 1
+      },
+      "height": 0.95,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "white",
+          "name": "White",
+          "swatch": "#FBF8F2"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#8CC6EC"
+        },
+        {
+          "id": "sage",
+          "name": "Sage",
+          "swatch": "#A9C3A0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "yard",
+        "chair"
+      ],
+      "thumbnail": "ui/catalog/adirondackPair",
+      "license": "Crew-Original",
+      "rest": "sofa",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "aquarium",
+      "name": "Reef Aquarium",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 950
+      },
+      "comfort": 12,
+      "def": "aquarium",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.5
+      },
+      "height": 1.4,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "statement",
+        "calm",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/aquarium",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "arcLamp",
+      "name": "Arc Floor Lamp",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 150
+      },
+      "comfort": 4,
+      "def": "arcLamp",
+      "footprint": {
+        "w": 1.25,
+        "d": 0.5
+      },
+      "height": 2,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lamps",
+        "living"
+      ],
+      "thumbnail": "ui/catalog/arcLamp",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "arcadeCabinet",
+      "name": "Arcade Cabinet",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 600
+      },
+      "comfort": 9,
+      "def": "arcadeCabinet",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 1.82,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "games",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/arcadeCabinet",
+      "license": "Crew-Original",
+      "activity": "arcade",
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "basketballHoop",
+      "name": "Basketball Hoop",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 400
+      },
+      "comfort": 8,
+      "def": "basketballHoop",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 2.44,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky pad",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint pad",
+          "swatch": "#7CC9A2"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "games",
+        "yard",
+        "sport"
+      ],
+      "thumbnail": "ui/catalog/basketballHoop",
+      "license": "Crew-Original",
+      "activity": "basketball",
+      "rooms": [
+        "yard",
+        "garage"
+      ],
+      "maxPerHome": 1
+    },
+    {
+      "schema": 2,
+      "id": "bathroomMirror",
+      "name": "Wall Mirror",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 2,
+      "def": "bathroomMirror",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25,
+        "dz": 0.15
+      },
+      "height": 0.9,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "wall art"
+      ],
+      "thumbnail": "ui/catalog/bathroomMirror",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "bear",
+      "name": "Teddy Bear",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 40
+      },
+      "comfort": 3,
+      "def": "bear",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.25
+      },
+      "height": 0.45,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy",
+        "toys"
+      ],
+      "thumbnail": "ui/catalog/bear",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "bedDouble",
+      "name": "Double Bed",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 520
+      },
+      "comfort": 14,
+      "def": "bedDouble",
+      "footprint": {
+        "w": 1.75,
+        "d": 2.25
+      },
+      "height": 0.7,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "bed",
+        "bedroom"
+      ],
+      "thumbnail": "ui/catalog/bedDouble",
+      "license": "CC0-1.0",
+      "rest": "bed"
+    },
+    {
+      "schema": 2,
+      "id": "bedSingle",
+      "name": "Single Bed",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 340
+      },
+      "comfort": 11,
+      "def": "bedSingle",
+      "footprint": {
+        "w": 1,
+        "d": 2
+      },
+      "height": 0.67,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "bed",
+        "bedroom"
+      ],
+      "thumbnail": "ui/catalog/bedSingle",
+      "license": "CC0-1.0",
+      "rest": "bed"
+    },
+    {
+      "schema": 2,
+      "id": "benchCushion",
+      "name": "Cushion Bench",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 160
+      },
+      "comfort": 4,
+      "def": "benchCushion",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "bench",
+        "hall"
+      ],
+      "thumbnail": "ui/catalog/benchCushion",
+      "license": "CC0-1.0",
+      "rest": "sofa"
+    },
+    {
+      "schema": 2,
+      "id": "benchDesk",
+      "name": "Bench Desk",
+      "category": "desk",
+      "price": {
+        "currency": "beans",
+        "amount": 280
+      },
+      "comfort": 3,
+      "def": "benchDesk",
+      "footprint": {
+        "w": 2.25,
+        "d": 1.25
+      },
+      "height": 1.15,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "desk",
+        "office"
+      ],
+      "thumbnail": "ui/catalog/benchDesk",
+      "license": "CC0-1.0",
+      "workSpot": {
+        "seats": 2
+      }
+    },
+    {
+      "schema": 2,
+      "id": "bicycle",
+      "name": "City Bicycle",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 320
+      },
+      "comfort": 1,
+      "def": "bicycle",
+      "footprint": {
+        "w": 0.5,
+        "d": 1.75
+      },
+      "height": 1.05,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#9ED6B8"
+        },
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F08A6E"
+        },
+        {
+          "id": "navy",
+          "name": "Navy",
+          "swatch": "#2F4A72"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "bike",
+        "vehicle",
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/bicycle",
+      "license": "Crew-Original",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "birdbath",
+      "name": "Stone Birdbath",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 90
+      },
+      "comfort": 3,
+      "def": "birdbath",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.85,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "yard",
+        "garden"
+      ],
+      "thumbnail": "ui/catalog/birdbath",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "bonsai",
+      "name": "Bonsai Stand",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 140
+      },
+      "comfort": 5,
+      "def": "bonsai",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.95,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants",
+        "calm"
+      ],
+      "thumbnail": "ui/catalog/bonsai",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "bookPile",
+      "name": "Book Pile",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 25
+      },
+      "comfort": 1,
+      "def": "bookPile",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.48,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "pastel",
+          "name": "Pastel",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy",
+        "books"
+      ],
+      "thumbnail": "ui/catalog/bookPile",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "bookcaseClosedDoors",
+      "name": "Bookcase with Doors",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 230
+      },
+      "comfort": 3,
+      "def": "bookcaseClosedDoors",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 1.7,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "shelf"
+      ],
+      "thumbnail": "ui/catalog/bookcaseClosedDoors",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "bookcaseClosedWide",
+      "name": "Wide Bookcase",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 280
+      },
+      "comfort": 4,
+      "def": "bookcaseClosedWide",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.5
+      },
+      "height": 1.48,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "shelf",
+        "books"
+      ],
+      "thumbnail": "ui/catalog/bookcaseClosedWide",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "bookcaseOpen",
+      "name": "Open Bookcase",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 190
+      },
+      "comfort": 3,
+      "def": "bookcaseOpen",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 1.7,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "shelf",
+        "books"
+      ],
+      "thumbnail": "ui/catalog/bookcaseOpen",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "bookcaseOpenLow",
+      "name": "Low Bookcase",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 140
+      },
+      "comfort": 3,
+      "def": "bookcaseOpenLow",
+      "footprint": {
+        "w": 0.8,
+        "d": 0.5
+      },
+      "height": 0.8,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "shelf",
+        "books"
+      ],
+      "thumbnail": "ui/catalog/bookcaseOpenLow",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "books",
+      "name": "Books",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 3,
+      "def": "books",
+      "footprint": null,
+      "height": 0.23,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "books"
+      ],
+      "thumbnail": "ui/catalog/books",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "bushFlowers",
+      "name": "Flowering Bush",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 110
+      },
+      "comfort": 7,
+      "def": "bushFlowers",
+      "footprint": {
+        "w": 1.5,
+        "d": 1.5
+      },
+      "height": 1.16,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "bushes"
+      ],
+      "thumbnail": "ui/catalog/bushFlowers",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "bushLarge",
+      "name": "Leafy Bush",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 4,
+      "def": "bushLarge",
+      "footprint": {
+        "w": 1.25,
+        "d": 1
+      },
+      "height": 0.71,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "bushes"
+      ],
+      "thumbnail": "ui/catalog/bushLarge",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "cabinetBedDrawer",
+      "name": "Nightstand",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 100
+      },
+      "comfort": 2,
+      "def": "cabinetBedDrawer",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.5,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "bedroom"
+      ],
+      "thumbnail": "ui/catalog/cabinetBedDrawer",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "cabinetTelevision",
+      "name": "TV Cabinet",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 210
+      },
+      "comfort": 2,
+      "def": "cabinetTelevision",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.5
+      },
+      "height": 0.54,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/cabinetTelevision",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "cactusShort",
+      "name": "Little Cactus",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 25
+      },
+      "comfort": 3,
+      "def": "cactusShort",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.35,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants"
+      ],
+      "thumbnail": "ui/catalog/cactusShort",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "cactusTall",
+      "name": "Tall Cactus",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 45
+      },
+      "comfort": 5,
+      "def": "cactusTall",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.8,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants"
+      ],
+      "thumbnail": "ui/catalog/cactusTall",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "cake",
+      "name": "Cake",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 55
+      },
+      "comfort": 2,
+      "def": "cake",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.14,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "treats"
+      ],
+      "thumbnail": "ui/catalog/cake",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "canopyBed",
+      "name": "Canopy Bed",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 1400
+      },
+      "comfort": 18,
+      "def": "canopyBed",
+      "footprint": {
+        "w": 2,
+        "d": 2.5
+      },
+      "height": 2.3,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "ivory",
+          "name": "Ivory drapes",
+          "swatch": "#F2E6D2"
+        },
+        {
+          "id": "blush",
+          "name": "Blush drapes",
+          "swatch": "#F3C2B8"
+        },
+        {
+          "id": "sage",
+          "name": "Sage drapes",
+          "swatch": "#A9C3A0"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "bed",
+        "bedroom",
+        "statement",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/canopyBed",
+      "license": "Crew-Original",
+      "rest": "bed"
+    },
+    {
+      "schema": 2,
+      "id": "carClassic",
+      "name": "Classic Coupe",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 6500
+      },
+      "comfort": 4,
+      "def": "carClassic",
+      "footprint": {
+        "w": 2,
+        "d": 4.5
+      },
+      "height": 1.4,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "cherry",
+          "name": "Cherry",
+          "swatch": "#B8383B"
+        },
+        {
+          "id": "cream",
+          "name": "Cream",
+          "swatch": "#F2E6D2"
+        },
+        {
+          "id": "green",
+          "name": "Racing green",
+          "swatch": "#2F6B4F"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "vehicle",
+        "garage",
+        "statement"
+      ],
+      "thumbnail": "ui/catalog/carClassic",
+      "license": "Crew-Original",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carCompact",
+      "name": "City Compact",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 2200
+      },
+      "comfort": 2,
+      "def": "carCompact",
+      "footprint": {
+        "w": 1.75,
+        "d": 3.5
+      },
+      "height": 1.55,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#9ED6B8"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#F2CF6B"
+        },
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F08A6E"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "vehicle",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/carCompact",
+      "license": "Crew-Original",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carElectricSuv",
+      "name": "Electric SUV",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 5800
+      },
+      "comfort": 3,
+      "def": "carElectricSuv",
+      "footprint": {
+        "w": 2.25,
+        "d": 4.5
+      },
+      "height": 1.75,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#8CC6EC"
+        },
+        {
+          "id": "pearl",
+          "name": "Pearl",
+          "swatch": "#EEEBE6"
+        },
+        {
+          "id": "slate",
+          "name": "Slate",
+          "swatch": "#5B6372"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "vehicle",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/carElectricSuv",
+      "license": "Crew-Original",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carHatchback",
+      "name": "Sport Hatchback",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 2800
+      },
+      "comfort": 2,
+      "def": "carHatchback",
+      "footprint": {
+        "w": 2,
+        "d": 4
+      },
+      "height": 1.54,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/carHatchback",
+      "license": "CC0-1.0",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carLuxurySuv",
+      "name": "Luxury SUV",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 7500
+      },
+      "comfort": 4,
+      "def": "carLuxurySuv",
+      "footprint": {
+        "w": 2.25,
+        "d": 4
+      },
+      "height": 1.82,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/carLuxurySuv",
+      "license": "CC0-1.0",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carRaceFuture",
+      "name": "Future Racer",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 10000
+      },
+      "comfort": 5,
+      "def": "carRaceFuture",
+      "footprint": {
+        "w": 1.75,
+        "d": 3.75
+      },
+      "height": 1.17,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/carRaceFuture",
+      "license": "CC0-1.0",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carSedan",
+      "name": "Family Sedan",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 1500
+      },
+      "comfort": 1,
+      "def": "carSedan",
+      "footprint": {
+        "w": 2.25,
+        "d": 3.75
+      },
+      "height": 1.82,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/carSedan",
+      "license": "CC0-1.0",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carSports",
+      "name": "Sports Roadster",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 9000
+      },
+      "comfort": 5,
+      "def": "carSports",
+      "footprint": {
+        "w": 2,
+        "d": 4.25
+      },
+      "height": 1.2,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red",
+          "swatch": "#D9534A"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "swatch": "#F2CF6B"
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "swatch": "#5876A8"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "vehicle",
+        "garage",
+        "statement"
+      ],
+      "thumbnail": "ui/catalog/carSports",
+      "license": "Crew-Original",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carSportsSedan",
+      "name": "Sports Sedan",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 5500
+      },
+      "comfort": 3,
+      "def": "carSportsSedan",
+      "footprint": {
+        "w": 2,
+        "d": 3.75
+      },
+      "height": 1.54,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/carSportsSedan",
+      "license": "CC0-1.0",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "carSuv",
+      "name": "Roomy SUV",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 4000
+      },
+      "comfort": 2,
+      "def": "carSuv",
+      "footprint": {
+        "w": 2.25,
+        "d": 3.75
+      },
+      "height": 1.82,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/carSuv",
+      "license": "CC0-1.0",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "cardboardBoxClosed",
+      "name": "Cardboard Box",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 0,
+      "def": "cardboardBoxClosed",
+      "footprint": {
+        "w": 0.34,
+        "d": 0.34
+      },
+      "height": 0.45,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "storage"
+      ],
+      "thumbnail": "ui/catalog/cardboardBoxClosed",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "cardboardBoxOpen",
+      "name": "Open Box",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 1,
+      "def": "cardboardBoxOpen",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 0.45,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "storage",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/cardboardBoxOpen",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "catBed",
+      "name": "Cat and Bed",
+      "category": "pet",
+      "price": {
+        "currency": "beans",
+        "amount": 260
+      },
+      "comfort": 8,
+      "def": "catBed",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 0.35,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "ginger",
+          "name": "Ginger",
+          "swatch": "#E89A4F"
+        },
+        {
+          "id": "tuxedo",
+          "name": "Tuxedo",
+          "swatch": "#2B2F3A"
+        },
+        {
+          "id": "grey",
+          "name": "Grey",
+          "swatch": "#9AA3AF"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "pet",
+        "cozy",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/catBed",
+      "license": "Crew-Original",
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "chair",
+      "name": "Wooden Chair",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 80
+      },
+      "comfort": 3,
+      "def": "chair",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "chair",
+        "dining"
+      ],
+      "thumbnail": "ui/catalog/chair",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "chairCushion",
+      "name": "Cushion Chair",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 110
+      },
+      "comfort": 4,
+      "def": "chairCushion",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "chair",
+        "dining"
+      ],
+      "thumbnail": "ui/catalog/chairCushion",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "chairDesk",
+      "name": "Desk Chair",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 90
+      },
+      "comfort": 3,
+      "def": "chairDesk",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.67,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "chair",
+        "office"
+      ],
+      "thumbnail": "ui/catalog/chairDesk",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "chairModernCushion",
+      "name": "Modern Chair",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 140
+      },
+      "comfort": 4,
+      "def": "chairModernCushion",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "chair",
+        "modern"
+      ],
+      "thumbnail": "ui/catalog/chairModernCushion",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "chairRounded",
+      "name": "Round-back Chair",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 4,
+      "def": "chairRounded",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "chair",
+        "dining"
+      ],
+      "thumbnail": "ui/catalog/chairRounded",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "chesterfieldSofa",
+      "name": "Chesterfield Sofa",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 680
+      },
+      "comfort": 13,
+      "def": "chesterfieldSofa",
+      "footprint": {
+        "w": 2.25,
+        "d": 1
+      },
+      "height": 0.8,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "oxblood",
+          "name": "Oxblood",
+          "swatch": "#8E3B3B"
+        },
+        {
+          "id": "emerald",
+          "name": "Emerald",
+          "swatch": "#2F7D5B"
+        },
+        {
+          "id": "navy",
+          "name": "Navy",
+          "swatch": "#2F4A72"
+        },
+        {
+          "id": "cognac",
+          "name": "Cognac",
+          "swatch": "#A8643A"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "sofa",
+        "cozy",
+        "living"
+      ],
+      "thumbnail": "ui/catalog/chesterfieldSofa",
+      "license": "Crew-Original",
+      "rest": "sofa"
+    },
+    {
+      "schema": 2,
+      "id": "clawMachine",
+      "name": "Claw Machine",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 580
+      },
+      "comfort": 6,
+      "def": "clawMachine",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 1.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "game",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/clawMachine",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "clawfootTub",
+      "name": "Clawfoot Tub",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 640
+      },
+      "comfort": 10,
+      "def": "clawfootTub",
+      "footprint": {
+        "w": 1.75,
+        "d": 1
+      },
+      "height": 0.95,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "bathroom",
+        "calm",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/clawfootTub",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "coatHooks",
+      "name": "Coat Hooks",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 55
+      },
+      "comfort": 1,
+      "def": "coatHooks",
+      "footprint": {
+        "w": 1,
+        "d": 0.25,
+        "dx": -0.021,
+        "dz": 0.073
+      },
+      "height": 0.62,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky coat",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint coat",
+          "swatch": "#7CC9A2"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "hall",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/coatHooks",
+      "license": "Crew-Original",
+      "rooms": [
+        "hall",
+        "lobby",
+        "living",
+        "lounge"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "coatRackStanding",
+      "name": "Coat Rack",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 1,
+      "def": "coatRackStanding",
+      "footprint": {
+        "w": 0.4,
+        "d": 0.4
+      },
+      "height": 1.31,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "hall"
+      ],
+      "thumbnail": "ui/catalog/coatRackStanding",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "commandDesk",
+      "name": "Command Desk",
+      "category": "desk",
+      "price": {
+        "currency": "beans",
+        "amount": 650
+      },
+      "comfort": 5,
+      "def": "commandDesk",
+      "footprint": {
+        "w": 1.75,
+        "d": 1.25
+      },
+      "height": 0.76,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "desk",
+        "office",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/commandDesk",
+      "license": "Crew-Original",
+      "workSpot": {
+        "seats": 1
+      }
+    },
+    {
+      "schema": 2,
+      "id": "computerKeyboard",
+      "name": "Keyboard",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 40
+      },
+      "comfort": 0,
+      "def": "computerKeyboard",
+      "footprint": null,
+      "height": 0.04,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "desk",
+        "tech"
+      ],
+      "thumbnail": "ui/catalog/computerKeyboard",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "computerMouse",
+      "name": "Mouse",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 0,
+      "def": "computerMouse",
+      "footprint": null,
+      "height": 0.05,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "desk",
+        "tech"
+      ],
+      "thumbnail": "ui/catalog/computerMouse",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "computerScreen",
+      "name": "Monitor",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 140
+      },
+      "comfort": 0,
+      "def": "computerScreen",
+      "footprint": null,
+      "height": 0.46,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "desk",
+        "tech"
+      ],
+      "thumbnail": "ui/catalog/computerScreen",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "corkBoard",
+      "name": "Cork Board",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 45
+      },
+      "comfort": 1,
+      "def": "corkBoard",
+      "footprint": {
+        "w": 1,
+        "d": 0.25,
+        "dz": 0.023
+      },
+      "height": 0.7,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "white",
+          "name": "White frame",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "sage",
+          "name": "Sage frame",
+          "swatch": "#8EAE8A"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "wall art",
+        "office",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/corkBoard",
+      "license": "Crew-Original",
+      "rooms": [
+        "office",
+        "work",
+        "nook",
+        "meeting",
+        "lounge"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "croissant",
+      "name": "Croissant",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 25
+      },
+      "comfort": 1,
+      "def": "croissant",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.09,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "treats"
+      ],
+      "thumbnail": "ui/catalog/croissant",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "cupcake",
+      "name": "Cupcake",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 25
+      },
+      "comfort": 1,
+      "def": "cupcake",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.1,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "treats"
+      ],
+      "thumbnail": "ui/catalog/cupcake",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "desk",
+      "name": "Work Desk",
+      "category": "desk",
+      "price": {
+        "currency": "beans",
+        "amount": 150
+      },
+      "comfort": 1,
+      "def": "desk",
+      "footprint": {
+        "w": 0.9,
+        "d": 1.8
+      },
+      "height": 0.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "desk",
+        "office"
+      ],
+      "thumbnail": "ui/catalog/desk",
+      "license": "CC0-1.0",
+      "workSpot": {
+        "seats": 1
+      },
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "deskCorner",
+      "name": "Corner Desk",
+      "category": "desk",
+      "price": {
+        "currency": "beans",
+        "amount": 260
+      },
+      "comfort": 2,
+      "def": "deskCorner",
+      "footprint": {
+        "w": 1.75,
+        "d": 1.75
+      },
+      "height": 0.67,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "desk",
+        "office"
+      ],
+      "thumbnail": "ui/catalog/deskCorner",
+      "license": "CC0-1.0",
+      "workSpot": {
+        "seats": 1
+      }
+    },
+    {
+      "schema": 2,
+      "id": "dogBed",
+      "name": "Dog and Bed",
+      "category": "pet",
+      "price": {
+        "currency": "beans",
+        "amount": 300
+      },
+      "comfort": 8,
+      "def": "dogBed",
+      "footprint": {
+        "w": 1,
+        "d": 0.75
+      },
+      "height": 0.4,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "golden",
+          "name": "Golden",
+          "swatch": "#E3B46A"
+        },
+        {
+          "id": "chocolate",
+          "name": "Chocolate",
+          "swatch": "#6B4A33"
+        },
+        {
+          "id": "cream",
+          "name": "Cream",
+          "swatch": "#F2E6D2"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "pet",
+        "cozy",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/dogBed",
+      "license": "Crew-Original",
+      "maxPerHome": 3
+    },
+    {
+      "schema": 2,
+      "id": "donut",
+      "name": "Sprinkle Donut",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 1,
+      "def": "donut",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.05,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "treats"
+      ],
+      "thumbnail": "ui/catalog/donut",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "driveway",
+      "name": "Driveway Pad",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 1,
+      "def": "driveway",
+      "footprint": {
+        "w": 3,
+        "d": 2.75
+      },
+      "height": 0.04,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "paths"
+      ],
+      "thumbnail": "ui/catalog/driveway",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard",
+        "garage"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "eggChair",
+      "name": "Egg Chair",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 420
+      },
+      "comfort": 9,
+      "def": "eggChair",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 1.25,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "cream",
+          "name": "Cream",
+          "swatch": "#F2E6D2"
+        },
+        {
+          "id": "mustard",
+          "name": "Mustard",
+          "swatch": "#D9A33A"
+        },
+        {
+          "id": "teal",
+          "name": "Teal",
+          "swatch": "#3C8C8C"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "chair",
+        "cozy",
+        "reading"
+      ],
+      "thumbnail": "ui/catalog/eggChair",
+      "license": "Crew-Original",
+      "rest": "sofa"
+    },
+    {
+      "schema": 2,
+      "id": "espressoBar",
+      "name": "Espresso Bar",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 360
+      },
+      "comfort": 5,
+      "def": "espressoBar",
+      "footprint": {
+        "w": 1.25,
+        "d": 0.75
+      },
+      "height": 0.92,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "coffee",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/espressoBar",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "fence",
+      "name": "Picket Fence",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 45
+      },
+      "comfort": 1,
+      "def": "fence",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.25
+      },
+      "height": 0.85,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "fences"
+      ],
+      "thumbnail": "ui/catalog/fence",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "fenceCorner",
+      "name": "Corner Fence",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 1,
+      "def": "fenceCorner",
+      "footprint": {
+        "w": 1.75,
+        "d": 0.5
+      },
+      "height": 0.34,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "fences"
+      ],
+      "thumbnail": "ui/catalog/fenceCorner",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "fernBig",
+      "name": "Big Fern",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 6,
+      "def": "fernBig",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 1.2,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants"
+      ],
+      "thumbnail": "ui/catalog/fernBig",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "festoonPosts",
+      "name": "Festoon Light Posts",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 160
+      },
+      "comfort": 5,
+      "def": "festoonPosts",
+      "footprint": {
+        "w": 3,
+        "d": 0.25
+      },
+      "height": 2.5,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "yard",
+        "lights",
+        "lamps"
+      ],
+      "thumbnail": "ui/catalog/festoonPosts",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "fiddleFig",
+      "name": "Fiddle-leaf Fig",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 90
+      },
+      "comfort": 2,
+      "def": "fiddleFig",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 1.49,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "cream",
+          "name": "Cream pot",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "sky",
+          "name": "Sky pot",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint pot",
+          "swatch": "#7CC9A2"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/fiddleFig",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "firePit",
+      "name": "Fire Pit",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 260
+      },
+      "comfort": 10,
+      "def": "firePit",
+      "footprint": {
+        "w": 1.25,
+        "d": 1
+      },
+      "height": 0.16,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/firePit",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ],
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "fireplace",
+      "name": "Stone Fireplace",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 780
+      },
+      "comfort": 14,
+      "def": "fireplace",
+      "footprint": {
+        "w": 1.75,
+        "d": 0.75
+      },
+      "height": 1.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "cozy",
+        "living",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/fireplace",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "floorBirch",
+      "name": "Birch Planks",
+      "category": "floor",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "floor"
+      ],
+      "thumbnail": "ui/catalog/floorBirch",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "floor",
+        "colors": [
+          "#EBD9B8",
+          "#E0CCA6"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "floorBlush",
+      "name": "Blush Carpet",
+      "category": "floor",
+      "price": {
+        "currency": "beans",
+        "amount": 90
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "paint",
+        "floor"
+      ],
+      "thumbnail": "ui/catalog/floorBlush",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "floor",
+        "colors": [
+          "#F2CFC2",
+          "#EBC3B5"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "floorCushions",
+      "name": "Floor Cushions",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 85
+      },
+      "comfort": 3,
+      "def": "floorCushions",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 0.35,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mellow",
+          "name": "Mellow",
+          "swatch": "#F6B26B"
+        },
+        {
+          "id": "dusk",
+          "name": "Dusk",
+          "swatch": "#8E9BEA"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy",
+        "den"
+      ],
+      "thumbnail": "ui/catalog/floorCushions",
+      "license": "Crew-Original",
+      "rooms": [
+        "lounge",
+        "game",
+        "living",
+        "nook",
+        "basement"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "floorHoney",
+      "name": "Honey Parquet",
+      "category": "floor",
+      "price": null,
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "floor"
+      ],
+      "thumbnail": "ui/catalog/floorHoney",
+      "license": "Crew-Original",
+      "ownedByDefault": true,
+      "paint": {
+        "kind": "floor",
+        "colors": [
+          "#E3BE94",
+          "#D9AE82"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "floorSage",
+      "name": "Sage Tile",
+      "category": "floor",
+      "price": {
+        "currency": "beans",
+        "amount": 100
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "paint",
+        "floor"
+      ],
+      "thumbnail": "ui/catalog/floorSage",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "floor",
+        "colors": [
+          "#A9C9B0",
+          "#9DBFA4"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "floorSlate",
+      "name": "Slate Tile",
+      "category": "floor",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "floor"
+      ],
+      "thumbnail": "ui/catalog/floorSlate",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "floor",
+        "colors": [
+          "#8794A3",
+          "#7C899A"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "floorWalnut",
+      "name": "Walnut Planks",
+      "category": "floor",
+      "price": {
+        "currency": "beans",
+        "amount": 110
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "floor"
+      ],
+      "thumbnail": "ui/catalog/floorWalnut",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "floor",
+        "colors": [
+          "#A77B5A",
+          "#9A6E4E"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "flowerPatch",
+      "name": "Wildflower Patch",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 45
+      },
+      "comfort": 4,
+      "def": "flowerPatch",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.75
+      },
+      "height": 0.75,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "flowers"
+      ],
+      "thumbnail": "ui/catalog/flowerPatch",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "flowerRed",
+      "name": "Red Tulip",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 2,
+      "def": "flowerRed",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.5,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "flowers"
+      ],
+      "thumbnail": "ui/catalog/flowerRed",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "fountain",
+      "name": "Tiered Fountain",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 650
+      },
+      "comfort": 9,
+      "def": "fountain",
+      "footprint": {
+        "w": 1.5,
+        "d": 1.5
+      },
+      "height": 1.7,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "yard",
+        "calm",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/fountain",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "frameSquare",
+      "name": "Square Print",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 35
+      },
+      "comfort": 1,
+      "def": "frameSquare",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.25,
+        "dz": 0.027
+      },
+      "height": 0.55,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "dusk",
+          "name": "Dusk",
+          "swatch": "#CDB6EA"
+        },
+        {
+          "id": "peach",
+          "name": "Peach",
+          "swatch": "#F6C9B8"
+        },
+        {
+          "id": "mist",
+          "name": "Mist",
+          "swatch": "#D5DEF0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "wall art",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/frameSquare",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "frameTall",
+      "name": "Leaf Poster",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 40
+      },
+      "comfort": 1,
+      "def": "frameTall",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.25,
+        "dz": 0.028
+      },
+      "height": 0.75,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#F2DC9B"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#CDEBD9"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#CFE6F5"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "wall art",
+        "plants",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/frameTall",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "frameWide",
+      "name": "Wide Landscape Print",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 55
+      },
+      "comfort": 1,
+      "def": "frameWide",
+      "footprint": {
+        "w": 1,
+        "d": 0.25,
+        "dz": 0.027
+      },
+      "height": 0.6,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "dusk",
+          "name": "Dusk",
+          "swatch": "#D9C2EC"
+        },
+        {
+          "id": "autumn",
+          "name": "Autumn",
+          "swatch": "#F7E2BE"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#D6EEDF"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "wall art",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/frameWide",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "galleryTrio",
+      "name": "Gallery Trio",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 220
+      },
+      "comfort": 5,
+      "def": "galleryTrio",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.25
+      },
+      "height": 0.6,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "wall art",
+        "art"
+      ],
+      "thumbnail": "ui/catalog/galleryTrio",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "gameNook",
+      "name": "Game Nook",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 750
+      },
+      "comfort": 15,
+      "def": "gameNook",
+      "footprint": {
+        "w": 2.5,
+        "d": 2.5
+      },
+      "height": 1.45,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky sofa",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint sofa",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac sofa",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "games",
+        "lounge",
+        "tv"
+      ],
+      "thumbnail": "ui/catalog/gameNook",
+      "license": "CC0-1.0",
+      "activity": "console",
+      "maxPerHome": 1
+    },
+    {
+      "schema": 2,
+      "id": "gardenBed",
+      "name": "Garden Bed",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 350
+      },
+      "comfort": 10,
+      "def": "gardenBed",
+      "footprint": {
+        "w": 2.25,
+        "d": 1.25
+      },
+      "height": 0.59,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "yard",
+        "garden",
+        "plants"
+      ],
+      "thumbnail": "ui/catalog/gardenBed",
+      "license": "CC0-1.0",
+      "activity": "garden",
+      "rooms": [
+        "yard"
+      ],
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "gardenSign",
+      "name": "Garden Sign",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 30
+      },
+      "comfort": 1,
+      "def": "gardenSign",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/gardenSign",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "globeBar",
+      "name": "Globe Bar",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 260
+      },
+      "comfort": 5,
+      "def": "globeBar",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 1,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "living",
+        "study"
+      ],
+      "thumbnail": "ui/catalog/globeBar",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "gnomeSet",
+      "name": "Garden Gnome Trio",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 3,
+      "def": "gnomeSet",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 0.65,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "yard",
+        "garden"
+      ],
+      "thumbnail": "ui/catalog/gnomeSet",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "golfCart",
+      "name": "Golf Cart",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 1600
+      },
+      "comfort": 2,
+      "def": "golfCart",
+      "footprint": {
+        "w": 1.25,
+        "d": 2.5
+      },
+      "height": 1.85,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "car",
+        "vehicle",
+        "garage",
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/golfCart",
+      "license": "Crew-Original",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "grandPiano",
+      "name": "Grand Piano",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 1800
+      },
+      "comfort": 14,
+      "def": "grandPiano",
+      "footprint": {
+        "w": 1.75,
+        "d": 2.5
+      },
+      "height": 1.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "ebony",
+          "name": "Ebony",
+          "swatch": "#2B2F3A"
+        },
+        {
+          "id": "white",
+          "name": "White lacquer",
+          "swatch": "#FBF8F2"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "music",
+        "statement",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/grandPiano",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "grandfatherClock",
+      "name": "Grandfather Clock",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 380
+      },
+      "comfort": 6,
+      "def": "grandfatherClock",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 2.1,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "clock",
+        "living",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/grandfatherClock",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "hammock",
+      "name": "Garden Hammock",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 380
+      },
+      "comfort": 10,
+      "def": "hammock",
+      "footprint": {
+        "w": 3,
+        "d": 1.25
+      },
+      "height": 1.4,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "yard",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/hammock",
+      "license": "Crew-Original",
+      "rest": "bed",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "hangingPans",
+      "name": "Hanging Pans",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 2,
+      "def": "hangingPans",
+      "footprint": {
+        "w": 1,
+        "d": 0.25,
+        "dx": -0.006,
+        "dz": 0.067
+      },
+      "height": 0.53,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky enamel",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "coral",
+          "name": "Coral enamel",
+          "swatch": "#F28B82"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/hangingPans",
+      "license": "Crew-Original",
+      "rooms": [
+        "kitchen"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "holidayTree",
+      "name": "Holiday Tree",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 240
+      },
+      "comfort": 9,
+      "def": "holidayTree",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 2.1,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants",
+        "seasonal",
+        "winter",
+        "lights"
+      ],
+      "thumbnail": "ui/catalog/holidayTree",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "hotTub",
+      "name": "Cedar Hot Tub",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 2200
+      },
+      "comfort": 16,
+      "def": "hotTub",
+      "footprint": {
+        "w": 2.25,
+        "d": 2.25
+      },
+      "height": 1,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "statement",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/hotTub",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "jukebox",
+      "name": "Jukebox",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 520
+      },
+      "comfort": 6,
+      "def": "jukebox",
+      "footprint": {
+        "w": 1,
+        "d": 0.75
+      },
+      "height": 1.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "music",
+        "game",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/jukebox",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "kettleGrill",
+      "name": "Kettle Grill",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 340
+      },
+      "comfort": 5,
+      "def": "kettleGrill",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 1.25,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "yard",
+        "kitchen",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/kettleGrill",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "kitchenCabinet",
+      "name": "Kitchen Cabinet",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 160
+      },
+      "comfort": 1,
+      "def": "kitchenCabinet",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "kitchen"
+      ],
+      "thumbnail": "ui/catalog/kitchenCabinet",
+      "license": "CC0-1.0",
+      "rooms": [
+        "kitchen",
+        "lounge",
+        "work"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "kitchenCoffeeMachine",
+      "name": "Coffee Machine",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 2,
+      "def": "kitchenCoffeeMachine",
+      "footprint": null,
+      "height": 0.52,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "coffee"
+      ],
+      "thumbnail": "ui/catalog/kitchenCoffeeMachine",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "kitchenCounterDressed",
+      "name": "Dressed Counter",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 150
+      },
+      "comfort": 2,
+      "def": "kitchenCounterDressed",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 1.11,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "cream",
+          "name": "Cream",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "sage",
+          "name": "Sage",
+          "swatch": "#A9C4A4"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#A9CCE6"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "storage",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/kitchenCounterDressed",
+      "license": "Crew-Original",
+      "rooms": [
+        "kitchen",
+        "living",
+        "lounge"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "kitchenFridge",
+      "name": "Fridge",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 380
+      },
+      "comfort": 2,
+      "def": "kitchenFridge",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 1.7,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "kitchen"
+      ],
+      "thumbnail": "ui/catalog/kitchenFridge",
+      "license": "CC0-1.0",
+      "rooms": [
+        "kitchen",
+        "lounge"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "kitchenSink",
+      "name": "Kitchen Sink",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 280
+      },
+      "comfort": 2,
+      "def": "kitchenSink",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "kitchen"
+      ],
+      "thumbnail": "ui/catalog/kitchenSink",
+      "license": "CC0-1.0",
+      "rooms": [
+        "kitchen"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "kitchenStove",
+      "name": "Stove",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 340
+      },
+      "comfort": 2,
+      "def": "kitchenStove",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 0.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "kitchen"
+      ],
+      "thumbnail": "ui/catalog/kitchenStove",
+      "license": "CC0-1.0",
+      "rooms": [
+        "kitchen"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "lampPost",
+      "name": "Lamp Post",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 110
+      },
+      "comfort": 3,
+      "def": "lampPost",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 3.28,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lamps",
+        "yard",
+        "street"
+      ],
+      "thumbnail": "ui/catalog/lampPost",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "lampRoundFloor",
+      "name": "Round Floor Lamp",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 90
+      },
+      "comfort": 4,
+      "def": "lampRoundFloor",
+      "footprint": {
+        "w": 0.3,
+        "d": 0.3
+      },
+      "height": 1.2,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lamps"
+      ],
+      "thumbnail": "ui/catalog/lampRoundFloor",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "lampRoundTable",
+      "name": "Round Table Lamp",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 50
+      },
+      "comfort": 2,
+      "def": "lampRoundTable",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.45,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lamps"
+      ],
+      "thumbnail": "ui/catalog/lampRoundTable",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "lampSquareFloor",
+      "name": "Square Floor Lamp",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 90
+      },
+      "comfort": 3,
+      "def": "lampSquareFloor",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 1.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lamps"
+      ],
+      "thumbnail": "ui/catalog/lampSquareFloor",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "lampSquareTable",
+      "name": "Desk Lamp",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 45
+      },
+      "comfort": 3,
+      "def": "lampSquareTable",
+      "footprint": null,
+      "height": 0.46,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lamps"
+      ],
+      "thumbnail": "ui/catalog/lampSquareTable",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "lampWall",
+      "name": "Wall Lamp",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 2,
+      "def": "lampWall",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.25,
+        "dz": 0.133
+      },
+      "height": 0.16,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lamps"
+      ],
+      "thumbnail": "ui/catalog/lampWall",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "laptop",
+      "name": "Laptop",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 1,
+      "def": "laptop",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.25,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "tech",
+        "desk"
+      ],
+      "thumbnail": "ui/catalog/laptop",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "libraryWall",
+      "name": "Library Bookcase",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 640
+      },
+      "comfort": 9,
+      "def": "libraryWall",
+      "footprint": {
+        "w": 3,
+        "d": 0.5
+      },
+      "height": 2.4,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "books",
+        "storage",
+        "reading",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/libraryWall",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "logStack",
+      "name": "Log Pile",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 2,
+      "def": "logStack",
+      "footprint": {
+        "w": 1,
+        "d": 1.25
+      },
+      "height": 0.55,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/logStack",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "loungeChair",
+      "name": "Lounge Chair",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 180
+      },
+      "comfort": 6,
+      "def": "loungeChair",
+      "footprint": {
+        "w": 1,
+        "d": 0.75
+      },
+      "height": 0.89,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "chair",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/loungeChair",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "loungeChairRelax",
+      "name": "Relax Chair",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 260
+      },
+      "comfort": 9,
+      "def": "loungeChairRelax",
+      "footprint": {
+        "w": 1,
+        "d": 1.25
+      },
+      "height": 1.16,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "chair",
+        "lounge",
+        "reading"
+      ],
+      "thumbnail": "ui/catalog/loungeChairRelax",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "loungeDesignSofa",
+      "name": "Design Sofa",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 420
+      },
+      "comfort": 10,
+      "def": "loungeDesignSofa",
+      "footprint": {
+        "w": 2,
+        "d": 0.75
+      },
+      "height": 0.68,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "sofa",
+        "lounge",
+        "modern"
+      ],
+      "thumbnail": "ui/catalog/loungeDesignSofa",
+      "license": "CC0-1.0",
+      "rest": "sofa"
+    },
+    {
+      "schema": 2,
+      "id": "loungeDesignSofaCorner",
+      "name": "Corner Design Sofa",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 640
+      },
+      "comfort": 13,
+      "def": "loungeDesignSofaCorner",
+      "footprint": {
+        "w": 2.25,
+        "d": 2.25
+      },
+      "height": 0.68,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "sofa",
+        "lounge",
+        "modern"
+      ],
+      "thumbnail": "ui/catalog/loungeDesignSofaCorner",
+      "license": "CC0-1.0",
+      "rest": "sofa"
+    },
+    {
+      "schema": 2,
+      "id": "loungeSofa",
+      "name": "Lounge Sofa",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 360
+      },
+      "comfort": 11,
+      "def": "loungeSofa",
+      "footprint": {
+        "w": 1.6,
+        "d": 0.68
+      },
+      "height": 0.75,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "sofa",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/loungeSofa",
+      "license": "CC0-1.0",
+      "rest": "sofa",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "loungeSofaLong",
+      "name": "Chaise Sofa",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 520
+      },
+      "comfort": 12,
+      "def": "loungeSofaLong",
+      "footprint": {
+        "w": 2,
+        "d": 1.75
+      },
+      "height": 0.89,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "sofa",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/loungeSofaLong",
+      "license": "CC0-1.0",
+      "rest": "sofa"
+    },
+    {
+      "schema": 2,
+      "id": "loungeSofaOttoman",
+      "name": "Ottoman",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 3,
+      "def": "loungeSofaOttoman",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 0.37,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/loungeSofaOttoman",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "mailbox",
+      "name": "Mailbox",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 55
+      },
+      "comfort": 2,
+      "def": "mailbox",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 1.23,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "yard",
+        "mailbox"
+      ],
+      "thumbnail": "ui/catalog/mailbox",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard"
+      ],
+      "maxPerHome": 1
+    },
+    {
+      "schema": 2,
+      "id": "marbleBust",
+      "name": "Marble Bust",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 300
+      },
+      "comfort": 5,
+      "def": "marbleBust",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 1.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "art",
+        "sculpture"
+      ],
+      "thumbnail": "ui/catalog/marbleBust",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "memoBoard",
+      "name": "Memo Board",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 40
+      },
+      "comfort": 1,
+      "def": "memoBoard",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25,
+        "dz": 0.028
+      },
+      "height": 0.6,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint frame",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter frame",
+          "swatch": "#E8C547"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "office",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/memoBoard",
+      "license": "Crew-Original",
+      "rooms": [
+        "kitchen",
+        "office",
+        "work",
+        "hall",
+        "living"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "monstera",
+      "name": "Monstera",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 85
+      },
+      "comfort": 6,
+      "def": "monstera",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 1.15,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/monstera",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "moped",
+      "name": "Moped",
+      "category": "car",
+      "price": {
+        "currency": "beans",
+        "amount": 950
+      },
+      "comfort": 2,
+      "def": "moped",
+      "footprint": {
+        "w": 0.75,
+        "d": 1.75
+      },
+      "height": 1.1,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#9ED6B8"
+        },
+        {
+          "id": "cream",
+          "name": "Cream",
+          "swatch": "#F2E6D2"
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "swatch": "#D9534A"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "bike",
+        "vehicle",
+        "garage"
+      ],
+      "thumbnail": "ui/catalog/moped",
+      "license": "Crew-Original",
+      "rooms": [
+        "garage",
+        "yard"
+      ],
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "mossyRock",
+      "name": "Mossy Boulder",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 80
+      },
+      "comfort": 3,
+      "def": "mossyRock",
+      "footprint": {
+        "w": 1.5,
+        "d": 1.5
+      },
+      "height": 1.05,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "rocks"
+      ],
+      "thumbnail": "ui/catalog/mossyRock",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "mug",
+      "name": "Coffee Mug",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 25
+      },
+      "comfort": 1,
+      "def": "mug",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.1,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "coffee"
+      ],
+      "thumbnail": "ui/catalog/mug",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "mushrooms",
+      "name": "Mushroom Ring",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 35
+      },
+      "comfort": 3,
+      "def": "mushrooms",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.75
+      },
+      "height": 0.41,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/mushrooms",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "neonSign",
+      "name": "Neon Wave Sign",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 180
+      },
+      "comfort": 3,
+      "def": "neonSign",
+      "footprint": {
+        "w": 1,
+        "d": 0.25
+      },
+      "height": 0.5,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "pink",
+          "name": "Pink",
+          "swatch": "#F49CC0"
+        },
+        {
+          "id": "aqua",
+          "name": "Aqua",
+          "swatch": "#6FC2DE"
+        },
+        {
+          "id": "lime",
+          "name": "Lime",
+          "swatch": "#B8E06A"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "wall art",
+        "lights",
+        "game"
+      ],
+      "thumbnail": "ui/catalog/neonSign",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "nightstandLamp",
+      "name": "Bedside Table & Lamp",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 3,
+      "def": "nightstandLamp",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.96,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral lamp",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "sky",
+          "name": "Sky lamp",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac lamp",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "bedroom",
+        "lamps",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/nightstandLamp",
+      "license": "Crew-Original",
+      "rooms": [
+        "bedroom",
+        "lounge",
+        "living"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "oakTree",
+      "name": "Storybook Oak",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 420
+      },
+      "comfort": 14,
+      "def": "oakTree",
+      "footprint": {
+        "w": 2.25,
+        "d": 2.75
+      },
+      "height": 4.4,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "trees",
+        "showpiece"
+      ],
+      "thumbnail": "ui/catalog/oakTree",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ],
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "oliveTree",
+      "name": "Potted Olive Tree",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 180
+      },
+      "comfort": 7,
+      "def": "oliveTree",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 2,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "plants",
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/oliveTree",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "parkBench",
+      "name": "Park Bench",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 150
+      },
+      "comfort": 4,
+      "def": "parkBench",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.75
+      },
+      "height": 0.91,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint slats",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "sky",
+          "name": "Sky slats",
+          "swatch": "#74B9E8"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "bench",
+        "yard",
+        "street"
+      ],
+      "thumbnail": "ui/catalog/parkBench",
+      "license": "Crew-Original",
+      "rest": "sofa",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "pathStones",
+      "name": "Stone Path",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 80
+      },
+      "comfort": 2,
+      "def": "pathStones",
+      "footprint": {
+        "w": 0.75,
+        "d": 2
+      },
+      "height": 0.05,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "paths"
+      ],
+      "thumbnail": "ui/catalog/pathStones",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "pergola",
+      "name": "Pergola Lounge",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 720
+      },
+      "comfort": 10,
+      "def": "pergola",
+      "footprint": {
+        "w": 3,
+        "d": 3
+      },
+      "height": 2.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "lights",
+        "statement"
+      ],
+      "thumbnail": "ui/catalog/pergola",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "persianRug",
+      "name": "Medallion Rug",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 260
+      },
+      "comfort": 7,
+      "def": "persianRug",
+      "footprint": {
+        "w": 2.5,
+        "d": 1.75
+      },
+      "height": 0.02,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [
+        {
+          "id": "ruby",
+          "name": "Ruby",
+          "swatch": "#8E3B3B"
+        },
+        {
+          "id": "indigo",
+          "name": "Indigo",
+          "swatch": "#2F4A72"
+        },
+        {
+          "id": "sage",
+          "name": "Sage",
+          "swatch": "#A9C3A0"
+        }
+      ],
+      "tierUnlock": "house",
+      "tags": [
+        "rugs",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/persianRug",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "pillow",
+      "name": "Pillow",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 30
+      },
+      "comfort": 2,
+      "def": "pillow",
+      "footprint": null,
+      "height": 0.38,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/pillow",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "pillowBlue",
+      "name": "Blue Pillow",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 30
+      },
+      "comfort": 2,
+      "def": "pillowBlue",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.25
+      },
+      "height": 0.22,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/pillowBlue",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "pillowLong",
+      "name": "Long Pillow",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 35
+      },
+      "comfort": 2,
+      "def": "pillowLong",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25
+      },
+      "height": 0.4,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/pillowLong",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "pineTree",
+      "name": "Storybook Pine",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 380
+      },
+      "comfort": 12,
+      "def": "pineTree",
+      "footprint": {
+        "w": 3.5,
+        "d": 3.25
+      },
+      "height": 4.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "trees",
+        "showpiece"
+      ],
+      "thumbnail": "ui/catalog/pineTree",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ],
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "pingPongTable",
+      "name": "Ping-pong Table",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 500
+      },
+      "comfort": 11,
+      "def": "pingPongTable",
+      "footprint": {
+        "w": 2.5,
+        "d": 1.5
+      },
+      "height": 0.99,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint top",
+          "swatch": "#4FB08E"
+        },
+        {
+          "id": "coral",
+          "name": "Coral top",
+          "swatch": "#E27D75"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "games",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/pingPongTable",
+      "license": "Crew-Original",
+      "activity": "pingpong",
+      "maxPerHome": 1
+    },
+    {
+      "schema": 2,
+      "id": "pizzaBox",
+      "name": "Pizza Box",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 40
+      },
+      "comfort": 1,
+      "def": "pizzaBox",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.39,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "treats"
+      ],
+      "thumbnail": "ui/catalog/pizzaBox",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "plantSmall1",
+      "name": "Succulent",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 3,
+      "def": "plantSmall1",
+      "footprint": null,
+      "height": 0.56,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants"
+      ],
+      "thumbnail": "ui/catalog/plantSmall1",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "plantSmall2",
+      "name": "Tiny Fern",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 3,
+      "def": "plantSmall2",
+      "footprint": null,
+      "height": 0.56,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants"
+      ],
+      "thumbnail": "ui/catalog/plantSmall2",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "plantSmall3",
+      "name": "Desk Plant",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 3,
+      "def": "plantSmall3",
+      "footprint": null,
+      "height": 0.58,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants"
+      ],
+      "thumbnail": "ui/catalog/plantSmall3",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "plantStand",
+      "name": "Plant Stand",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 55
+      },
+      "comfort": 2,
+      "def": "plantStand",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.85,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky pot",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "butter",
+          "name": "Butter pot",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac pot",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/plantStand",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "planter",
+      "name": "Hedge Planter",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 90
+      },
+      "comfort": 5,
+      "def": "planter",
+      "footprint": {
+        "w": 1.25,
+        "d": 1
+      },
+      "height": 0.49,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "bushes"
+      ],
+      "thumbnail": "ui/catalog/planter",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "poolFloat",
+      "name": "Pool Float",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 180
+      },
+      "comfort": 6,
+      "def": "poolFloat",
+      "footprint": {
+        "w": 1.75,
+        "d": 1.75
+      },
+      "height": 0.74,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "pool",
+        "toys"
+      ],
+      "thumbnail": "ui/catalog/poolFloat",
+      "license": "Crew-Original",
+      "activity": "swim",
+      "rooms": [
+        "pool"
+      ],
+      "maxPerHome": 1
+    },
+    {
+      "schema": 2,
+      "id": "poolLights",
+      "name": "Pool Lights",
+      "category": "light",
+      "price": {
+        "currency": "beans",
+        "amount": 130
+      },
+      "comfort": 4,
+      "def": "poolLights",
+      "footprint": {
+        "w": 2,
+        "d": 0.25
+      },
+      "height": 1.33,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "lamps",
+        "pool",
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/poolLights",
+      "license": "Crew-Original",
+      "rooms": [
+        "pool",
+        "yard"
+      ],
+      "maxPerHome": 6
+    },
+    {
+      "schema": 2,
+      "id": "poolLounger",
+      "name": "Pool Lounger",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 240
+      },
+      "comfort": 8,
+      "def": "poolLounger",
+      "footprint": {
+        "w": 1.5,
+        "d": 2
+      },
+      "height": 0.95,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint pad",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "sky",
+          "name": "Sky pad",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "butter",
+          "name": "Butter pad",
+          "swatch": "#E8C547"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "pool",
+        "yard",
+        "lounge",
+        "sunbathe"
+      ],
+      "thumbnail": "ui/catalog/poolLounger",
+      "license": "Crew-Original",
+      "activity": "sunbathe",
+      "rooms": [
+        "pool",
+        "yard"
+      ],
+      "maxPerHome": 4
+    },
+    {
+      "schema": 2,
+      "id": "poolTable",
+      "name": "Pool Table",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 650
+      },
+      "comfort": 14,
+      "def": "poolTable",
+      "footprint": {
+        "w": 2.5,
+        "d": 1.25
+      },
+      "height": 1.1,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Blue felt",
+          "swatch": "#5E8FC4"
+        },
+        {
+          "id": "berry",
+          "name": "Berry felt",
+          "swatch": "#C2607A"
+        },
+        {
+          "id": "candy",
+          "name": "Candy balls",
+          "swatch": "#7CC9A2"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "games",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/poolTable",
+      "license": "Crew-Original",
+      "activity": "pool",
+      "maxPerHome": 1
+    },
+    {
+      "schema": 2,
+      "id": "poolUmbrella",
+      "name": "Pool Umbrella",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 150
+      },
+      "comfort": 4,
+      "def": "poolUmbrella",
+      "footprint": {
+        "w": 2,
+        "d": 2
+      },
+      "height": 2.37,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "pool",
+        "yard",
+        "shade"
+      ],
+      "thumbnail": "ui/catalog/poolUmbrella",
+      "license": "Crew-Original",
+      "rooms": [
+        "pool",
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "pottedPlant",
+      "name": "Potted Plant",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 40
+      },
+      "comfort": 6,
+      "def": "pottedPlant",
+      "footprint": {
+        "w": 0.4,
+        "d": 0.4
+      },
+      "height": 0.92,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "plants"
+      ],
+      "thumbnail": "ui/catalog/pottedPlant",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "pumpkinTrio",
+      "name": "Pumpkin Trio",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 45
+      },
+      "comfort": 2,
+      "def": "pumpkinTrio",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 0.3,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "seasonal",
+        "autumn",
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/pumpkinTrio",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "quiltBasket",
+      "name": "Quilt Basket",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 2,
+      "def": "quiltBasket",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.44,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "rose",
+          "name": "Rose quilt",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "cool",
+          "name": "Cool quilt",
+          "swatch": "#8E9BEA"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy",
+        "bedroom"
+      ],
+      "thumbnail": "ui/catalog/quiltBasket",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "radio",
+      "name": "Radio",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 50
+      },
+      "comfort": 3,
+      "def": "radio",
+      "footprint": null,
+      "height": 0.37,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "tech",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/radio",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "rainShower",
+      "name": "Glass Rain Shower",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 480
+      },
+      "comfort": 6,
+      "def": "rainShower",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 2.25,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "bathroom",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/rainShower",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "readingNook",
+      "name": "Reading Nook",
+      "category": "station",
+      "price": {
+        "currency": "beans",
+        "amount": 320
+      },
+      "comfort": 12,
+      "def": "readingNook",
+      "footprint": {
+        "w": 2.25,
+        "d": 2.25
+      },
+      "height": 1.71,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky chair",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "rose",
+          "name": "Rose chair",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint chair",
+          "swatch": "#7CC9A2"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "reading",
+        "lounge",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/readingNook",
+      "license": "Crew-Original",
+      "activity": "reading",
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "retroFridge",
+      "name": "Snack Fridge",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 300
+      },
+      "comfort": 4,
+      "def": "retroFridge",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 1.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#9ED6B8"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#F2CF6B"
+        },
+        {
+          "id": "red",
+          "name": "Cherry",
+          "swatch": "#D9534A"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/retroFridge",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "ribbonSculpture",
+      "name": "Ribbon Sculpture",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 360
+      },
+      "comfort": 6,
+      "def": "ribbonSculpture",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 1.5,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "copper",
+          "name": "Copper",
+          "swatch": "#C77A4A"
+        },
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F08A6E"
+        },
+        {
+          "id": "steel",
+          "name": "Steel",
+          "swatch": "#9AA3AF"
+        }
+      ],
+      "tierUnlock": "villa",
+      "tags": [
+        "art",
+        "sculpture",
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/ribbonSculpture",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "robotVacuum",
+      "name": "Robot Vacuum",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 220
+      },
+      "comfort": 2,
+      "def": "robotVacuum",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.75
+      },
+      "height": 0.13,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "useful",
+        "tech"
+      ],
+      "thumbnail": "ui/catalog/robotVacuum",
+      "license": "Crew-Original",
+      "maxPerHome": 2
+    },
+    {
+      "schema": 2,
+      "id": "rockLarge",
+      "name": "Garden Rock",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 55
+      },
+      "comfort": 2,
+      "def": "rockLarge",
+      "footprint": {
+        "w": 1.25,
+        "d": 1.5
+      },
+      "height": 0.4,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "rocks"
+      ],
+      "thumbnail": "ui/catalog/rockLarge",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "rugDoormat",
+      "name": "Doormat",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 40
+      },
+      "comfort": 1,
+      "def": "rugDoormat",
+      "footprint": {
+        "w": 1,
+        "d": 0.5
+      },
+      "height": 0.03,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "rugs",
+        "hall"
+      ],
+      "thumbnail": "ui/catalog/rugDoormat",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "rugRectangle",
+      "name": "Rectangle Rug",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 160
+      },
+      "comfort": 5,
+      "def": "rugRectangle",
+      "footprint": {
+        "w": 2.5,
+        "d": 1.5
+      },
+      "height": 0.03,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "rugs"
+      ],
+      "thumbnail": "ui/catalog/rugRectangle",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "rugRound",
+      "name": "Round Rug",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 180
+      },
+      "comfort": 6,
+      "def": "rugRound",
+      "footprint": {
+        "w": 3.5,
+        "d": 3.5
+      },
+      "height": 0.02,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "rugs"
+      ],
+      "thumbnail": "ui/catalog/rugRound",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "rugRounded",
+      "name": "Rounded Rug",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 200
+      },
+      "comfort": 6,
+      "def": "rugRounded",
+      "footprint": {
+        "w": 4,
+        "d": 2
+      },
+      "height": 0.02,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "rugs"
+      ],
+      "thumbnail": "ui/catalog/rugRounded",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "rugRunner",
+      "name": "Runner Rug",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 75
+      },
+      "comfort": 2,
+      "def": "rugRunner",
+      "footprint": {
+        "w": 0.75,
+        "d": 2.5
+      },
+      "height": 0.02,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        },
+        {
+          "id": "terra",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "rugs",
+        "hall"
+      ],
+      "thumbnail": "ui/catalog/rugRunner",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "rugSquare",
+      "name": "Square Rug",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 130
+      },
+      "comfort": 5,
+      "def": "rugSquare",
+      "footprint": {
+        "w": 1.75,
+        "d": 1.75
+      },
+      "height": 0.03,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "rugs"
+      ],
+      "thumbnail": "ui/catalog/rugSquare",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "shagRug",
+      "name": "Round Shag Rug",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 140
+      },
+      "comfort": 5,
+      "def": "shagRug",
+      "footprint": {
+        "w": 1.75,
+        "d": 1.75
+      },
+      "height": 0.04,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [
+        {
+          "id": "oat",
+          "name": "Oat",
+          "swatch": "#E8DCC6"
+        },
+        {
+          "id": "blush",
+          "name": "Blush",
+          "swatch": "#F3C2B8"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#8CC6EC"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "rugs",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/shagRug",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "shoeRack",
+      "name": "Shoe Rack",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 65
+      },
+      "comfort": 1,
+      "def": "shoeRack",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25
+      },
+      "height": 0.55,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "white",
+          "name": "Whitewash",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "sage",
+          "name": "Sage",
+          "swatch": "#A9C4A4"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "hall",
+        "storage",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/shoeRack",
+      "license": "Crew-Original",
+      "rooms": [
+        "hall",
+        "lobby",
+        "living",
+        "lounge"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "sideTable",
+      "name": "Side Table",
+      "category": "table",
+      "price": {
+        "currency": "beans",
+        "amount": 90
+      },
+      "comfort": 2,
+      "def": "sideTable",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25
+      },
+      "height": 0.5,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "table",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/sideTable",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "sideTableDrawers",
+      "name": "Side Table with Drawers",
+      "category": "table",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 2,
+      "def": "sideTableDrawers",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25
+      },
+      "height": 0.5,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "table",
+        "bedroom"
+      ],
+      "thumbnail": "ui/catalog/sideTableDrawers",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "slippers",
+      "name": "Slippers",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 20
+      },
+      "comfort": 1,
+      "def": "slippers",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.11,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy",
+        "bedroom"
+      ],
+      "thumbnail": "ui/catalog/slippers",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "snowman",
+      "name": "Snowman",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 3,
+      "def": "snowman",
+      "footprint": {
+        "w": 1,
+        "d": 0.75
+      },
+      "height": 1.4,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "seasonal",
+        "winter",
+        "yard"
+      ],
+      "thumbnail": "ui/catalog/snowman",
+      "license": "Crew-Original",
+      "rooms": [
+        "yard",
+        "terrace",
+        "pool"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "statusBoard",
+      "name": "Crew Status Board",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 240
+      },
+      "comfort": 3,
+      "def": "statusBoard",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.25
+      },
+      "height": 1,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "office",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/statusBoard",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "stepStones",
+      "name": "Stepping Stones",
+      "category": "rug",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 2,
+      "def": "stepStones",
+      "footprint": {
+        "w": 1.75,
+        "d": 1.5
+      },
+      "height": 0.06,
+      "placeOn": "floor",
+      "walkable": true,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "paths"
+      ],
+      "thumbnail": "ui/catalog/stepStones",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "stoolBar",
+      "name": "Bar Stool",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 2,
+      "def": "stoolBar",
+      "footprint": {
+        "w": 0.4,
+        "d": 0.4
+      },
+      "height": 0.65,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "stool",
+        "kitchen"
+      ],
+      "thumbnail": "ui/catalog/stoolBar",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "stoolBarSquare",
+      "name": "Square Stool",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 2,
+      "def": "stoolBarSquare",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.75,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "stool",
+        "kitchen"
+      ],
+      "thumbnail": "ui/catalog/stoolBarSquare",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "stumpSeat",
+      "name": "Stump Seat",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 50
+      },
+      "comfort": 3,
+      "def": "stumpSeat",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 0.5,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "stool"
+      ],
+      "thumbnail": "ui/catalog/stumpSeat",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "table",
+      "name": "Table",
+      "category": "table",
+      "price": {
+        "currency": "beans",
+        "amount": 160
+      },
+      "comfort": 2,
+      "def": "table",
+      "footprint": {
+        "w": 1.2,
+        "d": 0.75
+      },
+      "height": 0.55,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "table"
+      ],
+      "thumbnail": "ui/catalog/table",
+      "license": "CC0-1.0",
+      "workSpot": {
+        "seats": 2
+      },
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "tableCloth",
+      "name": "Table with Cloth",
+      "category": "table",
+      "price": {
+        "currency": "beans",
+        "amount": 210
+      },
+      "comfort": 3,
+      "def": "tableCloth",
+      "footprint": {
+        "w": 1.75,
+        "d": 1
+      },
+      "height": 0.66,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "table",
+        "dining"
+      ],
+      "thumbnail": "ui/catalog/tableCloth",
+      "license": "CC0-1.0",
+      "workSpot": {
+        "seats": 4
+      }
+    },
+    {
+      "schema": 2,
+      "id": "tableCoffee",
+      "name": "Coffee Table",
+      "category": "table",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 2,
+      "def": "tableCoffee",
+      "footprint": {
+        "w": 0.95,
+        "d": 0.58
+      },
+      "height": 0.36,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "table",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/tableCoffee",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "tableCoffeeGlass",
+      "name": "Glass Coffee Table",
+      "category": "table",
+      "price": {
+        "currency": "beans",
+        "amount": 150
+      },
+      "comfort": 2,
+      "def": "tableCoffeeGlass",
+      "footprint": {
+        "w": 1.25,
+        "d": 0.75
+      },
+      "height": 0.38,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "table",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/tableCoffeeGlass",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "tableCross",
+      "name": "Cross-leg Table",
+      "category": "table",
+      "price": {
+        "currency": "beans",
+        "amount": 190
+      },
+      "comfort": 2,
+      "def": "tableCross",
+      "footprint": {
+        "w": 1.75,
+        "d": 1
+      },
+      "height": 0.69,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "table",
+        "dining"
+      ],
+      "thumbnail": "ui/catalog/tableCross",
+      "license": "CC0-1.0",
+      "workSpot": {
+        "seats": 6
+      }
+    },
+    {
+      "schema": 2,
+      "id": "tableRound",
+      "name": "Round Table",
+      "category": "table",
+      "price": {
+        "currency": "beans",
+        "amount": 200
+      },
+      "comfort": 3,
+      "def": "tableRound",
+      "footprint": {
+        "w": 1.5,
+        "d": 1.75
+      },
+      "height": 0.75,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "table",
+        "dining"
+      ],
+      "thumbnail": "ui/catalog/tableRound",
+      "license": "CC0-1.0",
+      "workSpot": {
+        "seats": 4
+      }
+    },
+    {
+      "schema": 2,
+      "id": "telescope",
+      "name": "Brass Telescope",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 340
+      },
+      "comfort": 5,
+      "def": "telescope",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 1.7,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "study",
+        "yard",
+        "useful"
+      ],
+      "thumbnail": "ui/catalog/telescope",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "televisionModern",
+      "name": "Flat TV",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 260
+      },
+      "comfort": 3,
+      "def": "televisionModern",
+      "footprint": {
+        "w": 1.25,
+        "d": 0.25
+      },
+      "height": 0.73,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "tech",
+        "lounge"
+      ],
+      "thumbnail": "ui/catalog/televisionModern",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "televisionVintage",
+      "name": "Retro TV",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 3,
+      "def": "televisionVintage",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 0.4,
+      "placeOn": "surface",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "tech",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/televisionVintage",
+      "license": "CC0-1.0"
+    },
+    {
+      "schema": 2,
+      "id": "trashcan",
+      "name": "Bin",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 25
+      },
+      "comfort": 0,
+      "def": "trashcan",
+      "footprint": {
+        "w": 0.26,
+        "d": 0.28
+      },
+      "height": 1.09,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "utility"
+      ],
+      "thumbnail": "ui/catalog/trashcan",
+      "license": "CC0-1.0",
+      "ownedByDefault": true
+    },
+    {
+      "schema": 2,
+      "id": "treeCone",
+      "name": "Neat Tree",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 130
+      },
+      "comfort": 6,
+      "def": "treeCone",
+      "footprint": {
+        "w": 0.75,
+        "d": 1
+      },
+      "height": 2.8,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "trees"
+      ],
+      "thumbnail": "ui/catalog/treeCone",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "treeDefault",
+      "name": "Round Tree",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 160
+      },
+      "comfort": 8,
+      "def": "treeDefault",
+      "footprint": {
+        "w": 1.5,
+        "d": 1.25
+      },
+      "height": 3,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "trees"
+      ],
+      "thumbnail": "ui/catalog/treeDefault",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "treeOak",
+      "name": "Oak Tree",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 180
+      },
+      "comfort": 8,
+      "def": "treeOak",
+      "footprint": {
+        "w": 1.75,
+        "d": 2
+      },
+      "height": 3.2,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "trees"
+      ],
+      "thumbnail": "ui/catalog/treeOak",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "treePine",
+      "name": "Tall Pine",
+      "category": "plant",
+      "price": {
+        "currency": "beans",
+        "amount": 170
+      },
+      "comfort": 7,
+      "def": "treePine",
+      "footprint": {
+        "w": 1,
+        "d": 1.25
+      },
+      "height": 3.6,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "villa",
+      "tags": [
+        "yard",
+        "trees"
+      ],
+      "thumbnail": "ui/catalog/treePine",
+      "license": "CC0-1.0",
+      "rooms": [
+        "yard"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "upperCabinets",
+      "name": "Wall Cabinets",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 120
+      },
+      "comfort": 2,
+      "def": "upperCabinets",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.5,
+        "dz": 0.203
+      },
+      "height": 0.73,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "timber",
+          "name": "Timber",
+          "swatch": "#D9A877"
+        },
+        {
+          "id": "sage",
+          "name": "Sage",
+          "swatch": "#A9C4A4"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#A9CCE6"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "kitchen",
+        "storage"
+      ],
+      "thumbnail": "ui/catalog/upperCabinets",
+      "license": "Crew-Original",
+      "rooms": [
+        "kitchen"
+      ]
+    },
+    {
+      "schema": 2,
+      "id": "velvetPouf",
+      "name": "Velvet Pouf",
+      "category": "seating",
+      "price": {
+        "currency": "beans",
+        "amount": 80
+      },
+      "comfort": 3,
+      "def": "velvetPouf",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.42,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#E79BA8"
+        },
+        {
+          "id": "plum",
+          "name": "Plum",
+          "swatch": "#6E4A7E"
+        },
+        {
+          "id": "mustard",
+          "name": "Mustard",
+          "swatch": "#D9A33A"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "cozy",
+        "living"
+      ],
+      "thumbnail": "ui/catalog/velvetPouf",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "wallBlush",
+      "name": "Rose Wall",
+      "category": "wall",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "wall"
+      ],
+      "thumbnail": "ui/catalog/wallBlush",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "wall",
+        "colors": [
+          "#FADCD8",
+          "#E8B4B0"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "wallButter",
+      "name": "Butter Wall",
+      "category": "wall",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "wall"
+      ],
+      "thumbnail": "ui/catalog/wallButter",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "wall",
+        "colors": [
+          "#FFF0BE",
+          "#E8CE82"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "wallCream",
+      "name": "Cream Wall",
+      "category": "wall",
+      "price": null,
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "wall"
+      ],
+      "thumbnail": "ui/catalog/wallCream",
+      "license": "Crew-Original",
+      "ownedByDefault": true,
+      "paint": {
+        "kind": "wall",
+        "colors": [
+          "#FBF1E1",
+          "#EAD3B5"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "wallLilac",
+      "name": "Lilac Wall",
+      "category": "wall",
+      "price": {
+        "currency": "beans",
+        "amount": 80
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "house",
+      "tags": [
+        "paint",
+        "wall"
+      ],
+      "thumbnail": "ui/catalog/wallLilac",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "wall",
+        "colors": [
+          "#E9DEF5",
+          "#C9B6E0"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "wallMint",
+      "name": "Mint Wall",
+      "category": "wall",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "wall"
+      ],
+      "thumbnail": "ui/catalog/wallMint",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "wall",
+        "colors": [
+          "#D6EEDF",
+          "#A9D3BD"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "wallPeriwinkle",
+      "name": "Periwinkle Wall",
+      "category": "wall",
+      "price": {
+        "currency": "beans",
+        "amount": 70
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "wall"
+      ],
+      "thumbnail": "ui/catalog/wallPeriwinkle",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "wall",
+        "colors": [
+          "#DCE0F0",
+          "#B1B9DA"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "wallShelf",
+      "name": "Wall Shelf",
+      "category": "decor",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 2,
+      "def": "wallShelf",
+      "footprint": {
+        "w": 1.25,
+        "d": 0.25,
+        "dz": 0.13
+      },
+      "height": 0.45,
+      "placeOn": "wall",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "white",
+          "name": "White",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "dark",
+          "name": "Dark wood",
+          "swatch": "#A9794F"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "wall art",
+        "shelves",
+        "cozy"
+      ],
+      "thumbnail": "ui/catalog/wallShelf",
+      "license": "Crew-Original"
+    },
+    {
+      "schema": 2,
+      "id": "wallSky",
+      "name": "Sky Wall",
+      "category": "wall",
+      "price": {
+        "currency": "beans",
+        "amount": 60
+      },
+      "comfort": 1,
+      "def": null,
+      "footprint": null,
+      "height": 0,
+      "placeOn": "none",
+      "walkable": false,
+      "variants": [],
+      "tierUnlock": "cottage",
+      "tags": [
+        "paint",
+        "wall"
+      ],
+      "thumbnail": "ui/catalog/wallSky",
+      "license": "Crew-Original",
+      "paint": {
+        "kind": "wall",
+        "colors": [
+          "#D6E8F6",
+          "#AACBE6"
+        ]
+      }
+    },
+    {
+      "schema": 2,
+      "id": "wardrobe",
+      "name": "Wardrobe",
+      "category": "storage",
+      "price": {
+        "currency": "beans",
+        "amount": 200
+      },
+      "comfort": 2,
+      "def": "wardrobe",
+      "footprint": {
+        "w": 1,
+        "d": 0.5
+      },
+      "height": 1.9,
+      "placeOn": "floor",
+      "walkable": false,
+      "variants": [
+        {
+          "id": "white",
+          "name": "Whitewash",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "sage",
+          "name": "Sage",
+          "swatch": "#A9C4A4"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#A9CCE6"
+        }
+      ],
+      "tierUnlock": "cottage",
+      "tags": [
+        "bedroom",
+        "storage"
+      ],
+      "thumbnail": "ui/catalog/wardrobe",
+      "license": "Crew-Original",
+      "rooms": [
+        "bedroom",
+        "lounge",
+        "living"
+      ]
+    }
+  ]
+}

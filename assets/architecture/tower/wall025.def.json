@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "id": "tower/wall025",
+  "set": "tower",
+  "module": "wall025",
+  "kind": "wall",
+  "class": "facade",
+  "description": "Tower brick wall 0.25 m",
+  "model": "architecture/tower/wall025",
+  "size": {
+    "d": 0.328,
+    "h": 3,
+    "w": 0.25
+  },
+  "bbox": {
+    "max": [
+      0.125,
+      3,
+      0.123
+    ],
+    "min": [
+      -0.125,
+      0,
+      -0.205
+    ]
+  },
+  "footprint": {
+    "w": 0.25,
+    "d": 0.328,
+    "dx": 0,
+    "dz": -0.041
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.125,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.125,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "podium",
+        "portal"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "cladding",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.115
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brick": "#D9805F",
+    "brickB": "#C97254",
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z"
+  },
+  "tris": 238,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "wall",
+    "straight"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

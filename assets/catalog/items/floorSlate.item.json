@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorSlate",
+  "name": "Slate Tile",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorSlate",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#8794A3",
+      "#7C899A"
+    ]
+  }
+}

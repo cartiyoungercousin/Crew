@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "globeBar",
+  "name": "Globe Bar",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 260
+  },
+  "comfort": 5,
+  "def": "globeBar",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "living",
+    "study"
+  ],
+  "thumbnail": "ui/catalog/globeBar",
+  "license": "Crew-Original"
+}

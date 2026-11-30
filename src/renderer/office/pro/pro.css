@@ -1,0 +1,667 @@
+
+
+@import './pro.surfaces.css';
+@import './pro.table.css';
+
+.dash-colheads {
+  display: none;
+}
+
+:where(:root[data-mode='pro']) body {
+  -webkit-font-smoothing: auto;
+  text-rendering: auto;
+  font-variant-numeric: tabular-nums;
+}
+:where(:root[data-mode='pro']) strong,
+:where(:root[data-mode='pro']) b {
+  font-weight: 600;
+}
+:where(:root[data-mode='pro']) :focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 1px;
+}
+:where(:root[data-mode='pro']) ::selection {
+  background: var(--c-selection);
+  color: var(--c-text);
+}
+
+/* scrollbars: square, thin, a track you can see */
+:where(:root[data-mode='pro']) ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+:where(:root[data-mode='pro']) ::-webkit-scrollbar-track {
+  background: var(--c-sunken);
+  border-left: var(--border-hair) solid var(--c-border);
+}
+:where(:root[data-mode='pro']) ::-webkit-scrollbar-thumb {
+  min-height: 32px;
+  border: 2px solid var(--c-sunken);
+  border-radius: 0;
+  background: var(--c-line-strong);
+  background-clip: border-box;
+}
+:where(:root[data-mode='pro']) ::-webkit-scrollbar-thumb:hover {
+  background: var(--c-line-strong-hover);
+}
+
+/* buttons: a rectangle with a border and a state for every state. */
+:where(:root[data-mode='pro']) button {
+  padding: 0 var(--sp-3);
+  font-weight: 500;
+}
+:where(:root[data-mode='pro']) button:not([class]),
+:where(:root[data-mode='pro']) button.compact:not(.secondary):not(.ghost):not(.danger):not(.link),
+:where(:root[data-mode='pro']) button.large {
+  border: var(--border-hair) solid var(--c-primary-edge);
+}
+:where(:root[data-mode='pro']) button:hover:not(:disabled) {
+  border-color: var(--c-line-strong-hover);
+}
+:where(:root[data-mode='pro']) button:active:not(:disabled) {
+  box-shadow: none;
+  filter: brightness(0.9);
+}
+:where(:root[data-mode='pro']) button.secondary,
+:where(:root[data-mode='pro']) button.danger {
+  border: var(--border-hair) solid var(--c-line-strong);
+  background: transparent;
+}
+:where(:root[data-mode='pro']) button.ghost,
+:where(:root[data-mode='pro']) button.link {
+  background: transparent;
+}
+:where(:root[data-mode='pro']) button.secondary:hover:not(:disabled) {
+  border-color: var(--c-line-strong-hover);
+  background: var(--c-raised);
+  color: var(--c-text);
+}
+:where(:root[data-mode='pro']) button.ghost:hover:not(:disabled) {
+  background: var(--c-raised);
+  box-shadow: inset 0 0 0 var(--border-hair) var(--c-line-strong);
+  color: var(--c-text);
+}
+:where(:root[data-mode='pro']) button.secondary:active:not(:disabled),
+:where(:root[data-mode='pro']) button.ghost:active:not(:disabled) {
+  background: var(--c-border);
+  filter: none;
+}
+:where(:root[data-mode='pro']) button.danger {
+  border-color: var(--c-danger);
+  color: var(--st-error-deep);
+}
+:where(:root[data-mode='pro']) button.danger:hover:not(:disabled) {
+  border-color: var(--c-danger);
+  background: var(--st-error-tint);
+}
+/* "Approve" is the green push-button, "Deny" the red one (the wording is in ApprovalCard / NeedsYou) */
+:where(:root[data-mode='pro']) button.allow {
+  border: var(--border-hair) solid var(--c-allow);
+  background: var(--c-allow);
+  color: var(--c-allow-text);
+}
+:where(:root[data-mode='pro']) button.allow:hover:not(:disabled) {
+  border-color: var(--c-allow-hover);
+  background: var(--c-allow-hover);
+}
+:where(:root[data-mode='pro']) button:disabled {
+  background: transparent;
+  color: var(--c-text-3);
+}
+:where(:root[data-mode='pro']) button:disabled:not(.secondary):not(.ghost):not(.danger):not(.link) {
+  border-color: var(--c-border);
+  background: var(--c-sunken);
+}
+:where(:root[data-mode='pro']) button.icon-button {
+  padding: 0;
+}
+
+/* inputs: a hairline rectangle on a sunken field */
+:where(:root[data-mode='pro']) input[type='text'],
+:where(:root[data-mode='pro']) input[type='search'],
+:where(:root[data-mode='pro']) input[type='number'],
+:where(:root[data-mode='pro']) textarea,
+:where(:root[data-mode='pro']) .select select {
+  padding: var(--sp-1) var(--sp-2);
+  border-color: var(--c-line-strong);
+  background: var(--c-sunken);
+}
+:where(:root[data-mode='pro']) input[type='text']:hover:not(:disabled),
+:where(:root[data-mode='pro']) textarea:hover:not(:disabled),
+:where(:root[data-mode='pro']) .select select:hover:not(:disabled) {
+  border-color: var(--c-line-strong-hover);
+}
+:where(:root[data-mode='pro']) input[type='text']:focus,
+:where(:root[data-mode='pro']) input[type='search']:focus,
+:where(:root[data-mode='pro']) textarea:focus,
+:where(:root[data-mode='pro']) .select select:focus {
+  border-color: var(--c-focus);
+  background: var(--c-sunken);
+}
+
+/* checkbox and radio: square and round boxes with a plain mark, no springing */
+:where(:root[data-mode='pro']) input[type='checkbox'],
+:where(:root[data-mode='pro']) input[type='radio'] {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  border-color: var(--c-line-strong);
+  background: var(--c-sunken);
+}
+:where(:root[data-mode='pro']) input[type='checkbox']:hover:not(:disabled),
+:where(:root[data-mode='pro']) input[type='radio']:hover:not(:disabled) {
+  border-color: var(--c-text);
+}
+:where(:root[data-mode='pro']) input[type='checkbox']:checked,
+:where(:root[data-mode='pro']) input[type='radio']:checked {
+  border-color: var(--c-text);
+  background: var(--c-text);
+}
+:where(:root[data-mode='pro']) input[type='checkbox']::after {
+  width: 4px;
+  height: 8px;
+  margin-top: -2px;
+  border-color: var(--c-app-bg);
+  border-width: 0 2px 2px 0;
+  border-radius: 0;
+  transition: none;
+}
+:where(:root[data-mode='pro']) input[type='radio']::after {
+  width: 6px;
+  height: 6px;
+  background: var(--c-app-bg);
+  transition: none;
+}
+
+:where(:root[data-mode='pro']) input[type='checkbox'].switch {
+  width: 36px;
+  height: 18px;
+  border-radius: 0;
+  background: var(--c-sunken);
+  border-color: var(--c-line-strong);
+}
+:where(:root[data-mode='pro']) input[type='checkbox'].switch::after {
+  top: 50%;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--c-text-2);
+  box-shadow: none;
+  transform: translateY(-50%);
+  transition: none;
+}
+:where(:root[data-mode='pro']) input[type='checkbox'].switch:checked {
+  border-color: var(--c-allow);
+  background: var(--c-allow);
+}
+:where(:root[data-mode='pro']) input[type='checkbox'].switch:checked::after {
+  left: calc(100% - 14px);
+  background: var(--c-allow-text);
+  transform: translateY(-50%);
+}
+
+/* a range: a square thumb on a hairline track */
+:where(:root[data-mode='pro']) input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 0;
+}
+:where(:root[data-mode='pro']) input[type='range']::-webkit-slider-thumb {
+  width: 10px;
+  height: 16px;
+  margin-top: -7px;
+  border: 1px solid var(--c-line-strong);
+  border-radius: 0;
+  background: var(--c-text);
+  box-shadow: none;
+}
+:where(:root[data-mode='pro']) input[type='range']::-webkit-slider-thumb:hover,
+:where(:root[data-mode='pro']) input[type='range']:active::-webkit-slider-thumb {
+  transform: none;
+}
+
+/* segmented control: a bordered row of cells, the chosen one filled */
+:where(:root[data-mode='pro']) .segmented {
+  padding: 0;
+  gap: 0;
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+}
+:where(:root[data-mode='pro']) .segmented label + label {
+  border-left: var(--border-hair) solid var(--c-line-strong);
+}
+:where(:root[data-mode='pro']) .segmented span {
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: 0;
+}
+:where(:root[data-mode='pro']) .segmented input:checked + span {
+  background: var(--c-text);
+  color: var(--c-app-bg);
+  box-shadow: none;
+}
+:where(:root[data-mode='pro']) .segmented input:focus-visible + span {
+  outline-offset: -2px;
+}
+
+:where(:root[data-mode='pro']) kbd {
+  padding: 0 var(--sp-1);
+  border-color: var(--c-line-strong);
+  background: var(--c-sunken);
+  font: var(--type-code);
+  font-size: var(--pro-size-mono);
+}
+:where(:root[data-mode='pro']) code {
+  background: var(--c-sunken);
+  font-weight: 400;
+}
+
+/* the tooltip: a flat box with a hairline, no soft shadow */
+:where(:root[data-mode='pro']) .tooltip {
+  border: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-raised);
+  color: var(--c-text);
+}
+:where(:root[data-mode='pro']) .tooltip kbd {
+  border-color: var(--c-line-strong);
+}
+/* (and no little tail: the console's boxes are plain) */
+:root[data-mode='pro'] .tooltip::after {
+  display: none;
+}
+
+:where(:root[data-mode='pro']) .state-badge,
+:where(:root[data-mode='pro']) .state-badge[data-state] {
+  animation: none;
+}
+:where(:root[data-mode='pro']) .state-badge[data-state='working'] .sbadge-glyph,
+:where(:root[data-mode='pro']) .state-badge[data-state='thinking'] .sbadge-glyph circle {
+  animation: none;
+}
+:where(:root[data-mode='pro']) .state-badge .sbadge-shape {
+  stroke: none;
+  filter: none;
+}
+/* an unanswered request is the one thing that blinks */
+:where(:root[data-mode='pro']) .state-badge[data-state='waiting'] .sbadge-shape {
+  animation: pro-annunciate var(--dur-pulse) steps(1, end) infinite;
+}
+@keyframes pro-annunciate {
+  0%,
+  60% {
+    opacity: 1;
+  }
+  61%,
+  100% {
+    opacity: 0.45;
+  }
+}
+
+/* icons: thin, small (the size attribute lucide writes is overridden here) */
+:where(:root[data-mode='pro']) svg.icon {
+  stroke-width: var(--icon-stroke);
+}
+:where(:root[data-mode='pro']) svg.icon[width='16'] {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+}
+:where(:root[data-mode='pro']) svg.icon[width='20'] {
+  width: var(--icon-md);
+  height: var(--icon-md);
+}
+:where(:root[data-mode='pro']) svg.icon[width='28'] {
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+}
+
+/* skeletons: a flat bar, no shimmer */
+:where(:root[data-mode='pro']) .skeleton {
+  background: var(--c-border);
+  animation: none;
+}
+
+:root[data-mode='pro'] .pro-app {
+  background: var(--c-app-bg);
+}
+:root[data-mode='pro'] .pro-app .stage {
+  background: var(--c-app-bg);
+}
+
+:root[data-mode='pro'] .pro-app {
+  flex-direction: column;
+}
+.pro-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+.pro-bar {
+  position: relative;
+  flex: none;
+  z-index: var(--z-hud);
+  display: flex;
+  align-items: stretch;
+  height: var(--pro-bar-h);
+  border-bottom: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-panel);
+  color: var(--c-text);
+  font: var(--type-ui);
+}
+.pro-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 0 var(--sp-4) 0 var(--sp-3);
+  font: var(--type-title);
+  letter-spacing: var(--tracking-micro);
+  text-transform: var(--pro-caps);
+}
+.pro-brand-mark {
+  width: 10px;
+  height: 10px;
+  background: var(--c-text);
+}
+.pro-sep {
+  align-self: center;
+  width: var(--border-hair);
+  height: 18px;
+  margin: 0 var(--sp-1);
+  background: var(--c-border);
+}
+.pro-navs {
+  display: flex;
+  align-items: stretch;
+}
+.pro-spacer {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* a screen in the bar: text, no icon; the open one is filled and underlined */
+.pro-bar button.pro-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  height: 100%;
+  min-height: 0;
+  padding: 0 var(--sp-3);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--c-text-2);
+  font: var(--type-ui);
+  letter-spacing: var(--tracking-micro);
+  text-transform: var(--pro-caps);
+}
+.pro-bar button.pro-nav:hover:not(:disabled) {
+  background: var(--c-raised);
+  color: var(--c-text);
+}
+.pro-bar button.pro-nav[aria-pressed='true'],
+.pro-bar button.pro-nav[aria-expanded='true'] {
+  background: var(--c-raised);
+  color: var(--c-text);
+  box-shadow: inset 0 -2px 0 var(--c-text);
+}
+.pro-bar button.pro-nav:focus-visible {
+  outline-offset: -2px;
+}
+.pro-count {
+  min-width: 16px;
+  padding: 0 var(--sp-1);
+  background: var(--pro-signal);
+  color: var(--pro-signal-text);
+  font: var(--type-timer);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+/* the two lamps: how many need you (amber, steady) and how many failed (red) */
+.pro-bar .pro-lamp {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  height: 100%;
+  min-height: 0;
+  padding: 0 var(--sp-3);
+  border: 0;
+  border-left: var(--border-hair) solid var(--c-border);
+  border-radius: 0;
+  background: transparent;
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+  text-transform: var(--pro-caps);
+  cursor: default;
+}
+.pro-bar button.pro-lamp:not(:disabled) {
+  cursor: pointer;
+}
+.pro-lamp-value {
+  min-width: 12px;
+  font: var(--type-timer);
+  font-size: var(--pro-size-lamp);
+  font-weight: 600;
+  text-align: right;
+}
+.pro-bar .pro-lamp[data-tone='signal'] {
+  background: var(--st-waiting);
+  color: var(--st-waiting-ink);
+}
+.pro-bar button.pro-lamp[data-tone='signal']:hover:not(:disabled) {
+  background: var(--pro-signal);
+}
+.pro-bar .pro-lamp[data-tone='fault'] {
+  background: var(--st-error);
+  color: var(--st-error-ink);
+}
+.pro-bar .pro-lamp:disabled {
+  background: transparent;
+  color: var(--c-text-3);
+}
+
+/* The bar never clips (it used to run 200px past a 1280-wide window */
+@media (max-width: 1560px) {
+  .pro-bar button.pro-nav,
+  .pro-bar .pro-lamp {
+    padding-inline: var(--sp-2);
+  }
+  .pro-bar .pro-find kbd {
+    display: none;
+  }
+}
+@media (max-width: 1420px) {
+  .pro-bar .pro-lamp {
+    position: relative;
+  }
+  .pro-bar .pro-lamp-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+@media (max-width: 1240px) {
+  .pro-bar button.pro-nav,
+  .pro-bar .pro-lamp {
+    padding-inline: var(--sp-1);
+  }
+  .pro-bar .pro-brand {
+    padding-inline: var(--sp-2);
+  }
+}
+
+/* the two creating actions: bordered rectangles */
+.pro-bar button.pro-act {
+  align-self: center;
+  min-height: 24px;
+  margin: 0 var(--sp-1);
+  padding: 0 var(--sp-3);
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--c-text);
+  font: var(--type-ui);
+}
+.pro-bar button.pro-act:hover:not(:disabled) {
+  border-color: var(--c-text);
+  background: var(--c-raised);
+}
+.pro-bar button.pro-act[data-variant='primary'] {
+  border-color: var(--c-primary-edge);
+  background: var(--c-primary);
+  color: var(--c-primary-text);
+}
+.pro-bar button.pro-act[data-variant='primary']:hover:not(:disabled) {
+  border-color: var(--c-text);
+  background: var(--c-primary-hover);
+}
+.pro-bar button.pro-act:disabled {
+  border-color: var(--c-border);
+  background: transparent;
+  color: var(--c-text-3);
+}
+
+.pro-led {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--st-idle);
+}
+.pro-led[data-tone='ok'] {
+  background: var(--st-done);
+}
+.pro-led[data-tone='fault'] {
+  background: var(--st-error);
+}
+.pro-led[data-tone='wait'] {
+  background: var(--st-idle);
+}
+
+/* popovers and the menu: a bordered panel under its button */
+.pro-pop-anchor {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+}
+.pro-pop {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: var(--z-menu);
+  min-width: 280px;
+  margin-top: 1px;
+  border: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-panel);
+  color: var(--c-text);
+  animation: cz-fade-in var(--dur-fast) var(--ease-enter) backwards;
+}
+.pro-pop-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-1) var(--sp-2) var(--sp-1) var(--sp-3);
+  border-bottom: var(--border-hair) solid var(--c-border);
+  background: var(--c-raised);
+}
+.pro-pop-head h2 {
+  font: var(--type-micro);
+  letter-spacing: var(--tracking-micro);
+  text-transform: var(--pro-caps);
+  color: var(--c-text-2);
+}
+.pro-rows {
+  margin: 0;
+  padding: 0;
+}
+.pro-rows > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--sp-1) var(--sp-3);
+  border-top: var(--border-hair) solid var(--c-border);
+  font: var(--type-ui);
+}
+.pro-pop-head + .pro-rows > div:first-child {
+  border-top: 0;
+}
+.pro-rows dt {
+  color: var(--c-text-2);
+}
+.pro-rows dd {
+  margin: 0;
+  font: var(--type-timer);
+  font-size: var(--pro-size-mono);
+  text-align: right;
+}
+.pro-menu {
+  display: flex;
+  flex-direction: column;
+  min-width: 260px;
+}
+.pro-menu button.pro-menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--sp-4);
+  width: 100%;
+  min-height: var(--h-control);
+  padding: 0 var(--sp-3);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--c-text);
+  font: var(--type-ui);
+  text-align: left;
+}
+.pro-menu button.pro-menu-item:hover:not(:disabled) {
+  background: var(--c-raised);
+}
+.pro-menu-rule {
+  height: var(--border-hair);
+  background: var(--c-border);
+}
+
+/* the line along the bottom */
+.pro-statusline {
+  flex: none;
+  z-index: var(--z-hud);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  height: var(--pro-status-h);
+  padding: 0 var(--sp-3);
+  border-top: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-panel);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  white-space: nowrap;
+}
+.pro-statusline b {
+  color: var(--c-text);
+  font: var(--type-timer);
+  font-weight: 600;
+}
+
+/* the home: the Dashboard fills the stage between the bar and the status line, edge to edge */
+:root[data-mode='pro'] .pro-app .dash {
+  inset: 0;
+  padding-top: 0;
+  animation: none;
+}
+:root[data-mode='pro'] .pro-app .dash-scroll {
+  padding: 0;
+  scrollbar-gutter: auto;
+}
+:root[data-mode='pro'] .pro-app .dash-page {
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "chairDesk",
+  "name": "Desk Chair",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 3,
+  "def": "chairDesk",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.67,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "chair",
+    "office"
+  ],
+  "thumbnail": "ui/catalog/chairDesk",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

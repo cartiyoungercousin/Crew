@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "castle/wall2",
+  "set": "castle",
+  "module": "wall2",
+  "kind": "wall",
+  "class": "facade",
+  "description": "Castle ashlar wall 2.00 m",
+  "model": "architecture/castle/wall2",
+  "size": {
+    "d": 0.225,
+    "h": 3.2,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      3.2,
+      0.09
+    ],
+    "min": [
+      -1,
+      0,
+      -0.135
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.225,
+    "dx": 0,
+    "dz": -0.023
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "corner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "base",
+      "kind": "plinth",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "joint": "#A69B88",
+    "stoneA": "#CFC5B3",
+    "stoneB": "#BDB2A0",
+    "wallA": "#FBF1E1"
+  },
+  "paint": {
+    "wallA": "wall.colors[0]"
+  },
+  "meta": {
+    "frame": "exterior: +z inside, facade toward -z"
+  },
+  "tris": 336,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "wall",
+    "straight",
+    "stone"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

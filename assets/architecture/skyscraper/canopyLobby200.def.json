@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "skyscraper/canopyLobby200",
+  "set": "skyscraper",
+  "module": "canopyLobby200",
+  "kind": "canopy",
+  "class": "facade",
+  "description": "Lobby canopy 2 m x 2 m: a cream cantilever slab with a terracotta fascia and warm bulbs underneath (place three side by side for the 6 m lobby canopy)",
+  "model": "architecture/skyscraper/canopyLobby200",
+  "lods": [
+    "architecture/skyscraper/canopyLobby200.lod1",
+    "architecture/skyscraper/canopyLobby200.lod2"
+  ],
+  "size": {
+    "d": 2.01,
+    "h": 0.4385,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      3.33,
+      -0.06
+    ],
+    "min": [
+      -1,
+      2.8915,
+      -2.07
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 2.01,
+    "dx": 0,
+    "dz": -1.065
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "door"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.96,
+      "z": -0.06
+    },
+    {
+      "accepts": [
+        "canopy"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 3,
+      "z": -1
+    },
+    {
+      "accepts": [
+        "canopy"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 3,
+      "z": -1
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "light": {
+      "x": 0,
+      "y": 2.91,
+      "yaw": 0,
+      "z": -1
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "cream": "#F8EBD3",
+    "glow": "#FFE3AE",
+    "terra": "#E0906A"
+  },
+  "tris": 422,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "canopy",
+    "entrance",
+    "lobby"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

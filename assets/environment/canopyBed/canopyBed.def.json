@@ -1,0 +1,40 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2,
+    "d": 2.5
+  },
+  "anchors": {
+    "lie": [
+      {
+        "x": -0.45,
+        "y": 0.62,
+        "z": -0.05,
+        "yaw": 0
+      },
+      {
+        "x": 0.45,
+        "y": 0.62,
+        "z": -0.05,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 2.3,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "canopyBed"
+  },
+  "note": "Canopy Bed: built in code (house/world/catalog), 2 x 2.5 x 2.3 m (w x d x h), front is +z. Four posts, soft drapes. Press E to sleep until morning."
+}

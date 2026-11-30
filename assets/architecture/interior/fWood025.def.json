@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "interior/fWood025",
+  "set": "interior",
+  "module": "fWood025",
+  "kind": "floor",
+  "class": "module",
+  "description": "Wood plank floor tile 0.25 m",
+  "model": "architecture/interior/fWood025",
+  "size": {
+    "d": 0.25,
+    "h": 0.2,
+    "w": 0.25
+  },
+  "bbox": {
+    "max": [
+      0.125,
+      0,
+      0.125
+    ],
+    "min": [
+      -0.125,
+      -0.2,
+      -0.125
+    ]
+  },
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "floor",
+        "slab",
+        "wall"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e+x",
+      "kind": "edge",
+      "x": 0.125,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab",
+        "wall"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "e-x",
+      "kind": "edge",
+      "x": -0.125,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab",
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "e+z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0,
+      "z": 0.125
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab",
+        "wall"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "e-z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0,
+      "z": -0.125
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "ceil": "#FFF9EE",
+    "floorA": "#E3BE94",
+    "floorGap": "#B98D63",
+    "slabEdge": "#EAD3B5"
+  },
+  "paint": {
+    "floorA": "floor.colors[0]"
+  },
+  "meta": {},
+  "tris": 22,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "floor",
+    "wood"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

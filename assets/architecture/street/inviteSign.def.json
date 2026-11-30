@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": "street/inviteSign",
+  "set": "street",
+  "module": "inviteSign",
+  "kind": "sign",
+  "class": "module",
+  "description": "Invite sign: a timber post and bracket arm with a hanging shingle that reads INVITE / A FRIEND (node `board` swings) and a small lantern (glow is emissive); both faces carry the text",
+  "model": "architecture/street/inviteSign",
+  "size": {
+    "d": 0.2,
+    "h": 2.1,
+    "w": 1.6246
+  },
+  "bbox": {
+    "max": [
+      0.9346,
+      2.1,
+      0.1
+    ],
+    "min": [
+      -0.69,
+      0,
+      -0.1
+    ]
+  },
+  "footprint": {
+    "w": 1.625,
+    "d": 0.2,
+    "dx": 0.122,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0.8
+    },
+    "light": {
+      "virtual": true,
+      "x": 0.8,
+      "y": 1.66,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "board"
+  ],
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "board": "#FFF9EE",
+    "cap": "#4A4A6A",
+    "edge": "#F28B82",
+    "glow": "#FFE3AE",
+    "ink": "#5A4636",
+    "post": "#A9794F"
+  },
+  "meta": {
+    "lamp": {
+      "colour": "#FFE3AE",
+      "emissive": "glow",
+      "range": 3
+    },
+    "states": [
+      "invite"
+    ],
+    "text": [
+      "INVITE",
+      "A FRIEND"
+    ]
+  },
+  "tris": 1046,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "sign",
+    "lot",
+    "invite",
+    "emissive"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

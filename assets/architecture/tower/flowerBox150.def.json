@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "tower/flowerBox150",
+  "set": "tower",
+  "module": "flowerBox150",
+  "kind": "flowerBox",
+  "class": "facade",
+  "description": "Window flower box for a 1.5 m window wall (cedar, blooms)",
+  "model": "architecture/tower/flowerBox150",
+  "size": {
+    "d": 0.23,
+    "h": 0.415,
+    "w": 1.33
+  },
+  "bbox": {
+    "max": [
+      0.665,
+      1.175,
+      -0.15
+    ],
+    "min": [
+      -0.665,
+      0.76,
+      -0.38
+    ]
+  },
+  "footprint": {
+    "w": 1.33,
+    "d": 0.23,
+    "dx": 0,
+    "dz": -0.265
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.9,
+      "z": -0.135
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "cedar": "#D9A877",
+    "leaf": "#8CC98A",
+    "leafD": "#5FA873",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "the sill of a window",
+      "level": "any",
+      "recolor": [
+        "bloomA",
+        "bloomB"
+      ]
+    }
+  },
+  "tris": 368,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "flowers",
+    "decor",
+    "window"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

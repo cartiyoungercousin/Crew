@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "id": "ribbonSculpture",
+  "name": "Ribbon Sculpture",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 360
+  },
+  "comfort": 6,
+  "def": "ribbonSculpture",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 1.5,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "copper",
+      "name": "Copper",
+      "swatch": "#C77A4A"
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "#F08A6E"
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "swatch": "#9AA3AF"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "art",
+    "sculpture",
+    "yard"
+  ],
+  "thumbnail": "ui/catalog/ribbonSculpture",
+  "license": "Crew-Original"
+}

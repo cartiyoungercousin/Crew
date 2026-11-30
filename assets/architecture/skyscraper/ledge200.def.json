@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "skyscraper/ledge200",
+  "set": "skyscraper",
+  "module": "ledge200",
+  "kind": "ledge",
+  "class": "facade",
+  "description": "Cream floor-line course 2 m with a terracotta frieze (hides the slab slit)",
+  "model": "architecture/skyscraper/ledge200",
+  "size": {
+    "d": 0.485,
+    "h": 0.41,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.41,
+      -0.075
+    ],
+    "min": [
+      -1,
+      0,
+      -0.56
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.485,
+    "dx": 0,
+    "dz": -0.317
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ledge",
+        "ledgeCorner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "ledge",
+        "ledgeCorner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "cream": "#F8EBD3",
+    "terra": "#E0906A"
+  },
+  "tris": 80,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ledge"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

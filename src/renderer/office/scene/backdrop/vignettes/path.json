@@ -1,0 +1,787 @@
+{
+  "vignettes": [
+    {
+      "id": "snowman",
+      "rarity": "uncommon",
+      "stage": "path",
+      "seasons": ["winter"],
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 70,
+      "mirror": true,
+      "note": "A snowman pops up for a minute.",
+      "actors": [
+        {
+          "id": "man",
+          "model": "proc:snowman",
+          "size": 1
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "man",
+          "set": {
+            "x": 0.4,
+            "s": 0.05
+          }
+        },
+        {
+          "at": 0.5,
+          "actor": "man",
+          "to": {
+            "s": 1
+          },
+          "dur": 1.4,
+          "ease": "overshoot"
+        },
+        {
+          "at": 2,
+          "actor": "man",
+          "loop": {
+            "wobble": [2, 3.2]
+          }
+        },
+        {
+          "at": 66,
+          "actor": "man",
+          "to": {
+            "s": 0.02
+          },
+          "dur": 3,
+          "ease": "in"
+        }
+      ]
+    },
+    {
+      "id": "fireflies",
+      "rarity": "common",
+      "stage": "path",
+      "presets": ["night"],
+      "duration": 44,
+      "weight": 3,
+      "note": "Fireflies drift and swirl above the path.",
+      "actors": [],
+      "beats": [
+        {
+          "at": 0,
+          "spawn": {
+            "sprite": "spark",
+            "n": 18,
+            "from": {
+              "stage": "path",
+              "x": 0.5,
+              "y": 0.6,
+              "spreadX": 1100,
+              "spreadY": 90
+            },
+            "angle": [0, 360],
+            "speed": [2, 6],
+            "life": [36, 42],
+            "sway": [14, 5],
+            "size": [0.35, 0.6],
+            "tints": ["#FFE08A"],
+            "alpha": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "id": "giraffe-stroll",
+      "rarity": "uncommon",
+      "stage": "path",
+      "presets": ["morning", "day", "golden"],
+      "duration": 116,
+      "mirror": true,
+      "note": "A giraffe strolls past, slowly. Blender models: environment/vignettes/giraffe/giraffe (clip \"walk\").",
+      "actors": [
+        {
+          "id": "giraffe",
+          "model": "environment/vignettes/giraffe/giraffe"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "giraffe",
+          "set": {
+            "x": -0.08
+          }
+        },
+        {
+          "at": 0,
+          "actor": "giraffe",
+          "to": {
+            "x": 1.08
+          },
+          "dur": 112
+        },
+        {
+          "at": 0,
+          "actor": "giraffe",
+          "clip": {
+            "name": "walk",
+            "speed": 0.8
+          }
+        }
+      ],
+      "big": true
+    },
+    {
+      "id": "elephant-walk",
+      "rarity": "uncommon",
+      "stage": "path",
+      "presets": ["morning", "day", "golden"],
+      "duration": 108,
+      "mirror": true,
+      "note": "An elephant ambles by, swinging its trunk. Blender models: environment/vignettes/elephant/elephant (clip \"walk\").",
+      "actors": [
+        {
+          "id": "elephant",
+          "model": "environment/vignettes/elephant/elephant"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "elephant",
+          "set": {
+            "x": -0.08
+          }
+        },
+        {
+          "at": 0,
+          "actor": "elephant",
+          "to": {
+            "x": 1.08
+          },
+          "dur": 106
+        },
+        {
+          "at": 0,
+          "actor": "elephant",
+          "clip": {
+            "name": "walk",
+            "speed": 0.7
+          }
+        }
+      ],
+      "big": true
+    },
+    {
+      "id": "joggers",
+      "rarity": "common",
+      "stage": "path",
+      "presets": ["morning", "day", "golden"],
+      "duration": 36,
+      "mirror": true,
+      "note": "Two joggers go by. Blender models: environment/vignettes/person/person (clip \"run\").",
+      "actors": [
+        {
+          "id": "j0",
+          "model": "environment/vignettes/person/person",
+          "tint": "#74B9E8"
+        },
+        {
+          "id": "j1",
+          "model": "environment/vignettes/person/person",
+          "tint": "#F28B82"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "j0",
+          "set": {
+            "x": -0.05
+          }
+        },
+        {
+          "at": 0,
+          "actor": "j0",
+          "to": {
+            "x": 1.05
+          },
+          "dur": 34
+        },
+        {
+          "at": 0,
+          "actor": "j0",
+          "clip": {
+            "name": "run"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "j1",
+          "set": {
+            "x": -0.07
+          }
+        },
+        {
+          "at": 0,
+          "actor": "j1",
+          "to": {
+            "x": 1.03
+          },
+          "dur": 34
+        },
+        {
+          "at": 0.3,
+          "actor": "j1",
+          "clip": {
+            "name": "run",
+            "speed": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "mail-carrier",
+      "rarity": "common",
+      "stage": "path",
+      "presets": ["morning", "day"],
+      "duration": 40,
+      "mirror": true,
+      "note": "A mail carrier strolls along, stops, waves to nobody in particular, and walks on. Blender models: environment/vignettes/person/person (clips \"walk\", \"wave\", \"idle\").",
+      "actors": [
+        {
+          "id": "carrier",
+          "model": "environment/vignettes/person/person",
+          "tint": "#7CA6D9"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "carrier",
+          "set": {
+            "x": -0.05
+          }
+        },
+        {
+          "at": 0,
+          "actor": "carrier",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "carrier",
+          "to": {
+            "x": 0.5
+          },
+          "dur": 16,
+          "ease": "out"
+        },
+        {
+          "at": 16,
+          "actor": "carrier",
+          "clip": {
+            "name": "wave"
+          }
+        },
+        {
+          "at": 21,
+          "actor": "carrier",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 21,
+          "actor": "carrier",
+          "to": {
+            "x": 1.06
+          },
+          "dur": 19,
+          "ease": "in"
+        }
+      ]
+    },
+    {
+      "id": "circus-tent",
+      "rarity": "rare",
+      "stage": "path",
+      "presets": ["morning", "day", "golden"],
+      "duration": 200,
+      "mirror": true,
+      "note": "A circus tent pops up with a tiny juggler, stays a few minutes, then folds away. Blender models: tent/tent, juggler/juggler (clip \"juggle\").",
+      "actors": [
+        {
+          "id": "tent",
+          "model": "environment/vignettes/tent/tent"
+        },
+        {
+          "id": "juggler",
+          "model": "environment/vignettes/juggler/juggler"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "tent",
+          "set": {
+            "x": 0.6,
+            "s": 1
+          }
+        },
+        {
+          "at": 0,
+          "actor": "juggler",
+          "set": {
+            "x": 0.6,
+            "along": -0.8,
+            "s": 0.03
+          }
+        },
+        {
+          "at": 0.4,
+          "actor": "tent",
+          "clip": {
+            "name": "popup",
+            "loop": false
+          }
+        },
+        {
+          "at": 2.2,
+          "spawn": {
+            "sprite": "star4",
+            "n": 22,
+            "from": {
+              "actor": "tent",
+              "dy": -50
+            },
+            "angle": [-160, -20],
+            "speed": [30, 70],
+            "life": [1.4, 2.2],
+            "gravity": 40,
+            "size": [0.45, 0.8],
+            "spin": [-120, 120],
+            "tints": ["#F5B5C8", "#F8D3A8", "#BFE3F5", "#D5C6EC", "#FFF1C9"],
+            "alpha": 0.9
+          }
+        },
+        {
+          "at": 3,
+          "actor": "juggler",
+          "to": {
+            "s": 1
+          },
+          "dur": 1,
+          "ease": "overshoot"
+        },
+        {
+          "at": 3,
+          "actor": "juggler",
+          "clip": {
+            "name": "juggle"
+          }
+        },
+        {
+          "at": 3.2,
+          "actor": "tent",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 194,
+          "actor": "juggler",
+          "to": {
+            "s": 0.03
+          },
+          "dur": 2,
+          "ease": "in"
+        },
+        {
+          "at": 196,
+          "actor": "tent",
+          "to": {
+            "s": 0.03
+          },
+          "dur": 3,
+          "ease": "in"
+        }
+      ],
+      "big": true,
+      "dry": true
+    },
+    {
+      "id": "ferris-wheel",
+      "rarity": "uncommon",
+      "stage": "path",
+      "presets": ["morning", "day", "golden", "night"],
+      "duration": 150,
+      "mirror": true,
+      "note": "A small ferris wheel turns for a couple of minutes. Blender models: environment/vignettes/ferris-wheel/ferris-wheel (clip \"spin\").",
+      "actors": [
+        {
+          "id": "wheel",
+          "model": "environment/vignettes/ferris-wheel/ferris-wheel"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "wheel",
+          "set": {
+            "x": 0.6,
+            "s": 0.03
+          }
+        },
+        {
+          "at": 0.5,
+          "actor": "wheel",
+          "to": {
+            "s": 1
+          },
+          "dur": 2.5,
+          "ease": "overshoot"
+        },
+        {
+          "at": 3,
+          "actor": "wheel",
+          "clip": {
+            "name": "spin"
+          }
+        },
+        {
+          "at": 146,
+          "actor": "wheel",
+          "to": {
+            "s": 0.03
+          },
+          "dur": 3,
+          "ease": "in"
+        }
+      ],
+      "big": true,
+      "dry": true
+    },
+    {
+      "id": "kite-flyer",
+      "rarity": "uncommon",
+      "stage": "path",
+      "weight": 1,
+      "presets": ["morning", "day", "golden"],
+      "dry": true,
+      "duration": 54,
+      "mirror": true,
+      "note": "A kite flyer runs along the path until the kite catches the wind, stands watching it dance (tail streaming), then walks on. The kite is the built-in proc:kite on a string that stays on the hand. Dry days only.",
+      "actors": [
+        {
+          "id": "flyer",
+          "model": "environment/vignettes/person/person"
+        },
+        {
+          "id": "kite",
+          "model": "proc:kite",
+          "size": 1.478
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "flyer",
+          "set": {
+            "x": -0.05
+          }
+        },
+        {
+          "at": 0,
+          "actor": "flyer",
+          "to": {
+            "x": 0.2
+          },
+          "dur": 5
+        },
+        {
+          "at": 5,
+          "actor": "flyer",
+          "to": {
+            "x": 0.34
+          },
+          "dur": 8,
+          "ease": "out"
+        },
+        {
+          "at": 31,
+          "actor": "flyer",
+          "to": {
+            "x": 1.06
+          },
+          "dur": 21,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "kite",
+          "set": {
+            "x": -0.05
+          }
+        },
+        {
+          "at": 0,
+          "actor": "kite",
+          "to": {
+            "x": 0.2
+          },
+          "dur": 5
+        },
+        {
+          "at": 5,
+          "actor": "kite",
+          "to": {
+            "x": 0.34
+          },
+          "dur": 8,
+          "ease": "out"
+        },
+        {
+          "at": 31,
+          "actor": "kite",
+          "to": {
+            "x": 1.06
+          },
+          "dur": 21,
+          "ease": "in"
+        },
+        {
+          "at": 0,
+          "actor": "flyer",
+          "clip": {
+            "name": "run"
+          }
+        },
+        {
+          "at": 5,
+          "actor": "flyer",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 13,
+          "actor": "flyer",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 17,
+          "actor": "flyer",
+          "clip": {
+            "name": "cheer"
+          }
+        },
+        {
+          "at": 20,
+          "actor": "flyer",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 31,
+          "actor": "flyer",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "kite",
+          "clip": {
+            "name": "fly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dog-walker",
+      "rarity": "common",
+      "stage": "path",
+      "weight": 1,
+      "presets": ["morning", "day", "golden"],
+      "duration": 50,
+      "mirror": true,
+      "note": "A dog walker and a pug (one Blender model: the pug trots on four legs at twice the walker step rate) stroll along, stop while the pug sniffs, wave at nobody, and walk on.",
+      "actors": [
+        {
+          "id": "walker",
+          "model": "environment/vignettes/dog-walker/dog-walker"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "walker",
+          "set": {
+            "x": -0.05
+          }
+        },
+        {
+          "at": 0,
+          "actor": "walker",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "walker",
+          "to": {
+            "x": 0.46
+          },
+          "dur": 17,
+          "ease": "out"
+        },
+        {
+          "at": 17,
+          "actor": "walker",
+          "clip": {
+            "name": "idle"
+          }
+        },
+        {
+          "at": 23,
+          "actor": "walker",
+          "clip": {
+            "name": "wave"
+          }
+        },
+        {
+          "at": 25.5,
+          "actor": "walker",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 25.5,
+          "actor": "walker",
+          "to": {
+            "x": 1.06
+          },
+          "dur": 24,
+          "ease": "in"
+        }
+      ]
+    },
+    {
+      "id": "cyclist",
+      "rarity": "common",
+      "stage": "path",
+      "weight": 0.8,
+      "presets": ["morning", "day", "golden"],
+      "dry": true,
+      "duration": 26,
+      "mirror": true,
+      "note": "A cyclist in a bright jersey pedals past (built-in proc:cyclist, three colourways: wheels turn with the distance, the legs pedal). Dry days only.",
+      "actors": [
+        {
+          "id": "bike",
+          "model": ["proc:cyclist", "proc:cyclist-b", "proc:cyclist-c"],
+          "size": 1.5
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "bike",
+          "set": {
+            "x": -0.06
+          }
+        },
+        {
+          "at": 0,
+          "actor": "bike",
+          "to": {
+            "x": 1.06
+          },
+          "dur": 24
+        },
+        {
+          "at": 0,
+          "actor": "bike",
+          "clip": {
+            "name": "pedal"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "bike",
+          "loop": {
+            "bob": [0.004, 0.45]
+          }
+        }
+      ]
+    },
+    {
+      "id": "balloon-kid",
+      "rarity": "uncommon",
+      "stage": "path",
+      "weight": 1,
+      "presets": ["morning", "day", "golden"],
+      "dry": true,
+      "duration": 48,
+      "mirror": true,
+      "note": "A kid with a balloon wanders along, stops to wave, and wanders on. Blender model environment/vignettes/balloon-kid/balloon-kid. Dry days only.",
+      "actors": [
+        {
+          "id": "kid",
+          "model": "environment/vignettes/balloon-kid/balloon-kid"
+        }
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "actor": "kid",
+          "set": {
+            "x": -0.05
+          }
+        },
+        {
+          "at": 0,
+          "actor": "kid",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 0,
+          "actor": "kid",
+          "to": {
+            "x": 0.5
+          },
+          "dur": 19,
+          "ease": "out"
+        },
+        {
+          "at": 19,
+          "actor": "kid",
+          "clip": {
+            "name": "wave"
+          }
+        },
+        {
+          "at": 24,
+          "actor": "kid",
+          "clip": {
+            "name": "walk"
+          }
+        },
+        {
+          "at": 24,
+          "actor": "kid",
+          "to": {
+            "x": 1.06
+          },
+          "dur": 23,
+          "ease": "in"
+        }
+      ]
+    }
+  ]
+}
