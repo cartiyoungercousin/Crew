@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "car-sports",
+  "name": "Sports hatchback",
+  "kind": "vehicle",
+  "model": "car-sports.glb",
+  "manifestId": "environment/vignettes/car-sports/car-sports",
+  "scale": 0.3333,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 1.042,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 1.3,
+    "h": 0.978,
+    "d": 2.851
+  },
+  "worldSize": {
+    "w": 0.433,
+    "h": 0.326,
+    "d": 0.95
+  },
+  "deskRatio": 0.528,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "drive": {
+      "duration": 1,
+      "loop": true
+    },
+    "idle": {
+      "duration": 1,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "body": "body",
+    "wheels": [
+      "wheel_rl",
+      "wheel_rr",
+      "wheel_fl",
+      "wheel_fr"
+    ]
+  },
+  "nodeNotes": {
+    "wheelPivot": "each wheel node's origin is the wheel centre; spin about local X (negative rotation.x = rolling forward)"
+  },
+  "metrics": {
+    "wheelRadius": 0.3,
+    "wheelCircumference": 1.8849
+  },
+  "anchors": {
+    "origin": "ground, centred under the body; front is +z",
+    "paintMaterial": "paint"
+  },
+  "emissive": {
+    "materials": [
+      "lit_headlight",
+      "lit_taillight"
+    ],
+    "nodes": [],
+    "lights": [
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.492,
+          0.709,
+          -1.179
+        ],
+        "color": "#FF4B4B",
+        "size": 0.089
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.492,
+          0.709,
+          -1.179
+        ],
+        "color": "#FF4B4B",
+        "size": 0.089
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.45,
+          0.386,
+          1.329
+        ],
+        "color": "#FFE9A8",
+        "size": 0.1
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.55,
+          0.387,
+          1.279
+        ],
+        "color": "#FFE9A8",
+        "size": 0.051
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.45,
+          0.386,
+          1.329
+        ],
+        "color": "#FFE9A8",
+        "size": 0.1
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.55,
+          0.387,
+          1.279
+        ],
+        "color": "#FFE9A8",
+        "size": 0.051
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Sky",
+      "materials": {}
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "materials": {
+        "paint": "#F28B82"
+      }
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "materials": {
+        "paint": "#C19BE0"
+      }
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "materials": {
+        "paint": "#E8C547"
+      }
+    }
+  ],
+  "materials": [
+    "glass",
+    "lit_headlight",
+    "lit_taillight",
+    "paint",
+    "plate",
+    "tire",
+    "trim",
+    "trim_dark"
+  ],
+  "budget": {
+    "tris": 1160,
+    "limit": 2500
+  },
+  "bytes": 61560,
+  "license": "CC0-1.0",
+  "sources": [
+    "Kenney Car Kit"
+  ],
+  "notes": [
+    "Derived work: Kenney Car Kit (CC0) flattened from its colormap to palette materials, wheels decimated and kept as nodes."
+  ]
+}

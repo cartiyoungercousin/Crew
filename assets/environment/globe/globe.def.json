@@ -1,0 +1,13 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": { "x": 0, "y": 0, "z": 0 },
+  "yaw": 0,
+  "footprint": { "w": 0.5, "d": 0.5 },
+  "anchors": {
+    "interact": { "x": 0, "z": -0.7, "yaw": 0 }
+  },
+  "castShadow": true,
+  "outline": true,
+  "note": "No model: a procedural spinning globe (it turns while an agent browses the web)."
+}

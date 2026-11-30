@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "street/sidewalkArc15",
+  "set": "street",
+  "module": "sidewalkArc15",
+  "kind": "sidewalk",
+  "class": "module",
+  "description": "Sidewalk along the turnaround (r 22.15..24.15), 15 degrees, centred on the island centre",
+  "model": "architecture/street/sidewalkArc15",
+  "size": {
+    "d": 6.3044,
+    "h": 0.201,
+    "w": 2.1895
+  },
+  "bbox": {
+    "max": [
+      24.15,
+      0.001,
+      3.1522
+    ],
+    "min": [
+      21.9605,
+      -0.2,
+      -3.1522
+    ]
+  },
+  "footprint": {
+    "w": 2.189,
+    "d": 6.304,
+    "dx": 23.055,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk"
+      ],
+      "id": "a-",
+      "kind": "street",
+      "x": 22.9519,
+      "y": 0,
+      "z": -3.0217
+    },
+    {
+      "accepts": [
+        "sidewalk"
+      ],
+      "id": "a+",
+      "kind": "street",
+      "x": 22.9519,
+      "y": 0,
+      "z": 3.0217
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "grout": "#CBBFAE",
+    "paver": "#EADFD0"
+  },
+  "tris": 16,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "sidewalk",
+    "culdesac"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

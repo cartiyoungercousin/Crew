@@ -1,0 +1,278 @@
+{
+  "id": "aurora-night",
+  "name": "Aurora Night",
+  "about": "A night backdrop. The sky is night at every hour so the aurora is always there to look at, and the clock still shows: the horizon warms to rose at golden hour, a first blush before morning, the full deep night by day and by night. Slow aurora ribbons (one shader, three curtains, additive and below 1.0), a few more stars, snowy ridges with a handful of lit cabins, soft snow drifting in three depths, and shooting stars that come as vignettes (vignettes/aurora.json), so the zone and reservation system keeps them off everything else. Rain and snow days are off (it has its own snow); the vignettes are picked as if it were always night.",
+  "signature": {
+    "id": "aurora",
+    "note": "Aurora ribbons waving across the sky, now and then a shooting star, soft snow all the time."
+  },
+  "sky": {
+    "dither": 0.05,
+    "stops": [0, 0.46, 0.78]
+  },
+  "celestial": {
+    "parallax": 0.02,
+    "pos": [0.86, 0.15],
+    "radius": 21,
+    "halo": 4
+  },
+  "stars": {
+    "count": 92,
+    "twinkling": 12,
+    "period": [3, 8],
+    "parallax": 0.02,
+    "size": [3, 8],
+    "band": [0.02, 0.62]
+  },
+  "hills": [
+    {
+      "id": "far",
+      "color": "hillsFar",
+      "parallax": 0.05,
+      "base": 0.72,
+      "amp": 0.05,
+      "waves": [
+        [1.3, 0.4, 1],
+        [2.9, 2.1, 0.55],
+        [6.2, 0.9, 0.22]
+      ]
+    },
+    {
+      "id": "near",
+      "color": "hillsNear",
+      "parallax": 0.08,
+      "base": 0.78,
+      "amp": 0.042,
+      "waves": [
+        [1.9, 1.3, 1],
+        [3.7, 0.2, 0.5],
+        [7.4, 2.6, 0.2]
+      ],
+      "windows": {
+        "count": 9,
+        "size": [2.5, 4.5]
+      }
+    }
+  ],
+  "plinth": {
+    "margin": 0.3,
+    "thickness": 0.5,
+    "radius": 0.55,
+    "top": -0.2
+  },
+  "shadow": {
+    "size": 1.08,
+    "drop": 0.9,
+    "bob": [3, 6]
+  },
+  "motes": {
+    "count": 12,
+    "size": [1.5, 3],
+    "rise": 5,
+    "sway": 8,
+    "parallax": 0.3
+  },
+  "lanes": {
+    "road": {
+      "a": ["-8", "D+1.1"],
+      "b": ["W+8", "D+1.1"],
+      "y": -0.95,
+      "width": 0.7,
+      "color": "#B3A9A2",
+      "line": "#FFF9EE"
+    },
+    "runway": {
+      "a": ["W+1.3", "-8"],
+      "b": ["W+1.3", "D+8"],
+      "y": -0.95,
+      "width": 1.1,
+      "color": "#C6BCB1",
+      "line": "#FFF9EE"
+    },
+    "path": {
+      "a": ["-8", "D+2.4"],
+      "b": ["W+8", "D+2.4"],
+      "y": -0.95,
+      "width": 0.6,
+      "color": "#A6D29A"
+    },
+    "pond": {
+      "a": ["W+2.7", "D*0.4"],
+      "b": ["W+4.7", "D*0.4"],
+      "y": -0.95,
+      "width": 1.6,
+      "color": "#8ECBEA",
+      "disc": true
+    },
+    "rail": {
+      "a": ["-8", "D+3.6"],
+      "b": ["W+8", "D+3.6"],
+      "y": -0.95,
+      "width": 0.35,
+      "color": "#9C8F8A"
+    },
+    "sky": {
+      "a": ["-8", "-3.4"],
+      "b": ["W+8", "-3.4"],
+      "y": 2.1,
+      "width": 0
+    }
+  },
+  "stages": {
+    "sky": {
+      "lane": "sky"
+    },
+    "road": {
+      "lane": "road"
+    },
+    "runway": {
+      "lane": "runway"
+    },
+    "path": {
+      "lane": "path"
+    },
+    "pond": {
+      "lane": "pond"
+    },
+    "rail": {
+      "lane": "rail"
+    }
+  },
+  "vignettes": {
+    "max": 3,
+    "modelScale": 0.32,
+    "preset": "night",
+    "weather": false
+  },
+  "aurora": {
+    "parallax": 0.03,
+    "ribbons": [
+      {
+        "base": 0.4,
+        "reach": 0.17,
+        "speed": 1,
+        "gain": 0.78,
+        "low": "#5CF0B0",
+        "high": "#5F8DFF",
+        "waves": 1,
+        "rays": 34,
+        "seed": 1.7
+      },
+      {
+        "base": 0.31,
+        "reach": 0.15,
+        "speed": 0.8,
+        "gain": 0.6,
+        "low": "#58DCD0",
+        "high": "#A87CF2",
+        "waves": 1.3,
+        "rays": 26,
+        "seed": 4.9
+      },
+      {
+        "base": 0.24,
+        "reach": 0.11,
+        "speed": 1.2,
+        "gain": 0.42,
+        "low": "#9CEBCB",
+        "high": "#F098D6",
+        "waves": 1.7,
+        "rays": 40,
+        "seed": 8.2
+      }
+    ],
+    "snow": {
+      "count": 64,
+      "size": [3.5, 13],
+      "fall": [9, 30],
+      "wind": 5,
+      "sway": [6, 20],
+      "swayPeriod": [5, 10],
+      "parallax": [0.1, 0.42],
+      "alpha": 0.95,
+      "tint": "#F4F8FF"
+    }
+  },
+  "palettes": {
+    "night": {
+      "sky": ["#0A1030", "#15235A", "#2A5286"],
+      "hillsFar": "#1C2C5E",
+      "hillsNear": "#111B44",
+      "hillsAlpha": 1,
+      "moon": "#F4F1E2",
+      "moonHalo": "#7F93E0",
+      "moonAlpha": 1,
+      "starAlpha": 1,
+      "windowAlpha": 0.9,
+      "plinthTop": "#8F9BC4",
+      "plinthSide": "#5B6694",
+      "shadow": "#0A1026",
+      "shadowAlpha": 0.34,
+      "mote": "#BFE8FF",
+      "moteAlpha": 0.55,
+      "night": 1,
+      "auroraAlpha": 1,
+      "snowAlpha": 1
+    },
+    "day": {
+      "sky": ["#0A1030", "#15235A", "#2A5286"],
+      "hillsFar": "#1C2C5E",
+      "hillsNear": "#111B44",
+      "hillsAlpha": 1,
+      "moon": "#F4F1E2",
+      "moonHalo": "#7F93E0",
+      "moonAlpha": 1,
+      "starAlpha": 1,
+      "windowAlpha": 0.9,
+      "plinthTop": "#8F9BC4",
+      "plinthSide": "#5B6694",
+      "shadow": "#0A1026",
+      "shadowAlpha": 0.34,
+      "mote": "#BFE8FF",
+      "moteAlpha": 0.55,
+      "night": 1,
+      "auroraAlpha": 1,
+      "snowAlpha": 1
+    },
+    "golden": {
+      "sky": ["#161B48", "#35306C", "#8E5E88"],
+      "hillsFar": "#2A2C5C",
+      "hillsNear": "#1B1E4E",
+      "hillsAlpha": 1,
+      "moon": "#F4F1E2",
+      "moonHalo": "#7F93E0",
+      "moonAlpha": 0.9,
+      "starAlpha": 0.6,
+      "windowAlpha": 0.7,
+      "plinthTop": "#A39CC2",
+      "plinthSide": "#68689A",
+      "shadow": "#0A1026",
+      "shadowAlpha": 0.34,
+      "mote": "#BFE8FF",
+      "moteAlpha": 0.55,
+      "night": 1,
+      "auroraAlpha": 0.6,
+      "snowAlpha": 0.9
+    },
+    "morning": {
+      "sky": ["#101A46", "#283774", "#A98AA6"],
+      "hillsFar": "#222F63",
+      "hillsNear": "#161F52",
+      "hillsAlpha": 1,
+      "moon": "#F4F1E2",
+      "moonHalo": "#7F93E0",
+      "moonAlpha": 0.95,
+      "starAlpha": 0.7,
+      "windowAlpha": 0.75,
+      "plinthTop": "#98A3C8",
+      "plinthSide": "#606C9C",
+      "shadow": "#0A1026",
+      "shadowAlpha": 0.34,
+      "mote": "#BFE8FF",
+      "moteAlpha": 0.55,
+      "night": 1,
+      "auroraAlpha": 0.75,
+      "snowAlpha": 0.95
+    }
+  }
+}

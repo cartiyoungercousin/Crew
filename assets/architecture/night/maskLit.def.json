@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "night/maskLit",
+  "set": "night",
+  "module": "maskLit",
+  "kind": "mask",
+  "class": "module",
+  "description": "Unit window mask: a plain warm lit pane with a soft brighter core band (scale to the opening; faces +z and -z)",
+  "model": "architecture/night/maskLit",
+  "size": {
+    "d": 0.014,
+    "h": 1,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      1,
+      0.007
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.007
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.014,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "id": "fit",
+      "kind": "mask",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "centre": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "lit",
+    "litCore",
+    "litHalo"
+  ],
+  "materials": {
+    "lit": "#FFC98A",
+    "litCore": "#FFE3AE",
+    "litHalo": "#FFD79C"
+  },
+  "meta": {
+    "faces": "+z and -z",
+    "fit": "opening",
+    "mask": true,
+    "unit": {
+      "h": 1,
+      "origin": "bottom-centre of the opening, in the glass plane",
+      "scale": "x = clear width, y = clear height, z = 1",
+      "w": 1
+    }
+  },
+  "tris": 12,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "night",
+    "mask",
+    "window",
+    "emissive"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/night.py"
+  }
+}

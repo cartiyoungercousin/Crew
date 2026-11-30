@@ -1,0 +1,194 @@
+/* Designed states: the empty office, errors, skeletons, and small chips that show a state. */
+
+.empty-office {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--sp-6) var(--sp-4) var(--sp-4);
+  pointer-events: none;
+}
+.empty-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+  width: min(420px, 100%);
+  padding: var(--sp-6) var(--sp-5);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  pointer-events: auto;
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.presence[data-closing] .empty-card {
+  animation: cz-pop-out var(--dur-base) var(--ease-exit) forwards;
+}
+.empty-card h2 {
+  font: var(--type-hero);
+  letter-spacing: var(--tracking-hero);
+}
+.empty-card p {
+  max-width: 34ch;
+}
+.empty-cta {
+  margin-top: var(--sp-2);
+  min-height: var(--h-primary);
+  padding: 0 var(--sp-5);
+}
+.empty-art {
+  width: min(260px, 70%);
+  height: auto;
+  overflow: visible;
+}
+.empty-art * {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.empty-art .ea-shadow {
+  fill: var(--c-border);
+}
+.empty-art .ea-window rect,
+.empty-art .ea-top,
+.empty-art .ea-leg,
+.empty-art .ea-frame,
+.empty-art .ea-screen,
+.empty-art .ea-sticky,
+.empty-art .ea-cup,
+.empty-art .ea-seat,
+.empty-art .ea-chair-back,
+.empty-art .ea-bubble,
+.empty-art .ea-pot,
+.empty-art .ea-leaf,
+.empty-art .ea-leaf-dark {
+  stroke: var(--c-ink);
+  stroke-width: 3;
+}
+.empty-art .ea-window rect {
+  fill: var(--st-working-tint);
+}
+.empty-art .ea-window path,
+.empty-art .ea-handle,
+.empty-art .ea-stem {
+  fill: none;
+  stroke: var(--c-ink);
+  stroke-width: 3;
+}
+.empty-art .ea-curtain {
+  fill: none;
+  stroke: var(--env-curtain);
+  stroke-width: 6;
+}
+.empty-art .ea-top {
+  fill: var(--env-wood);
+}
+.empty-art .ea-leg {
+  fill: var(--env-wood-dark);
+}
+.empty-art .ea-frame {
+  fill: var(--env-chair);
+}
+.empty-art .ea-screen {
+  fill: var(--st-thinking-tint);
+  stroke-width: 2;
+}
+.empty-art .ea-zz {
+  fill: none;
+  stroke: var(--st-thinking);
+  stroke-width: 2.5;
+}
+.empty-art .ea-zz-small {
+  stroke-width: 2;
+}
+.empty-art .ea-sticky {
+  fill: var(--env-sticky);
+  stroke-width: 2.5;
+}
+.empty-art .ea-note {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: rotate(5deg);
+}
+.empty-art text {
+  fill: var(--c-ink);
+  font: var(--type-micro);
+  stroke: none;
+}
+.empty-art .ea-ask text {
+  font: var(--type-title);
+}
+.empty-art .ea-cup {
+  fill: var(--accent-coral);
+}
+.empty-art .ea-steam {
+  fill: none;
+  stroke: var(--c-line-strong);
+  stroke-width: 2.5;
+  animation: ea-steam var(--dur-pulse) var(--ease-standard) infinite;
+}
+.empty-art .ea-steam-b {
+  animation-delay: calc(var(--dur-pulse) * 0.4);
+}
+.empty-art .ea-chair-back,
+.empty-art .ea-seat {
+  fill: var(--accent-periwinkle);
+}
+.empty-art .ea-bubble {
+  fill: var(--c-raised);
+  stroke-width: 2.5;
+}
+.empty-art .ea-ask {
+  animation: cz-bob calc(var(--dur-loop) * 2) var(--ease-standard) infinite;
+}
+.empty-art .ea-pot {
+  fill: var(--env-pot);
+}
+.empty-art .ea-leaf {
+  fill: var(--env-leaf);
+}
+.empty-art .ea-leaf-dark {
+  fill: var(--env-leaf-dark);
+}
+@keyframes ea-steam {
+  0% {
+    opacity: 0;
+    transform: translateY(var(--sp-1));
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(calc(var(--sp-2) * -1));
+  }
+}
+
+.error-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  padding: var(--sp-1) 0 var(--sp-1) var(--sp-3);
+  border-left: 2px solid var(--st-error);
+  color: var(--st-error-deep);
+  font: var(--type-ui);
+  font-weight: 500;
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.error-note > .icon {
+  margin-top: 1px;
+}
+.error-note-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.error-note button {
+  flex: none;
+  align-self: center;
+}
+
+.spin {
+  animation: cz-spin var(--dur-loop) linear infinite;
+}

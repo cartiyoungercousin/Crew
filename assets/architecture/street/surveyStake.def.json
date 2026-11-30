@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "street/surveyStake",
+  "set": "street",
+  "module": "surveyStake",
+  "kind": "lot",
+  "class": "module",
+  "description": "Survey stake 0.55 m: a pointed timber stake with a coral cloth flag; the string hangs at 0.42 m",
+  "model": "architecture/street/surveyStake",
+  "size": {
+    "d": 0.052,
+    "h": 0.56,
+    "w": 0.211
+  },
+  "bbox": {
+    "max": [
+      0.185,
+      0.55,
+      0.026
+    ],
+    "min": [
+      -0.026,
+      -0.01,
+      -0.026
+    ]
+  },
+  "footprint": {
+    "w": 0.211,
+    "d": 0.052,
+    "dx": 0.08,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "surveyString"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "string",
+      "kind": "run",
+      "x": 0,
+      "y": 0.42,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "flag": "#F28B82",
+    "wood": "#E8C9A0"
+  },
+  "tris": 104,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "lot",
+    "survey",
+    "stake"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

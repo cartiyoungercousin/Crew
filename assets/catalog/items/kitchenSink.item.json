@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "kitchenSink",
+  "name": "Kitchen Sink",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 280
+  },
+  "comfort": 2,
+  "def": "kitchenSink",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 0.9,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "kitchen"
+  ],
+  "thumbnail": "ui/catalog/kitchenSink",
+  "license": "CC0-1.0",
+  "rooms": [
+    "kitchen"
+  ]
+}

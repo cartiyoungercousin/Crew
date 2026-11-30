@@ -1,0 +1,24 @@
+{
+  "schema": 2,
+  "id": "plantSmall3",
+  "name": "Desk Plant",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 20
+  },
+  "comfort": 3,
+  "def": "plantSmall3",
+  "footprint": null,
+  "height": 0.58,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "plants"
+  ],
+  "thumbnail": "ui/catalog/plantSmall3",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

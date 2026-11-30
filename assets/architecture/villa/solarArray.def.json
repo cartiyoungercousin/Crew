@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "villa/solarArray",
+  "set": "villa",
+  "module": "solarArray",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Solar array 3.4 x 4.0 m (origin = footprint centre on the membrane): two rows of three panels on charcoal racks, tilted 15 degrees to face -z (the street), silver frames with cell lines",
+  "model": "architecture/villa/solarArray",
+  "size": {
+    "d": 3.5558,
+    "h": 0.8027,
+    "w": 3.29
+  },
+  "bbox": {
+    "max": [
+      1.645,
+      0.8027,
+      1.7727
+    ],
+    "min": [
+      -1.645,
+      0,
+      -1.7831
+    ]
+  },
+  "footprint": {
+    "w": 3.29,
+    "d": 3.556,
+    "dx": 0,
+    "dz": -0.005
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof"
+      ],
+      "id": "surface",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "frame": "#5A4636",
+    "silver": "#DCD6CC",
+    "solar": "#44576F",
+    "solarLine": "#8FA1B8"
+  },
+  "meta": {
+    "attach": {
+      "facing": "-z (yaw 0); tilt 15 degrees; footprint 3.4 x 4.0"
+    },
+    "place": "on the roof membrane at least 1 m from the parapets, on the larger free area (the second roof in the Villa); yaw 0 faces the street (-z)"
+  },
+  "tris": 260,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "solar",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

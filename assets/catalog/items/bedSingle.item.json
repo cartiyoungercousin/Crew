@@ -1,0 +1,54 @@
+{
+  "schema": 2,
+  "id": "bedSingle",
+  "name": "Single Bed",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 340
+  },
+  "comfort": 11,
+  "def": "bedSingle",
+  "footprint": {
+    "w": 1,
+    "d": 2
+  },
+  "height": 0.67,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "swatch": "#E8C547"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "#EE8FB8"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "bed",
+    "bedroom"
+  ],
+  "thumbnail": "ui/catalog/bedSingle",
+  "license": "CC0-1.0",
+  "rest": "bed"
+}

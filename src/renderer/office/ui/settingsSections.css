@@ -1,0 +1,20 @@
+/* The rows Settings adds for permissions, data and the welcome. Tokens only. */
+.data-row .workspace-line,
+.about-row .workspace-line {
+  flex-wrap: nowrap;
+}
+.perm-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+.perm-folder {
+  color: var(--c-text-2);
+  font: var(--type-field);
+}
+.voice-agent {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "cupcake",
+  "name": "Cupcake",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 25
+  },
+  "comfort": 1,
+  "def": "cupcake",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.1,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "treats"
+  ],
+  "thumbnail": "ui/catalog/cupcake",
+  "license": "CC0-1.0"
+}

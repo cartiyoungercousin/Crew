@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "id": "vertical/stairU",
+  "set": "vertical",
+  "module": "stairU",
+  "kind": "stairs",
+  "class": "vertical",
+  "description": "U stair (switchback) with a mid landing, 8 + 8 risers, footprint 2.75 x 3.0",
+  "model": "architecture/vertical/stairU",
+  "lods": [
+    "architecture/vertical/stairU.lod1",
+    "architecture/vertical/stairU.lod2"
+  ],
+  "size": {
+    "d": 3.091,
+    "h": 4.29,
+    "w": 2.81
+  },
+  "bbox": {
+    "max": [
+      1.405,
+      4.29,
+      1.591
+    ],
+    "min": [
+      -1.405,
+      0,
+      -1.5
+    ]
+  },
+  "footprint": {
+    "w": 2.81,
+    "d": 3.091,
+    "dx": 0,
+    "dz": 0.045
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "floor",
+        "door"
+      ],
+      "clearance": 1,
+      "dx": 0,
+      "dz": 1,
+      "id": "entry_bottom",
+      "kind": "stair-entry",
+      "level": 0,
+      "x": -0.75,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "accepts": [
+        "floor",
+        "door"
+      ],
+      "clearance": 1,
+      "dx": 0,
+      "dz": 1,
+      "id": "entry_top",
+      "kind": "stair-entry",
+      "level": 1,
+      "x": 0.75,
+      "y": 3.2,
+      "z": 2
+    },
+    {
+      "accepts": [
+        "rail"
+      ],
+      "d": 3,
+      "id": "void",
+      "kind": "stair-void",
+      "w": 2.75,
+      "x": 0,
+      "y": 3.2,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "bottom": {
+      "virtual": true,
+      "x": -0.75,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 2
+    },
+    "top": {
+      "virtual": true,
+      "x": 0.75,
+      "y": 3.2,
+      "yaw": 3.1416,
+      "z": 2
+    }
+  },
+  "materials": {
+    "railWood": "#D9A877",
+    "soffit": "#F5E7D2",
+    "tread": "#D9A877",
+    "white": "#FFF9EE"
+  },
+  "meta": {
+    "connector": {
+      "kind": "stairs",
+      "rise": 3.2,
+      "risers": 16,
+      "turn": "u"
+    }
+  },
+  "lists": {
+    "path": [
+      {
+        "x": -0.75,
+        "y": 0,
+        "z": 1.5
+      },
+      {
+        "x": -0.75,
+        "y": 0.2,
+        "z": 1.25
+      },
+      {
+        "x": -0.75,
+        "y": 0.4,
+        "z": 1
+      },
+      {
+        "x": -0.75,
+        "y": 0.6,
+        "z": 0.75
+      },
+      {
+        "x": -0.75,
+        "y": 0.8,
+        "z": 0.5
+      },
+      {
+        "x": -0.75,
+        "y": 1,
+        "z": 0.25
+      },
+      {
+        "x": -0.75,
+        "y": 1.2,
+        "z": 0
+      },
+      {
+        "x": -0.75,
+        "y": 1.4,
+        "z": -0.25
+      },
+      {
+        "x": -0.75,
+        "y": 1.6,
+        "z": -0.5
+      },
+      {
+        "x": 0.75,
+        "y": 1.8,
+        "z": -0.25
+      },
+      {
+        "x": 0.75,
+        "y": 2,
+        "z": 0
+      },
+      {
+        "x": 0.75,
+        "y": 2.2,
+        "z": 0.25
+      },
+      {
+        "x": 0.75,
+        "y": 2.4,
+        "z": 0.5
+      },
+      {
+        "x": 0.75,
+        "y": 2.6,
+        "z": 0.75
+      },
+      {
+        "x": 0.75,
+        "y": 2.8,
+        "z": 1
+      },
+      {
+        "x": 0.75,
+        "y": 3,
+        "z": 1.25
+      },
+      {
+        "x": 0.75,
+        "y": 3.2,
+        "z": 1.5
+      }
+    ]
+  },
+  "tris": 2728,
+  "budget": {
+    "class": "vertical",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "stairs",
+    "U"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/vertical.py"
+  }
+}

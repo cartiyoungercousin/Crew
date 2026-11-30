@@ -1,0 +1,29 @@
+{
+  "model": "environment/stepStones/stepStones",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": false,
+  "outline": false,
+  "cover": {
+    "w": 1.75,
+    "d": 1.5
+  },
+  "materials": {
+    "stone": "#DCD6CC",
+    "stoneDark": "#B8B0A4"
+  },
+  "height": 0.06,
+  "source": {
+    "pack": "Kenney Nature Kit",
+    "license": "CC0-1.0",
+    "model": "path_stoneCircle"
+  },
+  "note": "Stepping Stones: Kenney Nature Kit model, scaled to 1.6 x 1.5 x 0.06 m (w x d x h), front is +z."
+}

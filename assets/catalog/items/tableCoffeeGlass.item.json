@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "tableCoffeeGlass",
+  "name": "Glass Coffee Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 150
+  },
+  "comfort": 2,
+  "def": "tableCoffeeGlass",
+  "footprint": {
+    "w": 1.25,
+    "d": 0.75
+  },
+  "height": 0.38,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "table",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/tableCoffeeGlass",
+  "license": "CC0-1.0"
+}

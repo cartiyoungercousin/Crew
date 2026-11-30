@@ -1,0 +1,100 @@
+/* The approval card: shared by the office chat panel and the desk-mode chat bubble */
+
+.approval-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--pad-card);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-raised);
+  box-shadow: var(--shadow-sm);
+  font: var(--type-body);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.ac-ask {
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+  overflow-wrap: anywhere;
+}
+.ac-ask code {
+  padding: 0;
+  background: transparent;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.ac-danger {
+  color: var(--st-error-deep);
+  font: var(--type-ui);
+}
+.ac-target {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-1);
+  min-width: 0;
+  padding: var(--sp-1) var(--sp-1) var(--sp-1) var(--sp-3);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+}
+.approval-target {
+  flex: 1;
+  min-width: 0;
+  max-height: 9em;
+  margin: var(--sp-1) 0;
+  padding: 0;
+  overflow-y: auto;
+  background: transparent;
+  font: var(--type-code);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.ac-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-2);
+  margin-top: var(--sp-1);
+}
+/* answered: the card settles into the colour of the answer and says it, for the moment before it goes */
+.approval-card {
+  transition:
+    border-color var(--dur-base) var(--ease-standard),
+    background-color var(--dur-base) var(--ease-standard);
+}
+.approval-card[data-answered='allow'] {
+  border-color: var(--st-done);
+  background: color-mix(in srgb, var(--st-done) 9%, var(--c-raised));
+}
+.approval-card[data-answered='deny'] {
+  background: var(--c-sunken);
+}
+.approval-card[data-answered] .ac-actions {
+  opacity: 0.5;
+  pointer-events: none;
+}
+.ac-answered {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  font: var(--type-ui);
+  font-weight: 600;
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.approval-card[data-answered='allow'] .ac-answered {
+  color: var(--st-done-deep);
+}
+.approval-card[data-answered='deny'] .ac-answered {
+  color: var(--c-text-2);
+}
+.ac-always {
+  flex-basis: 100%;
+  margin-left: calc(var(--sp-1) * -1);
+}
+.ac-always-never {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--c-text-3);
+  font: var(--type-small);
+}

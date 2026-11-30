@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorBirch",
+  "name": "Birch Planks",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 70
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorBirch",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#EBD9B8",
+      "#E0CCA6"
+    ]
+  }
+}

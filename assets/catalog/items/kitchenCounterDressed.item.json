@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "kitchenCounterDressed",
+  "name": "Dressed Counter",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 150
+  },
+  "comfort": 2,
+  "def": "kitchenCounterDressed",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 1.11,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "#FFF9EE"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C4A4"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#A9CCE6"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "storage",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/kitchenCounterDressed",
+  "license": "Crew-Original",
+  "rooms": [
+    "kitchen",
+    "living",
+    "lounge"
+  ]
+}

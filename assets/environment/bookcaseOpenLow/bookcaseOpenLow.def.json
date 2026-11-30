@@ -1,0 +1,27 @@
+{
+  "model": "environment/bookcaseOpenLow/bookcaseOpenLow",
+  "scale": 2,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.8,
+    "d": 0.5
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.8,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#D9A877"
+  },
+  "note": "Low open shelf (0.8 high), beside the filing cabinet and under the window."
+}

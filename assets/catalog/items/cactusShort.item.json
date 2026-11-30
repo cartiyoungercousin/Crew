@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "id": "cactusShort",
+  "name": "Little Cactus",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 25
+  },
+  "comfort": 3,
+  "def": "cactusShort",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.35,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "plants"
+  ],
+  "thumbnail": "ui/catalog/cactusShort",
+  "license": "CC0-1.0"
+}

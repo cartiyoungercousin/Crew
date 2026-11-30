@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "tower/juliet100",
+  "set": "tower",
+  "module": "juliet100",
+  "kind": "juliet",
+  "class": "facade",
+  "description": "Juliet balcony for a 1.0 m window wall: stone balconette, black-steel rail, hung flower box",
+  "model": "architecture/tower/juliet100",
+  "lods": [
+    "architecture/tower/juliet100.lod1",
+    "architecture/tower/juliet100.lod2"
+  ],
+  "size": {
+    "d": 0.505,
+    "h": 1.32,
+    "w": 1.04
+  },
+  "bbox": {
+    "max": [
+      0.52,
+      1.87,
+      -0.115
+    ],
+    "min": [
+      -0.52,
+      0.55,
+      -0.62
+    ]
+  },
+  "footprint": {
+    "w": 1.04,
+    "d": 0.505,
+    "dx": 0,
+    "dz": -0.367
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.9,
+      "z": -0.135
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "cedar": "#D9A877",
+    "leaf": "#8CC98A",
+    "steel": "#2B2A3A",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "the sill of a window (instead of a flower box)",
+      "level": "any",
+      "recolor": [
+        "bloomA",
+        "bloomB"
+      ]
+    }
+  },
+  "tris": 402,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "juliet",
+    "balcony",
+    "window"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

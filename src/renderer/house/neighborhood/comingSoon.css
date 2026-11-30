@@ -1,0 +1,57 @@
+/* "Friends' houses are coming" (Crew House street): the panel, and the street's quiet fixes around it. */
+
+.cs-panel {
+  width: min(500px, calc(100% - 2 * var(--sp-6)));
+}
+.cs-head {
+  display: grid;
+  gap: var(--sp-1);
+}
+.cs-badge {
+  justify-self: start;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--c-primary) 16%, var(--c-panel));
+  color: var(--c-primary-ink, var(--c-primary));
+  font: var(--type-micro);
+  font-weight: 700;
+}
+.cs-list {
+  display: grid;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cs-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+}
+.cs-list li > div {
+  display: grid;
+  gap: 2px;
+}
+.cs-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--c-raised);
+  color: var(--c-primary);
+}
+.cs-today {
+  padding-left: var(--sp-3);
+  border-left: 3px solid var(--c-hairline);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.cs-on {
+  border-color: var(--c-primary-edge);
+  color: var(--c-text);
+}

@@ -1,0 +1,18 @@
+{
+  "model": "environment/pillow/pillow",
+  "scale": 1.7,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpet": "#8FA9C4"
+  },
+  "note": "Cushion on the sofa."
+}

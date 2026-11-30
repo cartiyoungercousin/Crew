@@ -1,0 +1,28 @@
+{
+  "model": "environment/rugDoormat/rugDoormat",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": false,
+  "outline": false,
+  "cover": {
+    "w": 1,
+    "d": 0.5
+  },
+  "materials": {
+    "wood": "#D9A877"
+  },
+  "height": 0.03,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "rugDoormat"
+  },
+  "note": "Doormat: Kenney Furniture Kit model, scaled to 0.9 x 0.5 x 0.03 m (w x d x h), front is +z."
+}

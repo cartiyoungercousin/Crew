@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "id": "skyscraper/parapet050",
+  "set": "skyscraper",
+  "module": "parapet050",
+  "kind": "parapet",
+  "class": "facade",
+  "description": "Stepped crown parapet 0.50 m with a lit strip",
+  "model": "architecture/skyscraper/parapet050",
+  "size": {
+    "d": 0.51,
+    "h": 1.16,
+    "w": 0.5
+  },
+  "bbox": {
+    "max": [
+      0.25,
+      1.16,
+      0.04
+    ],
+    "min": [
+      -0.25,
+      0,
+      -0.47
+    ]
+  },
+  "footprint": {
+    "w": 0.5,
+    "d": 0.51,
+    "dx": 0,
+    "dz": -0.215
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "parapet",
+        "parapetCorner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "parapet",
+        "parapetCorner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "id": "wall",
+      "kind": "wall-top",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 1.16,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "cream": "#F8EBD3",
+    "glow": "#FFE3AE",
+    "roofIn": "#EFE6D6",
+    "terra": "#E0906A"
+  },
+  "tris": 100,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "parapet",
+    "crown"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

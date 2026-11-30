@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "interior/wall025",
+  "set": "interior",
+  "module": "wall025",
+  "kind": "wall",
+  "class": "module",
+  "description": "Straight interior wall 0.25 m",
+  "model": "architecture/interior/wall025",
+  "size": {
+    "d": 0.246,
+    "h": 3,
+    "w": 0.25
+  },
+  "bbox": {
+    "max": [
+      0.125,
+      3,
+      0.123
+    ],
+    "min": [
+      -0.125,
+      0,
+      -0.123
+    ]
+  },
+  "footprint": {
+    "w": 0.25,
+    "d": 0.246,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "arch"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.125,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "post",
+        "door",
+        "window",
+        "arch"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.125,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "trim": "#FFF9EE",
+    "wainA": "#EAD3B5",
+    "wainB": "#EAD3B5",
+    "wallA": "#FBF1E1",
+    "wallB": "#F5E7D2"
+  },
+  "paint": {
+    "wainA": "wall.colors[1]",
+    "wainB": "wall.colors[1]",
+    "wallA": "wall.colors[0]",
+    "wallB": "wall.colors[0]"
+  },
+  "meta": {},
+  "tris": 152,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "wall",
+    "straight"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

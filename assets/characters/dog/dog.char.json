@@ -1,0 +1,299 @@
+{
+  "schema": 1,
+  "id": "dog",
+  "name": "Pretzel",
+  "tagline": "A lanky, cheerful whippet who treats every task like a game of fetch.",
+  "bio": "Pretzel arrived for the free snacks and stayed for the stand-ups. Tilts her head at every error message, offers a paw after a good commit and shakes it all off when the build goes red. Moves fast, naps faster.",
+  "kind": "glb",
+  "rig": "quadruped",
+  "group": "animals",
+  "animalSeat": "chair",
+  "model": "dog.glb",
+  "scale": 0.5,
+  "heightOffset": 0,
+  "headScale": 1,
+  "presentation": "neutral",
+  "inRandomPool": true,
+  "bubbleAttach": [
+    0,
+    0.3,
+    0
+  ],
+  "accent": "#D79A55",
+  "voice": null,
+  "footsteps": "paws",
+  "animations": {
+    "idle": [
+      {
+        "ref": "proc:animal.sit",
+        "weight": 5
+      },
+      {
+        "ref": "proc:animal.sitLook",
+        "weight": 1.6
+      },
+      {
+        "ref": "proc:animal.sitYawn",
+        "weight": 0.8
+      },
+      {
+        "ref": "proc:animal.sitStretch",
+        "weight": 0.8
+      },
+      {
+        "ref": "clip:Idle",
+        "weight": 3
+      },
+      {
+        "ref": "proc:animal.stand",
+        "weight": 2
+      }
+    ],
+    "walk": [
+      {
+        "ref": "proc:animal.trot",
+        "weight": 3
+      }
+    ],
+    "run": [
+      {
+        "ref": "proc:animal.trotRun",
+        "weight": 3
+      }
+    ],
+    "sit": [
+      {
+        "ref": "proc:animal.sit",
+        "weight": 3
+      }
+    ],
+    "standUp": [
+      {
+        "ref": "clip:Idle",
+        "weight": 3
+      },
+      {
+        "ref": "proc:animal.stand",
+        "weight": 1
+      }
+    ],
+    "type": [
+      {
+        "ref": "proc:animal.type",
+        "weight": 5
+      },
+      {
+        "ref": "proc:animal.typeSlow",
+        "weight": 2
+      },
+      {
+        "ref": "proc:animal.typeScroll",
+        "weight": 1.2
+      }
+    ],
+    "read": [
+      {
+        "ref": "proc:animal.read",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.readLean",
+        "weight": 2.5
+      }
+    ],
+    "think": [
+      {
+        "ref": "proc:animal.think",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.thinkSniff",
+        "weight": 1.4
+      },
+      {
+        "ref": "proc:animal.thinkLookUp",
+        "weight": 1.2
+      }
+    ],
+    "runCommand": [
+      {
+        "ref": "proc:animal.runCommand",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.runFocus",
+        "weight": 2
+      }
+    ],
+    "web": [
+      {
+        "ref": "proc:animal.web",
+        "weight": 1
+      }
+    ],
+    "needsApproval": [
+      {
+        "ref": "proc:animal.waveStand",
+        "weight": 3
+      },
+      {
+        "ref": "proc:animal.approvalStand",
+        "weight": 2
+      },
+      {
+        "ref": "proc:animal.raisePaw",
+        "weight": 1
+      },
+      {
+        "ref": "proc:animal.approvalBounce",
+        "weight": 1
+      }
+    ],
+    "celebrate": [
+      {
+        "ref": "proc:animal.hop",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.spin",
+        "weight": 1.5
+      }
+    ],
+    "slump": [
+      {
+        "ref": "proc:animal.slump",
+        "weight": 4
+      },
+      {
+        "ref": "proc:animal.slumpRoll",
+        "weight": 1.5
+      }
+    ],
+    "shrug": [
+      {
+        "ref": "proc:animal.shrug",
+        "weight": 1
+      }
+    ],
+    "subagentSend": [
+      {
+        "ref": "proc:animal.subagent",
+        "weight": 1
+      }
+    ],
+    "pickUp": [
+      {
+        "ref": "proc:animal.pickUp",
+        "weight": 1
+      }
+    ],
+    "carry": [
+      {
+        "ref": "proc:animal.carry",
+        "weight": 1
+      }
+    ],
+    "handOver": [
+      {
+        "ref": "proc:animal.handOver",
+        "weight": 1
+      }
+    ],
+    "receive": [
+      {
+        "ref": "proc:animal.receive",
+        "weight": 1
+      }
+    ],
+    "wave": [
+      {
+        "ref": "proc:animal.wave",
+        "weight": 3
+      },
+      {
+        "ref": "proc:animal.waveStand",
+        "weight": 1
+      }
+    ],
+    "entrance": [
+      {
+        "ref": "proc:animal.trot",
+        "weight": 3
+      }
+    ],
+    "exit": [
+      {
+        "ref": "proc:animal.trot",
+        "weight": 3
+      }
+    ]
+  },
+  "signatures": [
+    {
+      "id": "tiltHead",
+      "label": "Tilting the head",
+      "ref": "proc:sig.dog.tiltHead",
+      "states": [
+        "idle",
+        "read",
+        "think"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "offerPaw",
+      "label": "Offering a paw",
+      "ref": "proc:sig.dog.offerPaw",
+      "states": [
+        "idle"
+      ],
+      "weight": 0.8
+    },
+    {
+      "id": "shakeOff",
+      "label": "Shaking it all off",
+      "ref": "proc:sig.dog.shakeOff",
+      "states": [
+        "idle",
+        "celebrate"
+      ],
+      "weight": 1
+    }
+  ],
+  "variants": [
+    {
+      "id": "blackTan",
+      "label": "Black and tan",
+      "tints": [
+        {
+          "match": "fur",
+          "color": "#33292A"
+        },
+        {
+          "match": "cream",
+          "color": "#D79A55"
+        }
+      ]
+    },
+    {
+      "id": "grey",
+      "label": "Grey whippet",
+      "tints": [
+        {
+          "match": "fur",
+          "color": "#8B929C"
+        },
+        {
+          "match": "cream",
+          "color": "#F2EFE8"
+        }
+      ]
+    }
+  ],
+  "handoff": {
+    "style": "mouth",
+    "hand": "right"
+  },
+  "entrance": "walk",
+  "expressions": {}
+}

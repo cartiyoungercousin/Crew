@@ -1,0 +1,32 @@
+{
+  "schema": 2,
+  "id": "carHatchback",
+  "name": "Sport Hatchback",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 2800
+  },
+  "comfort": 2,
+  "def": "carHatchback",
+  "footprint": {
+    "w": 2,
+    "d": 4
+  },
+  "height": 1.54,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "garage"
+  ],
+  "thumbnail": "ui/catalog/carHatchback",
+  "license": "CC0-1.0",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

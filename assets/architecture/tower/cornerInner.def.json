@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "tower/cornerInner",
+  "set": "tower",
+  "module": "cornerInner",
+  "kind": "corner",
+  "class": "facade",
+  "description": "Inside corner: a cream quoin column in the +x +z notch; runs leave along +x and +z",
+  "model": "architecture/tower/cornerInner",
+  "size": {
+    "d": 0.25,
+    "h": 3,
+    "w": 0.25
+  },
+  "bbox": {
+    "max": [
+      0.175,
+      3,
+      0.175
+    ],
+    "min": [
+      -0.075,
+      0,
+      -0.075
+    ]
+  },
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25,
+    "dx": 0.05,
+    "dz": 0.05
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "floor",
+        "slab"
+      ],
+      "id": "ceiling",
+      "kind": "slab",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "trim": "#FFF9EE",
+    "wallA": "#FBF1E1"
+  },
+  "tris": 44,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "corner",
+    "inside"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

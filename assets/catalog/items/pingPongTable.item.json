@@ -1,0 +1,40 @@
+{
+  "schema": 2,
+  "id": "pingPongTable",
+  "name": "Ping-pong Table",
+  "category": "station",
+  "price": {
+    "currency": "beans",
+    "amount": 500
+  },
+  "comfort": 11,
+  "def": "pingPongTable",
+  "footprint": {
+    "w": 2.5,
+    "d": 1.5
+  },
+  "height": 0.99,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "mint",
+      "name": "Mint top",
+      "swatch": "#4FB08E"
+    },
+    {
+      "id": "coral",
+      "name": "Coral top",
+      "swatch": "#E27D75"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "games",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/pingPongTable",
+  "license": "Crew-Original",
+  "activity": "pingpong",
+  "maxPerHome": 1
+}

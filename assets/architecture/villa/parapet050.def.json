@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "villa/parapet050",
+  "set": "villa",
+  "module": "parapet050",
+  "kind": "parapet",
+  "class": "facade",
+  "description": "Parapet 0.5 m with a darker 0.4 m stone coping",
+  "model": "architecture/villa/parapet050",
+  "size": {
+    "d": 0.4,
+    "h": 0.86,
+    "w": 0.5
+  },
+  "bbox": {
+    "max": [
+      0.25,
+      0.86,
+      0.17
+    ],
+    "min": [
+      -0.25,
+      0,
+      -0.23
+    ]
+  },
+  "footprint": {
+    "w": 0.5,
+    "d": 0.4,
+    "dx": 0,
+    "dz": -0.03
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "parapet",
+        "parapetCorner"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "parapet",
+        "parapetCorner"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.25,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "id": "wall",
+      "kind": "wall-top",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.86,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "roofIn": "#EFE6D6",
+    "stoneCap": "#9C8F80",
+    "stucco": "#FAF4EA"
+  },
+  "tris": 24,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "parapet"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

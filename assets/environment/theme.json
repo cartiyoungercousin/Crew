@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "note": "Which def each piece of furniture uses. Swap a def id here (and drop the model + def in assets/environment/<name>/) to restyle the office. A missing model falls back to the procedural builder.",
+  "furniture": {
+    "whiteboard": "whiteboard",
+    "filingCabinet": "kitchenCabinetDrawer",
+    "inbox": "table",
+    "reviewDesk": "table",
+    "globe": "globe",
+    "rug": "rugRound",
+    "plant": "pottedPlant",
+    "coffeeCounter": "kitchenBar",
+    "coffeeMachine": "kitchenCoffeeMachine",
+    "coffeeStool": "stoolBar",
+    "shelf": "bookcaseOpenLow",
+    "door": "doorway",
+    "coatRack": "coatRackStanding",
+    "floorLamp": "lampRoundFloor",
+    "wainscot": "paneling",
+    "sofa": "loungeSofa",
+    "beanbag": "beanbag",
+    "coffeeTable": "tableCoffee",
+    "box": "cardboardBoxClosed",
+    "mailRug": "rugRounded"
+  },
+  "desk": {
+    "desk": "desk",
+    "chair": "chairDesk",
+    "monitor": "computerScreen",
+    "keyboard": "computerKeyboard",
+    "mouse": "computerMouse",
+    "lamp": "lampSquareTable",
+    "touches": ["plantSmall1", "plantSmall2", "plantSmall3", "books"]
+  },
+  "decor": {
+    "radio": "radio",
+    "bin": "trashcan",
+    "smallPlant": "plantSmall3",
+    "books": "books",
+    "pillow": "pillow"
+  },
+  "floor": {
+    "texture": "textures/herringbone_parquet",
+    "tint": "#E3BE94",
+    "metersPerRepeat": 2.5,
+    "saturation": 0.05,
+    "contrast": 0.6,
+    "luminance": 0.98
+  }
+}

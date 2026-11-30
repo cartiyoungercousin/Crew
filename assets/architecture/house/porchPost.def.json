@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "house/porchPost",
+  "set": "house",
+  "module": "porchPost",
+  "kind": "porch",
+  "class": "facade",
+  "description": "Porch post: a brick pier (terrain to 0.62) with a stone cap, a tapering white post on a base block, a capital with brackets; top at 2.10",
+  "model": "architecture/house/porchPost",
+  "size": {
+    "d": 0.47,
+    "h": 2.4,
+    "w": 0.47
+  },
+  "bbox": {
+    "max": [
+      0.235,
+      2.1,
+      0.235
+    ],
+    "min": [
+      -0.235,
+      -0.3,
+      -0.235
+    ]
+  },
+  "footprint": {
+    "w": 0.47,
+    "d": 0.47,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "porchRoof"
+      ],
+      "id": "top",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.1,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "porchRail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "rail-x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brickA": "#D9805F",
+    "brickB": "#C9715A",
+    "brickCap": "#E8B99A",
+    "mortar": "#F0DFC8",
+    "trim": "#FFF9EE"
+  },
+  "tris": 148,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "porch",
+    "post"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

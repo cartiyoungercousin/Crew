@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "street/picnicTable",
+  "set": "street",
+  "module": "picnicTable",
+  "kind": "lot",
+  "class": "module",
+  "description": "Picnic table 1.9 x 1.9 m: timber top and two benches on A-frame legs, a rose check cloth runner and a butter basket",
+  "model": "architecture/street/picnicTable",
+  "size": {
+    "d": 1.97,
+    "h": 0.9049,
+    "w": 1.9
+  },
+  "bbox": {
+    "max": [
+      0.95,
+      0.91,
+      0.985
+    ],
+    "min": [
+      -0.95,
+      0.0051,
+      -0.985
+    ]
+  },
+  "footprint": {
+    "w": 1.9,
+    "d": 1.97,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "sit_a": {
+      "x": 0,
+      "y": 0.46,
+      "yaw": 3.1416,
+      "z": 0.82
+    },
+    "sit_b": {
+      "x": 0,
+      "y": 0.46,
+      "yaw": 0,
+      "z": -0.82
+    }
+  },
+  "materials": {
+    "basket": "#E8C547",
+    "cloth": "#EE8FB8",
+    "cream": "#FFF9EE",
+    "wood": "#D9A877",
+    "woodDark": "#A9794F"
+  },
+  "tris": 752,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "lot",
+    "picnic",
+    "table"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

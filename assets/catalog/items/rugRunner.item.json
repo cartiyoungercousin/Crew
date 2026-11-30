@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "rugRunner",
+  "name": "Runner Rug",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 75
+  },
+  "comfort": 2,
+  "def": "rugRunner",
+  "footprint": {
+    "w": 0.75,
+    "d": 2.5
+  },
+  "height": 0.02,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "swatch": "#C19BE0"
+    },
+    {
+      "id": "terra",
+      "name": "Terracotta",
+      "swatch": "#E0906A"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "rugs",
+    "hall"
+  ],
+  "thumbnail": "ui/catalog/rugRunner",
+  "license": "Crew-Original"
+}
