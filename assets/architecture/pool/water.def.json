@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "pool/water",
+  "set": "pool",
+  "module": "water",
+  "kind": "water",
+  "class": "pool",
+  "description": "Water surface: a 1 x 1 m plane at -0.15 m with its own material (scale it to the pool)",
+  "model": "architecture/pool/water",
+  "size": {
+    "d": 1,
+    "h": 0,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      -0.15,
+      0.5
+    ],
+    "min": [
+      -0.5,
+      -0.15,
+      -0.5
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 1,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "basin"
+      ],
+      "id": "surface",
+      "kind": "water",
+      "x": 0,
+      "y": -0.15,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.15,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "nodes": [
+    "water"
+  ],
+  "alpha": {
+    "water": 0.62
+  },
+  "materials": {
+    "water": "#6FC6DD"
+  },
+  "meta": {
+    "materialRoles": {
+      "water": "shader"
+    },
+    "shader": {
+      "depthRange": [
+        0.15,
+        1.4
+      ],
+      "kind": "toon-water",
+      "scalable": true,
+      "slot": "water",
+      "uv": "world-xz"
+    }
+  },
+  "tris": 32,
+  "budget": {
+    "class": "pool",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "pool",
+    "water"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/pool.py"
+  }
+}

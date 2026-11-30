@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorCharcoal",
+  "name": "Charcoal Carpet",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 130
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorCharcoal",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#5C626D",
+      "#535964"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "street/curbRamp3",
+  "set": "street",
+  "module": "curbRamp3",
+  "kind": "curb",
+  "class": "module",
+  "description": "Driveway curb cut, 3 m: the curb dips to the road surface with sloped wings; the road side is -x",
+  "model": "architecture/street/curbRamp3",
+  "size": {
+    "d": 3,
+    "h": 0.33,
+    "w": 0.15
+  },
+  "bbox": {
+    "max": [
+      0.075,
+      0.03,
+      1.5
+    ],
+    "min": [
+      -0.075,
+      -0.3,
+      -1.5
+    ]
+  },
+  "footprint": {
+    "w": 0.15,
+    "d": 3,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "driveway"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "drive",
+      "kind": "attach",
+      "x": 0.4,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "curb"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "z-",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": -1.5
+    },
+    {
+      "accepts": [
+        "curb"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "z+",
+      "kind": "street",
+      "x": 0,
+      "y": 0,
+      "z": 1.5
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "curb": "#E3DACB",
+    "curbDark": "#CFC3B2"
+  },
+  "tris": 18,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "curb",
+    "driveway"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

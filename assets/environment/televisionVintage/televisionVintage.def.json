@@ -1,0 +1,30 @@
+{
+  "model": "environment/televisionVintage/televisionVintage",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "metal": "#DCD6CC",
+    "metalDark": "#8E8579",
+    "metalMedium": "#C7BFB2",
+    "wood": "#D9A877"
+  },
+  "height": 0.4,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "televisionVintage"
+  },
+  "note": "Retro TV: Kenney Furniture Kit model, scaled to 0.6 x 0.395 x 0.395 m (w x d x h), front is +z."
+}

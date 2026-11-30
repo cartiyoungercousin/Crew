@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "oakSideboard",
+  "name": "Sideboard",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 420
+  },
+  "comfort": 7,
+  "def": "oakSideboard",
+  "footprint": {
+    "w": 2,
+    "d": 0.5
+  },
+  "height": 0.92,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "#8A5A3B"
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "swatch": "#C9955E"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "#3E3530"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "dining",
+    "living"
+  ],
+  "thumbnail": "ui/catalog/oakSideboard",
+  "license": "Crew-Original"
+}

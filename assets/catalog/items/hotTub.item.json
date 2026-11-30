@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "hotTub",
+  "name": "Cedar Hot Tub",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 2200
+  },
+  "comfort": 16,
+  "def": "hotTub",
+  "footprint": {
+    "w": 2.25,
+    "d": 2.25
+  },
+  "height": 1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "statement",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/hotTub",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}

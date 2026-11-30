@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "castle/plinthCorner",
+  "set": "castle",
+  "module": "plinthCorner",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "The battered base round an outside corner",
+  "model": "architecture/castle/plinthCorner",
+  "size": {
+    "d": 0.184,
+    "h": 0.85,
+    "w": 0.184
+  },
+  "bbox": {
+    "max": [
+      -0.135,
+      0.55,
+      -0.135
+    ],
+    "min": [
+      -0.319,
+      -0.3,
+      -0.319
+    ]
+  },
+  "footprint": {
+    "w": 0.184,
+    "d": 0.184,
+    "dx": -0.227,
+    "dz": -0.227
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "moss": "#8DA068",
+    "stoneB": "#A89D8B"
+  },
+  "tris": 6,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth",
+    "corner"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/castle.py"
+  }
+}

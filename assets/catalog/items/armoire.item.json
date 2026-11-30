@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "armoire",
+  "name": "Armoire",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 540
+  },
+  "comfort": 8,
+  "def": "armoire",
+  "footprint": {
+    "w": 1.75,
+    "d": 0.75
+  },
+  "height": 2.25,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "#8A5A3B"
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "#E9DFCB"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#93A98C"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "bedroom",
+    "storage"
+  ],
+  "thumbnail": "ui/catalog/armoire",
+  "license": "Crew-Original"
+}

@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "house/hipEnd10",
+  "set": "house",
+  "module": "hipEnd10",
+  "kind": "roof",
+  "class": "large",
+  "description": "Hip roof end for a 10 m span: half pyramid of slate courses, hip caps, fascia, gutters; joint at x = 0, extends toward -x",
+  "model": "architecture/house/hipEnd10",
+  "lods": [
+    "architecture/house/hipEnd10.lod1",
+    "architecture/house/hipEnd10.lod2"
+  ],
+  "size": {
+    "d": 11.246,
+    "h": 3.4768,
+    "w": 5.7149
+  },
+  "bbox": {
+    "max": [
+      0.0919,
+      3.4768,
+      5.623
+    ],
+    "min": [
+      -5.623,
+      0,
+      -5.623
+    ]
+  },
+  "footprint": {
+    "w": 5.715,
+    "d": 11.246,
+    "dx": -2.766,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "hipRidge",
+        "hipEnd"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "joint",
+      "kind": "roof",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "id": "wallplate",
+      "kind": "wall-top",
+      "x": -2.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "dormer"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "dormer",
+      "kind": "attach",
+      "x": -2.75,
+      "y": 0.52,
+      "z": -2.75
+    },
+    {
+      "accepts": [
+        "chimney"
+      ],
+      "id": "chimney",
+      "kind": "roof-plant",
+      "x": -1,
+      "y": 2.8294,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "ridge": {
+      "virtual": true,
+      "x": 0,
+      "y": 3.4068,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "gutter": "#DDD7CA",
+    "ridge": "#95A4BB",
+    "roofA": "#6F7F96",
+    "roofB": "#64748D",
+    "roofC": "#7B8BA2",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "roof": {
+      "eaveTopY": 0.231,
+      "joint": "x = 0, extends toward -x",
+      "kind": "hip",
+      "overhang": 0.5,
+      "part": "end",
+      "pitchDeg": 30,
+      "ridgeY": 3.407,
+      "span": 10,
+      "wallLineY": 0.52,
+      "wallTopY": 3
+    }
+  },
+  "tris": 1213,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "hip"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/house.py"
+  }
+}

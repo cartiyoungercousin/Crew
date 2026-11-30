@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "interior/railPost",
+  "set": "interior",
+  "module": "railPost",
+  "kind": "post",
+  "class": "module",
+  "description": "Railing post with a ball finial, 1.05 m",
+  "model": "architecture/interior/railPost",
+  "size": {
+    "d": 0.11,
+    "h": 1.082,
+    "w": 0.11
+  },
+  "bbox": {
+    "max": [
+      0.055,
+      1.082,
+      0.055
+    ],
+    "min": [
+      -0.055,
+      0,
+      -0.055
+    ]
+  },
+  "footprint": {
+    "w": 0.11,
+    "d": 0.11,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "rail"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "rail-",
+      "kind": "run",
+      "x": -0.045,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "rail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "rail+",
+      "kind": "run",
+      "x": 0.045,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "rail"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "rail-z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": -0.045
+    },
+    {
+      "accepts": [
+        "rail"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "rail+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0.045
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 1.08,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "railDark": "#A9794F",
+    "railWood": "#D9A877"
+  },
+  "tris": 196,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "rail",
+    "post",
+    "stair"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

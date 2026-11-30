@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "tableCoffee",
+  "name": "Coffee Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 2,
+  "def": "tableCoffee",
+  "footprint": {
+    "w": 0.95,
+    "d": 0.58
+  },
+  "height": 0.36,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "table",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/tableCoffee",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

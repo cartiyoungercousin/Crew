@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "upperCabinets",
+  "name": "Wall Cabinets",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 120
+  },
+  "comfort": 2,
+  "def": "upperCabinets",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.5,
+    "dz": 0.203
+  },
+  "height": 0.73,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "timber",
+      "name": "Timber",
+      "swatch": "#D9A877"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C4A4"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#A9CCE6"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "storage"
+  ],
+  "thumbnail": "ui/catalog/upperCabinets",
+  "license": "Crew-Original",
+  "rooms": [
+    "kitchen"
+  ]
+}

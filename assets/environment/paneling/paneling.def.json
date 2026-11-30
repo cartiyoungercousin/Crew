@@ -1,0 +1,18 @@
+{
+  "model": "environment/paneling/paneling",
+  "scale": [1.5, 1.5126, 2],
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": false,
+  "outline": false,
+  "materials": {
+    "wood": "#EAD3B5"
+  },
+  "note": "Wainscot tile, repeated along both walls (lower 0.9)."
+}

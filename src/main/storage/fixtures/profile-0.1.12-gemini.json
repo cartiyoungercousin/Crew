@@ -1,0 +1,87 @@
+{
+  "about": "Rows as a 0.1.12 profile (the last one with Gemini CLI) stored them: two Gemini agents, a Codex agent and a Claude Code agent, with chat history and per-agent settings. Made up for the test; no real data.",
+  "rooms": [
+    { "id": "room-shop", "name": "shop", "folder": "/projects/shop", "created_at": 500, "git": 1, "template": "blank", "sort": 0 }
+  ],
+  "agents": [
+    {
+      "id": "gem-agent-0001",
+      "name": "Juno",
+      "role": "Reviewer",
+      "color": "#e8a874",
+      "voice": "af_bella",
+      "voice_muted": 1,
+      "workspace_path": "/projects/shop",
+      "model": "gemini-2.5-pro",
+      "adapter": "gemini-cli",
+      "permission_profile": "ask",
+      "character_id": "otter-01",
+      "character_source": "owner",
+      "room_id": "room-shop",
+      "session_id": "8f1c2d3e-4b5a-4c6d-8e9f-0a1b2c3d4e5f",
+      "created_at": 1000
+    },
+    {
+      "id": "gem-agent-0002",
+      "name": "Moss",
+      "role": "Writer",
+      "color": "#7cc9a2",
+      "voice": null,
+      "voice_muted": 0,
+      "workspace_path": "/projects/notes",
+      "model": null,
+      "adapter": "gemini-cli",
+      "permission_profile": "read_only",
+      "character_id": null,
+      "character_source": null,
+      "room_id": null,
+      "session_id": null,
+      "created_at": 2000
+    },
+    {
+      "id": "codex-agent-0001",
+      "name": "Codey",
+      "role": "Coder",
+      "color": "#74b9e8",
+      "voice": null,
+      "voice_muted": 0,
+      "workspace_path": "/projects/shop",
+      "model": "gpt-5.4",
+      "adapter": "codex-cli",
+      "permission_profile": "ask",
+      "character_id": null,
+      "character_source": null,
+      "room_id": "room-shop",
+      "session_id": "0199a213-81c0-7800-8aa1-bbab2a035a53",
+      "created_at": 3000
+    },
+    {
+      "id": "claude-agent-0001",
+      "name": "Ada",
+      "role": "Lead",
+      "color": "#c9a2e8",
+      "voice": null,
+      "voice_muted": 0,
+      "workspace_path": "/projects/shop",
+      "model": "opus",
+      "adapter": "claude-cli",
+      "permission_profile": "plan",
+      "character_id": null,
+      "character_source": null,
+      "room_id": "room-shop",
+      "session_id": "c1a2b3c4-d5e6-4f70-8a9b-0c1d2e3f4a5b",
+      "created_at": 4000
+    }
+  ],
+  "messages": [
+    { "id": "m1", "agent_id": "gem-agent-0001", "role": "user", "content": "Review the checkout flow", "created_at": 5000 },
+    { "id": "m2", "agent_id": "gem-agent-0001", "role": "assistant", "content": "The retry loop never backs off.", "created_at": 6000 },
+    { "id": "m3", "agent_id": "codex-agent-0001", "role": "user", "content": "fix the test", "created_at": 7000 }
+  ],
+  "settings": [
+    { "key": "gemini_cli_path", "value": "C:\\npm\\gemini.cmd" },
+    { "key": "codex_cli_path", "value": "C:\\npm\\codex.cmd" },
+    { "key": "effort:codex-agent-0001", "value": "high" },
+    { "key": "effort:claude-agent-0001", "value": "max" }
+  ]
+}

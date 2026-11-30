@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "backBar",
+  "name": "Back Bar",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 740
+  },
+  "comfort": 10,
+  "def": "backBar",
+  "footprint": {
+    "w": 3,
+    "d": 0.5
+  },
+  "height": 2.3,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "#8A5A3B"
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "swatch": "#C9955E"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "#3E3530"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "bar",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/backBar",
+  "license": "Crew-Original"
+}

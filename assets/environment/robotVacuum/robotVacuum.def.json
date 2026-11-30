@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.13,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "robotVacuum"
+  },
+  "note": "Robot Vacuum: built in code (house/world/catalog), 0.5 x 0.75 x 0.13 m (w x d x h), front is +z. Leaves its dock to tidy the room on its own. Press E to send it out or home."
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "street/lampPost",
+  "set": "street",
+  "module": "lampPost",
+  "kind": "lamp",
+  "class": "module",
+  "description": "Street lamp 3.3 m: slate post, curved arm, glowing lantern (material glow is emissive; the anchor light is where the point light goes)",
+  "model": "architecture/street/lampPost",
+  "size": {
+    "d": 0.4,
+    "h": 3.275,
+    "w": 0.74
+  },
+  "bbox": {
+    "max": [
+      0.54,
+      3.275,
+      0.2
+    ],
+    "min": [
+      -0.2,
+      0,
+      -0.2
+    ]
+  },
+  "footprint": {
+    "w": 0.74,
+    "d": 0.4,
+    "dx": 0.17,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk",
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "light": {
+      "x": 0.38,
+      "y": 2.97,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "base": "#8E8579",
+    "cap": "#A9794F",
+    "glow": "#FFE3AE",
+    "post": "#4A4A6A",
+    "trim": "#6B6B8A"
+  },
+  "meta": {
+    "lamp": {
+      "colour": "#FFE3AE",
+      "emissive": "glow",
+      "light": "light",
+      "range": 9
+    }
+  },
+  "tris": 668,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "lamp",
+    "street",
+    "emissive"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

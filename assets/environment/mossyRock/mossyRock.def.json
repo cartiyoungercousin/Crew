@@ -1,0 +1,24 @@
+{
+  "model": "environment/mossyRock/mossyRock",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 1.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 1.05,
+  "source": {
+    "pack": "Quaternius Stylized Nature MegaKit",
+    "license": "CC0-1.0",
+    "model": "Rock_Medium_1"
+  },
+  "note": "Mossy Boulder: Quaternius Stylized Nature MegaKit model, scaled to 1.5 x 1.39 x 1.051 m (w x d x h), front is +z."
+}

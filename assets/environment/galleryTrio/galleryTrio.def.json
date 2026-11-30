@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.6,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "galleryTrio"
+  },
+  "note": "Gallery Trio: built in code (house/world/catalog), 1.5 x 0.25 x 0.6 m (w x d x h), front is +z. Three framed prints hung as a set."
+}

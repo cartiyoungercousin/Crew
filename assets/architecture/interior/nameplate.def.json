@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "interior/nameplate",
+  "set": "interior",
+  "module": "nameplate",
+  "kind": "dressing",
+  "class": "module",
+  "description": "A small standing nameplate for an agent's desk or bed: wooden base, a card with an accent strip and dot (paint slot accent)",
+  "model": "architecture/interior/nameplate",
+  "size": {
+    "d": 0.05,
+    "h": 0.07,
+    "w": 0.18
+  },
+  "bbox": {
+    "max": [
+      0.09,
+      0.07,
+      0.025
+    ],
+    "min": [
+      -0.09,
+      0,
+      -0.025
+    ]
+  },
+  "footprint": {
+    "w": 0.18,
+    "d": 0.05,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "desk",
+        "bed",
+        "table",
+        "shelf"
+      ],
+      "id": "stand",
+      "kind": "surface",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "tag": {
+      "x": 0,
+      "y": 0.04,
+      "yaw": 0,
+      "z": 0.005
+    }
+  },
+  "materials": {
+    "accent": "#F28B82",
+    "card": "#FFF9EE",
+    "ink": "#5A4636",
+    "plate": "#D9A877"
+  },
+  "paint": {
+    "accent": "agent.accent"
+  },
+  "meta": {
+    "attach": {
+      "frame": "origin bottom-centre on the desk top or the bed's head; faces +z (yaw it to face the room)",
+      "to": "surface"
+    }
+  },
+  "tris": 116,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "dressing",
+    "agent",
+    "desk",
+    "bed"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

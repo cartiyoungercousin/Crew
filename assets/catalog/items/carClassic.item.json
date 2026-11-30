@@ -1,0 +1,50 @@
+{
+  "schema": 2,
+  "id": "carClassic",
+  "name": "Classic Coupe",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 6500
+  },
+  "comfort": 4,
+  "def": "carClassic",
+  "footprint": {
+    "w": 2,
+    "d": 4.5
+  },
+  "height": 1.4,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "swatch": "#B8383B"
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "#F2E6D2"
+    },
+    {
+      "id": "green",
+      "name": "Racing green",
+      "swatch": "#2F6B4F"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "vehicle",
+    "garage",
+    "statement"
+  ],
+  "thumbnail": "ui/catalog/carClassic",
+  "license": "Crew-Original",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

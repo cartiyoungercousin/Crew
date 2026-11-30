@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "kitchenFridge",
+  "name": "Fridge",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 380
+  },
+  "comfort": 2,
+  "def": "kitchenFridge",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "height": 1.7,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "kitchen"
+  ],
+  "thumbnail": "ui/catalog/kitchenFridge",
+  "license": "CC0-1.0",
+  "rooms": [
+    "kitchen",
+    "lounge"
+  ]
+}

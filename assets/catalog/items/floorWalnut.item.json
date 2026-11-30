@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "floorWalnut",
+  "name": "Walnut Planks",
+  "category": "floor",
+  "price": {
+    "currency": "beans",
+    "amount": 110
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "paint",
+    "floor"
+  ],
+  "thumbnail": "ui/catalog/floorWalnut",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "floor",
+    "colors": [
+      "#A77B5A",
+      "#9A6E4E"
+    ]
+  }
+}

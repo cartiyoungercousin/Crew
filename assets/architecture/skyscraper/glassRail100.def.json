@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "skyscraper/glassRail100",
+  "set": "skyscraper",
+  "module": "glassRail100",
+  "kind": "rail",
+  "class": "facade",
+  "description": "Rooftop balustrade 1 m, 1.1 m high: glass, cream balusters, timber cap",
+  "model": "architecture/skyscraper/glassRail100",
+  "size": {
+    "d": 0.1,
+    "h": 1.1,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      1.1,
+      0.05
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.05
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 0.1,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "rail",
+        "parapet"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -0.5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "rail",
+        "parapet"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 0.5,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 1.1,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glass"
+  ],
+  "alpha": {
+    "glass": 0.3
+  },
+  "materials": {
+    "cream": "#F8EBD3",
+    "glass": "#CFE9F7",
+    "timber": "#D9A877"
+  },
+  "tris": 272,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "rail",
+    "terrace"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "snowman",
+  "name": "Snowman",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 60
+  },
+  "comfort": 3,
+  "def": "snowman",
+  "footprint": {
+    "w": 1,
+    "d": 0.75
+  },
+  "height": 1.4,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "seasonal",
+    "winter",
+    "yard"
+  ],
+  "thumbnail": "ui/catalog/snowman",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}

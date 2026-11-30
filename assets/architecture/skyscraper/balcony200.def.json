@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "skyscraper/balcony200",
+  "set": "skyscraper",
+  "module": "balcony200",
+  "kind": "balcony",
+  "class": "facade",
+  "description": "Balcony 2 m x 1 m on a floor-to-ceiling bay: a terracotta slab with a timber deck, cream balusters under a timber rail, a planter on the rail",
+  "model": "architecture/skyscraper/balcony200",
+  "lods": [
+    "architecture/skyscraper/balcony200.lod1",
+    "architecture/skyscraper/balcony200.lod2"
+  ],
+  "size": {
+    "d": 1.2,
+    "h": 1.67,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      1.47,
+      -0.1
+    ],
+    "min": [
+      -1,
+      -0.2,
+      -1.3
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 1.2,
+    "dx": 0,
+    "dz": -0.7
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "door",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "planter": {
+      "virtual": true,
+      "x": 0,
+      "y": 1.3,
+      "yaw": 0,
+      "z": -1.17
+    }
+  },
+  "materials": {
+    "bloom": "#F28B82",
+    "cream": "#F8EBD3",
+    "leafA": "#8CC98A",
+    "leafB": "#5FA873",
+    "terra": "#E0906A",
+    "timber": "#D9A877"
+  },
+  "tris": 876,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "balcony",
+    "attach"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

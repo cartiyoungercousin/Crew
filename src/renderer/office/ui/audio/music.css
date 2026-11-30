@@ -1,0 +1,192 @@
+/* music options: the small controls next to the sound button, the music card, and the "Your music" settings. */
+
+.music-controls {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+}
+.music-controls .icon-button {
+  color: var(--c-text-2);
+}
+.music-controls .icon-button:hover {
+  color: var(--c-text);
+}
+.music-controls .icon-button[aria-expanded='true'] {
+  background: var(--c-raised);
+  color: var(--c-text);
+  box-shadow: var(--shadow-sm);
+}
+/* a control that cannot act right now (muted, off, no other track) */
+.music-controls button[aria-disabled='true'],
+.music-card button[aria-disabled='true'] {
+  color: var(--c-text-3);
+  cursor: default;
+}
+.music-controls button[aria-disabled='true']:hover,
+.music-card button[aria-disabled='true']:hover {
+  background: transparent;
+  color: var(--c-text-3);
+}
+.music-controls[data-state='playing'] [data-testid='music-play'] {
+  color: var(--c-text);
+}
+
+.music-card {
+  width: 340px;
+  max-width: calc(100vw - 2 * var(--sp-3));
+  gap: var(--sp-2);
+  outline: none;
+}
+.music-now {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.music-status {
+  color: var(--c-text-3);
+  font: var(--type-micro);
+}
+.music-title {
+  overflow: hidden;
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.music-artist {
+  overflow: hidden;
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.music-transport {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  padding: var(--sp-1) 0;
+}
+.music-transport .music-play {
+  width: var(--h-primary);
+  min-width: var(--h-primary);
+  height: var(--h-primary);
+  border-radius: var(--radius-pill);
+}
+.music-source {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-items: center;
+  gap: var(--sp-2);
+}
+.music-source .segmented {
+  justify-self: start;
+}
+.music-card .setting-help {
+  margin: 0;
+}
+.music-folder-button,
+.music-more {
+  align-self: flex-start;
+  gap: var(--sp-2);
+}
+.popover .music-heading {
+  margin: var(--sp-2) 0 0;
+  padding-top: var(--sp-2);
+  border-top: var(--border-hair) solid var(--c-hairline);
+  font: var(--type-ui);
+  letter-spacing: 0;
+}
+
+.spotify-shortcuts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.spotify-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.spotify-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+.spotify-open {
+  flex: 1 1 auto;
+  justify-content: flex-start;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.spotify-name {
+  overflow: hidden;
+  min-width: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.spotify-kind {
+  margin-left: auto;
+  color: var(--c-text-3);
+  font: var(--type-micro);
+  text-transform: capitalize;
+}
+.spotify-add {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
+  gap: var(--sp-2);
+}
+.spotify-add-toggle {
+  align-self: flex-start;
+  gap: var(--sp-1);
+}
+.spotify-problem {
+  margin: 0;
+  color: var(--st-error);
+  font: var(--type-small);
+}
+.spotify-pauses {
+  min-height: var(--h-control);
+}
+.music-card .spotify-pauses {
+  border-top: 0;
+}
+
+.music-folder {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+.music-folder-path {
+  overflow: hidden;
+  min-width: 0;
+  padding: var(--sp-1) var(--sp-2);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  direction: rtl; /* the end of a long path matters most */
+  text-align: left;
+}
+.music-folder-buttons {
+  display: flex;
+  flex: none;
+  gap: var(--sp-1);
+}
+.music-settings select {
+  justify-self: start;
+  min-width: 180px;
+}

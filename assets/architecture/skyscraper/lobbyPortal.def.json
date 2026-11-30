@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "skyscraper/lobbyPortal",
+  "set": "skyscraper",
+  "module": "lobbyPortal",
+  "kind": "portal",
+  "class": "facade",
+  "description": "Lobby portal 3.6 m wide, two floors tall: two cream piers and a lintel with a terracotta frieze and glowing HOME letters, framing the door and the glass above it (the double-height lobby)",
+  "model": "architecture/skyscraper/lobbyPortal",
+  "lods": [
+    "architecture/skyscraper/lobbyPortal.lod1",
+    "architecture/skyscraper/lobbyPortal.lod2"
+  ],
+  "size": {
+    "d": 0.495,
+    "h": 6.8,
+    "w": 3.66
+  },
+  "bbox": {
+    "max": [
+      1.83,
+      6.5,
+      -0.075
+    ],
+    "min": [
+      -1.83,
+      -0.3,
+      -0.57
+    ]
+  },
+  "footprint": {
+    "w": 3.66,
+    "d": 0.495,
+    "dx": 0,
+    "dz": -0.322
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "door",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": -0.075
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "cream": "#F8EBD3",
+    "glow": "#FFE3AE",
+    "terra": "#E0906A"
+  },
+  "tris": 602,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "portal",
+    "entrance",
+    "lobby"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "loungeSofa",
+  "name": "Lounge Sofa",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 360
+  },
+  "comfort": 11,
+  "def": "loungeSofa",
+  "footprint": {
+    "w": 1.6,
+    "d": 0.68
+  },
+  "height": 0.75,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "sofa",
+    "lounge"
+  ],
+  "thumbnail": "ui/catalog/loungeSofa",
+  "license": "CC0-1.0",
+  "rest": "sofa",
+  "ownedByDefault": true
+}

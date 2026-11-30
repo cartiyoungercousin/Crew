@@ -1,0 +1,32 @@
+{
+  "schema": 2,
+  "id": "carLuxurySuv",
+  "name": "Luxury SUV",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 7500
+  },
+  "comfort": 4,
+  "def": "carLuxurySuv",
+  "footprint": {
+    "w": 2.25,
+    "d": 4
+  },
+  "height": 1.82,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "garage"
+  ],
+  "thumbnail": "ui/catalog/carLuxurySuv",
+  "license": "CC0-1.0",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 3
+}

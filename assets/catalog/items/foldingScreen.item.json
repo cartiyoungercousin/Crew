@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "foldingScreen",
+  "name": "Folding Screen",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 210
+  },
+  "comfort": 5,
+  "def": "foldingScreen",
+  "footprint": {
+    "w": 1.75,
+    "d": 0.5
+  },
+  "height": 1.75,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    },
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "decor",
+    "bedroom"
+  ],
+  "thumbnail": "ui/catalog/foldingScreen",
+  "license": "Crew-Original"
+}

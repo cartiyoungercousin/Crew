@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "id": "cabinetBedDrawer",
+  "name": "Nightstand",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 100
+  },
+  "comfort": 2,
+  "def": "cabinetBedDrawer",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.5,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "#E0906A"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "darkWood",
+      "name": "DarkWood",
+      "swatch": "#A9794F"
+    }
+  ],
+  "tierUnlock": "villa",
+  "tags": [
+    "bedroom"
+  ],
+  "thumbnail": "ui/catalog/cabinetBedDrawer",
+  "license": "CC0-1.0"
+}

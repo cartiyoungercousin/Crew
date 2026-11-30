@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "wallTapestry",
+  "name": "Woven Tapestry",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 380
+  },
+  "comfort": 7,
+  "def": "wallTapestry",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.25
+  },
+  "height": 1.6,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "wall",
+    "decor"
+  ],
+  "thumbnail": "ui/catalog/wallTapestry",
+  "license": "Crew-Original"
+}

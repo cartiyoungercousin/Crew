@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "skyscraper/windowBox200",
+  "set": "skyscraper",
+  "module": "windowBox200",
+  "kind": "planter",
+  "class": "facade",
+  "description": "Window box 2 m on the sill of a floor-to-ceiling bay: a timber trough on two cream brackets with leafy tufts and coral blooms (the A1 bay of the rhythm)",
+  "model": "architecture/skyscraper/windowBox200",
+  "size": {
+    "d": 0.26,
+    "h": 0.67,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.73,
+      -0.16
+    ],
+    "min": [
+      -1,
+      0.06,
+      -0.42
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.26,
+    "dx": 0,
+    "dz": -0.29
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "sill",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.3,
+      "z": -0.16
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloom": "#F28B82",
+    "cream": "#F8EBD3",
+    "leafA": "#8CC98A",
+    "leafB": "#5FA873",
+    "timber": "#D9A877"
+  },
+  "tris": 370,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "planter",
+    "attach",
+    "window"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

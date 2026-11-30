@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "tower/roofDeck100",
+  "set": "tower",
+  "module": "roofDeck100",
+  "kind": "roof",
+  "class": "facade",
+  "description": "Roof terrace deck panel 1.00 m (timber on the slab)",
+  "model": "architecture/tower/roofDeck100",
+  "size": {
+    "d": 1,
+    "h": 0.245,
+    "w": 1
+  },
+  "bbox": {
+    "max": [
+      0.5,
+      0.245,
+      0.5
+    ],
+    "min": [
+      -0.5,
+      0,
+      -0.5
+    ]
+  },
+  "footprint": {
+    "w": 1,
+    "d": 1,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "e+x",
+      "kind": "edge",
+      "x": 0.5,
+      "y": 0.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "e-x",
+      "kind": "edge",
+      "x": -0.5,
+      "y": 0.2,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "e+z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0.2,
+      "z": 0.5
+    },
+    {
+      "accepts": [
+        "roof",
+        "deck",
+        "parapet",
+        "rail"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "e-z",
+      "kind": "edge",
+      "x": 0,
+      "y": 0.2,
+      "z": -0.5
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "surface": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.245,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "ceil": "#FFF9EE",
+    "deckA": "#D9A877",
+    "deckB": "#E3B98C",
+    "membraneB": "#D9D0C2",
+    "slabEdge": "#EAD3B5"
+  },
+  "tris": 54,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "terrace",
+    "deck"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

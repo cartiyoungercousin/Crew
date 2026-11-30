@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "oakPew",
+  "name": "Oak Pew",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 220
+  },
+  "comfort": 5,
+  "def": "oakPew",
+  "footprint": {
+    "w": 2,
+    "d": 0.5
+  },
+  "height": 1.1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "sofa",
+    "hall"
+  ],
+  "thumbnail": "ui/catalog/oakPew",
+  "license": "Crew-Original",
+  "rest": "sofa"
+}

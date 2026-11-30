@@ -1,0 +1,54 @@
+{
+  "model": "environment/nightstandLamp/nightstandLamp",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.6915,
+      "yaw": 3.1416
+    },
+    "light": {
+      "x": 0.1125,
+      "y": 0.845,
+      "z": -0.0765,
+      "yaw": 0
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "coral": "#F28B82",
+    "drawer": "#E3B98C",
+    "glow": "#FFE3AE",
+    "knob": "#E8C547",
+    "lampBase": "#7CC9A2",
+    "sky": "#74B9E8",
+    "top": "#A9794F",
+    "wood": "#D9A877",
+    "lampBase_coral": "#F28B82",
+    "lampBase_sky": "#74B9E8",
+    "lampBase_lilac": "#C19BE0"
+  },
+  "emissive": [
+    "glow"
+  ],
+  "height": 0.96,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_nightstand_lamp.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_nightstand_lamp.py): a timber bedside table with a drawer and a shelf of books, a warm glowing lamp and a stack of books. Anchor: light (the shade)."
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "skyscraper/crownGarden",
+  "set": "skyscraper",
+  "module": "crownGarden",
+  "kind": "roofprop",
+  "class": "large",
+  "description": "Roof garden pergola: a timber pergola 5 x 4 m with string lights (emissive), a lounge bench and a low table. Origin = the pergola centre on the deck surface",
+  "model": "architecture/skyscraper/crownGarden",
+  "lods": [
+    "architecture/skyscraper/crownGarden.lod1",
+    "architecture/skyscraper/crownGarden.lod2"
+  ],
+  "size": {
+    "d": 4.4,
+    "h": 2.83,
+    "w": 5.4
+  },
+  "bbox": {
+    "max": [
+      2.7,
+      2.83,
+      2.2
+    ],
+    "min": [
+      -2.7,
+      0,
+      -2.2
+    ]
+  },
+  "footprint": {
+    "w": 5.4,
+    "d": 4.4,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "emissive": [
+    "glow"
+  ],
+  "materials": {
+    "cream": "#F8EBD3",
+    "glow": "#FFE3AE",
+    "timber": "#D9A877",
+    "timberD": "#A9794F"
+  },
+  "tris": 1344,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "garden",
+    "pergola"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

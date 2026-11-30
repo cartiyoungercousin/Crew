@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "tower/planter200",
+  "set": "tower",
+  "module": "planter200",
+  "kind": "planter",
+  "class": "facade",
+  "description": "Terrace planter 2 m with round shrubs and blooms",
+  "model": "architecture/tower/planter200",
+  "size": {
+    "d": 0.45,
+    "h": 0.918,
+    "w": 1.94
+  },
+  "bbox": {
+    "max": [
+      0.97,
+      0.918,
+      0.23
+    ],
+    "min": [
+      -0.97,
+      0,
+      -0.22
+    ]
+  },
+  "footprint": {
+    "w": 1.94,
+    "d": 0.45,
+    "dx": 0,
+    "dz": 0.005
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "roof-plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "bloomA": "#F28B82",
+    "bloomB": "#E8C547",
+    "cedar": "#D9A877",
+    "leaf": "#8CC98A",
+    "leafD": "#5FA873",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "attach": {
+      "covers": "the inside of the terrace edge",
+      "level": "roof",
+      "recolor": [
+        "bloomA",
+        "bloomB"
+      ]
+    }
+  },
+  "tris": 240,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "planter",
+    "roof"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

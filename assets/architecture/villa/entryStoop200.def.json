@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "villa/entryStoop200",
+  "set": "villa",
+  "module": "entryStoop200",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Entrance stoop 2 m wide (wall frame, origin = door centre): a stone landing 0.9 m deep flush with the threshold and a step, two 0.15 m risers down to the terrain, charcoal nosing",
+  "model": "architecture/villa/entryStoop200",
+  "size": {
+    "d": 1.265,
+    "h": 0.29,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      -0.01,
+      -0.095
+    ],
+    "min": [
+      -1,
+      -0.3,
+      -1.36
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 1.265,
+    "dx": 0,
+    "dz": -0.727
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "door"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "door",
+      "kind": "attach",
+      "x": 0,
+      "y": -0.01,
+      "z": -0.095
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "bottom": {
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": -1.595
+    }
+  },
+  "materials": {
+    "frame": "#5A4636",
+    "stoneA": "#CBC6C0",
+    "stoneB": "#B9B4B0"
+  },
+  "meta": {
+    "place": "wall frame: at the front door, origin = the d100 centre on the wall line, y = the level floor (it carries the terrain-level steps); the path starts 1.5 m out"
+  },
+  "tris": 100,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "entrance",
+    "steps"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

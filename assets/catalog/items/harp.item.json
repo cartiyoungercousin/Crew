@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "harp",
+  "name": "Concert Harp",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 660
+  },
+  "comfort": 10,
+  "def": "harp",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.5
+  },
+  "height": 1.62,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "music",
+    "decor"
+  ],
+  "thumbnail": "ui/catalog/harp",
+  "license": "Crew-Original"
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "tower/plinth200",
+  "set": "tower",
+  "module": "plinth200",
+  "kind": "plinth",
+  "class": "facade",
+  "description": "Stone base band 2.00 m",
+  "model": "architecture/tower/plinth200",
+  "size": {
+    "d": 0.057,
+    "h": 0.53,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      0.23,
+      -0.115
+    ],
+    "min": [
+      -1,
+      -0.3,
+      -0.172
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 0.057,
+    "dx": 0,
+    "dz": -0.143
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "end-",
+      "kind": "run",
+      "x": -1,
+      "y": 0,
+      "z": -0.115
+    },
+    {
+      "accepts": [
+        "plinth"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "end+",
+      "kind": "run",
+      "x": 1,
+      "y": 0,
+      "z": -0.115
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stoneA": "#DDD0BA",
+    "stoneB": "#CDBFA5",
+    "trim": "#FFF9EE"
+  },
+  "tris": 40,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "plinth"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

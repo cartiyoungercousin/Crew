@@ -1,0 +1,61 @@
+{
+  "model": "environment/loungeDesignSofaCorner/loungeDesignSofaCorner",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.25,
+    "d": 2.25
+  },
+  "anchors": {
+    "seat": {
+      "node": "seat",
+      "nominalSeatY": 0.341,
+      "x": 0,
+      "y": 0.341,
+      "z": 0,
+      "yaw": 0
+    },
+    "seats": [
+      {
+        "x": -0.552,
+        "y": 0.35,
+        "z": 0.115,
+        "yaw": 0
+      },
+      {
+        "x": 0,
+        "y": 0.35,
+        "z": 0.115,
+        "yaw": 0
+      },
+      {
+        "x": 0.552,
+        "y": 0.35,
+        "z": 0.115,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpetBlue": "#74B9E8",
+    "metal": "#DCD6CC",
+    "carpetBlue_coral": "#F28B82",
+    "carpetBlue_mint": "#7CC9A2",
+    "carpetBlue_butter": "#E8C547",
+    "carpetBlue_lilac": "#C19BE0"
+  },
+  "height": 0.68,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "loungeDesignSofaCorner"
+  },
+  "note": "Corner Design Sofa: Kenney Furniture Kit model, scaled to 2.3 x 2.3 x 0.682 m (w x d x h), front is +z."
+}

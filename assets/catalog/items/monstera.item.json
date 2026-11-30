@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "monstera",
+  "name": "Monstera",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 85
+  },
+  "comfort": 6,
+  "def": "monstera",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 1.15,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "plants",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/monstera",
+  "license": "Crew-Original"
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "street/lightPool",
+  "set": "street",
+  "module": "lightPool",
+  "kind": "ground",
+  "class": "module",
+  "description": "Warm light pool under a street lamp: a disc and two rings (alpha 0.26 / 0.15 / 0.07, r 0.9 / 1.75 / 2.7); drawn at night only",
+  "model": "architecture/street/lightPool",
+  "size": {
+    "d": 5.4,
+    "h": 0.0008,
+    "w": 5.4
+  },
+  "bbox": {
+    "max": [
+      2.7,
+      0.0098,
+      2.7
+    ],
+    "min": [
+      -2.7,
+      0.009,
+      -2.7
+    ]
+  },
+  "footprint": {
+    "w": 5.4,
+    "d": 5.4,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "lamp"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "alpha": {
+    "pool0": 0.26,
+    "pool1": 0.15,
+    "pool2": 0.07
+  },
+  "materials": {
+    "pool0": "#FFE3AE",
+    "pool1": "#FFE3AE",
+    "pool2": "#FFE3AE"
+  },
+  "meta": {
+    "decal": {
+      "alpha": [
+        0.26,
+        0.15,
+        0.07
+      ],
+      "colour": "#FFE3AE",
+      "kind": "lightPool",
+      "night": true,
+      "radii": [
+        0.9,
+        1.75,
+        2.7
+      ]
+    }
+  },
+  "tris": 120,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "ground",
+    "decal",
+    "lamp",
+    "night"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

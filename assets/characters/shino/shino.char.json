@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "id": "shino",
+  "name": "Shino",
+  "tagline": "Organised lead who takes notes on everything.",
+  "kind": "vrm",
+  "model": "shino.vrm",
+  "scale": 1,
+  "heightOffset": 0,
+  "headScale": 1.12,
+  "presentation": "feminine",
+  "inRandomPool": false,
+  "bubbleAttach": [0, 0, 0],
+  "accent": "#8E9BEA",
+  "voice": null,
+  "footsteps": "soft",
+  "animations": {
+    "idle": [
+      {
+        "ref": "clip:Sitting_Idle_Loop",
+        "weight": 4
+      },
+      {
+        "ref": "clip:Idle_Loop",
+        "weight": 4
+      },
+      {
+        "ref": "proc:idle.rest",
+        "weight": 3
+      },
+      {
+        "ref": "proc:idle.lookAround",
+        "weight": 1.4
+      },
+      {
+        "ref": "proc:idle.stretch",
+        "weight": 1.2
+      },
+      {
+        "ref": "proc:idle.chin",
+        "weight": 1.1
+      },
+      "proc:idle.tapDesk",
+      {
+        "ref": "proc:idle.sip",
+        "weight": 0.9
+      },
+      {
+        "ref": "proc:idle.phone",
+        "weight": 0.8
+      },
+      {
+        "ref": "proc:idle.handsBehindHead",
+        "weight": 0.9
+      },
+      {
+        "ref": "proc:idle.swivel",
+        "weight": 0.7
+      },
+      {
+        "ref": "proc:idle.yawn",
+        "weight": 0.6
+      },
+      {
+        "ref": "clip:Sitting_Talking_Loop",
+        "weight": 0.7
+      },
+      "clip:Idle_FoldArms_Loop",
+      {
+        "ref": "clip:Idle_TalkingPhone_Loop",
+        "weight": 0.9
+      },
+      {
+        "ref": "clip:Idle_Talking_Loop",
+        "weight": 0.6
+      },
+      {
+        "ref": "clip:Consume",
+        "weight": 0.6
+      },
+      {
+        "ref": "clip:Idle_No_Loop",
+        "weight": 0.5
+      }
+    ],
+    "walk": [
+      {
+        "ref": "clip:Walk_Loop",
+        "weight": 3
+      },
+      "clip:Walk_Formal_Loop",
+      {
+        "ref": "proc:locomotion.walk",
+        "weight": 0.02
+      }
+    ],
+    "run": [
+      {
+        "ref": "clip:Jog_Fwd_Loop",
+        "weight": 3
+      },
+      "clip:Sprint_Loop",
+      {
+        "ref": "proc:locomotion.run",
+        "weight": 0.02
+      }
+    ],
+    "sit": [
+      {
+        "ref": "clip:Sitting_Idle_Loop",
+        "weight": 3
+      },
+      "proc:idle.rest"
+    ],
+    "standUp": [
+      {
+        "ref": "clip:Idle_Loop",
+        "weight": 3
+      },
+      "proc:idle.stand"
+    ],
+    "type": [
+      {
+        "ref": "proc:type.fast",
+        "weight": 5
+      },
+      {
+        "ref": "proc:type.slow",
+        "weight": 2
+      },
+      {
+        "ref": "proc:type.lean",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:type.scroll",
+        "weight": 1.2
+      }
+    ],
+    "read": [
+      {
+        "ref": "proc:read.pages",
+        "weight": 4
+      },
+      {
+        "ref": "proc:read.lean",
+        "weight": 2.6
+      },
+      {
+        "ref": "proc:read.scan",
+        "weight": 2
+      }
+    ],
+    "think": [
+      {
+        "ref": "proc:think.chin",
+        "weight": 4
+      },
+      {
+        "ref": "proc:think.hold",
+        "weight": 2.5
+      },
+      {
+        "ref": "proc:think.scratch",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:think.lookUp",
+        "weight": 1.2
+      }
+    ],
+    "runCommand": [
+      {
+        "ref": "proc:run.button",
+        "weight": 4
+      },
+      {
+        "ref": "proc:run.focus",
+        "weight": 2
+      }
+    ],
+    "web": ["proc:web.globe", { "ref": "clip:Interact", "weight": 0.8 }],
+    "needsApproval": [
+      {
+        "ref": "proc:approval.wave",
+        "weight": 3
+      },
+      {
+        "ref": "proc:approval.waveBoth",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:approval.point",
+        "weight": 1.5
+      }
+    ],
+    "celebrate": [
+      {
+        "ref": "clip:Dance_Loop",
+        "weight": 1.2
+      },
+      {
+        "ref": "proc:celebrate.arms",
+        "weight": 2
+      },
+      {
+        "ref": "proc:celebrate.fistPump",
+        "weight": 2
+      },
+      {
+        "ref": "proc:celebrate.clap",
+        "weight": 2.2
+      },
+      {
+        "ref": "proc:celebrate.thumbsUp",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:celebrate.cheer",
+        "weight": 1.5
+      },
+      {
+        "ref": "proc:celebrate.dance",
+        "weight": 0.4
+      },
+      {
+        "ref": "clip:Yes",
+        "weight": 0.9
+      }
+    ],
+    "slump": [
+      {
+        "ref": "proc:slump.headInHands",
+        "weight": 3
+      },
+      {
+        "ref": "proc:slump.desk",
+        "weight": 2
+      },
+      {
+        "ref": "proc:slump.temples",
+        "weight": 2
+      },
+      {
+        "ref": "proc:slump.ceiling",
+        "weight": 1.5
+      }
+    ],
+    "shrug": [
+      {
+        "ref": "proc:shrug.crossed",
+        "weight": 3
+      },
+      {
+        "ref": "proc:shrug.open",
+        "weight": 2
+      }
+    ],
+    "subagentSend": ["proc:subagent.send"],
+    "pickUp": [
+      {
+        "ref": "clip:PickUp_Table",
+        "weight": 3
+      },
+      "proc:pickUp"
+    ],
+    "carry": [
+      {
+        "ref": "clip:Idle_Loop",
+        "weight": 3
+      },
+      "proc:idle.stand"
+    ],
+    "handOver": ["proc:handOver"],
+    "receive": [
+      {
+        "ref": "clip:Yes",
+        "weight": 3
+      },
+      "proc:receive"
+    ],
+    "wave": ["proc:wave"],
+    "entrance": [
+      {
+        "ref": "clip:Walk_Loop",
+        "weight": 3
+      },
+      {
+        "ref": "proc:locomotion.walk",
+        "weight": 0.02
+      }
+    ],
+    "exit": [
+      {
+        "ref": "clip:Walk_Loop",
+        "weight": 3
+      },
+      {
+        "ref": "proc:locomotion.walk",
+        "weight": 0.02
+      }
+    ]
+  },
+  "signatures": [
+    {
+      "id": "takeNotes",
+      "label": "Taking notes",
+      "ref": "proc:sig.shino.takeNotes",
+      "states": ["think", "read"],
+      "weight": 1
+    },
+    {
+      "id": "proudPose",
+      "label": "Hands on hips",
+      "ref": "proc:sig.shino.proudPose",
+      "states": ["celebrate"],
+      "weight": 1.5
+    },
+    {
+      "id": "straighten",
+      "label": "Straighten up",
+      "ref": "proc:sig.shino.straighten",
+      "states": ["idle"],
+      "weight": 1
+    }
+  ],
+  "handoff": {
+    "style": "hands",
+    "hand": "right"
+  },
+  "entrance": "walk",
+  "expressions": {},
+  "bio": "Shino runs the team notes and the team calendar, and quietly keeps both honest. She writes everything down, remembers who asked for what, and is the reason the release actually ships on time."
+}

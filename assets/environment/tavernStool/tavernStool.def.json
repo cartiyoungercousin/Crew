@@ -1,0 +1,33 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {
+    "seat": {
+      "nominalSeatY": 0.7,
+      "x": 0,
+      "y": 0.7,
+      "z": 0,
+      "yaw": 0
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 0.7,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "tavernStool"
+  },
+  "note": "Tavern Stool: built in code (house/world/catalog), 0.5 x 0.5 x 0.7 m (w x d x h), front is +z. A tall turned stool with a leather seat and a brass foot ring, for a bar counter."
+}

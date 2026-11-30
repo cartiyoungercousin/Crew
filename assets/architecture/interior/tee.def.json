@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "interior/tee",
+  "set": "interior",
+  "module": "tee",
+  "kind": "post",
+  "class": "module",
+  "description": "T junction pilaster: the through wall runs along x, the stem leaves toward -z",
+  "model": "architecture/interior/tee",
+  "size": {
+    "d": 0.07,
+    "h": 3,
+    "w": 0.3
+  },
+  "bbox": {
+    "max": [
+      0.15,
+      3,
+      -0.075
+    ],
+    "min": [
+      -0.15,
+      0,
+      -0.145
+    ]
+  },
+  "footprint": {
+    "w": 0.3,
+    "d": 0.07,
+    "dx": 0,
+    "dz": -0.11
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "through-",
+      "kind": "run",
+      "x": -0.15,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "through+",
+      "kind": "run",
+      "x": 0.15,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall",
+        "door",
+        "arch",
+        "window"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "stem",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": -0.075
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "top": {
+      "virtual": true,
+      "x": 0,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "trim": "#FFF9EE",
+    "wainB": "#EAD3B5",
+    "wallB": "#F5E7D2"
+  },
+  "tris": 294,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "tee"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/interior.py"
+  }
+}

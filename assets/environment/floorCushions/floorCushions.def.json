@@ -1,0 +1,42 @@
+{
+  "model": "environment/floorCushions/floorCushions",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "butter": "#E8C547",
+    "coral": "#F28B82",
+    "lilac": "#C19BE0",
+    "mint": "#7CC9A2",
+    "night": "#2B2A3A",
+    "sky": "#74B9E8",
+    "trim": "#FFF9EE",
+    "coral_mellow": "#F6B26B",
+    "sky_mellow": "#7CC9A2",
+    "lilac_mellow": "#EE8FB8",
+    "coral_dusk": "#8E9BEA",
+    "sky_dusk": "#C19BE0",
+    "lilac_dusk": "#F28B82",
+    "butter_dusk": "#EE8FB8"
+  },
+  "height": 0.35,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_floor_cushions.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_floor_cushions.py): three floor cushions, a bowl of popcorn and two game controllers."
+}

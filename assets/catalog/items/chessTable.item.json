@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "chessTable",
+  "name": "Chess Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 180
+  },
+  "comfort": 4,
+  "def": "chessTable",
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "height": 0.73,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "table",
+    "game"
+  ],
+  "thumbnail": "ui/catalog/chessTable",
+  "license": "Crew-Original"
+}

@@ -1,0 +1,48 @@
+{
+  "model": "environment/kitchenCounterDressed/kitchenCounterDressed",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.75
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.825,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "bowl": "#74B9E8",
+    "butter": "#E8C547",
+    "coral": "#F28B82",
+    "door": "#D9A877",
+    "frame": "#A9794F",
+    "kettle": "#7CC9A2",
+    "metal": "#8E8579",
+    "top": "#E9E2D6",
+    "door_cream": "#FFF9EE",
+    "frame_cream": "#EAD3B5",
+    "door_sage": "#A9C4A4",
+    "frame_sage": "#8EAE8A",
+    "door_sky": "#A9CCE6",
+    "frame_sky": "#82AFD4"
+  },
+  "height": 1.11,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_kitchen_counter.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_kitchen_counter.py): a base cabinet in the Kenney kitchenCabinet mould under a stone worktop, set with a kettle, a fruit bowl and a cutting board."
+}

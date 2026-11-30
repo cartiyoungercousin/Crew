@@ -1,0 +1,50 @@
+{
+  "schema": 2,
+  "id": "chaiseLongue",
+  "name": "Chaise Longue",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 460
+  },
+  "comfort": 10,
+  "def": "chaiseLongue",
+  "footprint": {
+    "w": 1.75,
+    "d": 0.75
+  },
+  "height": 0.84,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C3A0"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "#D98C97"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "swatch": "#D9A33A"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "sofa",
+    "cozy",
+    "living"
+  ],
+  "thumbnail": "ui/catalog/chaiseLongue",
+  "license": "Crew-Original",
+  "rest": "sofa"
+}

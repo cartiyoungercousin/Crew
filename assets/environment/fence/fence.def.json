@@ -1,0 +1,24 @@
+{
+  "model": "environment/fence/fence",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.85,
+  "source": {
+    "pack": "Kenney City Kit (Suburban)",
+    "license": "CC0-1.0",
+    "model": "fence"
+  },
+  "note": "Picket Fence: Kenney City Kit (Suburban) model, scaled to 1.5 x 0.237 x 0.853 m (w x d x h), front is +z."
+}

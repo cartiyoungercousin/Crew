@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.75,
+    "d": 0.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 2.25,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "armoire"
+  },
+  "note": "Armoire: built in code (house/world/catalog), 1.75 x 0.75 x 2.25 m (w x d x h), front is +z. Two tall panelled doors under an arched crest. Swallows a season of coats."
+}

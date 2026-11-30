@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "id": "car-taxi",
+  "name": "Taxi",
+  "kind": "vehicle",
+  "model": "car-taxi.glb",
+  "manifestId": "environment/vignettes/car-taxi/car-taxi",
+  "scale": 0.3453,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 1.079,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 1.5,
+    "h": 1.372,
+    "d": 2.752
+  },
+  "worldSize": {
+    "w": 0.518,
+    "h": 0.474,
+    "d": 0.95
+  },
+  "deskRatio": 0.528,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "drive": {
+      "duration": 1,
+      "loop": true
+    },
+    "idle": {
+      "duration": 1,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "body": "body",
+    "wheels": [
+      "wheel_rl",
+      "wheel_rr",
+      "wheel_fl",
+      "wheel_fr"
+    ]
+  },
+  "nodeNotes": {
+    "wheelPivot": "each wheel node's origin is the wheel centre; spin about local X (negative rotation.x = rolling forward)"
+  },
+  "metrics": {
+    "wheelRadius": 0.3,
+    "wheelCircumference": 1.8849
+  },
+  "anchors": {
+    "origin": "ground, centred under the body; front is +z",
+    "paintMaterial": "paint"
+  },
+  "emissive": {
+    "materials": [
+      "lit_headlight",
+      "lit_taillight"
+    ],
+    "nodes": [],
+    "lights": [
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          0.413,
+          0.587,
+          1.281
+        ],
+        "color": "#FFE9A8",
+        "size": 0.138
+      },
+      {
+        "material": "lit_headlight",
+        "node": "body",
+        "at": [
+          -0.413,
+          0.587,
+          1.281
+        ],
+        "color": "#FFE9A8",
+        "size": 0.138
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          -0.413,
+          0.514,
+          -1.32
+        ],
+        "color": "#FF4B4B",
+        "size": 0.138
+      },
+      {
+        "material": "lit_taillight",
+        "node": "body",
+        "at": [
+          0.413,
+          0.514,
+          -1.32
+        ],
+        "color": "#FF4B4B",
+        "size": 0.138
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Taxi yellow",
+      "materials": {}
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "materials": {
+        "paint": "#FFF1C9"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "materials": {
+        "paint": "#7CC9A2"
+      }
+    }
+  ],
+  "materials": [
+    "glass",
+    "lit_headlight",
+    "lit_taillight",
+    "paint",
+    "plate",
+    "sign",
+    "tire",
+    "trim",
+    "trim_dark"
+  ],
+  "budget": {
+    "tris": 1144,
+    "limit": 2500
+  },
+  "bytes": 63372,
+  "license": "CC0-1.0",
+  "sources": [
+    "Kenney Car Kit"
+  ],
+  "notes": [
+    "Derived work: Kenney Car Kit (CC0) flattened from its colormap to palette materials, wheels decimated and kept as nodes."
+  ]
+}
