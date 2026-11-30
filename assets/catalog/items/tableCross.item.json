@@ -1,0 +1,51 @@
+{
+  "schema": 2,
+  "id": "tableCross",
+  "name": "Cross-leg Table",
+  "category": "table",
+  "price": {
+    "currency": "beans",
+    "amount": 190
+  },
+  "comfort": 2,
+  "def": "tableCross",
+  "footprint": {
+    "w": 1.75,
+    "d": 1
+  },
+  "height": 0.69,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "#E0906A"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#74B9E8"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "#7CC9A2"
+    },
+    {
+      "id": "darkWood",
+      "name": "DarkWood",
+      "swatch": "#A9794F"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "table",
+    "dining"
+  ],
+  "thumbnail": "ui/catalog/tableCross",
+  "license": "CC0-1.0",
+  "workSpot": {
+    "seats": 6
+  }
+}

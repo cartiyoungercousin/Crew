@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "toy-plane",
+  "name": "Toy plane",
+  "kind": "aircraft",
+  "model": "toy-plane.glb",
+  "manifestId": "environment/vignettes/toy-plane/toy-plane",
+  "scale": 0.287,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.897,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 3.483,
+    "h": 1.542,
+    "d": 2.993
+  },
+  "worldSize": {
+    "w": 1,
+    "h": 0.443,
+    "d": 0.859
+  },
+  "deskRatio": 0.556,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "prop": {
+      "duration": 0.2,
+      "loop": true
+    },
+    "taxi": {
+      "duration": 1.2,
+      "loop": true
+    },
+    "takeoff": {
+      "duration": 1.8,
+      "loop": false
+    },
+    "fly": {
+      "duration": 2,
+      "loop": true
+    },
+    "landing": {
+      "duration": 1.8,
+      "loop": false
+    }
+  },
+  "nodes": {
+    "airframe": "airframe",
+    "fuselage": "fuselage",
+    "prop": "prop",
+    "propeller": "prop",
+    "wheels": [
+      "wheel_l",
+      "wheel_r",
+      "wheel_tail"
+    ]
+  },
+  "nodeNotes": {
+    "propellerPivot": "hub centre; spin about local Y (negative rotation.y = forward)"
+  },
+  "metrics": {
+    "wheelRadius": 0.2125,
+    "wheelCircumference": 1.3352
+  },
+  "anchors": {
+    "origin": "ground under the main gear; nose is -z in Blender = +z in three.js. The airframe node carries the pitch / z of takeoff, fly and landing.",
+    "wingLights": "lit_wingtip_l (red, +x) / lit_wingtip_r (green, -x); beacon on the fin: lit_beacon"
+  },
+  "emissive": {
+    "materials": [
+      "lit_beacon",
+      "lit_wingtip_l",
+      "lit_wingtip_r"
+    ],
+    "nodes": [],
+    "lights": [
+      {
+        "material": "lit_wingtip_l",
+        "node": "fuselage",
+        "at": [
+          1.688,
+          1.188,
+          -0.058
+        ],
+        "color": "#FF3B3B",
+        "size": 0.098
+      },
+      {
+        "material": "lit_wingtip_r",
+        "node": "fuselage",
+        "at": [
+          -1.688,
+          1.188,
+          -0.058
+        ],
+        "color": "#3BFF7A",
+        "size": 0.098
+      },
+      {
+        "material": "lit_beacon",
+        "node": "fuselage",
+        "at": [
+          0,
+          1.785,
+          -1.642
+        ],
+        "color": "#FFFFFF",
+        "size": 0.043
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Coral",
+      "materials": {}
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "materials": {
+        "fuselage": "#74B9E8",
+        "trim": "#F6B26B"
+      }
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "materials": {
+        "fuselage": "#E8C547",
+        "trim": "#F28B82"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "materials": {
+        "fuselage": "#7CC9A2",
+        "trim": "#FFF9EE"
+      }
+    }
+  ],
+  "materials": [
+    "blade",
+    "eye",
+    "eye_w",
+    "fuselage",
+    "glass",
+    "hub",
+    "lit_beacon",
+    "lit_wingtip_l",
+    "lit_wingtip_r",
+    "rim",
+    "strut",
+    "tire",
+    "trim",
+    "wing"
+  ],
+  "budget": {
+    "tris": 660,
+    "limit": 1500
+  },
+  "bytes": 54932,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Clip `prop` spins the propeller node `prop` alone (6 frames per turn). Pose clips: taxi (loop), takeoff (rotation then lift, once), fly (loop) and landing (flare, touchdown bounce, once). The engine moves the actor along its path."
+  ]
+}

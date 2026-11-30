@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "id": "slatCabinet",
+  "name": "Slatted Sideboard",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 440
+  },
+  "comfort": 7,
+  "def": "slatCabinet",
+  "footprint": {
+    "w": 2,
+    "d": 0.5
+  },
+  "height": 0.7,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "#8A5A3B"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "#F3EEE6"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "#3E3530"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "dining",
+    "living",
+    "office"
+  ],
+  "thumbnail": "ui/catalog/slatCabinet",
+  "license": "Crew-Original"
+}

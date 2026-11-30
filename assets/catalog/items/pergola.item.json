@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "id": "pergola",
+  "name": "Pergola Lounge",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 720
+  },
+  "comfort": 10,
+  "def": "pergola",
+  "footprint": {
+    "w": 3,
+    "d": 3
+  },
+  "height": 2.6,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "lights",
+    "statement"
+  ],
+  "thumbnail": "ui/catalog/pergola",
+  "license": "Crew-Original",
+  "rooms": [
+    "yard",
+    "terrace",
+    "pool"
+  ]
+}

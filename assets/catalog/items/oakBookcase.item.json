@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "oakBookcase",
+  "name": "Tall Bookcase",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 460
+  },
+  "comfort": 7,
+  "def": "oakBookcase",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.5
+  },
+  "height": 2.4,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "books",
+    "reading",
+    "office"
+  ],
+  "thumbnail": "ui/catalog/oakBookcase",
+  "license": "Crew-Original"
+}

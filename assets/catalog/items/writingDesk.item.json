@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "writingDesk",
+  "name": "Writing Desk",
+  "category": "desk",
+  "price": {
+    "currency": "beans",
+    "amount": 320
+  },
+  "comfort": 4,
+  "def": "writingDesk",
+  "footprint": {
+    "w": 1.5,
+    "d": 0.75
+  },
+  "height": 0.755,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "desk",
+    "office"
+  ],
+  "thumbnail": "ui/catalog/writingDesk",
+  "license": "Crew-Original",
+  "workSpot": {
+    "seats": 1
+  }
+}

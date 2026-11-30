@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "skyscraper/awning300",
+  "set": "skyscraper",
+  "module": "awning300",
+  "kind": "awning",
+  "class": "facade",
+  "description": "Striped coral and cream awning 3 m over a ground-floor bay, 1.15 m out, scalloped valance",
+  "model": "architecture/skyscraper/awning300",
+  "size": {
+    "d": 1.1469,
+    "h": 0.76,
+    "w": 3
+  },
+  "bbox": {
+    "max": [
+      1.5,
+      2.78,
+      -0.2031
+    ],
+    "min": [
+      -1.5,
+      2.02,
+      -1.35
+    ]
+  },
+  "footprint": {
+    "w": 3,
+    "d": 1.147,
+    "dx": 0,
+    "dz": -0.777
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window",
+        "door",
+        "wall"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "wall",
+      "kind": "attach",
+      "x": 0,
+      "y": 2.78,
+      "z": -0.21
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "brass": "#D9A441",
+    "coral": "#F28B82",
+    "paper": "#FFF9EE"
+  },
+  "tris": 102,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "awning",
+    "shopfront"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

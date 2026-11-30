@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "id": "woolRug",
+  "name": "Large Wool Rug",
+  "category": "rug",
+  "price": {
+    "currency": "beans",
+    "amount": 420
+  },
+  "comfort": 7,
+  "def": "woolRug",
+  "footprint": {
+    "w": 4,
+    "d": 3
+  },
+  "height": 0.03,
+  "placeOn": "floor",
+  "walkable": true,
+  "variants": [
+    {
+      "id": "linen",
+      "name": "Linen",
+      "swatch": "#E8DCC6"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C3A0"
+    },
+    {
+      "id": "denim",
+      "name": "Denim",
+      "swatch": "#7F9BC4"
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "swatch": "#E8BDB2"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "rug",
+    "cozy",
+    "living"
+  ],
+  "thumbnail": "ui/catalog/woolRug",
+  "license": "Crew-Original"
+}

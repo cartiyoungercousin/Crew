@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "laptop",
+  "name": "Laptop",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 60
+  },
+  "comfort": 1,
+  "def": "laptop",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.25,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "tech",
+    "desk"
+  ],
+  "thumbnail": "ui/catalog/laptop",
+  "license": "CC0-1.0"
+}

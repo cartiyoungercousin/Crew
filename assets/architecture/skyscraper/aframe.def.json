@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "skyscraper/aframe",
+  "set": "skyscraper",
+  "module": "aframe",
+  "kind": "sign",
+  "class": "facade",
+  "description": "Chalkboard A-frame sign 0.6 m wide, 0.9 m tall, facing -z",
+  "model": "architecture/skyscraper/aframe",
+  "size": {
+    "d": 0.4985,
+    "h": 0.8994,
+    "w": 0.6
+  },
+  "bbox": {
+    "max": [
+      0.3,
+      0.8997,
+      0.2492
+    ],
+    "min": [
+      -0.3,
+      0.0003,
+      -0.2492
+    ]
+  },
+  "footprint": {
+    "w": 0.6,
+    "d": 0.498,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "ground"
+      ],
+      "id": "ground",
+      "kind": "attach",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "paper": "#FFF9EE",
+    "slate": "#4B4540",
+    "timber": "#D9A877",
+    "timberD": "#A9794F"
+  },
+  "tris": 180,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "sign",
+    "shopfront"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

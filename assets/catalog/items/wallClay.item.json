@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "id": "wallClay",
+  "name": "Clay Wall",
+  "category": "wall",
+  "price": {
+    "currency": "beans",
+    "amount": 90
+  },
+  "comfort": 1,
+  "def": null,
+  "footprint": null,
+  "height": 0,
+  "placeOn": "none",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "paint",
+    "wall"
+  ],
+  "thumbnail": "ui/catalog/wallClay",
+  "license": "Crew-Original",
+  "paint": {
+    "kind": "wall",
+    "colors": [
+      "#E3AF8E",
+      "#C07C58"
+    ]
+  }
+}

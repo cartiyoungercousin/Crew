@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "id": "wardrobe",
+  "name": "Wardrobe",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 200
+  },
+  "comfort": 2,
+  "def": "wardrobe",
+  "footprint": {
+    "w": 1,
+    "d": 0.5
+  },
+  "height": 1.9,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "white",
+      "name": "Whitewash",
+      "swatch": "#FFF9EE"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C4A4"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "#A9CCE6"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "bedroom",
+    "storage"
+  ],
+  "thumbnail": "ui/catalog/wardrobe",
+  "license": "Crew-Original",
+  "rooms": [
+    "bedroom",
+    "lounge",
+    "living"
+  ]
+}

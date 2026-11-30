@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "cottage/shutters100",
+  "set": "cottage",
+  "module": "shutters100",
+  "kind": "shutters",
+  "class": "facade",
+  "description": "Louvred sage shutter pair for a 1.0 m window wall: 0.45 m each, full window height (wall frame, same origin and yaw as the window module)",
+  "model": "architecture/cottage/shutters100",
+  "lods": [
+    "architecture/cottage/shutters100.lod1",
+    "architecture/cottage/shutters100.lod2"
+  ],
+  "size": {
+    "d": 0.044,
+    "h": 1.3,
+    "w": 1.908
+  },
+  "bbox": {
+    "max": [
+      0.954,
+      2.2,
+      -0.109
+    ],
+    "min": [
+      -0.954,
+      0.9,
+      -0.153
+    ]
+  },
+  "footprint": {
+    "w": 1.908,
+    "d": 0.044,
+    "dx": 0,
+    "dz": -0.131
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "window"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "mount",
+      "kind": "attach",
+      "x": 0,
+      "y": 0.9,
+      "z": -0.105
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "shutter": "#9DCBB0",
+    "shutterDark": "#7FB596"
+  },
+  "meta": {
+    "place": "one per window wall (w100 / w150 / w200), same x, y (the level floor), z and yaw as the window module; the pair already carries the 0.9 m sill height"
+  },
+  "tris": 680,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "shutters"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}

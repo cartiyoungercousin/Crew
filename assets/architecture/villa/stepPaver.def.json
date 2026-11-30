@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "villa/stepPaver",
+  "set": "villa",
+  "module": "stepPaver",
+  "kind": "attach",
+  "class": "facade",
+  "description": "Stepping paver 0.8 x 0.5 m (origin = centre on the terrain, top 5 cm above it): a pale stone slab with a darker edge, laid in a staggered line across the lawn",
+  "model": "architecture/villa/stepPaver",
+  "size": {
+    "d": 0.5,
+    "h": 0.058,
+    "w": 0.8
+  },
+  "bbox": {
+    "max": [
+      0.4,
+      -0.242,
+      0.25
+    ],
+    "min": [
+      -0.4,
+      -0.3,
+      -0.25
+    ]
+  },
+  "footprint": {
+    "w": 0.8,
+    "d": 0.5,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "terrain"
+      ],
+      "id": "ground",
+      "kind": "attach",
+      "x": 0,
+      "y": -0.3,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": -0.3,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "stoneA": "#CBC6C0",
+    "stoneB": "#B9B4B0"
+  },
+  "meta": {
+    "place": "on the lawn, y = 0: a staggered line of 5 to 8 across the front yard from the stoop (yaw +-4 degrees alternating, 1.15 m apart, 0.12 m off the line)"
+  },
+  "tris": 46,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "entrance",
+    "path",
+    "decor"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/villa.py"
+  }
+}

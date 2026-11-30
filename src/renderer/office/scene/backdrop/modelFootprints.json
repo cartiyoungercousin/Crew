@@ -1,0 +1,570 @@
+{
+ "environment/vignettes/balloon-kid/balloon-kid": {
+  "x0": -0.973,
+  "x1": 0.434,
+  "z0": -0.169,
+  "z1": 0.095,
+  "h": 1.092,
+  "down": 0
+ },
+ "environment/vignettes/balloon/balloon": {
+  "x0": -1.172,
+  "x1": 1.236,
+  "z0": -1.187,
+  "z1": 1.187,
+  "h": 4.111,
+  "down": 0
+ },
+ "environment/vignettes/blimp/blimp": {
+  "x0": -0.726,
+  "x1": 0.711,
+  "z0": -1.996,
+  "z1": 2.025,
+  "h": 1.979,
+  "down": 0
+ },
+ "environment/vignettes/bridge/bridge": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -2.313,
+  "z1": 2.313,
+  "h": 1.325,
+  "down": 0
+ },
+ "environment/vignettes/bus/bus": {
+  "x0": -0.932,
+  "x1": 0.932,
+  "z0": -2.357,
+  "z1": 2.405,
+  "h": 1.7,
+  "down": 0
+ },
+ "environment/vignettes/car-sedan/car-sedan": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.275,
+  "z1": 1.282,
+  "h": 1.176,
+  "down": 0
+ },
+ "environment/vignettes/car-sports/car-sports": {
+  "x0": -0.65,
+  "x1": 0.65,
+  "z0": -1.425,
+  "z1": 1.435,
+  "h": 0.979,
+  "down": 0
+ },
+ "environment/vignettes/car-suv/car-suv": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.35,
+  "z1": 1.361,
+  "h": 1.126,
+  "down": 0
+ },
+ "environment/vignettes/car-taxi/car-taxi": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.375,
+  "z1": 1.389,
+  "h": 1.378,
+  "down": 0
+ },
+ "environment/vignettes/cars/delivery": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.65,
+  "z1": 1.6,
+  "h": 1.65,
+  "down": 0
+ },
+ "environment/vignettes/cars/firetruck": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.7,
+  "z1": 1.7,
+  "h": 1.7,
+  "down": 0
+ },
+ "environment/vignettes/cars/garbage-truck": {
+  "x0": -0.8,
+  "x1": 0.8,
+  "z0": -1.7,
+  "z1": 1.75,
+  "h": 1.6,
+  "down": 0
+ },
+ "environment/vignettes/cars/hatchback-sports": {
+  "x0": -0.65,
+  "x1": 0.65,
+  "z0": -1.45,
+  "z1": 1.4,
+  "h": 1.1,
+  "down": 0
+ },
+ "environment/vignettes/cars/police": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.55,
+  "z1": 1.55,
+  "h": 1.3,
+  "down": 0
+ },
+ "environment/vignettes/cars/sedan": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.3,
+  "z1": 1.25,
+  "h": 1.3,
+  "down": 0
+ },
+ "environment/vignettes/cars/sedan-sports": {
+  "x0": -0.65,
+  "x1": 0.65,
+  "z0": -1.3,
+  "z1": 1.25,
+  "h": 1.1,
+  "down": 0
+ },
+ "environment/vignettes/cars/suv": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.35,
+  "z1": 1.35,
+  "h": 1.3,
+  "down": 0
+ },
+ "environment/vignettes/cars/taxi": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.4,
+  "z1": 1.35,
+  "h": 1.5,
+  "down": 0
+ },
+ "environment/vignettes/cars/tractor": {
+  "x0": -0.671,
+  "x1": 0.671,
+  "z0": -1.101,
+  "z1": 1.101,
+  "h": 1.602,
+  "down": 0
+ },
+ "environment/vignettes/cars/truck": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.5,
+  "z1": 1.45,
+  "h": 1.3,
+  "down": 0
+ },
+ "environment/vignettes/cars/van": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.4,
+  "z1": 1.35,
+  "h": 1.35,
+  "down": 0
+ },
+ "environment/vignettes/cow/cow": {
+  "x0": -0.184,
+  "x1": 0.184,
+  "z0": -0.75,
+  "z1": 0.75,
+  "h": 0.842,
+  "down": 0
+ },
+ "environment/vignettes/dog-walker/dog-walker": {
+  "x0": -0.509,
+  "x1": 0.412,
+  "z0": -0.113,
+  "z1": 1.164,
+  "h": 1.058,
+  "down": 0
+ },
+ "environment/vignettes/elephant/elephant": {
+  "x0": -0.787,
+  "x1": 0.787,
+  "z0": -0.957,
+  "z1": 1.217,
+  "h": 1.513,
+  "down": 0
+ },
+ "environment/vignettes/ferris-wheel/ferris-wheel": {
+  "x0": -1.797,
+  "x1": 1.794,
+  "z0": -0.406,
+  "z1": 0.487,
+  "h": 3.647,
+  "down": 0
+ },
+ "environment/vignettes/giraffe/giraffe": {
+  "x0": -0.357,
+  "x1": 0.381,
+  "z0": -0.957,
+  "z1": 1.263,
+  "h": 3.475,
+  "down": 0
+ },
+ "environment/vignettes/horse/horse": {
+  "x0": -0.209,
+  "x1": 0.209,
+  "z0": -0.75,
+  "z1": 0.75,
+  "h": 1.122,
+  "down": 0
+ },
+ "environment/vignettes/jogger/jogger": {
+  "x0": -0.412,
+  "x1": 0.412,
+  "z0": -0.101,
+  "z1": 0.091,
+  "h": 1.042,
+  "down": 0
+ },
+ "environment/vignettes/juggler/juggler": {
+  "x0": -0.412,
+  "x1": 0.412,
+  "z0": -0.106,
+  "z1": 0.123,
+  "h": 1.144,
+  "down": 0
+ },
+ "environment/vignettes/llama/llama": {
+  "x0": -0.17,
+  "x1": 0.17,
+  "z0": -0.531,
+  "z1": 0.531,
+  "h": 1.266,
+  "down": 0
+ },
+ "environment/vignettes/mail-carrier/mail-carrier": {
+  "x0": -0.452,
+  "x1": 0.452,
+  "z0": -0.125,
+  "z1": 0.125,
+  "h": 1.079,
+  "down": 0
+ },
+ "environment/vignettes/marshal/marshal": {
+  "x0": -0.62,
+  "x1": 0.62,
+  "z0": -0.108,
+  "z1": 0.083,
+  "h": 1.088,
+  "down": 0
+ },
+ "environment/vignettes/person/person": {
+  "x0": -0.452,
+  "x1": 0.452,
+  "z0": -0.108,
+  "z1": 0.078,
+  "h": 1.079,
+  "down": 0
+ },
+ "environment/vignettes/pig/pig": {
+  "x0": -0.137,
+  "x1": 0.137,
+  "z0": -0.406,
+  "z1": 0.406,
+  "h": 0.381,
+  "down": 0
+ },
+ "environment/vignettes/pug/pug": {
+  "x0": -0.091,
+  "x1": 0.091,
+  "z0": -0.219,
+  "z1": 0.219,
+  "h": 0.332,
+  "down": 0
+ },
+ "environment/vignettes/runway-light/runway-light": {
+  "x0": -0.15,
+  "x1": 0.15,
+  "z0": -0.15,
+  "z1": 0.15,
+  "h": 0.331,
+  "down": 0
+ },
+ "environment/vignettes/sailboat/sailboat": {
+  "x0": -0.425,
+  "x1": 0.425,
+  "z0": -1.22,
+  "z1": 1.067,
+  "h": 3.082,
+  "down": 0
+ },
+ "environment/vignettes/sheep/sheep": {
+  "x0": -0.147,
+  "x1": 0.147,
+  "z0": -0.391,
+  "z1": 0.391,
+  "h": 0.575,
+  "down": 0
+ },
+ "environment/vignettes/tent/tent": {
+  "x0": -1.312,
+  "x1": 1.312,
+  "z0": -1.312,
+  "z1": 1.312,
+  "h": 2.512,
+  "down": 0
+ },
+ "environment/vignettes/toy-plane/toy-plane": {
+  "x0": -1.742,
+  "x1": 1.742,
+  "z0": -1.759,
+  "z1": 1.333,
+  "h": 1.629,
+  "down": 0
+ },
+ "environment/vignettes/train/train": {
+  "x0": -0.55,
+  "x1": 0.553,
+  "z0": -3.266,
+  "z1": 3.881,
+  "h": 1.811,
+  "down": 0
+ },
+ "environment/vignettes/ufo/ufo": {
+  "x0": -1.025,
+  "x1": 1.025,
+  "z0": -1.028,
+  "z1": 1.021,
+  "h": 2.652,
+  "down": 0
+ },
+ "environment/vignettes/van-delivery/van-delivery": {
+  "x0": -0.75,
+  "x1": 0.75,
+  "z0": -1.625,
+  "z1": 1.639,
+  "h": 1.533,
+  "down": 0
+ },
+ "environment/vignettes/whale/whale": {
+  "x0": -0.719,
+  "x1": 1.031,
+  "z0": -2,
+  "z1": 1.625,
+  "h": 1.094,
+  "down": 0
+ },
+ "environment/vignettes/zebra/zebra": {
+  "x0": -0.191,
+  "x1": 0.191,
+  "z0": -0.687,
+  "z1": 0.687,
+  "h": 1.053,
+  "down": 0
+ },
+ "proc:bat": {
+  "x0": -0.63,
+  "x1": 0.63,
+  "z0": -0.14,
+  "z1": 0.13,
+  "h": 0.911,
+  "down": 0
+ },
+ "proc:bird": {
+  "x0": -0.842,
+  "x1": 0.842,
+  "z0": -0.223,
+  "z1": 0.345,
+  "h": 1.091,
+  "down": 0
+ },
+ "proc:butterfly": {
+  "x0": -0.34,
+  "x1": 0.34,
+  "z0": -0.2,
+  "z1": 0.2,
+  "h": 0.541,
+  "down": 0
+ },
+ "proc:butterfly-b": {
+  "x0": -0.34,
+  "x1": 0.34,
+  "z0": -0.2,
+  "z1": 0.2,
+  "h": 0.541,
+  "down": 0
+ },
+ "proc:butterfly-c": {
+  "x0": -0.34,
+  "x1": 0.34,
+  "z0": -0.2,
+  "z1": 0.2,
+  "h": 0.541,
+  "down": 0
+ },
+ "proc:campfire": {
+  "x0": -0.467,
+  "x1": 0.467,
+  "z0": -0.458,
+  "z1": 0.458,
+  "h": 0.647,
+  "down": 0.012
+ },
+ "proc:cyclist": {
+  "x0": -0.114,
+  "x1": 0.117,
+  "z0": -0.522,
+  "z1": 0.522,
+  "h": 1.033,
+  "down": 0.02
+ },
+ "proc:cyclist-b": {
+  "x0": -0.114,
+  "x1": 0.117,
+  "z0": -0.522,
+  "z1": 0.522,
+  "h": 1.033,
+  "down": 0.02
+ },
+ "proc:cyclist-c": {
+  "x0": -0.114,
+  "x1": 0.117,
+  "z0": -0.522,
+  "z1": 0.522,
+  "h": 1.033,
+  "down": 0.02
+ },
+ "proc:cyclist-courier": {
+  "x0": -0.125,
+  "x1": 0.125,
+  "z0": -0.522,
+  "z1": 0.522,
+  "h": 1.033,
+  "down": 0.02
+ },
+ "proc:drone": {
+  "x0": -0.487,
+  "x1": 0.487,
+  "z0": -0.43,
+  "z1": 0.43,
+  "h": 0.536,
+  "down": 0
+ },
+ "proc:duck": {
+  "x0": -0.606,
+  "x1": 0.594,
+  "z0": -0.634,
+  "z1": 1,
+  "h": 1.279,
+  "down": 0
+ },
+ "proc:goose": {
+  "x0": -1.04,
+  "x1": 1.04,
+  "z0": -0.304,
+  "z1": 0.67,
+  "h": 1.18,
+  "down": 0
+ },
+ "proc:helicopter": {
+  "x0": -1.36,
+  "x1": 1.338,
+  "z0": -1.8,
+  "z1": 1.436,
+  "h": 1.446,
+  "down": 0
+ },
+ "proc:kayak": {
+  "x0": -0.872,
+  "x1": 0.872,
+  "z0": -1.28,
+  "z1": 1.28,
+  "h": 0.859,
+  "down": 0.063
+ },
+ "proc:kayak-b": {
+  "x0": -0.872,
+  "x1": 0.872,
+  "z0": -1.28,
+  "z1": 1.28,
+  "h": 0.859,
+  "down": 0.063
+ },
+ "proc:kite": {
+  "x0": -0.329,
+  "x1": 0.3,
+  "z0": -1.523,
+  "z1": 0.146,
+  "h": 1.936,
+  "down": 0
+ },
+ "proc:paper-boat": {
+  "x0": -0.2,
+  "x1": 0.2,
+  "z0": -0.55,
+  "z1": 0.55,
+  "h": 0.78,
+  "down": 0
+ },
+ "proc:paper-plane": {
+  "x0": -0.55,
+  "x1": 0.55,
+  "z0": -1.1,
+  "z1": 0.9,
+  "h": 0.25,
+  "down": 0.05
+ },
+ "proc:parachute": {
+  "x0": -1.012,
+  "x1": 0.985,
+  "z0": -0.95,
+  "z1": 0.995,
+  "h": 3.079,
+  "down": 0
+ },
+ "proc:rowboat": {
+  "x0": -0.47,
+  "x1": 0.47,
+  "z0": -1,
+  "z1": 1.27,
+  "h": 1.205,
+  "down": 0.06
+ },
+ "proc:snowman": {
+  "x0": -0.8,
+  "x1": 0.8,
+  "z0": -0.78,
+  "z1": 0.78,
+  "h": 3.24,
+  "down": 0
+ },
+ "proc:swan": {
+  "x0": -0.43,
+  "x1": 0.421,
+  "z0": -0.866,
+  "z1": 0.733,
+  "h": 1.558,
+  "down": 0
+ },
+ "proc:umbrella-walker": {
+  "x0": -0.318,
+  "x1": 0.801,
+  "z0": -0.505,
+  "z1": 0.605,
+  "h": 1.81,
+  "down": 0.035
+ },
+ "proc:umbrella-walker-b": {
+  "x0": -0.318,
+  "x1": 0.801,
+  "z0": -0.505,
+  "z1": 0.605,
+  "h": 1.81,
+  "down": 0.035
+ },
+ "proc:umbrella-walker-c": {
+  "x0": -0.318,
+  "x1": 0.801,
+  "z0": -0.505,
+  "z1": 0.605,
+  "h": 1.81,
+  "down": 0.035
+ }
+}

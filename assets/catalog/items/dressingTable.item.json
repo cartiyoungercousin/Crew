@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "dressingTable",
+  "name": "Dressing Table",
+  "category": "storage",
+  "price": {
+    "currency": "beans",
+    "amount": 390
+  },
+  "comfort": 7,
+  "def": "dressingTable",
+  "footprint": {
+    "w": 1.25,
+    "d": 1
+  },
+  "height": 0.72,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "blush",
+      "name": "Blush",
+      "swatch": "#F3C2B8"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "#A9C3A0"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "bedroom",
+    "cozy"
+  ],
+  "thumbnail": "ui/catalog/dressingTable",
+  "license": "Crew-Original"
+}

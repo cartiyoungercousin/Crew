@@ -1,0 +1,25 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 2.2,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "openShelving"
+  },
+  "note": "Open Shelving: built in code (house/world/catalog), 2 x 0.5 x 2.2 m (w x d x h), front is +z. Five boards in a black metal frame: books, bowls, vases and a trailing plant."
+}

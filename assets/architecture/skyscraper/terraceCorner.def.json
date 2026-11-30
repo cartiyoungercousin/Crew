@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "skyscraper/terraceCorner",
+  "set": "skyscraper",
+  "module": "terraceCorner",
+  "kind": "ledge",
+  "class": "large",
+  "description": "Setback terrace outside corner 2.2 x 2.2 m with a small round tree in a planter (runs leave along +x and +z)",
+  "model": "architecture/skyscraper/terraceCorner",
+  "lods": [
+    "architecture/skyscraper/terraceCorner.lod1",
+    "architecture/skyscraper/terraceCorner.lod2"
+  ],
+  "size": {
+    "d": 2.6912,
+    "h": 3.8375,
+    "w": 2.7947
+  },
+  "bbox": {
+    "max": [
+      0,
+      2.9375,
+      0
+    ],
+    "min": [
+      -2.7947,
+      -0.9,
+      -2.6912
+    ]
+  },
+  "footprint": {
+    "w": 2.795,
+    "d": 2.691,
+    "dx": -1.397,
+    "dz": -1.346
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "terrace"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "run+x",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "terrace"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "run+z",
+      "kind": "run",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "tree": {
+      "virtual": true,
+      "x": -1.96,
+      "y": 0.5,
+      "yaw": 0,
+      "z": -1.96
+    }
+  },
+  "materials": {
+    "cream": "#F8EBD3",
+    "leafA": "#8CC98A",
+    "leafB": "#5FA873",
+    "soil": "#8A5A3B",
+    "terra": "#E0906A",
+    "timber": "#D9A877"
+  },
+  "tris": 948,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "terrace",
+    "setback",
+    "corner",
+    "tree"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/skyscraper.py"
+  }
+}

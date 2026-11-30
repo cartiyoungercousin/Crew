@@ -1,0 +1,32 @@
+{
+  "model": "environment/pillowLong/pillowLong",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carpet": "#F6C9B8",
+    "carpet_sky": "#74B9E8",
+    "carpet_mint": "#7CC9A2",
+    "carpet_butter": "#E8C547",
+    "carpet_rose": "#EE8FB8",
+    "carpet_lilac": "#C19BE0"
+  },
+  "height": 0.4,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "pillowLong"
+  },
+  "note": "Long Pillow: Kenney Furniture Kit model, scaled to 0.7 x 0.16 x 0.402 m (w x d x h), front is +z."
+}

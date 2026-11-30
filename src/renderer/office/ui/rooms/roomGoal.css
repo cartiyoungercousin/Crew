@@ -1,0 +1,126 @@
+/* A room's goal line and soft daily budget meter (Board top, room tabs) */
+
+.rg-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+  min-height: var(--h-compact);
+  padding: var(--sp-1) var(--sp-3);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-panel);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+/* the target mark sits close to the words it marks */
+.rg-row > .icon {
+  color: var(--c-text-3);
+}
+.rg-goal {
+  display: inline-flex;
+  gap: var(--sp-2);
+  align-items: center;
+  max-width: 100%;
+  margin-inline-start: calc(var(--sp-2) * -1);
+  padding: 0 var(--sp-2);
+  color: var(--c-text);
+  text-align: left;
+  white-space: normal;
+}
+.rg-goal .icon {
+  opacity: 0.55;
+}
+.rg-placeholder,
+.rg-none {
+  color: var(--c-text-3);
+}
+.rg-meter {
+  display: inline-flex;
+  gap: var(--sp-2);
+  align-items: center;
+  margin-left: auto;
+}
+.rg-bar {
+  display: inline-block;
+  width: calc(var(--sp-7) * 2);
+  height: 6px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--c-sunken);
+  box-shadow: inset 0 0 0 var(--border-hair) var(--c-border);
+}
+.rg-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--c-text-3);
+}
+.rg-meter[data-level='near'] .rg-fill {
+  background: var(--st-waiting);
+}
+.rg-meter[data-level='over'] .rg-fill {
+  background: var(--st-error);
+}
+.rg-mark {
+  display: inline-flex;
+  gap: var(--sp-1);
+  align-items: center;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-pill);
+  font: var(--type-micro);
+  white-space: nowrap;
+}
+.rg-mark[data-level='near'] {
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+}
+.rg-mark[data-level='over'] {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+  box-shadow: inset 0 0 0 var(--border-hair) var(--st-error-deep);
+  font-weight: 700;
+}
+.rg-editing {
+  align-items: flex-end;
+}
+.rg-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.rg-field-goal {
+  flex: 1 1 18rem;
+}
+.rg-field-budget {
+  flex: 0 0 9rem;
+}
+.rg-label {
+  color: var(--c-text-3);
+  font: var(--type-micro);
+}
+.rg-help {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--c-text-3);
+}
+.rg-problem {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--st-error-deep);
+}
+@media (forced-colors: active) {
+  .rg-mark {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* the lobby card: the goal as a quiet second line under the folder */
+.rg-lobby-goal {
+  display: block;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

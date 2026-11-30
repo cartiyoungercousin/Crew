@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "flowerRed",
+  "name": "Red Tulip",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 20
+  },
+  "comfort": 2,
+  "def": "flowerRed",
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "height": 0.5,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "flowers"
+  ],
+  "thumbnail": "ui/catalog/flowerRed",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

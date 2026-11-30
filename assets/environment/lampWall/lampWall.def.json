@@ -1,0 +1,33 @@
+{
+  "model": "environment/lampWall/lampWall",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.25,
+    "dz": 0.133
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "lamp": "#FFE3AE",
+    "metal": "#DCD6CC"
+  },
+  "emissive": [
+    "lamp"
+  ],
+  "height": 0.16,
+  "mountY": 1.6,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "lampWall"
+  },
+  "note": "Wall Lamp: Kenney Furniture Kit model, scaled to 0.4 x 0.265 x 0.164 m (w x d x h), front is +z."
+}

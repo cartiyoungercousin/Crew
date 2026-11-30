@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "bushLarge",
+  "name": "Leafy Bush",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 60
+  },
+  "comfort": 4,
+  "def": "bushLarge",
+  "footprint": {
+    "w": 1.25,
+    "d": 1
+  },
+  "height": 0.71,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "bushes"
+  ],
+  "thumbnail": "ui/catalog/bushLarge",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

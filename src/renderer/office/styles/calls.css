@@ -1,0 +1,235 @@
+
+
+.sl-ring {
+  display: inline-flex;
+  flex: none;
+  margin-right: 2px;
+  color: var(--st-waiting-deep);
+  transform-origin: 50% 60%;
+  animation: call-ring var(--dur-pulse) var(--ease-standard) infinite;
+}
+.sl-ring .icon {
+  display: block;
+}
+.label-layer[data-scene='night'] .sl-ring {
+  color: var(--st-waiting);
+}
+@keyframes call-ring {
+  0%,
+  60%,
+  100% {
+    transform: rotate(0deg);
+  }
+  10%,
+  30%,
+  50% {
+    transform: rotate(-14deg);
+  }
+  20%,
+  40% {
+    transform: rotate(14deg);
+  }
+}
+
+.call-card {
+  position: absolute;
+  top: calc(var(--hud-top) + var(--hud-height) + var(--sp-3));
+  left: 50%;
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: min(360px, calc(100% - var(--sp-6)));
+  box-sizing: border-box;
+  padding: var(--pad-card);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  color: var(--c-text);
+  font: var(--type-body);
+  transform: translateX(-50%);
+  pointer-events: auto;
+  animation: call-card-in var(--dur-base) var(--ease-enter) backwards;
+}
+@keyframes call-card-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, calc(var(--sp-2) * -1));
+  }
+}
+.call-card[data-severity='critical'] {
+  border-color: var(--st-error);
+}
+.call-card-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-field);
+}
+.call-card-glyph {
+  display: inline-flex;
+  color: var(--st-waiting-deep);
+}
+.call-card[data-severity='critical'] .call-card-glyph {
+  color: var(--st-error-deep);
+}
+.call-card-title {
+  flex: 1;
+}
+.call-card-more {
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.call-card-text {
+  margin: 0;
+  font: var(--type-ui);
+  overflow-wrap: anywhere;
+}
+.call-card-quote {
+  margin: 0;
+  padding-left: var(--sp-2);
+  border-left: var(--border-w) solid var(--c-border);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  overflow-wrap: anywhere;
+}
+.call-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-2);
+}
+/* the desk-mode overlay: a corner card above the "needs you" strip, a little smaller */
+.call-card[data-compact='true'] {
+  top: auto;
+  right: var(--sp-4);
+  bottom: calc(var(--sp-4) + var(--h-primary) + var(--sp-2));
+  left: auto;
+  width: min(300px, calc(100% - var(--sp-6)));
+  transform: none;
+  animation-name: call-card-in-corner;
+}
+@keyframes call-card-in-corner {
+  from {
+    opacity: 0;
+    transform: translateY(var(--sp-2));
+  }
+}
+
+.call-panel {
+  --accent: var(--accent-fallback);
+  position: absolute;
+  bottom: var(--sp-4);
+  left: var(--sp-4);
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: min(340px, calc(100% - var(--sp-6)));
+  box-sizing: border-box;
+  padding: var(--pad-card);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  color: var(--c-text);
+  font: var(--type-body);
+  pointer-events: auto;
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.call-panel-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.call-panel-dot {
+  flex: none;
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--accent);
+}
+.call-panel-id {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.call-panel-name {
+  overflow: hidden;
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.call-panel-state {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  white-space: nowrap;
+}
+.call-panel-state-text {
+  flex: none;
+  color: var(--c-text);
+  font-weight: 600;
+}
+.call-panel-doing {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--c-text-3);
+  text-overflow: ellipsis;
+}
+.call-panel-reply {
+  display: -webkit-box;
+  max-height: calc(var(--sp-6) * 2);
+  margin: 0;
+  padding: var(--sp-1) var(--sp-2);
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+.call-panel-input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.call-panel-input textarea {
+  width: 100%;
+  resize: none;
+}
+.call-panel-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.call-panel-spacer {
+  flex: 1;
+}
+
+/* an idle label is dimmed; a ringing one is not */
+.status-label[data-ringing='true'][data-idle='true'][data-named='true'] {
+  opacity: 1;
+}
+
+/* the same phone on the desk-mode buddy label */
+.buddy-label .ring {
+  display: inline-block;
+  margin-right: 5px;
+  color: color-mix(in srgb, var(--st-waiting) 70%, var(--c-panel));
+  vertical-align: -2px;
+  transform-origin: 50% 60%;
+  animation: call-ring var(--dur-pulse) var(--ease-standard) infinite;
+}
+.buddy-label .ring .icon {
+  display: block;
+}

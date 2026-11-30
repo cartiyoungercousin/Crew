@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "id": "computerMouse",
+  "name": "Mouse",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 20
+  },
+  "comfort": 0,
+  "def": "computerMouse",
+  "footprint": null,
+  "height": 0.05,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "desk",
+    "tech"
+  ],
+  "thumbnail": "ui/catalog/computerMouse",
+  "license": "CC0-1.0",
+  "ownedByDefault": true
+}

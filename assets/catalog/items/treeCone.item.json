@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "treeCone",
+  "name": "Neat Tree",
+  "category": "plant",
+  "price": {
+    "currency": "beans",
+    "amount": 130
+  },
+  "comfort": 6,
+  "def": "treeCone",
+  "footprint": {
+    "w": 0.75,
+    "d": 1
+  },
+  "height": 2.8,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "yard",
+    "trees"
+  ],
+  "thumbnail": "ui/catalog/treeCone",
+  "license": "CC0-1.0",
+  "rooms": [
+    "yard"
+  ]
+}

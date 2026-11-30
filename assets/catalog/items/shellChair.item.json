@@ -1,0 +1,55 @@
+{
+  "schema": 2,
+  "id": "shellChair",
+  "name": "Shell Lounge Chair",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 390
+  },
+  "comfort": 9,
+  "def": "shellChair",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 1.1,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "linen",
+      "name": "Linen",
+      "swatch": "#E8DCC6"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "swatch": "#4A505C"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "swatch": "#B9623F"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "#7C8455"
+    },
+    {
+      "id": "petrol",
+      "name": "Petrol",
+      "swatch": "#2F5D6E"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "chair",
+    "cozy",
+    "reading"
+  ],
+  "thumbnail": "ui/catalog/shellChair",
+  "license": "Crew-Original",
+  "rest": "sofa"
+}

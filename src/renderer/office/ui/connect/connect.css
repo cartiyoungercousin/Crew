@@ -1,0 +1,179 @@
+/* "Found on this computer" (first-run welcome, New project, Professional setup) */
+.cw {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+.cw-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+.cw-title {
+  margin: 0;
+  font: var(--type-ui);
+  font-weight: 650;
+}
+.cw-help {
+  display: inline-flex;
+  color: var(--c-text-3);
+  cursor: help;
+}
+.cw-note {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-body);
+}
+.cw-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 280px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-md);
+}
+.cw-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.cw-row:first-child {
+  border-top: 0;
+}
+.cw-row[data-on='false'] {
+  background: transparent;
+}
+.cw-row[data-on='true'] {
+  background: var(--c-sunken);
+}
+.cw-pick {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  min-width: 0;
+  cursor: pointer;
+}
+.cw-pick input {
+  flex: none;
+  margin-top: 3px;
+}
+.cw-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.cw-line {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.cw-name {
+  overflow: hidden;
+  font: var(--type-ui);
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cw-engines {
+  flex: none;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.cw-when {
+  flex: none;
+  margin-left: auto;
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+.cw-when[data-active='true'] {
+  color: var(--c-accent, var(--c-text));
+  font-weight: 650;
+}
+.cw-path {
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+.cw-titles {
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cw-tag {
+  flex: none;
+  padding: 0 var(--sp-1);
+  border: var(--border-hair) solid var(--c-line-strong);
+  border-radius: var(--radius-pill);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.cw-more {
+  align-self: flex-start;
+}
+.cw-go {
+  display: flex;
+}
+.cw-connect {
+  flex: 1;
+  min-height: var(--h-primary);
+}
+.cw-hooks,
+.cw-privacy {
+  margin: 0;
+}
+.cw-privacy {
+  color: var(--c-text-3);
+  font: var(--type-small);
+}
+
+/* the other two ways in, below the found list */
+.onb-ways {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.onb-way {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: var(--h-primary);
+}
+.onb-way-open[data-primary='true'] {
+  /* nothing was found: opening a folder is THE way in */
+  font-weight: 650;
+}
+.onb-drop-hint {
+  margin: 0;
+  color: var(--c-text-3);
+  font: var(--type-small);
+  text-align: center;
+}
+.onb-body[data-dropping='true'],
+.cw-drop[data-dropping='true'] {
+  outline: 2px dashed var(--c-line-strong);
+  outline-offset: 4px;
+  border-radius: var(--radius-md);
+}
+.cw-drop {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+.cw-modal-block {
+  padding-bottom: var(--sp-3);
+  border-bottom: var(--border-hair) solid var(--c-hairline);
+}

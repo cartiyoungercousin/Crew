@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "velvetPouf",
+  "name": "Velvet Pouf",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 80
+  },
+  "comfort": 3,
+  "def": "velvetPouf",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.42,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "#E79BA8"
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "swatch": "#6E4A7E"
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "swatch": "#D9A33A"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "cozy",
+    "living"
+  ],
+  "thumbnail": "ui/catalog/velvetPouf",
+  "license": "Crew-Original"
+}

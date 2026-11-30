@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "id": "carverChair",
+  "name": "Carver Chair",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 95
+  },
+  "comfort": 3,
+  "def": "carverChair",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 1.15,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "swatch": "#A8643A"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "chair",
+    "dining"
+  ],
+  "thumbnail": "ui/catalog/carverChair",
+  "license": "Crew-Original"
+}

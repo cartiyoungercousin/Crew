@@ -1,0 +1,147 @@
+# electron-builder configuration for Crew.
+
+appId: com.crew.app
+productName: Crew
+copyright: Copyright (c) Crew contributors
+directories:
+  output: release
+  buildResources: build
+
+# Nothing is published and nothing phones home: no auto-update, no publish target
+publish: null
+
+# Use the Electron that is already in node_modules (same version as `npm run dev`, no download).
+electronDist: node_modules/electron/dist
+# Only English strings are needed; this drops the other Chromium language packs.
+electronLanguages:
+  - en-US
+
+# better-sqlite3 ships ready-made N-API binaries (prebuilds/), so there is nothing to compile.
+npmRebuild: false
+nodeGypRebuild: false
+buildDependenciesFromSource: false
+
+# Smaller installer (slower to build, same speed to install). LZMA over the whole payload.
+compression: maximum
+
+asar: true
+
+# what goes into app.asar
+files:
+  - out/**/*
+  - package.json
+  - '!node_modules/!(better-sqlite3)/**'
+  - '!node_modules/better-sqlite3/{deps,src}/**'
+  - '!**/*.map'
+
+asarUnpack:
+  # The native SQLite binary (Electron also unpacks .node files by itself; this makes it explicit).
+  - node_modules/better-sqlite3/prebuilds/**
+  # The hook scripts. The Claude Code CLI starts them through Electron-as-Node from a shell.
+  - out/main/hook/*.js
+  - package.json
+
+# assets/ is big (music, characters, animations)
+extraResources:
+  - from: assets
+    to: assets
+    filter:
+      - '**/*'
+      - '!incoming/**'
+  # The window icon (icon.ico on Windows, icon.png elsewhere)
+  - from: resources/icons
+    to: icons
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  # The multi-size icon (16 to 256 px, made by `npm run icon`)
+  icon: build/icon.ico
+  signAndEditExecutable: true
+  files:
+    - out/**/*
+    - package.json
+    - '!node_modules/!(better-sqlite3)/**'
+    - '!node_modules/better-sqlite3/{deps,src}/**'
+    - '!node_modules/better-sqlite3/prebuilds/!(win32-x64.node)'
+    - '!**/*.map'
+nsis:
+  oneClick: false
+  perMachine: false # per-user install into %LOCALAPPDATA%\Programs\Crew
+  allowElevation: false # never asks for administrator rights
+  allowToChangeInstallationDirectory: true
+  createStartMenuShortcut: true
+  # No desktop shortcut by default
+  createDesktopShortcut: false
+  shortcutName: Crew
+  # The installer, the uninstaller and the installer's header all show the app icon (the same
+  # multi-size .ico)
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  runAfterFinish: true
+  deleteAppDataOnUninstall: false
+  include: build/installer.nsh
+  artifactName: Crew-Setup-${version}.${ext}
+
+appx:
+  displayName: Crew
+  applicationId: Crew
+  backgroundColor: '#F6E7D0'
+  languages:
+    - en-US
+  # Windows 10 1809 is the oldest version Electron 45 runs on; tested on Windows 11 24H2.
+  minVersion: 10.0.17763.0
+  maxVersionTested: 10.0.26100.0
+  customExtensionsPath: build/appx/extensions.xml
+  artifactName: Crew-Store-${version}.${ext}
+
+mac:
+  target:
+    - target: dmg
+    - target: zip
+  icon: build/icon.png
+  category: public.app-category.developer-tools
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  extendInfo:
+    NSMicrophoneUsageDescription: Crew uses the microphone only while you hold the push-to-talk key, to type what you say. Audio is transcribed on this computer and never sent anywhere.
+    # agents work in project folders
+    NSDocumentsFolderUsageDescription: Crew opens the project folders you connect, so your agents can work in them.
+    NSDesktopFolderUsageDescription: Crew opens the project folders you connect, so your agents can work in them.
+    NSDownloadsFolderUsageDescription: Crew opens the project folders you connect, so your agents can work in them.
+  # crew://invite links (multiplayer).
+  protocols:
+    - name: Crew invite
+      schemes:
+        - crew
+  files:
+    - out/**/*
+    - package.json
+    - '!node_modules/!(better-sqlite3)/**'
+    - '!node_modules/better-sqlite3/{deps,src}/**'
+    - '!node_modules/better-sqlite3/prebuilds/!(darwin-arm64.node|darwin-x64.node)'
+    - '!**/*.map'
+  # notarization needs an Apple Developer account: off until there is one
+  notarize: false
+  artifactName: Crew-${version}-${arch}.${ext}
+dmg:
+  sign: false
+
+linux:
+  target:
+    - AppImage
+  icon: build/icon.png
+  category: Development
+  files:
+    - out/**/*
+    - package.json
+    - '!node_modules/!(better-sqlite3)/**'
+    - '!node_modules/better-sqlite3/{deps,src}/**'
+    - '!node_modules/better-sqlite3/prebuilds/!(linux-x64.node|linux-arm64.node)'
+    - '!**/*.map'
+  artifactName: Crew-${version}-${arch}.${ext}

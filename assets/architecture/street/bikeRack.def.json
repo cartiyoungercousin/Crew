@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "street/bikeRack",
+  "set": "street",
+  "module": "bikeRack",
+  "kind": "furniture",
+  "class": "module",
+  "description": "Bike rack 1.8 m: three steel staples on a base rail with a coral bicycle parked in it",
+  "model": "architecture/street/bikeRack",
+  "size": {
+    "d": 1.9,
+    "h": 0.96,
+    "w": 1.664
+  },
+  "bbox": {
+    "max": [
+      0.832,
+      0.96,
+      0.95
+    ],
+    "min": [
+      -0.832,
+      0,
+      -0.95
+    ]
+  },
+  "footprint": {
+    "w": 1.664,
+    "d": 1.9,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "sidewalk",
+        "lot"
+      ],
+      "id": "base",
+      "kind": "plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "use": {
+      "x": 0,
+      "y": 0,
+      "yaw": 3.1416,
+      "z": 0.95
+    }
+  },
+  "materials": {
+    "frame": "#F28B82",
+    "seat": "#A9794F",
+    "steel": "#6B6678",
+    "tyre": "#3F3B49"
+  },
+  "tris": 792,
+  "budget": {
+    "class": "module",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "street",
+    "bike"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/street.py"
+  }
+}

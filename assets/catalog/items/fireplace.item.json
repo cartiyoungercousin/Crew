@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "fireplace",
+  "name": "Stone Fireplace",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 780
+  },
+  "comfort": 14,
+  "def": "fireplace",
+  "footprint": {
+    "w": 1.75,
+    "d": 0.75
+  },
+  "height": 1.6,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "house",
+  "tags": [
+    "cozy",
+    "living",
+    "useful"
+  ],
+  "thumbnail": "ui/catalog/fireplace",
+  "license": "Crew-Original"
+}

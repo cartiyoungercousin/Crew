@@ -1,0 +1,34 @@
+{
+  "schema": 2,
+  "id": "golfCart",
+  "name": "Golf Cart",
+  "category": "car",
+  "price": {
+    "currency": "beans",
+    "amount": 1600
+  },
+  "comfort": 2,
+  "def": "golfCart",
+  "footprint": {
+    "w": 1.25,
+    "d": 2.5
+  },
+  "height": 1.85,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "villa",
+  "tags": [
+    "car",
+    "vehicle",
+    "garage",
+    "yard"
+  ],
+  "thumbnail": "ui/catalog/golfCart",
+  "license": "Crew-Original",
+  "rooms": [
+    "garage",
+    "yard"
+  ],
+  "maxPerHome": 2
+}

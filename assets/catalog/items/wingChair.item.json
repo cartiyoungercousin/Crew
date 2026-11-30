@@ -1,0 +1,50 @@
+{
+  "schema": 2,
+  "id": "wingChair",
+  "name": "Wing Chair",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 360
+  },
+  "comfort": 9,
+  "def": "wingChair",
+  "footprint": {
+    "w": 1,
+    "d": 1
+  },
+  "height": 1.2,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "swatch": "#A8643A"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "chair",
+    "cozy",
+    "reading"
+  ],
+  "thumbnail": "ui/catalog/wingChair",
+  "license": "Crew-Original",
+  "rest": "sofa"
+}

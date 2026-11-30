@@ -1,0 +1,39 @@
+{
+  "model": "environment/cabinetBedDrawer/cabinetBedDrawer",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 0.6542,
+      "yaw": 3.1416
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "_defaultMat": "#FBF1E1",
+    "metal": "#DCD6CC",
+    "wood": "#D9A877",
+    "wood_terracotta": "#E0906A",
+    "wood_sky": "#74B9E8",
+    "wood_mint": "#7CC9A2",
+    "wood_darkWood": "#A9794F"
+  },
+  "height": 0.5,
+  "source": {
+    "pack": "Kenney Furniture Kit",
+    "license": "CC0-1.0",
+    "model": "cabinetBedDrawer"
+  },
+  "note": "Nightstand: Kenney Furniture Kit model, scaled to 0.5 x 0.408 x 0.495 m (w x d x h), front is +z."
+}

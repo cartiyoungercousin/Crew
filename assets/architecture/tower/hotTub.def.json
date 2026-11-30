@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "tower/hotTub",
+  "set": "tower",
+  "module": "hotTub",
+  "kind": "roofGear",
+  "class": "facade",
+  "description": "Cedar hot tub 2 m: staves, a cream rim, steps, warm water (the hot-tub socket of the terrace; anchor `soak`)",
+  "model": "architecture/tower/hotTub",
+  "lods": [
+    "architecture/tower/hotTub.lod1",
+    "architecture/tower/hotTub.lod2"
+  ],
+  "size": {
+    "d": 3.01,
+    "h": 0.89,
+    "w": 2.1
+  },
+  "bbox": {
+    "max": [
+      1.05,
+      0.89,
+      1.68
+    ],
+    "min": [
+      -1.05,
+      0,
+      -1.33
+    ]
+  },
+  "footprint": {
+    "w": 2.1,
+    "d": 3.01,
+    "dx": 0,
+    "dz": 0.175
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "deck"
+      ],
+      "id": "deck",
+      "kind": "roof-plant",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "soak": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.62,
+      "yaw": 0,
+      "z": 0
+    },
+    "step": {
+      "virtual": true,
+      "x": 0,
+      "y": 0.46,
+      "yaw": 3.1416,
+      "z": 1.53
+    }
+  },
+  "emissive": [
+    "water"
+  ],
+  "materials": {
+    "cedar": "#D9A877",
+    "cedarD": "#B98450",
+    "steelL": "#4E4C63",
+    "trim": "#FFF9EE",
+    "water": "#6FC6DD"
+  },
+  "meta": {
+    "attach": {
+      "covers": "a 2.4 x 3 m patch of the terrace (steps toward +z)",
+      "level": "roof"
+    }
+  },
+  "tris": 458,
+  "budget": {
+    "class": "facade",
+    "tris": 1500,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "hotTub",
+    "cedar",
+    "socket"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/tower.py"
+  }
+}

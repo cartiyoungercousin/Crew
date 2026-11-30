@@ -1,0 +1,40 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2,
+    "d": 1.25
+  },
+  "anchors": {
+    "seats": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0.95,
+        "yaw": 3.142
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": -0.95,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 0.755,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "partnersDesk"
+  },
+  "note": "Partners' Desk: built in code (house/world/catalog), 2 x 1.25 x 0.755 m (w x d x h), front is +z. A leather top, drawers on both sides and a chair at each: two agents work face to face."
+}

@@ -1,0 +1,41 @@
+{
+  "model": "environment/quiltBasket/quiltBasket",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "butter": "#E8C547",
+    "coral": "#F28B82",
+    "mint": "#7CC9A2",
+    "quilt": "#F6EBD8",
+    "sky": "#74B9E8",
+    "weaveA": "#D9A877",
+    "weaveB": "#C99B68",
+    "coral_rose": "#EE8FB8",
+    "butter_rose": "#F6B26B",
+    "coral_cool": "#8E9BEA",
+    "butter_cool": "#74B9E8",
+    "sky_cool": "#7CC9A2",
+    "mint_cool": "#C19BE0"
+  },
+  "height": 0.44,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_quilt_basket.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_quilt_basket.py): a woven basket with a folded patchwork quilt."
+}

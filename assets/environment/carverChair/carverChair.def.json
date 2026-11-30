@@ -1,0 +1,33 @@
+{
+  "model": null,
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "anchors": {
+    "seat": {
+      "nominalSeatY": 0.46,
+      "x": 0,
+      "y": 0.46,
+      "z": 0,
+      "yaw": 0
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "height": 1.15,
+  "procedural": true,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "model": "carverChair"
+  },
+  "note": "Carver Chair: built in code (house/world/catalog), 0.5 x 0.5 x 1.15 m (w x d x h), front is +z. A high-backed walnut chair with a padded seat, for a table or a desk."
+}

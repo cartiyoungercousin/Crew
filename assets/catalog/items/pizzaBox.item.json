@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "id": "pizzaBox",
+  "name": "Pizza Box",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 40
+  },
+  "comfort": 1,
+  "def": "pizzaBox",
+  "footprint": {
+    "w": 0.5,
+    "d": 0.5
+  },
+  "height": 0.39,
+  "placeOn": "surface",
+  "walkable": false,
+  "variants": [],
+  "tierUnlock": "cottage",
+  "tags": [
+    "kitchen",
+    "treats"
+  ],
+  "thumbnail": "ui/catalog/pizzaBox",
+  "license": "CC0-1.0"
+}

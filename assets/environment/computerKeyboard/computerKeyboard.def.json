@@ -1,0 +1,17 @@
+{
+  "model": "environment/computerKeyboard/computerKeyboard",
+  "scale": 1.56,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 1.5708,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "metalDark": "#8E8579"
+  }
+}

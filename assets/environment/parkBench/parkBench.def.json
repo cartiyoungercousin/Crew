@@ -1,0 +1,51 @@
+{
+  "model": "environment/parkBench/parkBench",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 0.75
+  },
+  "anchors": {
+    "seats": [
+      {
+        "x": -0.266,
+        "y": 0.456,
+        "z": 0.028,
+        "yaw": 0
+      },
+      {
+        "x": 0.266,
+        "y": 0.456,
+        "z": 0.028,
+        "yaw": 0
+      }
+    ]
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "cap": "#A9794F",
+    "frame": "#4A4A6A",
+    "slat": "#D9A877",
+    "slatB": "#E3B98C",
+    "slat_mint": "#7CC9A2",
+    "slatB_mint": "#A9DDC3",
+    "slat_sky": "#74B9E8",
+    "slatB_sky": "#A8D3F0"
+  },
+  "height": 0.91,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/park_bench.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/park_bench.py): slatted seat and back on slate frames. Seats two (rest: sofa)."
+}

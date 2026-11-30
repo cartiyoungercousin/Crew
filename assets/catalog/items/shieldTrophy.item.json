@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "shieldTrophy",
+  "name": "Shield and Swords",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 190
+  },
+  "comfort": 4,
+  "def": "shieldTrophy",
+  "footprint": {
+    "w": 1.25,
+    "d": 0.25
+  },
+  "height": 1,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall",
+    "castle"
+  ],
+  "thumbnail": "ui/catalog/shieldTrophy",
+  "license": "Crew-Original"
+}

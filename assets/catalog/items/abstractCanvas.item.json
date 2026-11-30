@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "id": "abstractCanvas",
+  "name": "Abstract Canvas",
+  "category": "decor",
+  "price": {
+    "currency": "beans",
+    "amount": 160
+  },
+  "comfort": 4,
+  "def": "abstractCanvas",
+  "footprint": {
+    "w": 1.25,
+    "d": 0.25
+  },
+  "height": 0.9,
+  "placeOn": "wall",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "swatch": "#F08A6E"
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "swatch": "#3C8C8C"
+    },
+    {
+      "id": "meadow",
+      "name": "Meadow",
+      "swatch": "#A9C3A0"
+    }
+  ],
+  "tierUnlock": "cottage",
+  "tags": [
+    "wall art",
+    "art"
+  ],
+  "thumbnail": "ui/catalog/abstractCanvas",
+  "license": "Crew-Original"
+}

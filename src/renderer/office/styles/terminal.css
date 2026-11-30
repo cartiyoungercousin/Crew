@@ -1,0 +1,153 @@
+
+
+/* the ">_" tag: in the chat header and (as .sl-tag) on the head label */
+.terminal-badge,
+.sl-tag {
+  flex: none;
+  display: inline-block;
+  margin-right: var(--sp-1);
+  padding: 0 var(--sp-1);
+  border: var(--border-hair) solid currentColor;
+  border-radius: var(--radius-sm);
+  color: var(--c-text-2);
+  font: var(--type-timer);
+  letter-spacing: var(--tracking-micro);
+}
+.sl-tag {
+  margin: 0;
+  color: var(--accent, var(--accent-fallback));
+}
+
+.readonly-banner {
+  margin: var(--sp-2) var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.readonly-next {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.readonly-next p {
+  margin: 0;
+}
+.continue-in-crew {
+  display: grid;
+  gap: var(--sp-2);
+}
+.continue-box {
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-hair) dashed var(--c-line-strong);
+  border-radius: var(--radius-md);
+  background: var(--c-raised);
+  color: var(--c-text-3);
+  font: var(--type-ui);
+}
+.continue-in-crew .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.chat-input-readonly textarea {
+  width: 100%;
+  opacity: 0.6;
+  cursor: not-allowed;
+  resize: none;
+}
+
+/* the hook installer's preview: what would change in settings.json */
+.hooks-preview {
+  display: grid;
+  gap: var(--sp-2);
+  margin-top: var(--sp-2);
+  padding: var(--sp-3);
+  border: var(--border-w) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-raised);
+}
+.diff-box {
+  max-height: calc(var(--sp-7) * 4);
+  padding: var(--sp-2) var(--sp-3);
+  overflow: auto;
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text);
+  font: var(--type-code);
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+.diff-line[data-kind='add'] {
+  background: var(--st-done-tint);
+  color: var(--st-done-deep);
+}
+.diff-line[data-kind='del'] {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+.diff-line[data-kind='ctx'] {
+  color: var(--c-text-2);
+}
+
+/* What Crew knows about a session: seen from its transcript, name source, team, subagents */
+.external-info {
+  display: grid;
+  gap: var(--sp-1);
+  margin-top: var(--sp-2);
+}
+.external-seen {
+  font: var(--type-small);
+}
+.external-subagents {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding-left: var(--sp-4);
+}
+
+/* The helpers (subagents) of an agent: chat panel list and dashboard dropdown */
+.helpers-list {
+  display: grid;
+  gap: var(--sp-1);
+  margin: var(--sp-2) var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+}
+.helper-line {
+  list-style: none;
+  display: block;
+  border-radius: var(--radius-sm);
+}
+.helper-line[data-highlighted='true'] {
+  background: var(--c-accent-soft, var(--c-sunken));
+  outline: var(--border-w) solid var(--accent, var(--c-border));
+}
+.helper-line[data-state='finished'],
+.helper-line[data-state='failed'] {
+  opacity: 0.75;
+}
+.helper-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--c-text-2);
+}
+.helper-dot[data-state='running'] {
+  background: var(--c-success, var(--c-text-2));
+}
+.helper-dot[data-state='failed'] {
+  background: var(--c-danger, var(--c-text-2));
+}

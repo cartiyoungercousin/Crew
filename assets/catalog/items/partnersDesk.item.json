@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "partnersDesk",
+  "name": "Partners' Desk",
+  "category": "desk",
+  "price": {
+    "currency": "beans",
+    "amount": 760
+  },
+  "comfort": 6,
+  "def": "partnersDesk",
+  "footprint": {
+    "w": 2,
+    "d": 1.25
+  },
+  "height": 0.755,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    },
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "desk",
+    "office"
+  ],
+  "thumbnail": "ui/catalog/partnersDesk",
+  "license": "Crew-Original",
+  "workSpot": {
+    "seats": 2
+  }
+}

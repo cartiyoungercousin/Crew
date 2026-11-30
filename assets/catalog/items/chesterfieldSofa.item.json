@@ -1,0 +1,50 @@
+{
+  "schema": 2,
+  "id": "chesterfieldSofa",
+  "name": "Chesterfield Sofa",
+  "category": "seating",
+  "price": {
+    "currency": "beans",
+    "amount": 680
+  },
+  "comfort": 13,
+  "def": "chesterfieldSofa",
+  "footprint": {
+    "w": 2.25,
+    "d": 1
+  },
+  "height": 0.8,
+  "placeOn": "floor",
+  "walkable": false,
+  "variants": [
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "swatch": "#8E3B3B"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "#2F7D5B"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "swatch": "#2F4A72"
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "swatch": "#A8643A"
+    }
+  ],
+  "tierUnlock": "house",
+  "tags": [
+    "sofa",
+    "cozy",
+    "living"
+  ],
+  "thumbnail": "ui/catalog/chesterfieldSofa",
+  "license": "Crew-Original",
+  "rest": "sofa"
+}

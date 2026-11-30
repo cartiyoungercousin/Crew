@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.vrm binary
+*.png binary
+*.glb binary
+*.ogg binary
+*.mp3 binary
+*.jpg binary

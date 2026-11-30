@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Crew app icon, small sizes: the mug</title>
+  <desc>The mug on a transparent background for 16 and 24 px (the master draws 32 px and up): every edge on whole pixels at 16 px (1 px is 64 units), a one-pixel dark outline, three amber steam dashes, one darker side. Original work.</desc>
+  <!-- the outline, under everything: the body (rounded foot) and the handle (3 px wide, with the cream drawn over its middle) -->
+  <path d="M384 320H960V832a128 128 0 0 1-128 128H512a128 128 0 0 1-128-128Z" fill="#3B2B26"/>
+  <path d="M448 544H160V800H448" fill="none" stroke="#3B2B26" stroke-width="192"/>
+  <!-- steam: three one-pixel dashes, three pixels tall, a gap above the mug -->
+  <g fill="none" stroke="#F5B04F" stroke-width="64">
+    <path d="M544 256V64"/>
+    <path d="M672 256V64"/>
+    <path d="M800 256V64"/>
+  </g>
+  <!-- the handle, cream -->
+  <path d="M448 544H160V800H448" fill="none" stroke="#FFF1DC" stroke-width="64"/>
+  <!-- the body, the band, the darker side -->
+  <clipPath id="body"><path d="M448 384H896V832a64 64 0 0 1-64 64H512a64 64 0 0 1-64-64Z"/></clipPath>
+  <path d="M448 384H896V832a64 64 0 0 1-64 64H512a64 64 0 0 1-64-64Z" fill="#FFF1DC"/>
+  <g clip-path="url(#body)">
+    <rect x="768" y="384" width="128" height="512" fill="#EACBA2"/>
+    <rect x="448" y="576" width="448" height="128" fill="#E5805C"/>
+    <rect x="768" y="576" width="128" height="128" fill="#C96A4D"/>
+  </g>
+</svg>

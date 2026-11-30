@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "id": "cottage/roofBay14",
+  "set": "cottage",
+  "module": "roofBay14",
+  "kind": "roof",
+  "class": "large",
+  "description": "Gable roof bay, span 14 m, 2 m of ridge: three-tone tabs, stepped eave, fascia, gutter, ridge roll",
+  "model": "architecture/cottage/roofBay14",
+  "lods": [
+    "architecture/cottage/roofBay14.lod1",
+    "architecture/cottage/roofBay14.lod2"
+  ],
+  "size": {
+    "d": 15.088,
+    "h": 4.9853,
+    "w": 2
+  },
+  "bbox": {
+    "max": [
+      1,
+      4.6541,
+      7.544
+    ],
+    "min": [
+      -1,
+      -0.3312,
+      -7.544
+    ]
+  },
+  "footprint": {
+    "w": 2,
+    "d": 15.088,
+    "dx": 0,
+    "dz": 0
+  },
+  "grid": 0.25,
+  "sockets": [
+    {
+      "accepts": [
+        "roof",
+        "gable"
+      ],
+      "dx": -1,
+      "dz": 0,
+      "id": "x-",
+      "kind": "roof",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "roof",
+        "gable"
+      ],
+      "dx": 1,
+      "dz": 0,
+      "id": "x+",
+      "kind": "roof",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "wall"
+      ],
+      "id": "wallplate",
+      "kind": "wall-top",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "accepts": [
+        "downspout"
+      ],
+      "dx": 0,
+      "dz": 1,
+      "id": "outlet+z",
+      "kind": "attach",
+      "x": 0,
+      "y": -0.2262,
+      "z": 7.5
+    },
+    {
+      "accepts": [
+        "downspout"
+      ],
+      "dx": 0,
+      "dz": -1,
+      "id": "outlet-z",
+      "kind": "attach",
+      "x": 0,
+      "y": -0.2262,
+      "z": -7.5
+    }
+  ],
+  "anchors": {
+    "base": {
+      "virtual": true,
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    "ridge": {
+      "virtual": true,
+      "x": 0,
+      "y": 4.5541,
+      "yaw": 0,
+      "z": 0
+    }
+  },
+  "materials": {
+    "ridge": "#C97A56",
+    "roofA": "#E0906A",
+    "roofB": "#D9825F",
+    "roofC": "#EDA683",
+    "trim": "#FFF9EE"
+  },
+  "meta": {
+    "place": "one per 2 m of ridge at the wall-top level: yaw -90 for a ridge along z (x = the ridge line, z = the bay centre); yaw 0 for a ridge along x",
+    "roof": {
+      "bay": 2,
+      "eaveTopY": -0.101,
+      "gutter": true,
+      "overhang": 0.45,
+      "pitchDeg": 32,
+      "ridgeY": 4.554,
+      "span": 14,
+      "wallTopY": 3
+    }
+  },
+  "tris": 1588,
+  "budget": {
+    "class": "large",
+    "tris": 4000,
+    "materials": 6
+  },
+  "tags": [
+    "roof",
+    "gable"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "recipe": "tools/blender/architecture/cottage.py"
+  }
+}
