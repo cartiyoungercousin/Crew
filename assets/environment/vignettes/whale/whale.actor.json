@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "whale",
+  "name": "Whale",
+  "kind": "animal",
+  "model": "whale.glb",
+  "manifestId": "environment/vignettes/whale/whale",
+  "scale": 0.2755,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.861,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 1.748,
+    "h": 1.094,
+    "d": 3.629
+  },
+  "worldSize": {
+    "w": 0.482,
+    "h": 0.301,
+    "d": 1
+  },
+  "deskRatio": 0.556,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "swim": {
+      "duration": 2.4,
+      "loop": true
+    },
+    "breach": {
+      "duration": 2.4,
+      "loop": false
+    },
+    "idle": {
+      "duration": 3,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "armature": "rig",
+    "mesh": "body"
+  },
+  "anchors": {
+    "origin": "the water line under the body centre; faces +z. breach: root dips to z=-1.7 m and rises 1.9 m above the waterline",
+    "spout": "none: use particles above the head (bone b0)"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Blue",
+      "materials": {}
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "materials": {
+        "whale": "#E9A4BC",
+        "whale_belly": "#FFEAF0"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "materials": {
+        "whale": "#8FD0B4",
+        "whale_belly": "#EDFBF3"
+      }
+    }
+  ],
+  "materials": [
+    "blush",
+    "eye",
+    "whale",
+    "whale_belly"
+  ],
+  "budget": {
+    "tris": 276,
+    "limit": 1500
+  },
+  "bytes": 43196,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Procedural Blender build. The breach clip carries its own arc through the root bone (it starts below the waterline: origin z=0 is the waterline)."
+  ]
+}

@@ -1,0 +1,59 @@
+import { useEffect, useRef } from 'react';
+import { rankMomentGate, rankMomentText } from '@shared/home/ranks';
+import { inQuietHours } from '@shared/workflowArming';
+import { beansStore } from '../../../shared/beans/beansStore';
+import { useFocusMode } from '../../../shared/useFocusMode';
+import { useSettings } from '../../../shared/useSettings';
+import { usePlayUi } from '../audio/AudioUiContext';
+import { useMaybeOffice } from '../useOffice';
+import { toastStore } from './toastStore';
+
+export function RankMoments() {
+  const office = useMaybeOffice();
+  const playUi = usePlayUi();
+  const focus = useFocusMode();
+  const settings = useSettings();
+
+  // The latest values, read when a moment arrives (the subscription itself is made once).
+  const live = useRef({ focus, settings, office, playUi });
+  useEffect(() => {
+    live.current = { focus, settings, office, playUi };
+  }, [focus, settings, office, playUi]);
+
+  useEffect(() => {
+    beansStore.start();
+    return beansStore.subscribeRankMoments((moment, lifetime) => {
+      const { focus: focusOn, settings: s, office: scene, playUi: play } = live.current;
+      const now = Date.now();
+      const quietHours =
+        (s['workflows.quietHours'] &&
+          inQuietHours({ start: s['workflows.quietStart'], end: s['workflows.quietEnd'] }, now)) ||
+        (s['desk.quietHours'] &&
+          inQuietHours({ start: s['desk.quietStart'], end: s['desk.quietEnd'] }, now));
+      const os = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+      const reducedMotion =
+        s['ui.reducedMotion'] === 'on' || (s['ui.reducedMotion'] === 'system' && os);
+      const gate = rankMomentGate({ focus: focusOn, quietHours, reducedMotion });
+
+      if (gate.toast) {
+        const text = rankMomentText(moment, lifetime);
+        toastStore.notify({
+          id: `rank:${moment.rank}`,
+          title: text.title,
+          description: text.description,
+          reward: 0,
+          icon: 'award',
+          kicker: text.kicker,
+          rank: moment.rank,
+        });
+      }
+      if (gate.chime) play('rankUp');
+      // the welcome note is a quiet hello, not a celebration: only a real rank-up gets the cheer
+      if (gate.reaction && moment.kind === 'rankup' && moment.agentId && scene) {
+        scene.reactions.fire(moment.agentId, { kind: 'rankUp' });
+      }
+    });
+  }, []);
+
+  return null;
+}

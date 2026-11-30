@@ -1,0 +1,117 @@
+{
+  "model": "environment/poolTable/poolTable",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2.5,
+    "d": 1.25
+  },
+  "anchors": {
+    "interact": {
+      "x": 0,
+      "z": 1.076,
+      "yaw": 3.1416
+    },
+    "activity": {
+      "kind": "pool",
+      "slots": [
+        {
+          "x": -0.2665,
+          "z": 0.95,
+          "yaw": 3.1416,
+          "role": "player",
+          "pose": "lean",
+          "prop": "cue"
+        },
+        {
+          "x": 0.6335,
+          "z": -0.95,
+          "yaw": 0,
+          "role": "player",
+          "pose": "lean",
+          "prop": "cue"
+        },
+        {
+          "x": 1.7335,
+          "z": 0.3,
+          "yaw": -1.5708,
+          "role": "watcher",
+          "pose": "watch"
+        },
+        {
+          "x": -1.5865,
+          "z": -0.35,
+          "yaw": 1.5708,
+          "role": "watcher",
+          "pose": "watch"
+        }
+      ],
+      "animatedNode": "ball_0",
+      "points": {
+        "rack": {
+          "x": -1.0865,
+          "y": 0,
+          "z": 0.52,
+          "yaw": 3.1416
+        }
+      }
+    }
+  },
+  "castShadow": true,
+  "outline": true,
+  "materials": {
+    "ballA": "#F28B82",
+    "ballB": "#E8C547",
+    "ballC": "#74B9E8",
+    "cueWood": "#D9A877",
+    "dark": "#2B2A3A",
+    "felt": "#5FA873",
+    "feltEdge": "#4F9763",
+    "leather": "#C47A52",
+    "net": "#6A6D9C",
+    "sight": "#F6EBD8",
+    "walnut": "#8A5A3B",
+    "white": "#FFFDF6",
+    "felt_sky": "#5E8FC4",
+    "feltEdge_sky": "#4C7AAB",
+    "felt_berry": "#C2607A",
+    "feltEdge_berry": "#A94F68",
+    "ballA_candy": "#7CC9A2",
+    "ballB_candy": "#C19BE0",
+    "ballC_candy": "#EE8FB8"
+  },
+  "height": 1.1,
+  "nodes": [
+    "ball_0",
+    "ball_1",
+    "ball_10",
+    "ball_11",
+    "ball_12",
+    "ball_13",
+    "ball_14",
+    "ball_15",
+    "ball_2",
+    "ball_3",
+    "ball_4",
+    "ball_5",
+    "ball_6",
+    "ball_7",
+    "ball_8",
+    "ball_9",
+    "cue_0",
+    "cue_1"
+  ],
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/pool_table.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/pool_table.py): turned legs, bevelled walnut rail with diamond sights, leather pockets with dark nets, felt with a cushion edge, a cue stand with cue_0 / cue_1, chalk and sixteen separate balls (ball_0..ball_15)."
+}

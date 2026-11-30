@@ -1,0 +1,19 @@
+{
+  "model": "environment/plantSmall2/plantSmall2",
+  "scale": 2,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": null,
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#E0906A",
+    "plant": "#5FA873"
+  },
+  "note": "Cactus (personal touch, slot 4)."
+}

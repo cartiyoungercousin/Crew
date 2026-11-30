@@ -1,0 +1,172 @@
+/* Broadcast panel and the voice-input sections of the Settings dialog */
+
+.broadcast-panel {
+  position: absolute;
+  left: 50%;
+  bottom: var(--sp-5);
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  width: min(440px, calc(100% - var(--sp-6)));
+  max-height: calc(100% - var(--sp-7) - var(--sp-7));
+  padding: var(--sp-4);
+  overflow-y: auto;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-xl);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-lg);
+  pointer-events: auto;
+  translate: -50% 0;
+  animation: cz-pop-in var(--dur-slow) var(--ease-overshoot) backwards;
+}
+.broadcast-header {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.broadcast-header strong {
+  font: var(--type-title);
+}
+.broadcast-header .icon-button {
+  margin-left: auto;
+}
+.broadcast-agents {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-1) var(--sp-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.broadcast-agents label {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  cursor: pointer;
+  font: var(--type-ui);
+}
+.busy-badge {
+  margin-left: var(--sp-1);
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+}
+.broadcast-links {
+  display: flex;
+  gap: var(--sp-2);
+}
+.broadcast-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+.busy-note {
+  color: var(--st-waiting-deep);
+  font: var(--type-small);
+  font-weight: 600;
+}
+.broadcast-quote {
+  margin: 0;
+  padding: var(--sp-2) var(--sp-3);
+  max-height: 90px;
+  overflow-y: auto;
+  border-left: var(--sp-1) solid var(--c-focus);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.settings-modal {
+  --modal-width: 560px;
+}
+.voice-files {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.voice-files > summary {
+  align-self: flex-start;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+}
+.voice-files > summary:hover {
+  color: var(--c-text);
+}
+.voice-files[open] > summary {
+  margin-bottom: var(--sp-2);
+}
+.voice-asset-list {
+  display: grid;
+  gap: var(--sp-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.voice-asset-list code {
+  display: block;
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+}
+.voice-asset-list progress {
+  width: 100%;
+  margin-top: var(--sp-1);
+}
+.voice-status {
+  min-width: 0;
+  font: var(--type-small);
+}
+.voice-status[data-state='ready'] {
+  color: var(--st-done-deep);
+}
+.voice-status[data-state='error'] {
+  color: var(--st-error-deep);
+}
+.key-chip {
+  flex: 0 1 auto;
+  min-width: 12ch;
+  padding: var(--sp-1) var(--sp-3);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  text-align: left;
+}
+.voice-row .workspace-line {
+  flex-wrap: nowrap;
+}
+.voice-row select {
+  flex: 1;
+  min-width: 0;
+}
+.voice-row button {
+  flex: none;
+}
+
+/* Settings > Hotkeys: a shortcut another app holds says so and offers a way out */
+.hotkey-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.hotkey-taken {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-1);
+}
+.key-chip[data-capturing='true'] {
+  border-color: var(--c-focus);
+  color: var(--c-text-2);
+}
+
+.setting-row.hotkey-row {
+  align-items: start;
+}
+.setting-row.hotkey-row .setting-label {
+  line-height: calc(var(--sp-5) + var(--sp-2));
+}

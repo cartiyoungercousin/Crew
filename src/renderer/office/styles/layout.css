@@ -1,0 +1,84 @@
+/* The window: a stage (3D canvas + label layer + floating HUD) and, when an agent is open, its chat. */
+
+.app {
+  display: flex;
+  height: 100%;
+  background: var(--c-app-bg);
+}
+
+.stage {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.canvas-host {
+  position: absolute;
+  inset: 0;
+  /* The scene's own sky colour (OfficeScene sets it per period) */
+  background-color: var(--c-app-bg);
+}
+
+.office-canvas {
+  display: block;
+  touch-action: none;
+}
+
+/* Head labels and scene bubbles live here */
+.label-layer {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-labels);
+  overflow: hidden;
+  isolation: isolate;
+  pointer-events: none;
+}
+
+/* <Presence> wrappers must never change layout */
+.presence {
+  display: contents;
+}
+
+.fatal {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: var(--sp-2);
+  text-align: center;
+  color: var(--st-error-deep);
+  font: var(--type-title);
+}
+
+.hint-bar {
+  position: absolute;
+  left: 50%;
+  bottom: var(--sp-4);
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-shadow:
+    0 0 2px var(--c-panel),
+    0 0 4px var(--c-panel),
+    0 0 8px var(--c-panel);
+  pointer-events: none;
+  translate: -50% 0;
+  white-space: nowrap;
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+:root[data-scene='night'] .hint-bar {
+  color: color-mix(in srgb, var(--c-panel) 85%, transparent);
+  text-shadow:
+    0 0 2px var(--c-ink),
+    0 0 4px var(--c-ink),
+    0 0 8px var(--c-ink);
+}
+.presence[data-closing] > .hint-bar {
+  animation: cz-fade-out var(--dur-base) var(--ease-exit) forwards;
+}
+
+@keyframes cz-fade-out {
+  to {
+    opacity: 0;
+  }
+}

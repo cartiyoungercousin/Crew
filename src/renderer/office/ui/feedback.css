@@ -1,0 +1,66 @@
+/* Send feedback. Tokens only. */
+.feedback-modal {
+  --modal-width: 540px;
+}
+.feedback-modal textarea {
+  min-height: calc(var(--h-primary) * 2);
+  resize: vertical;
+}
+.feedback-shot {
+  display: block;
+  max-width: 100%;
+  max-height: 132px;
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-sm);
+}
+.feedback-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.feedback-details p {
+  margin: 0;
+}
+.feedback-pre {
+  max-height: 168px;
+  margin: 0;
+  padding: var(--sp-3);
+  overflow: auto;
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+  font: var(--type-code);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.feedback-saved {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+.feedback-includes {
+  margin: 0;
+  padding-left: var(--sp-4);
+  color: var(--c-text-2);
+  font: var(--type-body);
+}
+.feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.feedback-saved p {
+  margin: 0;
+}
+
+/* the quiet "Send feedback" link under an error */
+.error-note .feedback-link {
+  min-height: var(--h-compact);
+  padding: 0 var(--sp-2);
+  color: var(--st-error-deep);
+  font: var(--type-small);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+}

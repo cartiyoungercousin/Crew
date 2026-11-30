@@ -1,0 +1,144 @@
+/* History export (ui/historyExport): the window that turns recorded work into a flowchart or a readable report */
+
+.hx-modal {
+  --modal-width: 820px;
+}
+.hx-modal .modal-body {
+  gap: var(--sp-3);
+}
+
+.hx-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.hx-controls .select {
+  min-width: 170px;
+}
+
+.hx-format {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+.hx-check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+  font: var(--type-ui);
+  cursor: pointer;
+}
+.hx-check:hover {
+  color: var(--c-text);
+}
+.hx-hint {
+  min-height: calc(var(--sp-4) + var(--sp-1));
+  margin: calc(var(--sp-1) * -1) 0 0;
+}
+
+.hx-stage {
+  position: relative;
+  height: min(400px, 46vh);
+  min-height: 220px;
+  overflow: auto;
+  border: var(--border-hair) solid var(--c-hairline);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+  transition: opacity var(--dur-base) var(--ease-standard);
+}
+.hx-stage[data-busy='true'] {
+  opacity: 0.6;
+}
+.hx-image {
+  display: block;
+  max-width: calc(100% - var(--sp-4) * 2);
+  height: auto;
+  margin: var(--sp-4) auto;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  animation: hx-in var(--dur-slow) var(--ease-enter) backwards;
+}
+@keyframes hx-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--sp-1));
+  }
+}
+.hx-text {
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4);
+  color: var(--c-text);
+  font: var(--type-code);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  animation: cz-fade-in var(--dur-base) var(--ease-enter) backwards;
+}
+.hx-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  height: 100%;
+  max-width: 40ch;
+  margin: 0 auto;
+  text-align: center;
+}
+.hx-empty button {
+  margin-top: var(--sp-2);
+}
+.hx-empty-title {
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+}
+
+/* the line under the preview keeps its height, so a message appearing moves nothing */
+.hx-note {
+  min-height: calc(var(--sp-4) + var(--sp-1));
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.hx-note[data-tone='ok'] {
+  color: var(--st-done-deep);
+}
+.hx-note[data-tone='warn'] {
+  color: var(--st-waiting-deep);
+}
+
+.hx-modal .modal-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.hx-modal .modal-actions .hx-cancel {
+  margin-right: auto;
+}
+
+/* the entry points: "Export…" in the Run view's bar, the history footer and the Dashboard's tab row */
+.hx-open {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--c-text-2);
+}
+.hx-open:hover {
+  color: var(--c-text);
+}
+.hx-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  margin-left: auto;
+}
+.hx-actions .wrapped-open {
+  margin-left: 0;
+}
+.run-foot-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+}

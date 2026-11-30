@@ -1,0 +1,442 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Copy, Download, ExternalLink, Share2, Smartphone } from 'lucide-react';
+import { wrappedRank } from '@shared/home/ranks';
+import { cardModel } from '@shared/wrapped/card';
+import {
+  SHARE_FORMAT_IDS,
+  SHARE_FORMATS,
+  shareFileName,
+  type ShareFormatId,
+} from '@shared/wrapped/formats';
+import { SHARE_HINT, shareText, type ShareTarget } from '@shared/wrapped/share';
+import { PERIOD_LABEL, WRAPPED_PERIODS, type WrappedPeriod } from '@shared/wrapped/types';
+import { Icon } from '../../../shared/theme/Icon';
+import { useRank } from '../../../shared/beans/useRank';
+import { useRooms } from '../../../shared/roomStores';
+import { Modal } from '../Modal';
+import { Select } from '../Select';
+import { useCoverShown } from '../dashboard/monitorView';
+import { useOffice } from '../useOffice';
+import { MenuButton, type MenuItem } from '../dashboard/modules/MenuButton';
+import { CARD_SIZES, drawCard, type CardDrawInput, type CardFace } from './cardRender';
+import { canvasToPng } from './cardExport';
+import { copyCardPng, saveCardPng, shareCardNatively, shareCardToSite } from './wrappedActions';
+import { loadPrefs, savePrefs, type CardTheme, type WrappedPrefs } from './wrappedState';
+import { useCardFace } from './useCardFace';
+import { useCardFonts } from './useCardFonts';
+import { useWrappedBundle } from './useWrappedBundle';
+
+const THEMES: readonly { id: CardTheme; label: string }[] = [
+  { id: 'dark', label: 'Dark' },
+  { id: 'light', label: 'Light' },
+];
+const IS_MAC = typeof navigator !== 'undefined' && /Mac/i.test(navigator.platform);
+
+type Action = 'save' | 'copy' | 'x' | 'linkedin' | 'native' | 'instagram';
+
+interface Props {
+  onClose: () => void;
+  openCount: number;
+}
+
+let marked = false;
+
+function paintCard(canvas: HTMLCanvasElement, input: CardDrawInput): void {
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  const began = performance.now();
+  drawCard(ctx, input);
+  canvas.dataset['drawMs'] = String(Math.round((performance.now() - began) * 10) / 10);
+  canvas.dataset['drawn'] = 'true';
+  canvas.dataset['face'] = input.face.image ? 'portrait' : 'initial';
+  if (!marked) {
+    marked = true;
+    performance.mark('crew:wrapped-drawn');
+  }
+}
+
+const pause = (ms: number): Promise<void> => new Promise((resolve) => setTimeout(resolve, ms));
+const frames = (n: number): Promise<void> =>
+  new Promise((resolve) => {
+    const next = (left: number): void => {
+      if (left <= 0) resolve();
+      else requestAnimationFrame(() => next(left - 1));
+    };
+    next(n);
+  });
+
+type Say = { tone: 'ok' | 'warn'; text: string } | null;
+
+function Choice<T extends string>({
+  name,
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  name: string;
+  label: string;
+  value: T;
+  options: readonly { id: T; label: string; hint?: string }[];
+  onChange: (id: T) => void;
+}) {
+  return (
+    <div className="segmented" role="radiogroup" aria-label={label}>
+      {options.map((o) => (
+        <label key={o.id} title={o.hint}>
+          <input
+            type="radio"
+            name={name}
+            checked={value === o.id}
+            onChange={() => onChange(o.id)}
+            aria-label={o.label}
+          />
+          <span>{o.label}</span>
+        </label>
+      ))}
+    </div>
+  );
+}
+
+export function WrappedModal({ onClose, openCount }: Props) {
+  const [prefs, setPrefs] = useState<WrappedPrefs>(loadPrefs);
+  const [roomId, setRoomId] = useState<string | null>(null);
+  const [busy, setBusy] = useState<Action | null>(null);
+  const [say, setSay] = useState<Say>(null);
+  const [canvasEl, setCanvasEl] = useState<HTMLCanvasElement | null>(null);
+  const rooms = useRooms();
+  const { bundle, loading, failed } = useWrappedBundle(roomId, openCount);
+  const fontsReady = useCardFonts();
+  const office = useOffice();
+  const dashboardShown = useCoverShown();
+
+  const update = useCallback((patch: Partial<WrappedPrefs>) => {
+    setSay(null);
+    setPrefs((old) => {
+      const next = { ...old, ...patch };
+      savePrefs(next);
+      return next;
+    });
+  }, []);
+
+  const roomName = roomId ? (rooms.find((r) => r.id === roomId)?.name ?? null) : null;
+  const stats = bundle ? bundle[prefs.period] : null;
+  const rankIndex = useRank()?.index ?? null;
+  const model = useMemo(
+    () =>
+      stats && bundle
+        ? cardModel(stats, {
+            now: bundle.generatedAt,
+            roomName,
+            hideNames: prefs.hideNames,
+            rank: rankIndex === null ? null : wrappedRank(rankIndex),
+          })
+        : null,
+    [stats, bundle, roomName, rankIndex, prefs.hideNames],
+  );
+
+  // the top agent's face: the portrait the rest of the app already shows, or its initial on its
+  // colour
+  const top = model?.topAgent ?? null;
+  const { topAgent, image } = useCardFace(top?.agentId ?? null);
+
+  // an ambient touch, once per opening
+  const cheered = useRef(false);
+  const topId = top?.agentId ?? null;
+  useEffect(() => {
+    if (cheered.current || !topId || dashboardShown) return;
+    cheered.current = true;
+    office.reactions.fire(topId, { kind: 'wrappedOpened' });
+  }, [topId, dashboardShown, office]);
+
+  const face: CardFace = useMemo(
+    () => ({
+      image,
+      color: topAgent?.config.color ?? null,
+      initial: top?.initial ?? '?',
+    }),
+    [image, topAgent?.config.color, top?.initial],
+  );
+
+  // the face can still be on its way (a character is drawn the first time it is asked for)
+  const faceIsReady = !topAgent?.config.characterId || image !== null;
+  const faceReady = useRef(true);
+  useEffect(() => {
+    faceReady.current = faceIsReady;
+  }, [faceIsReady]);
+
+  // draw the card (after the window has painted: this never delays opening)
+  useEffect(() => {
+    if (!canvasEl || !model || !fontsReady) return;
+    paintCard(canvasEl, { model, theme: prefs.theme, format: prefs.format, face });
+  }, [canvasEl, model, fontsReady, prefs.theme, prefs.format, face]);
+
+  const pngFor = async (format: ShareFormatId): Promise<Uint8Array> => {
+    if (!canvasEl || !model) throw new Error('No card.');
+    if (format === prefs.format) return canvasToPng(canvasEl);
+    const { width, height } = CARD_SIZES[format];
+    const other = document.createElement('canvas');
+    other.width = width;
+    other.height = height;
+    const ctx = other.getContext('2d');
+    if (!ctx) throw new Error('No canvas.');
+    drawCard(ctx, { model, theme: prefs.theme, format, face });
+    return canvasToPng(other);
+  };
+
+  const fileFor = (format: ShareFormatId): string =>
+    shareFileName(PERIOD_LABEL[prefs.period], bundle?.generatedAt ?? 0, format);
+
+  const act = async (kind: Action) => {
+    if (!canvasEl || !model || busy) return;
+    setBusy(kind);
+    setSay(null);
+    try {
+      for (let i = 0; i < 30 && !faceReady.current; i++) await pause(100);
+      await frames(2); // a redraw that was asked for has been made
+      const savedAs = (path: string): string => path.split(/[\\/]/).pop() ?? 'the picture';
+      if (kind === 'save' || kind === 'instagram') {
+        // "Save for Instagram" is always the story size, whatever the preview shows
+        const format = kind === 'instagram' ? 'story' : prefs.format;
+        const result = await saveCardPng(await pngFor(format), fileFor(format));
+        if (result.ok)
+          setSay({
+            tone: 'ok',
+            text:
+              kind === 'instagram'
+                ? `Saved as ${savedAs(result.path)}. Send it to your phone, then add it to your story.`
+                : `Saved as ${savedAs(result.path)}.`,
+          });
+        else if (result.code !== 'cancelled')
+          setSay({ tone: 'warn', text: 'The picture could not be saved. Try another folder.' });
+      } else if (kind === 'copy') {
+        const result = await copyCardPng(await pngFor(prefs.format));
+        setSay(
+          result.ok
+            ? { tone: 'ok', text: 'Copied. Paste it into your post.' }
+            : { tone: 'warn', text: 'The picture could not be copied. Save it instead.' },
+        );
+      } else if (kind === 'native') {
+        const result = await shareCardNatively(await pngFor(prefs.format), fileFor(prefs.format));
+        if (!result.ok)
+          setSay({
+            tone: 'warn',
+            text: 'The share menu could not open. Save the picture instead.',
+          });
+      } else {
+        const target: ShareTarget = kind;
+        const result = await shareCardToSite(await pngFor(prefs.format), target, shareText(model));
+        setSay(
+          result.ok
+            ? { tone: 'ok', text: SHARE_HINT }
+            : result.code === 'open_failed'
+              ? {
+                  tone: 'warn',
+                  text: 'Image copied, but your browser did not open. Paste it into your post.',
+                }
+              : { tone: 'warn', text: 'The picture could not be shared. Save it instead.' },
+        );
+      }
+    } catch {
+      setSay({ tone: 'warn', text: 'The picture could not be made. Try again.' });
+    } finally {
+      setBusy(null);
+    }
+  };
+
+  const off = !model || busy !== null;
+  const shareItems: readonly MenuItem[] = [
+    {
+      id: 'x',
+      label: 'Post to X',
+      icon: ExternalLink,
+      hint: 'Copies image, opens X',
+      disabled: off,
+      onSelect: () => void act('x'),
+    },
+    {
+      id: 'linkedin',
+      label: 'Post to LinkedIn',
+      icon: ExternalLink,
+      hint: 'Copies image, opens the feed',
+      disabled: off,
+      onSelect: () => void act('linkedin'),
+    },
+    IS_MAC
+      ? {
+          id: 'native',
+          label: 'Share…',
+          icon: Share2,
+          hint: 'AirDrop, Messages, Mail',
+          separatorBefore: true,
+          disabled: off,
+          onSelect: () => void act('native'),
+        }
+      : {
+          id: 'instagram',
+          label: 'Save for Instagram',
+          icon: Smartphone,
+          hint: 'Story size, to send to your phone',
+          separatorBefore: true,
+          disabled: off,
+          onSelect: () => void act('instagram'),
+        },
+  ];
+
+  // another period that has something to show, for the empty state
+  const elsewhere: WrappedPeriod | null =
+    bundle && !model
+      ? (WRAPPED_PERIODS.find((p) => p !== prefs.period && bundle[p].turns > 0) ?? null)
+      : null;
+
+  const size = CARD_SIZES[prefs.format];
+  const note = stats?.partial
+    ? 'Crew keeps the last 400 turns (up to 30 days), so earlier work is not counted.'
+    : null;
+
+  return (
+    <Modal
+      title="Crew Wrapped"
+      subtitle="Save or copy a picture of your work. Nothing is uploaded."
+      onClose={onClose}
+      wide
+      className="wrapped-modal"
+      footer={
+        <>
+          <div className="wrapped-looks">
+            <Choice
+              name="wrapped-theme"
+              label="Card look"
+              value={prefs.theme}
+              options={THEMES}
+              onChange={(theme) => update({ theme })}
+            />
+            <label className="wrapped-hide" title="Leaves the project's name off the card">
+              <input
+                type="checkbox"
+                checked={prefs.hideNames}
+                onChange={(e) => update({ hideNames: e.target.checked })}
+                data-testid="wrapped-hide-names"
+              />
+              <span>Hide project names</span>
+            </label>
+          </div>
+          <MenuButton
+            label="Share"
+            menuLabel="Share the card"
+            className="secondary wrapped-share"
+            align="start"
+            items={shareItems}
+            testId="wrapped-share"
+          >
+            <Icon icon={Share2} />
+            Share
+          </MenuButton>
+          <button
+            type="button"
+            className="secondary"
+            disabled={!model || busy !== null}
+            onClick={() => void act('copy')}
+            data-testid="wrapped-copy"
+          >
+            <Icon icon={Copy} />
+            Copy image
+          </button>
+          <button
+            type="button"
+            disabled={!model || busy !== null}
+            onClick={() => void act('save')}
+            data-testid="wrapped-save"
+          >
+            <Icon icon={Download} />
+            Save image…
+          </button>
+        </>
+      }
+    >
+      <div className="wrapped-controls">
+        <Choice
+          name="wrapped-period"
+          label="Period"
+          value={prefs.period}
+          options={WRAPPED_PERIODS.map((id) => ({ id, label: PERIOD_LABEL[id] }))}
+          onChange={(period) => update({ period })}
+        />
+        <Select
+          aria-label="Card size"
+          value={prefs.format}
+          onChange={(e) => update({ format: e.target.value as ShareFormatId })}
+          data-testid="wrapped-format"
+        >
+          {SHARE_FORMAT_IDS.map((id) => (
+            <option key={id} value={id}>
+              {SHARE_FORMATS[id].label} ({SHARE_FORMATS[id].width} x {SHARE_FORMATS[id].height})
+            </option>
+          ))}
+        </Select>
+        {rooms.length > 1 && (
+          <Select
+            aria-label="Project"
+            value={roomId ?? ''}
+            onChange={(e) => {
+              setSay(null);
+              setRoomId(e.target.value === '' ? null : e.target.value);
+            }}
+          >
+            <option value="">All projects</option>
+            {rooms.map((r) => (
+              <option key={r.id} value={r.id}>
+                {r.name}
+              </option>
+            ))}
+          </Select>
+        )}
+      </div>
+
+      <div className="wrapped-stage" data-format={prefs.format}>
+        {model ? (
+          // a new canvas for each choice, so the card fades in again (the draw runs in an effect
+          // below)
+          <canvas
+            className="wrapped-card"
+            key={`${prefs.period}:${roomId ?? ''}:${prefs.theme}:${prefs.format}`}
+            ref={setCanvasEl}
+            width={size.width}
+            height={size.height}
+            role="img"
+            aria-label={model.summary}
+            data-testid="wrapped-canvas"
+          />
+        ) : (
+          <div className="wrapped-empty" data-testid="wrapped-empty">
+            {loading ? (
+              <p className="muted">Reading your history…</p>
+            ) : failed ? (
+              <p className="muted">Crew could not read your history just now.</p>
+            ) : (
+              <>
+                <p className="wrapped-empty-title">
+                  Nothing to show for {PERIOD_LABEL[prefs.period].toLowerCase()} yet.
+                </p>
+                <p className="muted">Finish a turn with an agent and it counts here.</p>
+                {elsewhere && (
+                  <button
+                    type="button"
+                    className="secondary"
+                    onClick={() => update({ period: elsewhere })}
+                  >
+                    Show {PERIOD_LABEL[elsewhere].toLowerCase()}
+                  </button>
+                )}
+              </>
+            )}
+          </div>
+        )}
+      </div>
+
+      <p className="wrapped-note" role="status" data-tone={say?.tone} data-testid="wrapped-status">
+        {say?.text ?? note ?? ''}
+      </p>
+    </Modal>
+  );
+}

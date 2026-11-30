@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "ducks",
+  "name": "Mother duck and ducklings",
+  "kind": "animal",
+  "model": "ducks.glb",
+  "manifestId": "environment/vignettes/ducks/ducks",
+  "scale": 0.3486,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 1.089,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 0.296,
+    "h": 0.397,
+    "d": 1.434
+  },
+  "worldSize": {
+    "w": 0.103,
+    "h": 0.138,
+    "d": 0.5
+  },
+  "deskRatio": 0.278,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "waddle": {
+      "duration": 1.3333,
+      "loop": true
+    },
+    "idle": {
+      "duration": 2,
+      "loop": true
+    }
+  },
+  "nodes": {
+    "group": "ducks",
+    "mother": "duck_mother",
+    "ducklings": [
+      "duckling_0",
+      "duckling_1",
+      "duckling_2"
+    ]
+  },
+  "nodeNotes": {
+    "feet": "<duck>_foot_l / <duck>_foot_r"
+  },
+  "anchors": {
+    "origin": "ground, centred on the group; the mother leads toward +z, ducklings trail behind"
+  },
+  "emissive": {
+    "materials": [],
+    "nodes": [],
+    "lights": []
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Cream mother",
+      "materials": {}
+    },
+    {
+      "id": "mallard",
+      "name": "Mallard",
+      "materials": {
+        "duck_mother": "#C7A57A"
+      }
+    }
+  ],
+  "materials": [
+    "beak",
+    "duck",
+    "duck_mother",
+    "duck_wing",
+    "eye"
+  ],
+  "budget": {
+    "tris": 1080,
+    "limit": 1500
+  },
+  "bytes": 67744,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Procedural Blender build: rigid nodes, no skeleton. Ducklings line up behind the mother (+y) and take two steps per mother step."
+  ]
+}

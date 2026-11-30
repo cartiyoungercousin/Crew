@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "id": "ufo",
+  "name": "UFO",
+  "kind": "craft",
+  "model": "ufo.glb",
+  "manifestId": "environment/vignettes/ufo/ufo",
+  "scale": 0.3042,
+  "scaleNote": "Multiply the GLB by `scale` to get office world units (desk = 1.8 x 0.9). The GLB itself is in the engine model units (a person is about 1 tall, a sedan 2.56 long); `size`, `speeds`, `lights` and clip root motion are in those units.",
+  "engineSize": 0.951,
+  "engineSizeNote": "vignette-JSON \"size\" multiplier that reaches the intended world size under the Cloud Terrace theme (modelScale 0.32).",
+  "size": {
+    "w": 2.046,
+    "h": 2.63,
+    "d": 2.044
+  },
+  "worldSize": {
+    "w": 0.622,
+    "h": 0.8,
+    "d": 0.622
+  },
+  "deskRatio": 0.444,
+  "forward": "+z",
+  "up": "+y",
+  "origin": "ground-contact point (feet / wheels / waterline), centred",
+  "clips": {
+    "hover": {
+      "duration": 3,
+      "loop": true
+    },
+    "beam": {
+      "duration": 3,
+      "loop": true
+    },
+    "beam_on": {
+      "duration": 0.6,
+      "loop": false
+    },
+    "beam_off": {
+      "duration": 0.4,
+      "loop": false
+    }
+  },
+  "nodes": {
+    "root": "ufo",
+    "saucer": "saucer",
+    "lights": "lights",
+    "beam": "beam",
+    "beamCone": "beam_cone"
+  },
+  "nodeNotes": {
+    "beamNote": "pivot at the saucer's underside; scale it (beam_on / beam_off clips) and pulse it"
+  },
+  "anchors": {
+    "origin": "the ground point under the saucer (where the beam lands); the saucer hovers 3.2 m up. Pair with the cow's `abducted` clip."
+  },
+  "emissive": {
+    "materials": [
+      "lit_beam",
+      "lit_ufo"
+    ],
+    "nodes": [
+      "lights",
+      "beam_cone"
+    ],
+    "lights": [
+      {
+        "material": "lit_beam",
+        "node": "beam_cone",
+        "at": [
+          0,
+          0.906,
+          0
+        ],
+        "color": "#9FFFC8",
+        "size": 0.906
+      },
+      {
+        "material": "lit_ufo",
+        "node": "lights",
+        "at": [
+          0.969,
+          2.062,
+          -0.004
+        ],
+        "color": "#E4FF6A",
+        "size": 0.069
+      },
+      {
+        "material": "lit_ufo",
+        "node": "lights",
+        "at": [
+          0.685,
+          2.086,
+          -0.688
+        ],
+        "color": "#E4FF6A",
+        "size": 0.069
+      },
+      {
+        "material": "lit_ufo",
+        "node": "lights",
+        "at": [
+          0,
+          2.095,
+          -0.972
+        ],
+        "color": "#E4FF6A",
+        "size": 0.069
+      },
+      {
+        "material": "lit_ufo",
+        "node": "lights",
+        "at": [
+          -0.685,
+          2.086,
+          -0.688
+        ],
+        "color": "#E4FF6A",
+        "size": 0.069
+      },
+      {
+        "material": "lit_ufo",
+        "node": "lights",
+        "at": [
+          -0.969,
+          2.062,
+          -0.004
+        ],
+        "color": "#E4FF6A",
+        "size": 0.069
+      },
+      {
+        "material": "lit_ufo",
+        "node": "lights",
+        "at": [
+          -0.685,
+          2.039,
+          0.681
+        ],
+        "color": "#E4FF6A",
+        "size": 0.069
+      },
+      {
+        "material": "lit_ufo",
+        "node": "lights",
+        "at": [
+          0,
+          2.03,
+          0.965
+        ],
+        "color": "#E4FF6A",
+        "size": 0.069
+      },
+      {
+        "material": "lit_ufo",
+        "node": "lights",
+        "at": [
+          0.685,
+          2.039,
+          0.681
+        ],
+        "color": "#E4FF6A",
+        "size": 0.069
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "default",
+      "name": "Mint saucer",
+      "materials": {}
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "materials": {
+        "saucer": "#D6C8EE",
+        "dome": "#E0C8F7",
+        "lit_beam": "#F1E1FF"
+      }
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "materials": {
+        "saucer": "#F2D3C0",
+        "dome": "#FFE0A8"
+      }
+    }
+  ],
+  "materials": [
+    "dome",
+    "lit_beam",
+    "lit_ufo",
+    "saucer",
+    "saucer_dark"
+  ],
+  "budget": {
+    "tris": 422,
+    "limit": 1500
+  },
+  "bytes": 22608,
+  "license": "Crew-Original",
+  "sources": [],
+  "notes": [
+    "Beam cone (lit_beam, translucent emissive) and rim lights (lit_ufo) are separate materials/nodes."
+  ]
+}

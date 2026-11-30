@@ -1,0 +1,587 @@
+/* The chat panel: one quiet surface on the right. The agent's colour appears once, on its avatar. */
+
+.chat {
+  --accent: var(--accent-fallback);
+  position: relative;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: var(--chat-width);
+  min-width: 320px;
+  margin: var(--sp-3) var(--sp-3) var(--sp-3) 0;
+  overflow: hidden;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-lg);
+  animation: chat-push-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.presence[data-closing] > .chat {
+  animation: chat-push-out var(--dur-base) var(--ease-exit) forwards;
+}
+
+/* The panel does not pop into the layout */
+@keyframes chat-push-in {
+  from {
+    margin-right: calc(var(--chat-width) * -1);
+    opacity: 0;
+  }
+  to {
+    margin-right: var(--sp-3);
+    opacity: 1;
+  }
+}
+@keyframes chat-push-out {
+  from {
+    margin-right: var(--sp-3);
+    opacity: 1;
+  }
+  to {
+    margin-right: calc(var(--chat-width) * -1);
+    opacity: 0;
+  }
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--pad-card) var(--sp-2) var(--pad-card) var(--pad-panel);
+}
+.avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--c-ink);
+  font: var(--type-title);
+  overflow: hidden;
+  transition: background-color var(--dur-base) var(--ease-standard);
+}
+/* the agent's face (characterPortrait.ts) fills the round frame; its initial shows until it is drawn */
+.avatar .agent-face {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.chat-title {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.chat-name {
+  overflow: hidden;
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chat-role {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-1);
+  min-width: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.chat-role-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chat-role .inline-edit {
+  flex: 0 1 auto;
+  /* the role gives way first: the model's version is what the user looks for here (the name is right above) */
+  min-width: min(4ch, 30%);
+}
+.chat-role > span:not(.inline-edit) {
+  flex: none;
+}
+/* engine · model: kept whole while the role shortens; only a very narrow header cuts it */
+.chat-role > span.engine-chip {
+  display: inline-block;
+  flex: 0 0 auto;
+  min-width: 4ch;
+  max-width: 72%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.chat-role-sep {
+  flex: none;
+  color: var(--c-text-3);
+}
+
+.chat-status {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: calc(var(--h-compact) + var(--sp-1));
+  padding: 0 var(--pad-panel);
+  border-top: var(--border-hair) solid var(--c-hairline);
+  border-bottom: var(--border-hair) solid var(--c-hairline);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.chat-state {
+  flex: none;
+  color: var(--c-text);
+  font-weight: 600;
+}
+.chat-doing {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chat-turns {
+  flex: none;
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.chat-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--gap-message);
+  min-width: 0;
+  padding: var(--pad-panel);
+  overflow: hidden auto;
+}
+/* a chat with nothing in it yet: a quiet, centred note in a dashed frame, not a stray line in the corner */
+.chat-empty {
+  margin: var(--sp-4) 0;
+  padding: var(--sp-5) var(--sp-4);
+  border: var(--border-hair) dashed var(--c-border);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--c-sunken) 55%, transparent);
+  color: var(--c-text-2);
+  font: var(--type-ui);
+  text-align: center;
+  animation: cz-fade-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.chat-empty p {
+  margin: 0;
+  max-width: 28ch;
+  margin-inline: auto;
+}
+
+.msg {
+  position: relative;
+  max-width: min(100%, var(--measure));
+  font: var(--type-body);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.msg-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.msg-user {
+  align-self: flex-end;
+  max-width: 86%;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+}
+.msg-assistant {
+  align-self: flex-start;
+}
+.msg-system {
+  align-self: flex-start;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.msg-pending {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: 70%;
+}
+.msg-pending .skeleton-short {
+  width: 55%;
+}
+.caret {
+  display: inline-block;
+  width: var(--border-w);
+  height: 1.1em;
+  margin-left: 2px;
+  border-radius: calc(var(--border-w) / 2);
+  background: var(--c-text);
+  vertical-align: text-bottom;
+  animation: cz-blink var(--dur-pulse) steps(2) infinite;
+}
+@keyframes cz-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.workflow-tag {
+  margin-bottom: var(--sp-1);
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+
+/* hand-off tools: float over the bubble's corner on hover or focus (no layout shift) */
+.msg-tools {
+  position: absolute;
+  /* half outside the bubble: it clears the first line of text */
+  top: -24px;
+  right: var(--sp-3);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-raised);
+  box-shadow: var(--shadow-sm);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(var(--sp-1)) scale(0.96);
+  transition:
+    opacity var(--dur-fast) var(--ease-standard),
+    transform var(--dur-fast) var(--ease-enter);
+}
+.msg-user .msg-tools {
+  right: auto;
+  left: var(--sp-3);
+}
+.msg:hover .msg-tools,
+.msg:focus-within .msg-tools,
+.msg-tools:has(.handoff-menu) {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+.msg-grip {
+  display: grid;
+  place-items: center;
+  width: var(--sp-5);
+  height: var(--sp-5);
+  border-radius: var(--radius-sm);
+  color: var(--c-text-3);
+  cursor: grab;
+  transition: background-color var(--dur-fast) var(--ease-standard);
+}
+.msg-grip:hover {
+  background: var(--c-sunken);
+  color: var(--c-text-2);
+}
+.msg-grip:active {
+  cursor: grabbing;
+}
+.msg-tools .msg-handoff {
+  min-height: var(--sp-5);
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-sm);
+}
+.handoff-menu {
+  position: absolute;
+  top: calc(100% + var(--sp-1));
+  left: 0;
+  z-index: var(--z-menu);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 200px;
+  margin: 0;
+  padding: var(--sp-1);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-lg);
+  list-style: none;
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+  transform-origin: top left;
+}
+.handoff-menu li {
+  display: flex;
+}
+.handoff-menu li:not(:has(button)) {
+  padding: var(--sp-2) var(--sp-3);
+}
+.handoff-menu li > button {
+  width: 100%;
+  justify-content: flex-start;
+  font-weight: 500;
+}
+.menu-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dot {
+  display: inline-block;
+  flex: none;
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+}
+
+.chat-input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--pad-card) var(--pad-panel) var(--pad-panel);
+  border-top: var(--border-hair) solid var(--c-hairline);
+  background: var(--c-panel);
+}
+.chat-input textarea {
+  min-height: 56px;
+}
+.chat-input-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.chat-input-spacer {
+  flex: 1;
+}
+
+.setup-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--pad-panel);
+  border-top: var(--border-hair) solid var(--c-hairline);
+  font: var(--type-body);
+}
+.setup-skeleton {
+  height: var(--sp-3);
+}
+.setup-found {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1);
+}
+.setup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+/* the settings sheet slides down over the message list (it never squeezes the chat) */
+.chat-body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+.chat-body > .chat-list {
+  flex: 1;
+}
+.settings-sheet {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden auto;
+  background: var(--c-panel);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(calc(var(--sp-3) * -1));
+  transition:
+    opacity var(--dur-base) var(--ease-enter),
+    transform var(--dur-base) var(--ease-enter),
+    visibility var(--dur-base) step-end;
+}
+.settings-sheet[data-open='true'] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity var(--dur-base) var(--ease-enter),
+    transform var(--dur-base) var(--ease-enter),
+    visibility var(--dur-base) step-start;
+}
+.settings-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-group);
+  padding: var(--pad-panel);
+}
+
+.setting-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.setting-title {
+  padding: 0;
+  color: var(--c-text);
+  font: var(--type-ui);
+}
+/* in the full Settings page a section's title is a title (one step above its row labels) */
+.settings-modal .setting-title {
+  font: var(--type-title);
+  letter-spacing: var(--tracking-title);
+}
+.setting-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  align-items: center;
+  gap: var(--sp-2);
+}
+.setting-label {
+  color: var(--c-text-2);
+  font: var(--type-field);
+}
+.setting-help {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+/* a label on the left, its control on the right */
+.setting-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+/* two controls on one row: "From 22:00 to 07:00" */
+.setting-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.setting-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.setting-perms {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: var(--h-control);
+  cursor: pointer;
+}
+.option:has(input:disabled) {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+.option-name {
+  flex: none;
+  font: var(--type-ui);
+  font-weight: 500;
+}
+.option-note {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.always-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.always-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: var(--h-control);
+  font: var(--type-ui);
+  font-weight: 500;
+}
+.always-list li + li {
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.always-list li > span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.remove-link:hover:not(:disabled) {
+  background: var(--st-error-tint);
+  color: var(--st-error-deep);
+}
+
+.workspace-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.workspace-warning {
+  color: var(--st-waiting-deep);
+  font: var(--type-small);
+}
+
+.confirm-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--pad-card);
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  animation: cz-rise-in var(--dur-base) var(--ease-enter) backwards;
+}
+.confirm-box p {
+  font: var(--type-small);
+}
+.confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.path-text {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+  max-width: 100%;
+}
+.path-text-value {
+  min-width: 0;
+  padding: 1px var(--sp-2);
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  color: var(--c-text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.path-text-full {
+  display: flex;
+}
+.path-text-full .path-text-value {
+  overflow: visible;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.path-copy {
+  flex: none;
+}
+.chat code,
+.chat pre {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
