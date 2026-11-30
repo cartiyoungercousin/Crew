@@ -1,0 +1,263 @@
+import { AGENT_COLORS, MAX_NAME_LENGTH, type AgentState, type ChatMessage } from '@shared/agent';
+import { ENGINE_INFO, isEngine } from '@shared/engines';
+import type { CreateAgentResult } from '@shared/ipc';
+import { isAbsolute } from 'node:path';
+import type { DiscoveryMode } from '@shared/external';
+import {
+  STILL_OPEN_CLOSE_FIRST,
+  STILL_OPEN_MS,
+  STILL_OPEN_WARNING,
+  engineName,
+  isClaudeScratchFolder,
+  looksStillOpen,
+  type CatalogSession,
+  type ContinueSessionResult,
+  type ContinueStatus,
+  type FolderSessions,
+  type FoundResult,
+  type SessionPreview,
+  type SessionRef,
+} from '@shared/sessionCatalog';
+import { comparablePath } from '@shared/paths';
+import { uniqueName } from './sessionName';
+import {
+  findCatalogSession,
+  readSessionPreview,
+  scanFolderSessions,
+  scanFoundProjects,
+  type CatalogEntry,
+  type CatalogRoots,
+} from './sessionCatalog';
+
+export interface ResumeHost {
+  findAgentBySession(sessionId: string): AgentState | null;
+  createResumedAgent(
+    raw: unknown,
+    resume: { sessionId: string; history: ChatMessage[]; fork?: boolean },
+  ): CreateAgentResult;
+  list(): AgentState[];
+}
+
+export interface SessionCatalogOptions {
+  roots: CatalogRoots;
+  getMode: () => DiscoveryMode;
+  hooksInstalled: () => boolean;
+  getRoomFolders: () => string[];
+  isOwnSession: (sessionId: string) => boolean;
+  exclude: (folder: string) => boolean;
+  isLiveInCrew?: (sessionId: string) => boolean;
+  now?: () => number;
+}
+
+const MAX_FOLDER_LENGTH = 1000;
+
+// What the window gets for a session: everything except where its file is.
+function publicSession(entry: CatalogEntry): CatalogSession {
+  return {
+    engine: entry.engine,
+    sessionId: entry.sessionId,
+    folder: entry.folder,
+    title: entry.title,
+    untitled: entry.untitled,
+    mtimeMs: entry.mtimeMs,
+    turns: entry.turns,
+    lastPrompt: entry.lastPrompt,
+    lastReply: entry.lastReply,
+  };
+}
+
+// A path the window sent: absolute, plain text, not absurdly long. Null otherwise.
+export function cleanFolder(value: unknown): string | null {
+  if (
+    typeof value !== 'string' ||
+    value === '' ||
+    value.length > MAX_FOLDER_LENGTH ||
+    value.includes('\0') ||
+    !isAbsolute(value)
+  ) {
+    return null;
+  }
+  return value;
+}
+
+// A session reference from the window, checked. Null when anything is off.
+export function parseSessionRef(raw: unknown): SessionRef | null {
+  if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) return null;
+  const r = raw as Record<string, unknown>;
+  const folder = cleanFolder(r.folder);
+  if (
+    folder === null ||
+    !isEngine(r.engine) ||
+    typeof r.sessionId !== 'string' ||
+    !/^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$/.test(r.sessionId)
+  ) {
+    return null;
+  }
+  return { engine: r.engine, sessionId: r.sessionId, folder };
+}
+
+// What the chat shows above the new messages: a line saying where it came from, then the earlier
+// conversation.
+export function historyFrom(
+  entry: Pick<CatalogEntry, 'engine' | 'sessionId' | 'mtimeMs' | 'title'>,
+  preview: SessionPreview,
+  fork = false,
+): ChatMessage[] {
+  const n = preview.messages.length;
+  const note = fork
+    ? `A new Crew session started from “${entry.title}” in ${engineName(entry.engine)}: a copy of its conversation. The original, still open elsewhere, is not touched and will not see what you say here.`
+    : preview.messages.length === 0
+      ? `Continuing “${entry.title}” from ${engineName(entry.engine)}. Crew could not read its earlier messages; the session still remembers them.`
+      : `Continuing “${entry.title}” from ${engineName(entry.engine)}. ${preview.earlier ? 'The last messages are shown here; the session remembers all of it.' : 'Its earlier messages are shown here, read from the session file on this computer.'}`;
+  const start = entry.mtimeMs - (n + 1) * 1000;
+  const ids = `resume-${entry.sessionId.replace(/[^A-Za-z0-9]/g, '').slice(0, 12)}`;
+  return [
+    { id: `${ids}-note`, role: 'system', text: note, ts: start },
+    ...preview.messages.map((m, i): ChatMessage => ({
+      id: `${ids}-${i}`,
+      role: m.role,
+      text: m.text,
+      ts: start + (i + 1) * 1000,
+    })),
+  ];
+}
+
+export class SessionCatalogService {
+  private readonly now: () => number;
+
+  constructor(private readonly options: SessionCatalogOptions) {
+    this.now = options.now ?? Date.now;
+  }
+
+  private base() {
+    return {
+      roots: this.options.roots,
+      now: this.now(),
+      isOwnSession: this.options.isOwnSession,
+      knownFolders: this.options.getRoomFolders(),
+    };
+  }
+
+  async found(): Promise<FoundResult> {
+    const mode = this.options.getMode();
+    const now = this.now();
+    const hooksInstalled = this.options.hooksInstalled();
+    if (mode === 'off') return { mode, hooksInstalled, projects: [], now };
+    const rooms = new Set(this.options.getRoomFolders().map(comparablePath));
+    const projects = await scanFoundProjects({
+      ...this.base(),
+      exclude: (folder) => isClaudeScratchFolder(folder) || this.options.exclude(folder),
+      hasRoom: (f) => rooms.has(comparablePath(f)),
+    });
+    return { mode, hooksInstalled, projects, now };
+  }
+
+  async list(folder: string): Promise<FolderSessions> {
+    if (this.options.getMode() === 'off') return { sessions: [], now: this.now() };
+    const entries = await scanFolderSessions({ ...this.base(), folder });
+    return {
+      sessions: entries.map(publicSession),
+      now: this.now(),
+    };
+  }
+
+  async preview(ref: SessionRef): Promise<SessionPreview | null> {
+    if (this.options.getMode() === 'off') return null;
+    const entry = await findCatalogSession(this.base(), ref);
+    return entry ? readSessionPreview(entry) : null;
+  }
+
+  async continueStatus(
+    host: Pick<ResumeHost, 'findAgentBySession'>,
+    raw: unknown,
+  ): Promise<ContinueStatus> {
+    const ref = parseSessionRef(raw);
+    if (!ref || this.options.getMode() === 'off') return { found: false };
+    const entry = await findCatalogSession(this.base(), ref);
+    if (!entry) return { found: false };
+    const existing = host.findAgentBySession(entry.sessionId);
+    if (existing)
+      return { found: true, open: false, canFork: false, continuedBy: existing.config.name };
+    const now = this.now();
+    const live = this.options.isLiveInCrew?.(entry.sessionId) ?? false;
+    const open = looksStillOpen(entry.mtimeMs, now, live);
+    return {
+      found: true,
+      open,
+      canFork: entry.engine === 'claude-cli',
+      lastActiveMs: entry.mtimeMs,
+      // a session that reports through its hooks is open until it ends
+      ...(open && !live ? { quietInMs: Math.max(0, STILL_OPEN_MS - (now - entry.mtimeMs)) } : {}),
+    };
+  }
+
+  async continueSession(
+    host: ResumeHost,
+    raw: unknown,
+  ): Promise<ContinueSessionResult & { agent?: AgentState }> {
+    const input = typeof raw === 'object' && raw !== null ? (raw as Record<string, unknown>) : {};
+    const ref = parseSessionRef(input.ref);
+    if (!ref) return { ok: false, error: 'Bad request.' };
+    if (this.options.getMode() === 'off') {
+      return { ok: false, error: 'Reading session files is switched off in Settings.' };
+    }
+    const entry = await findCatalogSession(this.base(), ref);
+    if (!entry) return { ok: false, error: 'That session is not on this computer any more.' };
+
+    const existing = host.findAgentBySession(entry.sessionId);
+    if (existing) {
+      return {
+        ok: true,
+        agentId: existing.config.id,
+        roomId: existing.config.roomId ?? null,
+        reused: true,
+        agent: existing,
+      };
+    }
+    const live = this.options.isLiveInCrew?.(entry.sessionId) ?? false;
+    // A session that looks open somewhere else is NEVER continued in place, confirmed or not
+    const open = looksStillOpen(entry.mtimeMs, this.now(), live);
+    const canFork = entry.engine === 'claude-cli';
+    if (open && !(canFork && input.fork === true)) {
+      return {
+        ok: false,
+        error: canFork ? STILL_OPEN_WARNING : STILL_OPEN_CLOSE_FIRST,
+        activeElsewhere: true,
+        canFork,
+      };
+    }
+    const fork = open;
+
+    const preview = await readSessionPreview(entry);
+    const agents = host.list();
+    const name = uniqueName(
+      entry.untitled
+        ? `${engineName(entry.engine)} session`
+        : entry.title.slice(0, MAX_NAME_LENGTH - 4),
+      agents.map((a) => a.config.name),
+    );
+    const taken = new Set(agents.map((a) => a.config.color.toLowerCase()));
+    const color = AGENT_COLORS.find((c) => !taken.has(c.toLowerCase())) ?? AGENT_COLORS[0]!;
+    const result = host.createResumedAgent(
+      {
+        name,
+        role: 'Continued session',
+        color,
+        voice: null,
+        adapter: entry.engine,
+        model: null,
+        permissionProfile: ENGINE_INFO[entry.engine].defaultProfile,
+        workspacePath: entry.folder,
+      },
+      { sessionId: entry.sessionId, history: historyFrom(entry, preview, fork), fork },
+    );
+    if (!result.ok) return { ok: false, error: result.error };
+    return {
+      ok: true,
+      agentId: result.agent.config.id,
+      roomId: result.agent.config.roomId ?? null,
+      reused: false,
+      agent: result.agent,
+    };
+  }
+}

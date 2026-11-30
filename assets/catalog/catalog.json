@@ -1,0 +1,1025 @@
+{
+  "schema": 2,
+  "version": "e507de5f8273",
+  "items": [
+    {
+      "id": "benchCushion",
+      "name": "Cushion Bench",
+      "def": "benchCushion",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 0.9,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "bookcaseClosedDoors",
+      "name": "Bookcase with Doors",
+      "def": "bookcaseClosedDoors",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 1.7,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ]
+    },
+    {
+      "id": "bookcaseClosedWide",
+      "name": "Wide Bookcase",
+      "def": "bookcaseClosedWide",
+      "footprint": {
+        "w": 1.5,
+        "d": 0.5
+      },
+      "height": 1.48,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ]
+    },
+    {
+      "id": "bookcaseOpen",
+      "name": "Open Bookcase",
+      "def": "bookcaseOpen",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.5
+      },
+      "height": 1.7,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ]
+    },
+    {
+      "id": "bookcaseOpenLow",
+      "name": "Low Bookcase",
+      "def": "bookcaseOpenLow",
+      "footprint": {
+        "w": 0.8,
+        "d": 0.5
+      },
+      "height": 0.8,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "def": "books",
+      "footprint": null,
+      "height": 0.23,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "cactusShort",
+      "name": "Little Cactus",
+      "def": "cactusShort",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.35,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "cactusTall",
+      "name": "Tall Cactus",
+      "def": "cactusTall",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.8,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "coatHooks",
+      "name": "Coat Hooks",
+      "def": "coatHooks",
+      "footprint": {
+        "w": 1,
+        "d": 0.25,
+        "dx": -0.021,
+        "dz": 0.073
+      },
+      "height": 0.62,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky coat",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint coat",
+          "swatch": "#7CC9A2"
+        }
+      ]
+    },
+    {
+      "id": "coatRackStanding",
+      "name": "Coat Rack",
+      "def": "coatRackStanding",
+      "footprint": {
+        "w": 0.4,
+        "d": 0.4
+      },
+      "height": 1.31,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "corkBoard",
+      "name": "Cork Board",
+      "def": "corkBoard",
+      "footprint": {
+        "w": 1,
+        "d": 0.25,
+        "dz": 0.023
+      },
+      "height": 0.7,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "white",
+          "name": "White frame",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "sage",
+          "name": "Sage frame",
+          "swatch": "#8EAE8A"
+        }
+      ]
+    },
+    {
+      "id": "fernBig",
+      "name": "Big Fern",
+      "def": "fernBig",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 1.2,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "fiddleFig",
+      "name": "Fiddle-leaf Fig",
+      "def": "fiddleFig",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 1.49,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "cream",
+          "name": "Cream pot",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "sky",
+          "name": "Sky pot",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint pot",
+          "swatch": "#7CC9A2"
+        }
+      ]
+    },
+    {
+      "id": "floorCushions",
+      "name": "Floor Cushions",
+      "def": "floorCushions",
+      "footprint": {
+        "w": 1,
+        "d": 1
+      },
+      "height": 0.35,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "mellow",
+          "name": "Mellow",
+          "swatch": "#F6B26B"
+        },
+        {
+          "id": "dusk",
+          "name": "Dusk",
+          "swatch": "#8E9BEA"
+        }
+      ]
+    },
+    {
+      "id": "frameSquare",
+      "name": "Square Print",
+      "def": "frameSquare",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.25,
+        "dz": 0.027
+      },
+      "height": 0.55,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "dusk",
+          "name": "Dusk",
+          "swatch": "#CDB6EA"
+        },
+        {
+          "id": "peach",
+          "name": "Peach",
+          "swatch": "#F6C9B8"
+        },
+        {
+          "id": "mist",
+          "name": "Mist",
+          "swatch": "#D5DEF0"
+        }
+      ]
+    },
+    {
+      "id": "frameTall",
+      "name": "Leaf Poster",
+      "def": "frameTall",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.25,
+        "dz": 0.028
+      },
+      "height": 0.75,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#F2DC9B"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#CDEBD9"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#CFE6F5"
+        }
+      ]
+    },
+    {
+      "id": "frameWide",
+      "name": "Wide Landscape Print",
+      "def": "frameWide",
+      "footprint": {
+        "w": 1,
+        "d": 0.25,
+        "dz": 0.027
+      },
+      "height": 0.6,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "dusk",
+          "name": "Dusk",
+          "swatch": "#D9C2EC"
+        },
+        {
+          "id": "autumn",
+          "name": "Autumn",
+          "swatch": "#F7E2BE"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#D6EEDF"
+        }
+      ]
+    },
+    {
+      "id": "kitchenCoffeeMachine",
+      "name": "Coffee Machine",
+      "def": "kitchenCoffeeMachine",
+      "footprint": null,
+      "height": 0.52,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "kitchenCounterDressed",
+      "name": "Dressed Counter",
+      "def": "kitchenCounterDressed",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 1.11,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "cream",
+          "name": "Cream",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "sage",
+          "name": "Sage",
+          "swatch": "#A9C4A4"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#A9CCE6"
+        }
+      ]
+    },
+    {
+      "id": "lampRoundFloor",
+      "name": "Round Floor Lamp",
+      "def": "lampRoundFloor",
+      "footprint": {
+        "w": 0.3,
+        "d": 0.3
+      },
+      "height": 1.2,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "lampRoundTable",
+      "name": "Round Table Lamp",
+      "def": "lampRoundTable",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.45,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "lampSquareTable",
+      "name": "Desk Lamp",
+      "def": "lampSquareTable",
+      "footprint": null,
+      "height": 0.46,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "lampWall",
+      "name": "Wall Lamp",
+      "def": "lampWall",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.25,
+        "dz": 0.133
+      },
+      "height": 0.16,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "laptop",
+      "name": "Laptop",
+      "def": "laptop",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.25,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "loungeChair",
+      "name": "Lounge Chair",
+      "def": "loungeChair",
+      "footprint": {
+        "w": 1,
+        "d": 0.75
+      },
+      "height": 0.89,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "loungeChairRelax",
+      "name": "Relax Chair",
+      "def": "loungeChairRelax",
+      "footprint": {
+        "w": 1,
+        "d": 1.25
+      },
+      "height": 1.16,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "loungeDesignSofa",
+      "name": "Design Sofa",
+      "def": "loungeDesignSofa",
+      "footprint": {
+        "w": 2,
+        "d": 0.75
+      },
+      "height": 0.68,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "loungeSofa",
+      "name": "Lounge Sofa",
+      "def": "loungeSofa",
+      "footprint": {
+        "w": 1.6,
+        "d": 0.68
+      },
+      "height": 0.75,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "loungeSofaLong",
+      "name": "Chaise Sofa",
+      "def": "loungeSofaLong",
+      "footprint": {
+        "w": 2,
+        "d": 1.75
+      },
+      "height": 0.89,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "loungeSofaOttoman",
+      "name": "Ottoman",
+      "def": "loungeSofaOttoman",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.75
+      },
+      "height": 0.37,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "memoBoard",
+      "name": "Memo Board",
+      "def": "memoBoard",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25,
+        "dz": 0.028
+      },
+      "height": 0.6,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "mint",
+          "name": "Mint frame",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter frame",
+          "swatch": "#E8C547"
+        }
+      ]
+    },
+    {
+      "id": "nightstandLamp",
+      "name": "Bedside Table & Lamp",
+      "def": "nightstandLamp",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.96,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral lamp",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "sky",
+          "name": "Sky lamp",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac lamp",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "plantSmall1",
+      "name": "Succulent",
+      "def": "plantSmall1",
+      "footprint": null,
+      "height": 0.56,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "plantSmall3",
+      "name": "Desk Plant",
+      "def": "plantSmall3",
+      "footprint": null,
+      "height": 0.58,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "plantStand",
+      "name": "Plant Stand",
+      "def": "plantStand",
+      "footprint": {
+        "w": 0.25,
+        "d": 0.25
+      },
+      "height": 0.85,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky pot",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "butter",
+          "name": "Butter pot",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac pot",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "pottedPlant",
+      "name": "Potted Plant",
+      "def": "pottedPlant",
+      "footprint": {
+        "w": 0.4,
+        "d": 0.4
+      },
+      "height": 0.92,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "quiltBasket",
+      "name": "Quilt Basket",
+      "def": "quiltBasket",
+      "footprint": {
+        "w": 0.5,
+        "d": 0.5
+      },
+      "height": 0.44,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "rose",
+          "name": "Rose quilt",
+          "swatch": "#EE8FB8"
+        },
+        {
+          "id": "cool",
+          "name": "Cool quilt",
+          "swatch": "#8E9BEA"
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "name": "Radio",
+      "def": "radio",
+      "footprint": null,
+      "height": 0.37,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "rugDoormat",
+      "name": "Doormat",
+      "def": "rugDoormat",
+      "footprint": {
+        "w": 1,
+        "d": 0.5
+      },
+      "height": 0.03,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "rugRectangle",
+      "name": "Rectangle Rug",
+      "def": "rugRectangle",
+      "footprint": {
+        "w": 2.5,
+        "d": 1.5
+      },
+      "height": 0.03,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "coral",
+          "name": "Coral",
+          "swatch": "#F28B82"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "swatch": "#EE8FB8"
+        }
+      ]
+    },
+    {
+      "id": "rugRunner",
+      "name": "Runner Rug",
+      "def": "rugRunner",
+      "footprint": {
+        "w": 0.75,
+        "d": 2.5
+      },
+      "height": 0.02,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        },
+        {
+          "id": "terra",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        }
+      ]
+    },
+    {
+      "id": "rugSquare",
+      "name": "Square Rug",
+      "def": "rugSquare",
+      "footprint": {
+        "w": 1.75,
+        "d": 1.75
+      },
+      "height": 0.03,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "butter",
+          "name": "Butter",
+          "swatch": "#E8C547"
+        },
+        {
+          "id": "lilac",
+          "name": "Lilac",
+          "swatch": "#C19BE0"
+        }
+      ]
+    },
+    {
+      "id": "sideTable",
+      "name": "Side Table",
+      "def": "sideTable",
+      "footprint": {
+        "w": 0.75,
+        "d": 0.25
+      },
+      "height": 0.5,
+      "license": "CC0-1.0",
+      "variants": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "swatch": "#E0906A"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "swatch": "#74B9E8"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        },
+        {
+          "id": "darkWood",
+          "name": "DarkWood",
+          "swatch": "#A9794F"
+        }
+      ]
+    },
+    {
+      "id": "tableCoffee",
+      "name": "Coffee Table",
+      "def": "tableCoffee",
+      "footprint": {
+        "w": 0.95,
+        "d": 0.58
+      },
+      "height": 0.36,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "tableCoffeeGlass",
+      "name": "Glass Coffee Table",
+      "def": "tableCoffeeGlass",
+      "footprint": {
+        "w": 1.25,
+        "d": 0.75
+      },
+      "height": 0.38,
+      "license": "CC0-1.0",
+      "variants": []
+    },
+    {
+      "id": "wallShelf",
+      "name": "Wall Shelf",
+      "def": "wallShelf",
+      "footprint": {
+        "w": 1.25,
+        "d": 0.25,
+        "dz": 0.13
+      },
+      "height": 0.45,
+      "license": "Crew-Original",
+      "variants": [
+        {
+          "id": "white",
+          "name": "White",
+          "swatch": "#FFF9EE"
+        },
+        {
+          "id": "dark",
+          "name": "Dark wood",
+          "swatch": "#A9794F"
+        },
+        {
+          "id": "mint",
+          "name": "Mint",
+          "swatch": "#7CC9A2"
+        }
+      ]
+    }
+  ]
+}

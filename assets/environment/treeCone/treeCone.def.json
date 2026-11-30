@@ -1,0 +1,24 @@
+{
+  "model": "environment/treeCone/treeCone",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.75,
+    "d": 1
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 2.8,
+  "source": {
+    "pack": "Kenney City Kit (Suburban)",
+    "license": "CC0-1.0",
+    "model": "tree-large"
+  },
+  "note": "Neat Tree: Kenney City Kit (Suburban) model, scaled to 0.768 x 0.887 x 2.8 m (w x d x h), front is +z."
+}

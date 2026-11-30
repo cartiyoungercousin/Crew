@@ -1,0 +1,24 @@
+{
+  "model": "environment/flowerPatch/flowerPatch",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.5,
+    "d": 0.75
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "height": 0.75,
+  "source": {
+    "pack": "Quaternius Stylized Nature MegaKit",
+    "license": "CC0-1.0",
+    "model": "Flower_3_Group"
+  },
+  "note": "Wildflower Patch: Quaternius Stylized Nature MegaKit model, scaled to 0.543 x 0.581 x 0.75 m (w x d x h), front is +z."
+}

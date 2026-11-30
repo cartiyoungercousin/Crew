@@ -1,0 +1,27 @@
+{
+  "model": "environment/lampRoundFloor/lampRoundFloor",
+  "scale": 1.4,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.3,
+    "d": 0.3
+  },
+  "anchors": {
+    "bulb": {
+      "x": 0.06,
+      "y": 0.8,
+      "z": -0.06
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "emissive": [
+    "lamp"
+  ],
+  "note": "Floor lamp in the back corner."
+}

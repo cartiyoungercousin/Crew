@@ -1,0 +1,37 @@
+/* The one-time "Meet the new cast" card: a small panel over the room, bottom left, above the hint line. */
+.cast-refresh {
+  position: absolute;
+  left: var(--sp-4);
+  bottom: var(--sp-4);
+  z-index: 5;
+  display: grid;
+  gap: var(--sp-2);
+  width: min(340px, calc(100% - var(--sp-5) * 2));
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-lg);
+  color: var(--c-text);
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.cast-refresh h2 {
+  margin: 0;
+  font: var(--type-title);
+}
+.cast-refresh p {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.cast-refresh-actions {
+  display: flex;
+  gap: var(--sp-2);
+  justify-content: flex-end;
+  margin-top: var(--sp-1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .cast-refresh {
+    animation: none;
+  }
+}

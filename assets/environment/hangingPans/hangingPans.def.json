@@ -1,0 +1,40 @@
+{
+  "model": "environment/hangingPans/hangingPans",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1,
+    "d": 0.25,
+    "dx": -0.006,
+    "dz": 0.067
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "copper": "#E0906A",
+    "enamel": "#7CC9A2",
+    "night": "#2B2A3A",
+    "rail": "#8E8579",
+    "slate": "#4A4A6A",
+    "steel": "#C7BFB2",
+    "wood": "#D9A877",
+    "enamel_sky": "#74B9E8",
+    "enamel_coral": "#F28B82"
+  },
+  "height": 0.53,
+  "mountY": 1.5,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_hanging_pans.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_hanging_pans.py): a steel rail on timber brackets with a frying pan, a copper pot, an enamel saucepan, a ladle and a spatula."
+}

@@ -1,0 +1,23 @@
+{
+  "model": "environment/pottedPlant/pottedPlant",
+  "scale": 1.5,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.4,
+    "d": 0.4
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "wood": "#E0906A",
+    "woodDark": "#6B4A33",
+    "plant": "#8CC98A"
+  },
+  "note": "Floor plant. Scaled per placement (tall corner plant 1.2x, others 1.0x)."
+}

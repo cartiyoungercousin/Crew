@@ -1,0 +1,47 @@
+{
+  "model": "environment/upperCabinets/upperCabinets",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 1.5,
+    "d": 0.5,
+    "dz": 0.203
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "carcass": "#D9A877",
+    "door": "#FFF9EE",
+    "handle": "#E8C547",
+    "inner": "#F5E7D2",
+    "mugA": "#F28B82",
+    "mugB": "#74B9E8",
+    "panel": "#F5E7D2",
+    "plate": "#FFFDF6",
+    "door_timber": "#D9A877",
+    "panel_timber": "#E3B98C",
+    "carcass_timber": "#A9794F",
+    "door_sage": "#A9C4A4",
+    "panel_sage": "#BBD3B6",
+    "carcass_sage": "#8EAE8A",
+    "door_sky": "#A9CCE6",
+    "panel_sky": "#BCD9EE",
+    "carcass_sky": "#82AFD4"
+  },
+  "height": 0.73,
+  "mountY": 1.55,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_upper_cabinets.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_upper_cabinets.py): timber wall cabinets, two shaker doors and a glass-fronted door showing mugs and plates. Three door colours."
+}

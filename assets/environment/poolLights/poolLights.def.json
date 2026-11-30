@@ -1,0 +1,45 @@
+{
+  "model": "environment/poolLights/poolLights",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 2,
+    "d": 0.25
+  },
+  "anchors": {
+    "light": {
+      "x": 0,
+      "y": 1.1,
+      "z": 0,
+      "yaw": 0
+    }
+  },
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "bulb": "#FFD9A0",
+    "cap": "#A9794F",
+    "cord": "#2B2A3A",
+    "frame": "#4A4A6A",
+    "glow": "#FFE3AE",
+    "post": "#D9A877"
+  },
+  "emissive": [
+    "glow",
+    "bulb"
+  ],
+  "height": 1.33,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/pool_lights.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/pool_lights.py): two timber deck lanterns with a string of bulbs. Owning one lets the swim station run after dark."
+}

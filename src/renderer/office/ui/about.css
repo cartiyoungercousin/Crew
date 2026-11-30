@@ -1,0 +1,62 @@
+/* About Crew. Tokens only. */
+.about-modal {
+  --modal-width: 520px;
+}
+.about-facts {
+  display: flex;
+  flex-direction: column;
+}
+.about-fact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  min-height: var(--h-control);
+  font: var(--type-ui);
+}
+.about-fact + .about-fact {
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.about-text {
+  margin: 0;
+  color: var(--c-text-2);
+  font: var(--type-body);
+}
+.about-credits > summary {
+  color: var(--c-text-2);
+  font: var(--type-small);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+}
+.about-credits > summary:hover {
+  color: var(--c-text);
+}
+.about-credits[open] > summary {
+  margin-bottom: var(--sp-2);
+}
+.about-credit-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: var(--type-small);
+}
+.about-credit-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-1) 0;
+}
+.about-credit-list li + li {
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.about-credit-list li > span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.about-credit-list li > span:last-child {
+  flex: none;
+}

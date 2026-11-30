@@ -1,0 +1,12 @@
+// Values used by more than one process live here
+
+/** Global shortcut that shows/hides the desk-mode overlay */
+export const OVERLAY_HOTKEY = 'CommandOrControl+Alt+O';
+
+export const MUTE_HOTKEY = 'CommandOrControl+Alt+M';
+export const MUTE_HOTKEY_MAC = 'CommandOrControl+Alt+Shift+M';
+
+// Global shortcut for focus mode: dim everything except agents that need you or hit an error.
+export const FOCUS_HOTKEY = 'CommandOrControl+Alt+F';
+export const FOCUS_HOTKEY_MAC = 'CommandOrControl+Alt+Shift+F';
+export const QUICK_CHAT_HOTKEY = 'CommandOrControl+Alt+Shift+Space';

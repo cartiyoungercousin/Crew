@@ -1,0 +1,308 @@
+/* Dialogs: scrim, a paper card with a strip of washi tape, an icon tile, a scrolling body */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: grid;
+  /* A definite row, so a tall dialog is capped at the window height (its body scrolls) instead of growing past it. */
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  padding: var(--sp-5) var(--sp-4);
+  background: var(--scrim);
+  animation: cz-fade-in var(--dur-base) var(--ease-standard) backwards;
+}
+.presence[data-closing] > .modal-backdrop {
+  animation: cz-fade-out var(--dur-base) var(--ease-exit) forwards;
+}
+
+.modal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  width: min(var(--modal-width), 100%);
+  min-height: 0;
+  max-height: 100%;
+  padding: var(--sp-5);
+  border: var(--border-hair) solid var(--c-border);
+  border-radius: var(--radius-lg);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-lg);
+  animation: cz-rise-in var(--dur-slow) var(--ease-enter) backwards;
+}
+.presence[data-closing] > .modal-backdrop .modal {
+  animation: cz-pop-out var(--dur-base) var(--ease-exit) forwards;
+}
+.modal-wide {
+  --modal-width: 560px;
+}
+
+.modal-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+}
+.modal-titles {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.modal h2 {
+  font: var(--type-modal);
+  letter-spacing: var(--tracking-modal);
+}
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: var(--gap-group);
+  min-height: 0;
+  margin: 0 calc(var(--sp-2) * -1);
+  padding: var(--sp-1) var(--sp-2);
+  overflow: hidden auto;
+}
+.modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+  padding-top: var(--sp-4);
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.modal-actions button {
+  min-height: var(--h-primary);
+}
+.why-disabled {
+  margin-right: auto;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-4);
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-label);
+  min-width: 0;
+}
+/* helper text appears only for a field that needs it (empty after leaving it, or invalid) */
+.field-hint {
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.field-hint[data-tone='error'] {
+  color: var(--st-error-deep);
+}
+.field-hint[data-tone='warn'] {
+  color: var(--st-waiting-deep);
+}
+.field input[aria-invalid='true'] {
+  border-color: var(--st-error);
+}
+.field-wide {
+  grid-column: 1 / -1;
+}
+.form-perms {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.swatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.swatch {
+  --swatch: var(--accent-fallback);
+  position: relative;
+  width: var(--sp-5);
+  min-width: var(--sp-5);
+  height: var(--sp-5);
+  min-height: var(--sp-5);
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 50%;
+  background: var(--swatch);
+  color: var(--c-ink);
+}
+.swatch:hover:not(:disabled) {
+  background: var(--swatch);
+  box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--swatch) 35%, transparent);
+}
+.swatch:active:not(:disabled) {
+  box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--swatch) 45%, transparent);
+}
+.swatch .icon {
+  opacity: 0;
+  transition: opacity var(--dur-fast) var(--ease-standard);
+}
+.swatch[aria-pressed='true'] {
+  box-shadow:
+    0 0 0 2px var(--c-panel),
+    0 0 0 4px var(--c-ink);
+  overflow: visible;
+}
+.swatch[aria-pressed='true'] .icon {
+  opacity: 1;
+}
+.swatch.custom {
+  display: block;
+  cursor: pointer;
+  background: conic-gradient(
+    var(--accent-coral),
+    var(--accent-butter),
+    var(--accent-mint),
+    var(--accent-sky),
+    var(--accent-lilac),
+    var(--accent-coral)
+  );
+}
+.swatch.custom:hover {
+  box-shadow: 0 0 0 var(--sp-1) color-mix(in srgb, var(--c-text-3) 30%, transparent);
+}
+.swatch.custom input {
+  position: absolute;
+  inset: calc(var(--sp-2) * -1);
+  width: calc(var(--sp-6) + var(--sp-4));
+  height: calc(var(--sp-6) + var(--sp-4));
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  min-height: var(--h-primary);
+  padding: var(--sp-2) 0;
+  cursor: pointer;
+}
+.switch-row + .switch-row {
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.switch-row > span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.switch-row strong {
+  font-weight: 500;
+}
+
+.handoff-route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.handoff-arrow {
+  color: var(--c-text-3);
+}
+.agent-chip {
+  --accent: var(--accent-fallback);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  padding: 0;
+  font: var(--type-ui);
+}
+.agent-chip::before {
+  content: '';
+  flex: none;
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--accent);
+}
+.agent-chip strong {
+  font-weight: 650;
+}
+.handoff-preview {
+  max-height: 180px;
+  padding: var(--sp-3);
+  overflow: auto;
+  border-radius: var(--radius-sm);
+  background: var(--c-sunken);
+  font: var(--type-ui);
+}
+.handoff-preview pre {
+  margin: 0;
+  font: var(--type-body);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.handoff-cost {
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+
+.handoff-list {
+  position: absolute;
+  left: var(--sp-3);
+  bottom: var(--sp-3);
+  z-index: var(--z-hud);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  max-width: min(460px, calc(100% - var(--sp-5)));
+}
+.handoff-item {
+  --accent: var(--accent-fallback);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-3);
+  border: var(--border-hair) solid var(--c-border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  background: var(--c-panel);
+  box-shadow: var(--shadow-md);
+  font: var(--type-small);
+  animation: cz-slide-in-left var(--dur-slow) var(--ease-overshoot) backwards;
+}
+.handoff-item[data-leaving] {
+  animation: cz-pop-out var(--dur-base) var(--ease-exit) forwards;
+}
+.handoff-item[data-status='failed'] {
+  color: var(--st-error-deep);
+}
+.handoff-item-text {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px var(--sp-1);
+  min-width: 0;
+}
+.handoff-item-text .muted {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@keyframes cz-slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(calc(var(--sp-5) * -1));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

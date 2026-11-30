@@ -1,0 +1,132 @@
+/* The guided Claude Code setup */
+.cc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+.cc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+.cc-summary {
+  color: var(--c-text);
+  font: var(--type-ui);
+}
+.cc[data-ready='true'] .cc-summary {
+  color: var(--st-done-deep);
+}
+.cc-steps {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cc-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-3) 0;
+  border-top: var(--border-hair) solid var(--c-hairline);
+}
+.cc-step:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.cc-mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  border: var(--border-w) solid var(--c-line-strong);
+  border-radius: var(--radius-pill);
+  color: var(--c-text-3);
+  transition:
+    background var(--dur-base) var(--ease-standard),
+    border-color var(--dur-base) var(--ease-standard);
+}
+.cc-mark[data-state='ok'] {
+  border-color: var(--st-done);
+  background: var(--st-done);
+  color: var(--st-done-ink);
+}
+.cc-mark[data-state='todo'] {
+  border-color: var(--st-waiting);
+  background: var(--st-waiting-tint);
+  color: var(--st-waiting-deep);
+}
+.cc-mark[data-state='checking'] {
+  border-color: var(--c-line-strong);
+  animation: cz-pulse var(--dur-pulse) var(--ease-standard) infinite;
+}
+.cc-step-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.cc-step-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-1) var(--sp-3);
+}
+.cc-step-title {
+  font: var(--type-ui);
+  color: var(--c-text);
+}
+.cc-step[data-state='blocked'] .cc-step-title,
+.cc-step[data-state='optional'] .cc-step-title {
+  color: var(--c-text-2);
+}
+.cc-step-detail {
+  color: var(--c-text-2);
+  font: var(--type-small);
+}
+.cc-fix {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border-radius: var(--radius-md);
+  background: var(--c-sunken);
+}
+.cc-fix-text {
+  color: var(--c-text);
+  font: var(--type-small);
+}
+.cc-command {
+  align-self: stretch;
+}
+.cc-command .path-text-value {
+  flex: 1;
+  background: var(--c-raised);
+  border: var(--border-hair) solid var(--c-border);
+  padding: var(--sp-1) var(--sp-2);
+}
+/* a quiet button on a card is easy to miss: outline the ones that are the next step */
+.cc button.secondary {
+  border: var(--border-hair) solid var(--c-line-strong);
+  background: var(--c-raised);
+  color: var(--c-text);
+}
+.cc button.secondary:hover:not(:disabled) {
+  background: var(--c-sunken);
+}
+.cc-fix-actions {
+  display: flex;
+  gap: var(--sp-2);
+}
+.cc-found {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.cc[data-embedded='true'] .cc-fix {
+  background: var(--c-panel);
+}

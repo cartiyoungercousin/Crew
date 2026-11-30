@@ -1,0 +1,2 @@
+{"type":"error","timestamp":"2026-11-23T10:00:00.000Z","severity":"error","message":"Please set an Auth method in your settings.json or specify one of the following environment variables before running: GEMINI_API_KEY, GOOGLE_GENAI_USE_VERTEXAI, GOOGLE_GENAI_USE_GCA"}
+{"type":"result","timestamp":"2026-11-23T10:00:00.010Z","status":"error","error":{"type":"FatalAuthenticationError","message":"Authentication failed"}}

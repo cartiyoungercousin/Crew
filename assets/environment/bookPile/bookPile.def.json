@@ -1,0 +1,38 @@
+{
+  "model": "environment/bookPile/bookPile",
+  "scale": 1,
+  "offset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "yaw": 0,
+  "footprint": {
+    "w": 0.25,
+    "d": 0.25
+  },
+  "anchors": {},
+  "castShadow": true,
+  "outline": false,
+  "materials": {
+    "butter": "#E8C547",
+    "coffee": "#6E4630",
+    "coral": "#F28B82",
+    "mint": "#7CC9A2",
+    "paper": "#FFFDF6",
+    "sky": "#74B9E8",
+    "coral_pastel": "#C19BE0",
+    "mint_pastel": "#EE8FB8",
+    "sky_pastel": "#8E9BEA",
+    "butter_pastel": "#7CC9A2"
+  },
+  "height": 0.48,
+  "source": {
+    "pack": "Crew original geometry",
+    "license": "Crew-Original",
+    "kitbash": [
+      "tools/blender/stations/dress_book_pile.py"
+    ]
+  },
+  "note": "Hand-modelled in Blender (tools/blender/stations/dress_book_pile.py): a crooked tower of nine hardbacks with a mug of coffee on top."
+}
